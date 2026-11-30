@@ -3,21 +3,24 @@ import json
 import re
 import sqlite3
 import time
-from datetime import datetime, timedelta, timezone
+import unicodedata
+
+from collections import Counter
+from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
 from urllib.error import HTTPError
 
-P = Path('data')
+P = Path("data")
 P.mkdir(exist_ok=True)
 
 now = datetime.now(timezone.utc)
 today = now.date()
 
-DB = sqlite3.connect(P / 'history.sqlite')
+DB = sqlite3.connect(P / "history.sqlite")
 
-DB.executescript('''
+DB.executescript("""
 CREATE TABLE IF NOT EXISTS works (
     id INTEGER PRIMARY KEY,
     payload TEXT
@@ -30,11 +33,17 @@ CREATE TABLE IF NOT EXISTS state (
     key TEXT PRIMARY KEY,
     value TEXT
 );
-''')
+CREATE TABLE IF NOT EXISTS reviewed (
+    work INTEGER PRIMARY KEY,
+    reviewed_at TEXT
+);
+""")
 
 last = DB.execute(
     "SELECT value FROM state WHERE key='last'"
 ).fetchone()
+
+start = today - timedelta(days=7)
 
 if last:
     start = min(
@@ -42,47 +51,38 @@ if last:
         datetime.fromisoformat(last[0]).date()
         - timedelta(days=1)
     )
-else:
-    start = today - timedelta(days=7)
 
 counts = {}
 records = []
 
-# API-tilkobling
+NVA = "https://api.nva.unit.no/search/resources"
+OA = "https://api.openalex.org/works"
+
+
+# API
 
 def fetch(base, params):
     for attempt in range(4):
         try:
-            url = base + '?' + urlencode(params)
+            request = Request(
+                base + "?" + urlencode(params),
+                headers={
+                    "Accept": "application/json",
+                    "User-Agent": "ResearchBrief/2.0"
+                }
+            )
 
-            request = Request(url, headers={
-                'Accept': 'application/json',
-                'User-Agent': 'ResearchBrief/1.0'
-            })
-
-            with urlopen(request, timeout=60) as r:
-                return json.load(r)
+            with urlopen(request, timeout=60) as response:
+                return json.load(response)
 
         except HTTPError as e:
-            body = e.read().decode(
-                'utf-8', errors='replace'
-            )[:1500]
-
             safe = {
                 k: v for k, v in params.items()
-                if k != 'api_key'
+                if k != "api_key"
             }
 
-            if os.environ.get('OPENALEX_API_KEY'):
-                body = body.replace(
-                    os.environ['OPENALEX_API_KEY'],
-                    '[redacted]'
-                )
-
             print(
-                f'HTTP {e.code} from {base}; '
-                f'params={safe}; '
-                f'attempt={attempt+1}; body={body}',
+                f"HTTP {e.code}: {base} {safe}",
                 flush=True
             )
 
@@ -91,14 +91,13 @@ def fetch(base, params):
                 or attempt == 3
             ):
                 raise RuntimeError(
-                    f'HTTP {e.code} from {base}; '
-                    f'params={safe}'
+                    f"HTTP {e.code}: {base} {safe}"
                 ) from None
 
         except OSError:
             if attempt == 3:
                 raise RuntimeError(
-                    f'Network failure from {base}'
+                    f"Network error: {base}"
                 ) from None
 
         time.sleep(2 ** attempt)
@@ -106,192 +105,216 @@ def fetch(base, params):
 
 # Normalisering
 
-def norm(s):
+def norm(value):
+    text = unicodedata.normalize(
+        "NFKC", str(value or "")
+    ).casefold()
+
     return re.sub(
-        r'[^\w]+', ' ',
-        str(s or '').casefold()
+        r"[^\w]+", " ", text
     ).strip()
 
 
-def doi(s):
+def doi(value):
+    text = str(value or "").strip().lower()
+
     return re.sub(
-        r'^(https?://(dx\.)?doi\.org/|doi:\s*)',
-        '',
-        str(s or '').strip().lower()
+        r"^(https?://(dx\.)?doi\.org/|doi:\s*)",
+        "",
+        text
     )
 
 
-# Behandle NVA-metadata
+def parse_date(value):
+    try:
+        if isinstance(value, dict):
+            if not all(
+                value.get(k)
+                for k in ("year", "month", "day")
+            ):
+                return None
+
+            return date(
+                int(value["year"]),
+                int(value["month"]),
+                int(value["day"])
+            )
+
+        return date.fromisoformat(str(value)[:10])
+
+    except (ValueError, TypeError):
+        return None
+
+
+def pub_year(value):
+    try:
+        if isinstance(value, dict):
+            return int(value.get("year"))
+
+        return int(str(value)[:4])
+
+    except (ValueError, TypeError):
+        return None
+
+
+# NVA-metadata
 
 def nva(w):
-    d = w.get('entityDescription') or {}
-    ref = d.get('reference') or {}
-    pd = d.get('publicationDate') or {}
-    inst = ref.get('publicationInstance') or {}
+    d = w.get("entityDescription") or {}
+    ref = d.get("reference") or {}
+    inst = ref.get("publicationInstance") or {}
 
     authors = []
     affiliations = []
 
-    for c in d.get('contributors') or []:
-        name = (c.get('identity') or {}).get('name')
+    for c in d.get("contributors") or []:
+        name = (c.get("identity") or {}).get("name")
 
         if name:
             authors.append(name)
 
-        for a in c.get('affiliations') or []:
+        for a in c.get("affiliations") or []:
             if isinstance(a, dict):
                 affiliations.append(
-                    a.get('name')
-                    or a.get('id')
-                    or a.get('labels')
+                    a.get("name")
+                    or a.get("labels")
+                    or a.get("id")
                 )
 
-    return dict(
-        source='NVA',
-        id=str(
-            w.get('identifier')
-            or w.get('id')
-            or ''
+    return {
+        "source": "NVA",
+        "id": str(
+            w.get("identifier") or w.get("id") or ""
         ),
-        title=d.get('mainTitle'),
-        abstract=d.get('abstract'),
-        doi=doi(ref.get('doi') or w.get('doi')),
-        url=w.get('id'),
-        publication_date=pd,
-        created=w.get('createdDate'),
-        modified=w.get('modifiedDate'),
-        authors=authors,
-        institutions=affiliations,
-        type=inst.get('type'),
-        status=w.get('status'),
-        links=[
-            a.get('id')
-            for a in w.get('associatedArtifacts') or []
-            if isinstance(a, dict) and a.get('id')
+        "title": d.get("mainTitle"),
+        "abstract": d.get("abstract"),
+        "doi": doi(ref.get("doi") or w.get("doi")),
+        "url": w.get("id"),
+        "publication_date": d.get("publicationDate"),
+        "created": w.get("createdDate"),
+        "modified": w.get("modifiedDate"),
+        "authors": authors,
+        "institutions": affiliations,
+        "type": inst.get("type"),
+        "status": w.get("status"),
+        "links": [
+            a.get("id")
+            for a in w.get("associatedArtifacts") or []
+            if isinstance(a, dict) and a.get("id")
         ]
-    )
-
-
-# Behandle OpenAlex-metadata
-
-def oa(w):
-    ix = w.get('abstract_inverted_index') or {}
-
-    words = {
-        p: k
-        for k, ps in ix.items()
-        for p in ps
     }
 
-    loc = w.get('primary_location') or {}
-    best = w.get('best_oa_location') or {}
 
-    return dict(
-        source='OpenAlex',
-        id=w['id'],
-        title=w.get('title'),
-        abstract=' '.join(
+# OpenAlex-metadata
+
+def oa(w):
+    ix = w.get("abstract_inverted_index") or {}
+
+    words = {
+        p: word
+        for word, positions in ix.items()
+        for p in positions
+    }
+
+    loc = w.get("primary_location") or {}
+    best = w.get("best_oa_location") or {}
+
+    return {
+        "source": "OpenAlex",
+        "id": w["id"],
+        "title": w.get("title"),
+        "abstract": " ".join(
             words[p] for p in sorted(words)
         ),
-        doi=doi(w.get('doi')),
-        url=loc.get('landing_page_url') or w['id'],
-        publication_date=w.get('publication_date'),
-        authors=[
-            (a.get('author') or {}).get('display_name')
-            for a in w.get('authorships') or []
+        "doi": doi(w.get("doi")),
+        "url": loc.get("landing_page_url") or w["id"],
+        "publication_date": w.get("publication_date"),
+        "authors": [
+            (a.get("author") or {}).get("display_name")
+            for a in w.get("authorships") or []
         ],
-        institutions=sorted({
-            i['display_name']
-            for a in w.get('authorships') or []
-            for i in a.get('institutions') or []
-            if i.get('country_code') == 'NO'
-            and i.get('display_name')
+        "institutions": sorted({
+            i["display_name"]
+            for a in w.get("authorships") or []
+            for i in a.get("institutions") or []
+            if i.get("country_code") == "NO"
+            and i.get("display_name")
         }),
-        type=w.get('type'),
-        links=[
+        "type": w.get("type"),
+        "links": [
             x for x in [
-                best.get('pdf_url'),
-                loc.get('pdf_url')
+                best.get("pdf_url"),
+                loc.get("pdf_url")
             ] if x
         ],
-        topics=[
-            t.get('display_name')
-            for t in w.get('topics') or []
+        "topics": [
+            t.get("display_name")
+            for t in w.get("topics") or []
         ]
-    )
+    }
 
 
 # NVA-innhenting
 
 for field, sort in [
-    ('created_since', 'createdDate'),
-    ('modified_since', 'modifiedDate'),
-    ('published_since', 'publishedDate')
+    ("created_since", "createdDate"),
+    ("modified_since", "modifiedDate"),
+    ("published_since", "publishedDate")
 ]:
     offset = 0
     seen = set()
     expected = None
     page_size = 100
-    failed_ranges = []
+    errors = []
 
-    print(f'NVA search: {field}', flush=True)
+    print(f"NVA: {field}", flush=True)
 
     while True:
         params = {
             field: str(start),
-            'offset': offset,
-            'results': page_size
+            "offset": offset,
+            "results": page_size
         }
 
-        if field != 'published_since':
-            params['sort'] = sort + ':desc'
+        if field != "published_since":
+            params["sort"] = sort + ":desc"
 
         try:
-            data = fetch(
-                'https://api.nva.unit.no/search/resources',
-                params
-            )
+            data = fetch(NVA, params)
 
         except RuntimeError as exc:
-            if 'HTTP 500' not in str(exc):
-                failed_ranges.append({
-                    'offset': offset,
-                    'error': str(exc)
-                })
-                break
+            if "HTTP 500" in str(exc):
+                if page_size > 10:
+                    page_size = 10
+                    continue
 
-            if page_size > 10:
-                page_size = 10
-                continue
+                if page_size > 1:
+                    page_size = 1
+                    continue
 
-            if page_size > 1:
-                page_size = 1
-                continue
-
-            failed_ranges.append({
-                'offset': offset,
-                'size': 1,
-                'error': str(exc)
+            errors.append({
+                "offset": offset,
+                "error": str(exc)
             })
 
-            print(
-                f'WARNING: Skipping offset {offset}',
-                flush=True
-            )
+            # Ved enkeltposter kan vi fortsette.
+            if (
+                page_size == 1
+                and expected is not None
+                and "HTTP 500" in str(exc)
+            ):
+                offset += 1
+                page_size = 10
 
-            offset += 1
-            page_size = 10
+                if offset >= min(expected, 10000):
+                    break
 
-            if expected is not None and offset >= expected:
-                break
+                continue
 
-            if offset >= 10000:
-                break
+            break
 
-            continue
-
-        hits = data['hits']
-        total = data['totalHits']
+        hits = data["hits"]
+        total = data["totalHits"]
 
         expected = (
             total if expected is None
@@ -304,22 +327,23 @@ for field, sort in [
         for w in hits:
             r = nva(w)
 
-            if not r['id']:
-                failed_ranges.append({
-                    'offset': offset,
-                    'error': 'Missing NVA ID'
+            if not r["id"]:
+                errors.append({
+                    "offset": offset,
+                    "error": "Missing NVA ID"
                 })
                 continue
 
-            if r['id'] not in seen:
+            if r["id"] not in seen:
+                r["retrieved_via"] = field
                 records.append(r)
-                seen.add(r['id'])
+                seen.add(r["id"])
 
         offset += len(hits)
 
         print(
-            f'NVA {field}: offset={offset}, '
-            f'unique={len(seen)}, reported={total}',
+            f"{field}: {offset}/{total}, "
+            f"unique={len(seen)}",
             flush=True
         )
 
@@ -327,385 +351,691 @@ for field, sort in [
             break
 
         if offset >= 10000:
-            failed_ranges.append({
-                'offset': offset,
-                'error': 'Pagination limit'
+            errors.append({
+                "offset": offset,
+                "error": "Pagination limit"
             })
             break
 
-        if page_size < 100:
-            page_size = min(100, page_size * 2)
-
+        page_size = min(100, page_size * 2)
         time.sleep(0.2)
 
-    complete = (
-        expected is not None
-        and len(seen) >= expected
-        and not failed_ranges
+    missing = (
+        max(0, expected - len(seen))
+        if expected is not None
+        else None
     )
 
     counts[field] = {
-        'reported': expected,
-        'unique_downloaded': len(seen),
-        'complete': complete,
-        'failed_ranges': failed_ranges
+        "reported": expected,
+        "unique_downloaded": len(seen),
+        "missing_vs_reported": missing,
+        "complete": (
+            expected is not None
+            and missing == 0
+            and not errors
+        ),
+        "failed_ranges": errors
     }
-
-    if not complete:
-        print(
-            f'WARNING: Incomplete NVA search: {field}',
-            flush=True
-        )
 
 
 # OpenAlex-innhenting
 
-print('Henter OpenAlex ...', flush=True)
-
-cursor = '*'
+cursor = "*"
 seen = set()
 expected = None
-oa_error = None
+error = None
 
 while cursor:
     try:
-        data = fetch(
-            'https://api.openalex.org/works',
-            {
-                'api_key': os.environ['OPENALEX_API_KEY'],
-                'filter': (
-                    f'institutions.country_code:NO,'
-                    f'from_publication_date:{start},'
-                    f'to_publication_date:{today}'
-                ),
-                'per_page': 100,
-                'cursor': cursor,
-                'select': (
-                    'id,doi,title,publication_date,type,'
-                    'authorships,abstract_inverted_index,'
-                    'primary_location,best_oa_location,topics'
-                )
-            }
-        )
+        data = fetch(OA, {
+            "api_key": os.environ["OPENALEX_API_KEY"],
+            "filter": (
+                f"institutions.country_code:NO,"
+                f"from_publication_date:{start},"
+                f"to_publication_date:{today}"
+            ),
+            "per_page": 100,
+            "cursor": cursor,
+            "select": (
+                "id,doi,title,publication_date,type,"
+                "authorships,abstract_inverted_index,"
+                "primary_location,best_oa_location,topics"
+            )
+        })
 
     except (RuntimeError, KeyError) as exc:
-        oa_error = str(exc)
-        print(
-            f'WARNING: OpenAlex failed: {oa_error}',
-            flush=True
-        )
+        error = str(exc)
         break
 
     if expected is None:
-        expected = data['meta']['count']
+        expected = data["meta"]["count"]
 
-    hits = data['results']
+    hits = data["results"]
 
     for w in hits:
-        if w['id'] not in seen:
+        if w["id"] not in seen:
             records.append(oa(w))
-            seen.add(w['id'])
+            seen.add(w["id"])
 
     print(
-        f'OpenAlex: {len(seen)} av {expected}',
+        f"OpenAlex: {len(seen)}/{expected}",
         flush=True
     )
 
-    nxt = data['meta'].get('next_cursor')
+    nxt = data["meta"].get("next_cursor")
 
     if not hits:
         break
 
     if nxt == cursor:
-        oa_error = 'Repeated OpenAlex cursor'
+        error = "Repeated cursor"
         break
 
     cursor = nxt
 
-counts['OpenAlex'] = {
-    'reported': expected,
-    'unique_downloaded': len(seen),
-    'complete': (
+counts["OpenAlex"] = {
+    "reported": expected,
+    "unique_downloaded": len(seen),
+    "missing_vs_reported": (
+        max(0, expected - len(seen))
+        if expected is not None else None
+    ),
+    "complete": (
         expected is not None
         and len(seen) >= expected
-        and oa_error is None
+        and error is None
     ),
-    'error': oa_error
+    "error": error
 }
 
 if not records:
     DB.close()
-    raise RuntimeError(
-        'Ingen forskningsdata hentet. '
-        'Tidligere resultatfiler beholdes.'
-    )
+    raise RuntimeError("Ingen data hentet.")
 
 
 # Dublettkontroll
 
 def keys(r):
-    k = [r['source'] + ':' + r['id']]
+    result = [r["source"] + ":" + r["id"]]
 
-    if r.get('doi'):
-        k.append('doi:' + r['doi'])
+    if r.get("doi"):
+        result.append("doi:" + doi(r["doi"]))
 
-    a = r.get('authors') or []
-    t = norm(r.get('title'))
+    authors = r.get("authors") or []
+    title = norm(r.get("title"))
 
-    if t and a and a[0]:
-        k.append(
-            'title:' + t + '|' + norm(a[0])
+    if title and authors and authors[0]:
+        result.append(
+            "title:" + title + "|" + norm(authors[0])
         )
 
-    return k
+    return result
 
 
-new = set()
-touched = set()
-duplicates = 0
+def merge_records(old, new_records):
+    result = {}
 
-for r in records:
-    ks = keys(r)
+    for r in old + new_records:
+        key = (r["source"], r["id"])
+
+        previous = result.get(key, {})
+        merged = dict(previous)
+
+        for k, v in r.items():
+            if v not in (None, "", [], {}):
+                merged[k] = v
+
+        result[key] = merged
+
+    return list(result.values())
+
+
+def upsert(rs, existing_id=None):
+    ks = {
+        k for r in rs
+        for k in keys(r)
+    }
 
     matches = {
         row[0]
         for k in ks
         for row in DB.execute(
-            'SELECT work FROM aliases WHERE key=?',
+            "SELECT work FROM aliases WHERE key=?",
             (k,)
         )
     }
 
-    if matches:
+    if existing_id is not None:
+        matches.add(existing_id)
+
+    created = not matches
+
+    if created:
+        wid = DB.execute(
+            "INSERT INTO works(payload) VALUES(?)",
+            (json.dumps(rs, ensure_ascii=False),)
+        ).lastrowid
+
+    else:
         wid = min(matches)
-        duplicates += 1
+        old = []
 
-        old = json.loads(
-            DB.execute(
-                'SELECT payload FROM works WHERE id=?',
-                (wid,)
-            ).fetchone()[0]
-        )
+        for other in matches:
+            row = DB.execute(
+                "SELECT payload FROM works WHERE id=?",
+                (other,)
+            ).fetchone()
 
-        old = [
-            x for x in old
-            if not (
-                x['source'] == r['source']
-                and x['id'] == r['id']
-            )
-        ] + [r]
+            if row:
+                old.extend(json.loads(row[0]))
+
+        rs = merge_records(old, rs)
 
         for other in matches - {wid}:
-            old += json.loads(
+            reviewed = DB.execute(
+                "SELECT reviewed_at FROM reviewed "
+                "WHERE work=?",
+                (other,)
+            ).fetchone()
+
+            if reviewed:
                 DB.execute(
-                    'SELECT payload FROM works WHERE id=?',
-                    (other,)
-                ).fetchone()[0]
+                    "INSERT OR IGNORE INTO reviewed "
+                    "VALUES(?,?)",
+                    (wid, reviewed[0])
+                )
+
+            DB.execute(
+                "DELETE FROM reviewed WHERE work=?",
+                (other,)
             )
 
             DB.execute(
-                'UPDATE aliases SET work=? WHERE work=?',
+                "UPDATE aliases SET work=? WHERE work=?",
                 (wid, other)
             )
 
             DB.execute(
-                'DELETE FROM works WHERE id=?',
+                "DELETE FROM works WHERE id=?",
                 (other,)
             )
 
-            new.discard(other)
-            touched.discard(other)
-
         DB.execute(
-            'UPDATE works SET payload=? WHERE id=?',
-            (json.dumps(old, ensure_ascii=False), wid)
+            "UPDATE works SET payload=? WHERE id=?",
+            (json.dumps(rs, ensure_ascii=False), wid)
         )
 
-    else:
-        wid = DB.execute(
-            'INSERT INTO works(payload) VALUES(?)',
-            (json.dumps([r], ensure_ascii=False),)
-        ).lastrowid
+    for r in rs:
+        for k in keys(r):
+            DB.execute(
+                "INSERT OR REPLACE INTO aliases VALUES(?,?)",
+                (k, wid)
+            )
 
-        new.add(wid)
+    return wid, created, matches - {wid}
+
+
+# Oppgrader gamle dublettnokler én gang
+
+migration = DB.execute(
+    "SELECT value FROM state WHERE key='unicode_v2'"
+).fetchone()
+
+history_before = DB.execute(
+    "SELECT COUNT(*) FROM works"
+).fetchone()[0]
+
+if not migration:
+    old_ids = [
+        row[0] for row in DB.execute(
+            "SELECT id FROM works ORDER BY id"
+        )
+    ]
+
+    DB.execute("DELETE FROM aliases")
+
+    for wid in old_ids:
+        row = DB.execute(
+            "SELECT payload FROM works WHERE id=?",
+            (wid,)
+        ).fetchone()
+
+        if row:
+            upsert(json.loads(row[0]), wid)
+
+    DB.execute(
+        "INSERT OR REPLACE INTO state VALUES(?,?)",
+        ("unicode_v2", "done")
+    )
+
+history_after_migration = DB.execute(
+    "SELECT COUNT(*) FROM works"
+).fetchone()[0]
+
+touched = set()
+new = set()
+duplicates = 0
+
+for r in records:
+    wid, created, removed = upsert([r])
+
+    touched.difference_update(removed)
+    new.difference_update(removed)
 
     touched.add(wid)
 
-    for k in ks:
-        DB.execute(
-            'INSERT OR REPLACE INTO aliases VALUES(?,?)',
-            (k, wid)
-        )
+    if created:
+        new.add(wid)
+    else:
+        duplicates += 1
+
+
+# Publikasjonstyper
+
+STUDENT_TYPES = {
+    "masterthesis",
+    "bachelorthesis",
+    "studentthesis"
+}
+
+EXCLUDED_TYPES = {
+    "lecture",
+    "presentation",
+    "conferencelecture",
+    "conferenceposter",
+    "poster",
+    "mediainterview",
+    "mediacontribution",
+    "mediaarticle",
+    "podcast",
+    "musicalperformance",
+    "musicperformance",
+    "artisticperformance",
+    "artisticproduction",
+    "exhibition",
+    "editorial",
+    "letter",
+    "news",
+    "paratext",
+    "peerreview",
+    "bookreview",
+    "opinion",
+    "interview",
+    "debatearticle",
+    "popularsciencearticle",
+    "popularsciencelecture",
+    "correction",
+    "retraction",
+    "erratum"
+}
+
+
+def type_key(r):
+    return re.sub(
+        r"[^a-z0-9]",
+        "",
+        str(r.get("type") or "").lower()
+    )
+
+
+def type_group(rs):
+    types = {type_key(r) for r in rs}
+
+    # NVA kan skille studentarbeider bedre.
+    nva_types = {
+        type_key(r)
+        for r in rs
+        if r["source"] == "NVA"
+    }
+
+    if nva_types & STUDENT_TYPES:
+        return "student"
+
+    if types and types <= EXCLUDED_TYPES:
+        return "excluded"
+
+    if types and types <= STUDENT_TYPES:
+        return "student"
+
+    # Ukjente typer beholdes for manuell vurdering.
+    return "research"
 
 
 # E24-rangering
 
-terms = (
-    'econom|financ|market|competition|tax|labou?r|'
-    'wage|employment|productiv|energy|electric|'
-    'business|trade|consumer|housing|shipping|'
-    'aquaculture|inflation|pension|demograph|'
-    'artificial intelligence|automation|investment|'
-    'banking|interest rate|retail|inequality|'
-    'migration|industry|transport|'
-    'økonom|finans|marked|konkurrans|skatt|'
-    'arbeid|lønn|energi|kraft|handel|forbruk|'
-    'bolig|næring|pensjon|befolkning|produktiv|'
-    'oppdrett|investering|rente|bank|dagligvare|'
-    'ulikhet|industri|kunstig intelligens|'
-    'sykefravær|innvandring|teknologi|'
-    'lønnsomhet|effektivisering|offentlig sektor'
+TERMS = (
+    r"\b(?:econom\w*|financ\w*|market\w*|"
+    r"competition|tax\w*|labou?r\w*|wage\w*|"
+    r"employment|unemployment|productiv\w*|"
+    r"energy|electric\w*|business\w*|trade|"
+    r"consumer\w*|housing|shipping|aquaculture|"
+    r"inflation|pension\w*|demograph\w*|"
+    r"artificial intelligence|automation|"
+    r"investment\w*|banking|interest rate\w*|"
+    r"retail|inequality|migration|industry|"
+    r"transport\w*|økonom\w*|finans\w*|"
+    r"marked\w*|konkurrans\w*|skatt\w*|"
+    r"arbeid\w*|lønn\w*|energi\w*|kraft\w*|"
+    r"handel\w*|forbruk\w*|bolig\w*|"
+    r"næring\w*|pensjon\w*|befolkning\w*|"
+    r"produktiv\w*|oppdrett\w*|investering\w*|"
+    r"rente\w*|bank\w*|dagligvare\w*|"
+    r"ulikhet\w*|industri\w*|"
+    r"kunstig intelligens|sykefravær|"
+    r"innvandring|teknologi\w*|"
+    r"lønnsomhet|effektivisering|offentlig sektor)\b"
 )
 
 
 def score(rs):
-    text = ' '.join(
-        str(r.get('title') or '')
-        + ' '
-        + str(r.get('abstract') or '')
-        for r in rs
+    titles = " ".join(
+        str(r.get("title") or "") for r in rs
     ).lower()
 
-    return len(set(re.findall(terms, text)))
+    abstracts = " ".join(
+        str(r.get("abstract") or "") for r in rs
+    ).lower()
 
+    return (
+        3 * len(set(re.findall(TERMS, titles)))
+        + len(set(re.findall(TERMS, abstracts)))
+    )
+
+
+# Dato og kategori
+
+def category(rs):
+    group = type_group(rs)
+
+    if group == "excluded":
+        return "D", "Ikke prioritert publikasjonstype"
+
+    dates = [
+        parse_date(r.get("publication_date"))
+        for r in rs
+    ]
+
+    dates = [d for d in dates if d is not None]
+
+    recent = any(start <= d <= today for d in dates)
+
+    registered = any(
+        r["source"] == "NVA"
+        and parse_date(r.get("created")) is not None
+        and start <= parse_date(r.get("created")) <= today
+        for r in rs
+    )
+
+    if group == "student":
+        if recent or registered:
+            return "C", "Studentarbeid"
+
+        return "D", "Eldre studentarbeid"
+
+    if recent:
+        return "A", "Publiseringsdato i perioden"
+
+    if registered:
+        return "B", "Ny NVA-registrering"
+
+    return "D", "Eldre arbeid eller metadataoppdatering"
+
+
+# Bygg kandidatoversikt
 
 items = []
 
-for wid in touched:
+for wid in sorted(touched):
     row = DB.execute(
-        'SELECT payload FROM works WHERE id=?',
+        "SELECT payload FROM works WHERE id=?",
         (wid,)
     ).fetchone()
 
-    if row:
-        items.append((wid, json.loads(row[0])))
+    if not row:
+        continue
+
+    rs = json.loads(row[0])
+    cat, reason = category(rs)
+
+    reviewed = DB.execute(
+        "SELECT reviewed_at FROM reviewed WHERE work=?",
+        (wid,)
+    ).fetchone()
+
+    best = max(
+        rs,
+        key=lambda r: len(str(r.get("abstract") or ""))
+    )
+
+    items.append({
+        "id": wid,
+        "records": rs,
+        "best": best,
+        "category": cat,
+        "reason": reason,
+        "score": score(rs),
+        "reviewed": bool(reviewed),
+        "new": wid in new
+    })
 
 items.sort(
     key=lambda x: (
-        x[0] in new,
-        score(x[1])
-    ),
-    reverse=True
+        x["category"],
+        x["reviewed"],
+        -x["score"],
+        x["id"]
+    )
 )
 
+categories = Counter(
+    x["category"] for x in items
+)
+
+archive_reasons = Counter(
+    x["reason"]
+    for x in items
+    if x["category"] == "D"
+)
+
+publication_types = Counter(
+    str(x["best"].get("type") or "Unknown")
+    for x in items
+)
+
+candidates = [
+    x for x in items
+    if x["category"] in ("A", "B")
+    and not x["reviewed"]
+]
+
+students = [
+    x for x in items
+    if x["category"] == "C"
+    and not x["reviewed"]
+]
+
 complete_collection = all(
-    c.get('complete', False)
+    c.get("complete", False)
     for c in counts.values()
 )
 
-summary = dict(
-    collected_at=now.isoformat(),
-    period_start=str(start),
-    period_end=str(today),
-    complete_collection=complete_collection,
-    sources=counts,
-    source_records=len(records),
-    matched_existing_or_duplicate=duplicates,
-    unique_in_batch=len(items),
-    new_history_ids=len(new),
-    previously_seen=len(items) - len(new),
-    rejected_by_keyword_filter=0
+# Små avvik beholdes som advarsler.
+# Overvåkingsperioden skal ikke vokse
+# ubegrenset på grunn av bevegelige treffantall.
+
+acceptable_collection = all(
+    c.get("reported") is not None
+    and not c.get("failed_ranges")
+    and not c.get("error")
+    and c["missing_vs_reported"] <= max(
+        2, int(c["reported"] * 0.005)
+    )
+    for c in counts.values()
 )
 
+summary = {
+    "collected_at": now.isoformat(),
+    "period_start": str(start),
+    "period_end": str(today),
+    "complete_collection": complete_collection,
+    "checkpoint_advanced": acceptable_collection,
+    "sources": counts,
+    "source_records": len(records),
+    "matched_existing_or_duplicate": duplicates,
+    "history_duplicates_merged": (
+        history_before - history_after_migration
+    ),
+    "unique_in_batch": len(items),
+    "new_history_ids": len(new),
+    "categories": {
+        "A_new_research": categories["A"],
+        "B_newly_registered": categories["B"],
+        "C_student_works": categories["C"],
+        "D_archive": categories["D"]
+    },
+    "archive_reasons": dict(archive_reasons),
+    "publication_types": dict(publication_types),
+    "research_candidates": len(candidates),
+    "student_candidates": len(students),
+    "research_candidates_without_abstract": sum(
+        not x["best"].get("abstract")
+        for x in candidates
+    ),
+    "rejected_by_keyword_filter": 0,
+    "journalistically_reviewed_by_script": 0
+}
 
-# Generer forskningsgrunnlag
 
-lines = [
-    '# E24 forskningsgrunnlag',
-    '',
-    'Innhentet: ' + now.isoformat(),
-    '',
-    '```json',
-    json.dumps(summary, ensure_ascii=False, indent=2),
-    '```',
-    ''
-]
+# Markdown
 
-if not complete_collection:
-    lines += [
-        'ADVARSEL: Datainnhentingen er ufullstendig.',
-        'Se kildekontrollen ovenfor.',
-        ''
+def render_item(x):
+    r = x["best"]
+    rs = x["records"]
+
+    lines = [
+        f"## {r.get('title') or '(uten tittel)'}",
+        f"Historikk-ID: {x['id']}",
+        f"Kategori: {x['category']} – {x['reason']}",
+        f"Nøkkelordscore: {x['score']}",
+        f"Type: {r.get('type')}",
+        "Forfattere: " + ", ".join(
+            str(a) for a in r.get("authors") or []
+            if a
+        ),
+        ""
     ]
 
-lines += [
-    'Maskinell rangering er kun en pekepinn.',
-    'Ingen poster er forkastet.',
-    'Tidligere sett betyr ikke tidligere journalistisk vurdert.',
-    ''
-]
-
-for wid, rs in items:
-    best = max(
-        rs,
-        key=lambda r: len(
-            str(r.get('abstract') or '')
+    for source in rs:
+        lines.append(
+            "Metadata: " + json.dumps({
+                k: v for k, v in source.items()
+                if k not in ("abstract", "title")
+            }, ensure_ascii=False)
         )
+
+    lines += [
+        "",
+        str(r.get("abstract") or "Sammendrag mangler."),
+        ""
+    ]
+
+    return lines
+
+
+def write_brief(filename, entries, title):
+    lines = [
+        "# " + title,
+        "",
+        "Innhentet: " + now.isoformat(),
+        "",
+        "```json",
+        json.dumps(summary, ensure_ascii=False, indent=2),
+        "```",
+        ""
+    ]
+
+    if not complete_collection:
+        lines += [
+            "ADVARSEL: Innhentingen er ikke bekreftet komplett.",
+            ""
+        ]
+
+    lines += [
+        "Nøkkelordscore er ikke en journalistisk vurdering.",
+        "Ingen kandidater er fjernet på grunn av lav score.",
+        "Tidligere innhentet betyr ikke journalistisk vurdert.",
+        ""
+    ]
+
+    previous_category = None
+
+    for x in entries:
+        if x["category"] != previous_category:
+            lines += [
+                "# Kategori " + x["category"],
+                ""
+            ]
+            previous_category = x["category"]
+
+        lines.extend(render_item(x))
+
+    (P / filename).write_text(
+        "\n".join(lines),
+        encoding="utf-8"
     )
 
-    lines += [
-        f"## {best.get('title') or '(uten tittel)'}",
-        (
-            f"Historikk-ID: {wid} | "
-            f"{'Ny' if wid in new else 'Tidligere sett'} | "
-            f"Nøkkelordscore: {score(rs)}"
-        )
-    ]
 
-    for r in rs:
-        metadata = {
-            k: v for k, v in r.items()
-            if k not in ('abstract', 'title')
-        }
-
-        lines.append(
-            'Metadata: '
-            + json.dumps(metadata, ensure_ascii=False)
-        )
-
-    lines += [
-        str(
-            best.get('abstract')
-            or 'Sammendrag mangler.'
-        ),
-        ''
-    ]
-
-
-# Lagre resultatfiler
-
-(P / 'brief.md').write_text(
-    '\n'.join(lines),
-    encoding='utf-8'
+write_brief(
+    "brief.md",
+    candidates,
+    "E24 – forskningsgrunnlag"
 )
 
-(P / 'summary.json').write_text(
-    json.dumps(
-        summary,
-        ensure_ascii=False,
-        indent=2
-    ),
-    encoding='utf-8'
+write_brief(
+    "students.md",
+    students,
+    "E24 – studentarbeider"
 )
 
+# Behold kompakt oversikt over arkiverte treff.
 
-# Oppdater historikk
+archive = [
+    {
+        "id": x["id"],
+        "title": x["best"].get("title"),
+        "type": x["best"].get("type"),
+        "publication_date": x["best"].get("publication_date"),
+        "reason": x["reason"]
+    }
+    for x in items
+    if x["category"] == "D"
+]
 
-if complete_collection:
+(P / "archive.json").write_text(
+    json.dumps(archive, ensure_ascii=False, indent=2),
+    encoding="utf-8"
+)
+
+(P / "summary.json").write_text(
+    json.dumps(summary, ensure_ascii=False, indent=2),
+    encoding="utf-8"
+)
+
+if acceptable_collection:
     DB.execute(
-        'INSERT OR REPLACE INTO state VALUES(?,?)',
-        ('last', now.isoformat())
+        "INSERT OR REPLACE INTO state VALUES(?,?)",
+        ("last", now.isoformat())
     )
 else:
     print(
-        'WARNING: Incomplete collection. '
-        'Keeping previous checkpoint.',
+        "WARNING: Keeping previous checkpoint.",
         flush=True
     )
 
 DB.commit()
 DB.close()
 
-print('\n--- COLLECTION SUMMARY ---', flush=True)
+print("\n--- COLLECTION SUMMARY ---")
 print(json.dumps(summary, ensure_ascii=False, indent=2))
-print('\nForskningsgrunnlag lagret i data/brief.md')
+print("\nForskningsgrunnlag lagret i data/brief.md")
