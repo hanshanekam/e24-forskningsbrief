@@ -1,0 +1,2404 @@
+{
+  "id": "https://api.nva.unit.no/search/resources?aggregation=none&size=10&sort=relevance%2Cidentifier&from=0",
+  "totalHits": 2663503,
+  "hits": [
+    {
+      "identifier": "e5acd692-e382-4bc0-895c-86c3bf7ffea6",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/14420105.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/43200091.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "2eec02b8-5c48-49c4-81a1-bb329255f428",
+          "license": {
+            "name": "CC-NC-ND",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell-IngenBearbeidelser",
+              "en": "Creative Commons - Attribution-NonCommercial-NoDerivs"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "268718",
+          "publisherVersion": "PublishedVersion",
+          "name": "EJT-1-2021-Buchholz.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T15:31:28.390445435Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "30",
+            "pages": {
+              "end": "117",
+              "type": "Range",
+              "begin": "87"
+            },
+            "issue": "1",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "0DD3B6C5-0FBF-44D9-91D4-9287E6DDA00A",
+            "year": "2021",
+            "name": "European Journal of Theology",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/0DD3B6C5-0FBF-44D9-91D4-9287E6DDA00A/2021",
+            "type": "Journal",
+            "onlineIssn": "2666-9730",
+            "printIssn": "0960-2720",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=0DD3B6C5-0FBF-44D9-91D4-9287E6DDA00A"
+          },
+          "doi": "https://doi.org/10.5117/ejt2021.1.006.buch"
+        },
+        "contributorsCount": 1,
+        "metadataSource": "https://www.crossref.org/",
+        "mainTitle": "Considerations about the Theological Meaning of Migration in the Book of Acts",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "Abstract Through the migration movements at the beginning of the twenty-first century, the significance of global migration has become a mainstream topic in discourses of almost every Christian denomination. How migration and related phenomena are approached by Christian churches and mission movements, is influenced by their theological interpretations of these issues. Beyond sociological and mission-strategical considerations, it is, therefore, necessary to reflect on a theological perspective on migration and diaspora-life. The article argues that a function of Stephen's speech in Acts 7 is to provide the followers of Christ with a new hermeneutics for their experiences of displacement and life in culturally diverse societies. It elaborates the theological consequences for the self-understanding of the early Christian community as a transcultural community and its emerging ecclesiology in the Book of Acts. Some concluding practical considerations sketch out how the theological meaning of migration which is laid out in Acts relates to missiological issues in multicultural contexts. Zusammenfassung Aufgrund der Migrationsbewegungen zu Beginn des 21. Jahrhunderts wird die Bedeutung der globalen Migration heute in so gut wie allen christlichen Denominationen diskutiert. Wie christliche Kirchen und Missionsbewegungen mit Migration und damit verwandten Phänomenen umgehen, hängt auch von ihrer theologischen Perspektive auf diese Themen ab. Darum ist es notwendig, über soziologische und missionsstrategische Überlegungen hinaus auch theologische Deutungen von Migration und Diaspora-Existenz zu reflektieren. Dieser Artikel vertritt die These, dass eine Funktion der Stephanusrede in Apostelgeschichte 7 darin besteht, den Nachfolgern Jesu Christi eine neue hermeneutische Perspektive für Erfahrungen von Vertreibung und einem Leben in kulturell pluralen Kontexten zu vermitteln. Es werden die theologischen Konsequenzen für das Selbstverständnis der ersten christlichen Gemeinden als transkulturelle Gemeinschaften sowie für ihre heranwachsende Ekklesiologie in der Apostelgeschichte herausgearbeitet. Einige abschließende Bemerkungen skizzieren, wie die in der Apostelgeschichte angelegte theologische Bedeutung von Migration auf aktuelle missiologische Fragestellungen in multikulturellen Kontexten bezogen werden kann. Résumé Avec les mouvements migratoires du début du XXIe siècle, le sens à donner à ce phénomène de migration globale est devenu un thème dominant dans les débats d’à peu près toutes les dénominations. La manière dont les Églises et les missions chrétiennes abordent la migration et tout ce qui l’accompagne dépend de leur interprétation théologique de ces réalités. Au-delà des considérations touchant à la sociologie et à la stratégie missionnaire, il est donc nécessaire de réfléchir à une perspective théologique de la migration et de l’exil. L’article soutient qu’une fonction du discours d’Étienne en Actes 7 est de fournir aux disciples de Christ une nouvelle façon de lire leur expérience de déplacement et de vie dans des sociétés aux cultures diverses. Il développe les conséquences théologiques: la façon dont la communauté chrétienne primitive s’est vue en tant que communauté transculturelle et dont s’est dégagée son ecclésiologie dans le livre des Actes. Pour conclure, il propose quelques conclusions pratiques esquissant le lien existant entre l’interprétation théologique de la migration telle que décrite en Actes et les questions de la mission dans des contextes multiculturels.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Meiken Buchholz",
+              "id": "https://api.nva.unit.no/cristin/person/1169606",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "countryCode": "TW",
+                "id": "https://api.nva.unit.no/cristin/organization/43200091.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "China Lutheran Seminary"
+                }
+              },
+              {
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14420105.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Freie Theologische Hochschule Gießen",
+                  "en": "Free Theological University Gießen"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Meiken Buchholz",
+              "id": "https://api.nva.unit.no/cristin/person/1169606",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "countryCode": "TW",
+                "id": "https://api.nva.unit.no/cristin/organization/43200091.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "China Lutheran Seminary"
+                }
+              },
+              {
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14420105.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Freie Theologische Hochschule Gießen",
+                  "en": "Free Theological University Gießen"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "3",
+          "year": "2021",
+          "type": "PublicationDate",
+          "day": "1"
+        },
+        "tags": [
+          "Religious studies"
+        ]
+      },
+      "createdDate": "2021-04-15T11:13:14.034444Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/0DD3B6C5-0FBF-44D9-91D4-9287E6DDA00A/2021"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T12:38:55.263412635Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/4230729"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1903021"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10003141"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/e5acd692-e382-4bc0-895c-86c3bf7ffea6",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2021-04-20T10:11:26.974700Z",
+      "scientificIndex": {
+        "year": "2021",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14420105.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Freie Theologische Hochschule Gießen",
+            "en": "Free Theological University Gießen"
+          }
+        },
+        {
+          "countryCode": "TW",
+          "id": "https://api.nva.unit.no/cristin/organization/43200091.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "China Lutheran Seminary"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Meiken Buchholz",
+              "id": "https://api.nva.unit.no/cristin/person/1169606",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "96959bab-42eb-43ad-b65d-6cd61bb6df5e",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "id": "https://doi.org/10.48626/ntm.v74i2.5397",
+          "type": "AssociatedLink"
+        },
+        {
+          "identifier": "514f72fc-021e-45aa-9133-475bbad43a94",
+          "license": {
+            "name": "CC-ND",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nd/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IngenBearbeidelse",
+              "en": "Creative Commons - Attribution-NoDerivs"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "216033",
+          "publisherVersion": "PublishedVersion",
+          "name": "NOTMV-2-2020-Bøe.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T13:09:30.328284372Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "74",
+            "pages": {
+              "end": "93",
+              "type": "Range",
+              "begin": "77"
+            },
+            "issue": "2",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "E55E6F16-3FF3-406C-A5BC-6767035E30F6",
+            "year": "2020",
+            "name": "Norsk tidsskrift for misjonsvitenskap",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/E55E6F16-3FF3-406C-A5BC-6767035E30F6/2020",
+            "type": "Journal",
+            "onlineIssn": "2464-1936",
+            "printIssn": "1504-6605",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=E55E6F16-3FF3-406C-A5BC-6767035E30F6"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "«Hellige outsidere» fra Det gamle testamentet",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "abstract": "This article discusses the idea of seeing Melchizedek, Job, Balaam, Rahab, Ruth and Naaman «as holy outsiders», ethnically, geographically and/or religiously. And yet they played major roles in the Biblical narratives. The tensions with the otherwise strict borders between Israel and the Gentiles are discussed, partly also related to contemporary missiology. Within the overall Christian canon these «outsiders» appear as exceptions rather than representative. But even as exceptions, they belong to the overall picture given in the Bible.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "Sverre Bøe",
+              "id": "https://api.nva.unit.no/cristin/person/326693",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "Sverre Bøe",
+              "id": "https://api.nva.unit.no/cristin/person/326693",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2020",
+          "type": "PublicationDate",
+          "day": "1"
+        },
+        "npiSubjectHeading": "1022",
+        "tags": [
+          "Bibelen. GT"
+        ]
+      },
+      "createdDate": "2020-12-21T15:50:53.516854Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/E55E6F16-3FF3-406C-A5BC-6767035E30F6/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-11T15:44:15.927318257Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10001715"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/3426219"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/96959bab-42eb-43ad-b65d-6cd61bb6df5e",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2020-12-21T15:57:41.867511Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "name": "Sverre Bøe",
+              "id": "https://api.nva.unit.no/cristin/person/326693",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "8ccb61dd-21dd-4878-ab2c-b1365bd07a63",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "c0ba5a36-e824-45f5-9f28-dc994138fb94",
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "648300",
+          "publisherVersion": "AcceptedVersion",
+          "name": "Sigurd Grindheim - Jesus and the food laws revisited JSHJ 2020.pdf",
+          "embargoDate": "2021-01-31T14:16:00Z",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T16:55:29.717650927Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "18",
+            "pages": {
+              "end": "76",
+              "type": "Range",
+              "begin": "61"
+            },
+            "issue": "1",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "95B15A78-7A48-4DDD-9A41-49179F699AC4",
+            "year": "2020",
+            "name": "Journal for the Study of the Historical Jesus",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/95B15A78-7A48-4DDD-9A41-49179F699AC4/2020",
+            "type": "Journal",
+            "onlineIssn": "1745-5197",
+            "printIssn": "1476-8690",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=95B15A78-7A48-4DDD-9A41-49179F699AC4"
+          },
+          "doi": "https://doi.org/10.1163/17455197-2019001"
+        },
+        "contributorsCount": 1,
+        "metadataSource": "https://www.crossref.org/",
+        "mainTitle": "Jesus and the Food Laws Revisited",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "This article challenges the emerging consensus that Jesus was a faithful Jew whose teaching could be understood within the bounds of first-century Jewish legal discussion. It is argued that Mark’s remark, that “Jesus declared all foods clean” (Mk 7:19b), adequately represents the originally intended meaning of an authentic saying regarding ethical and ceremonial purity (Mk 7:15, 18–19 par.). If so, he did not consider all of the stipulations of the Mosaic law to be binding..",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sigurd Grindheim",
+              "id": "https://api.nva.unit.no/cristin/person/409436",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sigurd Grindheim",
+              "id": "https://api.nva.unit.no/cristin/person/409436",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "1",
+          "year": "2020",
+          "type": "PublicationDate",
+          "day": "31"
+        },
+        "npiSubjectHeading": "1022"
+      },
+      "createdDate": "2020-06-18T13:08:48.472596Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/95B15A78-7A48-4DDD-9A41-49179F699AC4/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T17:32:37.742858295Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1797696"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/4748515"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10001228"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/8ccb61dd-21dd-4878-ab2c-b1365bd07a63",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2020-06-18T13:20:15.756629Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Sigurd Grindheim",
+              "id": "https://api.nva.unit.no/cristin/person/409436",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "8389b93a-2ef6-4fe7-a08e-0b12c3e5d896",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "id": "https://theofilos.no/issues/theofilos-2020-2-3/bibelens-absolutte-ufeilbarlighet-et-enhetlig-dogme-viktigheten-av-a-skjelne-mellom-ulik-argumentasjon-til-stotte-for-bibelens-absolutte-ufeilbarlighet/",
+          "type": "AssociatedLink",
+          "relation": "sameAs"
+        },
+        {
+          "identifier": "7273401d-98e3-48d6-90d8-4787b1ac4c91",
+          "license": {
+            "name": "CC-NC",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell",
+              "en": "Creative Commons - Attribution-NonCommercial"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "121829",
+          "publisherVersion": "PublishedVersion",
+          "name": "Theofilos-vol-12-nr-2-3-2020-Simeon Ottosen.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T14:59:25.139910363Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "12",
+            "pages": {
+              "end": "275",
+              "type": "Range",
+              "begin": "265"
+            },
+            "issue": "2",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2",
+            "year": "2020",
+            "name": "Theofilos",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020",
+            "type": "Journal",
+            "onlineIssn": "2703-7037",
+            "printIssn": "1893-7969",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Bibelens absolutte ufeilbarlighet – et enhetlig dogme? : viktigheten av å skjelne mellom ulik argumentasjon til støtte for Bibelens absolutte ufeilbarlighet",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "abstract": "The inerrancy of Scripture is often seen as a uniform doctrine. In this article, I argue that one must distinguish between different formulations of this belief. By comparing Carl Fredrik Wisløff’s teachings on biblical inerrancy with the doctrine expressed in the Chicago Statement on Biblical Inerrancy, I show that there are some key differences between them which makes a distinction necessary.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Simeon Ottosen",
+              "id": "https://api.nva.unit.no/cristin/person/1248617",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Simeon Ottosen",
+              "id": "https://api.nva.unit.no/cristin/person/1248617",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "year": "2020",
+          "type": "PublicationDate"
+        },
+        "tags": [
+          "Chicago Statement on Biblical Inerrancy",
+          "Bibelens absolutte ufeilbarlighet",
+          "bibelsyn",
+          "Carl Fredrik Wisløff"
+        ]
+      },
+      "createdDate": "2021-04-15T09:11:33.266336Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T12:52:52.175675391Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10002493"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/4254636"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1895536"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/8389b93a-2ef6-4fe7-a08e-0b12c3e5d896",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2021-04-15T09:19:30.233278Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Simeon Ottosen",
+              "id": "https://api.nva.unit.no/cristin/person/1248617",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "6b8ef331-4489-47a1-a441-40e5ee1796b5",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "22146e99-bf25-402a-89e0-5327af26903a",
+          "license": {
+            "name": "CC-NC",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell",
+              "en": "Creative Commons - Attribution-NonCommercial"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "203147",
+          "publisherVersion": "PublishedVersion",
+          "name": "Theofilos-vol-12-nr-2-3-2020-Sjaastad.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        },
+        {
+          "id": "https://theofilos.no/issues/theofilos-2020-2-3/eskatologien-i-landstads-salmer/",
+          "type": "AssociatedLink",
+          "relation": "sameAs"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T17:03:27.276735098Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "12",
+            "pages": {
+              "end": "231",
+              "type": "Range",
+              "begin": "212"
+            },
+            "issue": "2",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2",
+            "year": "2020",
+            "name": "Theofilos",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020",
+            "type": "Journal",
+            "onlineIssn": "2703-7037",
+            "printIssn": "1893-7969",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Eskatologien i Landstads salmer",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "abstract": "In a Christian burial, the pastor reads from Scripture about the Resurrection. After the burial, Christians often say: “Now he / she has reached the heavenly glory.” Is that a contradiction? In 2020, we celebrated one of the most significant hymn books in The Church of Norway, published in 1870. The editor, Magnus Brostrup Landstad, wrote many of the hymns himself. This article is a study of the eschatology in these hymns, with an emphasis on how Landstad combined the two motives.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Egil Sjaastad",
+              "id": "https://api.nva.unit.no/cristin/person/326682",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Egil Sjaastad",
+              "id": "https://api.nva.unit.no/cristin/person/326682",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "year": "2020",
+          "type": "PublicationDate"
+        },
+        "tags": [
+          "Landstad",
+          "norsk kulturhistorie",
+          "salmebok",
+          "døden",
+          "1800-tallet",
+          "eskatologi"
+        ]
+      },
+      "createdDate": "2021-03-22T17:29:15.235960Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T18:05:10.330107957Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10001604"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/4808558"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1895533"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/6b8ef331-4489-47a1-a441-40e5ee1796b5",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2021-04-15T09:06:02.825279Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Egil Sjaastad",
+              "id": "https://api.nva.unit.no/cristin/person/326682",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "46205384-9f16-4995-9cf6-6f83a7e0d2a5",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "id": "https://theofilos.no/issues/theofilos-supplement-2020-1/approaching-genesis-and-science-hermeneutical-principles-and-a-case-study/",
+          "type": "AssociatedLink",
+          "relation": "sameAs"
+        },
+        {
+          "id": "https://doi.org/10.48032/theo/12/1/3",
+          "type": "AssociatedLink"
+        },
+        {
+          "identifier": "fab6573a-91a9-4db1-9edb-a17ced1e856f",
+          "license": {
+            "name": "CC-NC",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell",
+              "en": "Creative Commons - Attribution-NonCommercial"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "1211936",
+          "publisherVersion": "PublishedVersion",
+          "name": "Theofilos-1-2020-Kofoed.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T14:38:44.523550517Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "12",
+            "pages": {
+              "end": "23",
+              "type": "Range",
+              "begin": "4"
+            },
+            "issue": "1",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2",
+            "year": "2020",
+            "name": "Theofilos",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020",
+            "type": "Journal",
+            "onlineIssn": "2703-7037",
+            "printIssn": "1893-7969",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Approaching Genesis and Science : Hermeneutical Principles and a Case Study",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "The purpose of the present paper/article is to discuss the hermeneutic principles used in reading ‘God’s two books,’ creation and Scrip tu - re, together. The first part of the paper outlines and recommends the her - me neutical principles and procedures used by Galileo Galilei (1564-1642) in the Copernican controversy conflict between the Church and (Chris - tian) scientists on the right to interpret scripture and how to do this informed by science. In the second part of the paper these principles and procedures are applied to a case study on the apparent conflict between the doctrine on common descent in evolutionary biology and the traditional understanding of Adam and Eve as the sole progenitors of humankind. A recent attempt by Joshua Swamidass to synthesize mainstream evolutionary theory with a high-view interpretation of Scripture is commended for allow - ing the scientific consensus to prompt a reconsideration of the traditional ‘spinal cord reflex’ against evolutionary understandings of humankind’s descent among Evangelical scholars. For the same reason it is recommended that sandboxes for interpretative and hypothesizing experimentation are created in both the academy and the church in order for various syn - theses between interpretations of Scripture and scientific theories to be discussed without inquisitory strategies hindering a healthy and constructive debate.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Jens Bruun Kofoed",
+              "id": "https://api.nva.unit.no/cristin/person/326699",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Jens Bruun Kofoed",
+              "id": "https://api.nva.unit.no/cristin/person/326699",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "12",
+          "year": "2020",
+          "type": "PublicationDate",
+          "day": "15"
+        },
+        "npiSubjectHeading": "1022",
+        "tags": [
+          "Adam",
+          "Vitenskap",
+          "Bibelen. GT. Første Mosebok",
+          "Evolusjon",
+          "Skapelse"
+        ]
+      },
+      "createdDate": "2020-12-21T16:12:15.198341Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T09:40:17.811676726Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1862491"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/3992778"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10000124"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/46205384-9f16-4995-9cf6-6f83a7e0d2a5",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2020-12-21T16:21:36.361489Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Jens Bruun Kofoed",
+              "id": "https://api.nva.unit.no/cristin/person/326699",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "doi": "https://doi.org/10.23677/c2mr-0527",
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "45c238b2-e262-4fdd-8380-af5345886129",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "1870669e-0b14-41a7-a7b2-aef52257eecf",
+          "license": {
+            "name": "CC-BY",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse",
+              "en": "Creative Commons - Attribution"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "167549",
+          "publisherVersion": "PublishedVersion",
+          "name": "DTTK-3-2020-Lilleaasen.pdf",
+          "embargoDate": "2021-11-03T09:24:00Z",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T16:33:35.190510608Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "47",
+            "pages": {
+              "end": "215",
+              "type": "Range",
+              "begin": "195"
+            },
+            "issue": "3",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "BCC216AA-6AF1-451E-8FD4-05EC79EE0DEC",
+            "year": "2020",
+            "name": "Dansk Tidsskrift for Teologi og Kirke",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/BCC216AA-6AF1-451E-8FD4-05EC79EE0DEC/2020",
+            "discontinued": "2024",
+            "type": "Journal",
+            "onlineIssn": "2446-0850",
+            "printIssn": "1903-6523",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=BCC216AA-6AF1-451E-8FD4-05EC79EE0DEC"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Gudstjenesten i et dannelsesperspektiv",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "abstract": "Artikkelen undersøker gudstjenesten i et dannelsesperspektiv. Det teoretiske utgangspunktet er dannelsesteori, dette bidrar til en grunnleggende forståelse av danning til forskjell fra tilstøtende begrep som sosialisering og oppdragelse. I artikkelens første del undersøkes gudstjeneste i tilknytning til de tre dannelsesdimensjonene sosial kontekst, bevegelse og subjekt. I artikkelens andre del drøftes hva et danningsperspektiv på gudstjenesten bidrar med, her undersøkes danning i tilknytning til begrepene sosialisering, oppdragelse, undervisning og læring.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Robert Lilleaasen",
+              "id": "https://api.nva.unit.no/cristin/person/326692",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Robert Lilleaasen",
+              "id": "https://api.nva.unit.no/cristin/person/326692",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2020",
+          "type": "PublicationDate",
+          "day": "3"
+        },
+        "npiSubjectHeading": "1022"
+      },
+      "createdDate": "2020-12-14T09:16:27.943815Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/BCC216AA-6AF1-451E-8FD4-05EC79EE0DEC/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T15:49:53.863360966Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10003197"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1849905"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/4564190"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/45c238b2-e262-4fdd-8380-af5345886129",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2020-12-14T09:26:28.398903Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Robert Lilleaasen",
+              "id": "https://api.nva.unit.no/cristin/person/326692",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "33e9cff2-305d-44b2-9fc1-41163fcbe4e4",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "projects": [
+        {
+          "id": "https://api.nva.unit.no/cristin/project/2495408",
+          "type": "ResearchProject"
+        }
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "37ed965f-0c44-4a38-99c7-d5a0db21f672",
+          "license": {
+            "name": "COPYRIGHT-ACT",
+            "type": "License",
+            "value": "https://nva.sikt.no/license/copyright-act/1.0",
+            "labels": {
+              "nb": "Generelle bruksvilkår",
+              "en": "General Terms of Use"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "308649",
+          "publisherVersion": "AcceptedVersion",
+          "name": "MIST-1159 Short Term Mission and Formation_final.pdf",
+          "embargoDate": "2021-06-20T12:03:00Z",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T12:44:55.394535223Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "37",
+            "pages": {
+              "end": "264",
+              "type": "Range",
+              "begin": "242"
+            },
+            "issue": "2",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "0AB3F67B-0072-4C35-ACBD-2A707F6D3992",
+            "year": "2020",
+            "name": "Mission studies",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/0AB3F67B-0072-4C35-ACBD-2A707F6D3992/2020",
+            "type": "Journal",
+            "onlineIssn": "1573-3831",
+            "printIssn": "0168-9789",
+            "scientificValue": "LevelTwo",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=0AB3F67B-0072-4C35-ACBD-2A707F6D3992"
+          },
+          "doi": "https://doi.org/10.1163/15733831-12341717"
+        },
+        "contributorsCount": 2,
+        "metadataSource": "https://www.crossref.org/",
+        "mainTitle": "Short Term Mission and Formation – A Norwegian Perspective",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "The following article focuses the attention on how participants in Short Term Mission (STM) from Norway understand the practice they have been part of. In the first part the article investigates what motivates participation in STM, and how STM is understood to be influential in life-choices. The second part of the article introduces “formation” as a theoretical lens. In this part the article investigates the working hypothesis suggesting that STM from Norway is best understood as a formative trip. The material is constructed from a survey with 153 respondents.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Robert Lilleaasen",
+              "id": "https://api.nva.unit.no/cristin/person/326692",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ingebjørg Nandrup",
+              "id": "https://api.nva.unit.no/cristin/person/726835",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Robert Lilleaasen",
+              "id": "https://api.nva.unit.no/cristin/person/326692",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ingebjørg Nandrup",
+              "id": "https://api.nva.unit.no/cristin/person/726835",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "6",
+          "year": "2020",
+          "type": "PublicationDate",
+          "day": "20"
+        },
+        "npiSubjectHeading": "1022"
+      },
+      "createdDate": "2020-07-31T13:51:01.337702Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/0AB3F67B-0072-4C35-ACBD-2A707F6D3992/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-11T12:45:13.485128458Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10001342"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/3357149"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1821648"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/33e9cff2-305d-44b2-9fc1-41163fcbe4e4",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2020-08-20T12:43:36.714345Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Ingebjørg Nandrup",
+              "id": "https://api.nva.unit.no/cristin/person/726835",
+              "type": "Identity"
+            },
+            {
+              "verificationStatus": "Verified",
+              "name": "Robert Lilleaasen",
+              "id": "https://api.nva.unit.no/cristin/person/326692",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "0d930cf1-b6f2-4951-a88b-b82909e2cd7d",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "id": "https://theofilos.no/issues/theofilos-2020-2-3/profetiene-om-donald-trump-usa-og-nar-bevegelsen-en-kritisk-undersokelse-av-profetier-om-donald-trump-usa-og-guds-rike-innen-new-apostolic-reformation-be",
+          "type": "AssociatedLink",
+          "relation": "sameAs"
+        },
+        {
+          "identifier": "88782aa4-e086-4746-8413-81106fc32df7",
+          "license": {
+            "name": "CC-NC",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell",
+              "en": "Creative Commons - Attribution-NonCommercial"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "174424",
+          "publisherVersion": "PublishedVersion",
+          "name": "Theofilos-vol-12-nr-2-3-2020-Teigen.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T15:44:40.842111141Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "12",
+            "pages": {
+              "end": "309",
+              "type": "Range",
+              "begin": "291"
+            },
+            "issue": "2",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2",
+            "year": "2020",
+            "name": "Theofilos",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020",
+            "type": "Journal",
+            "onlineIssn": "2703-7037",
+            "printIssn": "1893-7969",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2"
+          },
+          "doi": "https://doi.org/10.48032/theo/12/2/8"
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Profetiene om Donald Trump, USA og NAR-bevegelsen : en kritisk undersøkelse av profetier om Donald Trump, USA og Guds rike innen New Apostolic Reformation-bevegelsen",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "abstract": "The purpose of this article is to examine the development of charismatic prophecies about Donald Trump within the New Apostolic Reformation (NAR). NAR-Dominion Theology is outlined at the beginning of the article. By evaluating the writings of three NAR-prophets, the article demonstrates how their prophecies about Trump, the United States, and the Kingdom of God, end up in global American nationalism, combined with a political-like understanding of the Kingdom of God. The research reveals that NAR prophecies contain beliefs in Donald Trump as the US president who will enable NAR to establish the kingdom of God on earth in the present end time. ",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Arne Helge Teigen",
+              "id": "https://api.nva.unit.no/cristin/person/326676",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Arne Helge Teigen",
+              "id": "https://api.nva.unit.no/cristin/person/326676",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "year": "2020",
+          "type": "PublicationDate"
+        },
+        "tags": [
+          "New Apostolic Reformation",
+          "politiske profetier",
+          "amerikansk nasjonalisme",
+          "Donald Trump",
+          "Dominion Theology"
+        ]
+      },
+      "createdDate": "2021-04-15T10:53:04.157793Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/384F4DDB-2906-4E2C-9BC9-CA50B9C9DAA2/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-13T14:41:52.447915316Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/4443634"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1895544"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10000189"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/0d930cf1-b6f2-4951-a88b-b82909e2cd7d",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2021-04-15T11:09:39.481441Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Arne Helge Teigen",
+              "id": "https://api.nva.unit.no/cristin/person/326676",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "08ae47ed-cf9c-4492-b58b-39ad00ffe462",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "326694@258.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "id": "https://www.idunn.no/tt/2020/03/overskrifter_i_bibler_foerstehjelp_og_leseveiledning",
+          "type": "AssociatedLink",
+          "relation": "sameAs"
+        },
+        {
+          "identifier": "0f86e61b-d3a7-4666-82b9-0daaa25d481e",
+          "license": {
+            "name": "CC-NC",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell",
+              "en": "Creative Commons - Attribution-NonCommercial"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "size": "200720",
+          "publisherVersion": "PublishedVersion",
+          "name": "TT-3-2020-Kirkholm-og-Boe-overskrifter_i_bibler_foerstehjelp_og_leseveiledning.pdf",
+          "mimeType": "application/pdf",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-02-14T17:59:21.513870784Z",
+      "curatingInstitutions": [
+        "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "9",
+            "pages": {
+              "end": "188",
+              "type": "Range",
+              "begin": "175"
+            },
+            "issue": "03",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "87E959E1-E522-4719-AC38-C761677419DC",
+            "year": "2020",
+            "name": "Teologisk tidsskrift",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/87E959E1-E522-4719-AC38-C761677419DC/2020",
+            "type": "Journal",
+            "onlineIssn": "1893-0271",
+            "printIssn": "1893-0263",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=87E959E1-E522-4719-AC38-C761677419DC"
+          },
+          "doi": "https://doi.org/10.18261/issn.1893-0271-2020-03-04"
+        },
+        "contributorsCount": 2,
+        "metadataSource": "https://www.crossref.org/",
+        "mainTitle": "Overskrifter i bibler - førstehjelp og leseveiledning",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "abstract": "De fleste moderne bibelutgaver er utstyrt med overskrifter. Selv om disse spiller en viktig rolle for leserens forståelse og tilgang til teksten, er spørsmålet om overskriftenes rolle og funksjon påfallende lite faglig drøftet. Gjennom en undersøkelse primært av overskrifter i Bibel 2011 drøfter denne artikkelen overskriftenes rolle og funksjon i bibeloversettelser. Artikkelen opererer med en rekke kategorier for klassifisering av overskrifter og argumenterer for at det i et oversettelsesarbeid er viktig å ha en klar tanke og mål for hva man vil oppnå med overskriftene, og hvilke valg man må gjøre for å oppnå dette målet.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Knut Kåre Kirkholm",
+              "id": "https://api.nva.unit.no/cristin/person/326691",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sverre Bøe",
+              "id": "https://api.nva.unit.no/cristin/person/326693",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Knut Kåre Kirkholm",
+              "id": "https://api.nva.unit.no/cristin/person/326691",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sverre Bøe",
+              "id": "https://api.nva.unit.no/cristin/person/326693",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Avdeling Oslo",
+                  "en": "Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2020",
+          "type": "PublicationDate",
+          "day": "19"
+        },
+        "npiSubjectHeading": "1022",
+        "tags": [
+          "Bibelen",
+          "Bibeloversettelse"
+        ]
+      },
+      "createdDate": "2020-12-21T14:33:57.526145Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/87E959E1-E522-4719-AC38-C761677419DC/2020"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2025-10-14T02:58:49.540809148Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5146086"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10002955"
+        },
+        {
+          "sourceName": "cristin@nva",
+          "type": "CristinIdentifier",
+          "value": "1850260"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7419c86e-e435-4b02-a6a8-38e72ea4f1b6",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/08ae47ed-cf9c-4492-b58b-39ad00ffe462",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2020-12-21T14:44:21.464511Z",
+      "scientificIndex": {
+        "year": "2020",
+        "type": "ScientificIndex",
+        "status": "Reported"
+      },
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0"
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/258.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Avdeling Oslo",
+                "en": "Oslo"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/258.0.0.0",
+          "type": "Organization",
+          "contributorCristinIds": [
+            {
+              "verificationStatus": "Verified",
+              "name": "Knut Kåre Kirkholm",
+              "id": "https://api.nva.unit.no/cristin/person/326691",
+              "type": "Identity"
+            },
+            {
+              "verificationStatus": "Verified",
+              "name": "Sverre Bøe",
+              "id": "https://api.nva.unit.no/cristin/person/326693",
+              "type": "Identity"
+            }
+          ],
+          "labels": {
+            "nb": "Fjellhaug Internasjonale Høgskole",
+            "en": "Fjellhaug International University College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    }
+  ],
+  "nextResults": "https://api.nva.unit.no/search/resources?aggregation=none&size=10&sort=relevance%2Cidentifier&from=10",
+  "nextSearchAfterResults": "https://api.nva.unit.no/search/resources?aggregation=none&size=10&sort=relevance%2Cidentifier&search_after=1.0%2C08ae47ed-cf9c-4492-b58b-39ad00ffe462",
+  "@context": "https://bibsysdev.github.io/src/search/paginated-search-result.json"
+}
