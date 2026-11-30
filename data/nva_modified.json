@@ -1,0 +1,4856 @@
+{
+  "id": "https://api.nva.unit.no/search/resources?modifiedSince=2026-11-23&aggregation=none&size=10&sort=modifiedDate%3Adesc%2Cidentifier&from=0",
+  "totalHits": 4729,
+  "hits": [
+    {
+      "identifier": "01a22c3ece82-65e82924-3965-48ba-bf2f-22c053396f33",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/185.29.12.0",
+        "https://api.nva.unit.no/cristin/organization/186.31.14.2",
+        "https://api.nva.unit.no/cristin/organization/186.33.13.0",
+        "https://api.nva.unit.no/cristin/organization/7530.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/7530.45.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.10.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.31.14.0",
+        "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.31.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+        "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.33.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "502014@7530.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/7530.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:42:07.297257795Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "end": "62",
+              "type": "Range",
+              "begin": "60"
+            },
+            "type": "TextbookChapter"
+          },
+          "publicationContext": {
+            "entityDescription": {
+              "reference": {
+                "type": "Reference",
+                "publicationInstance": {
+                  "type": "NonFictionMonograph"
+                },
+                "publicationContext": {
+                  "isbnList": [
+                    "9788245052466"
+                  ],
+                  "series": {
+                    "type": "UnconfirmedSeries"
+                  },
+                  "publisher": {
+                    "valid": "true",
+                    "identifier": "D0CC505A-1A53-4AA1-B6C9-D886FE2E6351",
+                    "year": "2026",
+                    "name": "Fagbokforlaget",
+                    "id": "https://api.nva.unit.no/publication-channels-v2/publisher/D0CC505A-1A53-4AA1-B6C9-D886FE2E6351/2026",
+                    "type": "Publisher",
+                    "scientificValue": "LevelOne",
+                    "isbnPrefix": "978-82-450",
+                    "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/forlag?pid=D0CC505A-1A53-4AA1-B6C9-D886FE2E6351"
+                  },
+                  "type": "Book"
+                }
+              },
+              "mainTitle": "Hvordan forstå kjønn. Kjønn som kategori, praksis og konfliktfelt",
+              "contributors": [
+                {
+                  "identity": {
+                    "name": "Ingvil  Hellstrand",
+                    "id": "https://api.nva.unit.no/cristin/person/2422",
+                    "type": "Identity"
+                  },
+                  "type": "Contributor"
+                },
+                {
+                  "identity": {
+                    "name": "Jennifer Elise Branlat",
+                    "id": "https://api.nva.unit.no/cristin/person/809851",
+                    "type": "Identity"
+                  },
+                  "type": "Contributor"
+                },
+                {
+                  "identity": {
+                    "name": "Sara Elisabeth Sellevold Orning",
+                    "id": "https://api.nva.unit.no/cristin/person/11752",
+                    "type": "Identity"
+                  },
+                  "type": "Contributor"
+                }
+              ],
+              "type": "EntityDescription",
+              "publicationDate": {
+                "month": "11",
+                "year": "2026",
+                "type": "PublicationDate",
+                "day": "5"
+              }
+            },
+            "id": "https://api.nva.unit.no/publication/01a1ceb4a997-83585848-a778-4ec2-beb6-60dc643456cc",
+            "type": "Anthology"
+          }
+        },
+        "contributorsCount": 6,
+        "mainTitle": "Fra feminisme til kjønnsstudier: En tverrfaglig tilnærming",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lena Gross",
+              "orcId": "https://orcid.org/0000-0002-3419-315X",
+              "id": "https://api.nva.unit.no/cristin/person/502014",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7530.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7530.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7530.45.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Nordområdeavdelingen",
+                  "en": "High North"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Katrin Losleben",
+              "id": "https://api.nva.unit.no/cristin/person/858774",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for kvinne- og kjønnsforskning",
+                  "en": "Centre for Women's and Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ann Therese Lotherington",
+              "id": "https://api.nva.unit.no/cristin/person/320581",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for kvinne- og kjønnsforskning",
+                  "en": "Centre for Women's and Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Paula Ryggvik Mikalsen",
+              "orcId": "https://orcid.org/0009-0003-6641-1152",
+              "id": "https://api.nva.unit.no/cristin/person/878959",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.31.14.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.31.14.2",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Felles IFA"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lilli Mittner",
+              "orcId": "https://orcid.org/0000-0002-7611-0252",
+              "id": "https://api.nva.unit.no/cristin/person/607221",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for kvinne- og kjønnsforskning",
+                  "en": "Centre for Women's and Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Reinert Vikjord Skumsnes",
+              "orcId": "https://orcid.org/0009-0002-3725-9414",
+              "id": "https://api.nva.unit.no/cristin/person/593019",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.29.12.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for tverrfaglig kjønnsforskning",
+                  "en": "Centre for Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lena Gross",
+              "orcId": "https://orcid.org/0000-0002-3419-315X",
+              "id": "https://api.nva.unit.no/cristin/person/502014",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7530.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7530.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7530.45.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Nordområdeavdelingen",
+                  "en": "High North"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Katrin Losleben",
+              "id": "https://api.nva.unit.no/cristin/person/858774",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for kvinne- og kjønnsforskning",
+                  "en": "Centre for Women's and Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ann Therese Lotherington",
+              "id": "https://api.nva.unit.no/cristin/person/320581",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for kvinne- og kjønnsforskning",
+                  "en": "Centre for Women's and Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Paula Ryggvik Mikalsen",
+              "orcId": "https://orcid.org/0009-0003-6641-1152",
+              "id": "https://api.nva.unit.no/cristin/person/878959",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.31.14.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.31.14.2",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Felles IFA"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lilli Mittner",
+              "orcId": "https://orcid.org/0000-0002-7611-0252",
+              "id": "https://api.nva.unit.no/cristin/person/607221",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for kvinne- og kjønnsforskning",
+                  "en": "Centre for Women's and Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Reinert Vikjord Skumsnes",
+              "orcId": "https://orcid.org/0009-0002-3725-9414",
+              "id": "https://api.nva.unit.no/cristin/person/593019",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.29.12.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Senter for tverrfaglig kjønnsforskning",
+                  "en": "Centre for Gender Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "5"
+        }
+      },
+      "createdDate": "2026-11-30T11:37:23.330292495Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:42:06.174870904Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604600"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533577"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/4223e8a3-8ed5-4f02-b47d-b557b7fa482d",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3ece82-65e82924-3965-48ba-bf2f-22c053396f33",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:42:05.793631184Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/186.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/186.10.0.0"
+                    }
+                  ],
+                  "hasPart": [
+                    {
+                      "partOf": [
+                        {
+                          "id": "https://api.nva.unit.no/cristin/organization/186.31.0.0"
+                        }
+                      ],
+                      "hasPart": [
+                        {
+                          "partOf": [
+                            {
+                              "id": "https://api.nva.unit.no/cristin/organization/186.31.14.0"
+                            }
+                          ],
+                          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                          "countryCode": "NO",
+                          "id": "https://api.nva.unit.no/cristin/organization/186.31.14.2",
+                          "type": "Organization",
+                          "labels": {
+                            "nb": "Felles IFA"
+                          }
+                        }
+                      ],
+                      "countryCode": "NO",
+                      "id": "https://api.nva.unit.no/cristin/organization/186.31.14.0",
+                      "type": "Organization",
+                      "labels": {
+                        "nb": "Institutt for farmasi",
+                        "en": "Department of Pharmacy"
+                      }
+                    }
+                  ],
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/186.31.0.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Det helsevitenskapelige fakultet",
+                    "en": "Faculty of Health Sciences"
+                  }
+                },
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/186.10.0.0"
+                    }
+                  ],
+                  "hasPart": [
+                    {
+                      "partOf": [
+                        {
+                          "id": "https://api.nva.unit.no/cristin/organization/186.33.0.0"
+                        }
+                      ],
+                      "hasPart": [
+                        {
+                          "partOf": [
+                            {
+                              "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0"
+                            }
+                          ],
+                          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                          "countryCode": "NO",
+                          "id": "https://api.nva.unit.no/cristin/organization/186.33.13.90",
+                          "type": "Organization",
+                          "labels": {
+                            "nb": "Senter for kvinne- og kjønnsforskning",
+                            "en": "Centre for Women's and Gender Research"
+                          }
+                        }
+                      ],
+                      "countryCode": "NO",
+                      "id": "https://api.nva.unit.no/cristin/organization/186.33.13.0",
+                      "type": "Organization",
+                      "labels": {
+                        "nb": "Institutt for filosofi og førstesemesterstudier",
+                        "en": "Department of Philosophy"
+                      }
+                    }
+                  ],
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/186.33.0.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Fakultet for humaniora, samfunnsvitenskap og lærerutdanning",
+                    "en": "Faculty of Humanities, Social Sciences and Education"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/186.10.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Universitetet i Tromsø - Norges arktiske universitet"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Tromsø - Norges arktiske universitet",
+            "en": "UiT The Arctic University of Norway"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/7530.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7530.0.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/7530.45.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Nordområdeavdelingen",
+                "en": "High North"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7530.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Norsk institutt for kulturminneforskning",
+            "en": "Norwegian Institute for Cultural Heritage Research"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/185.29.12.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Senter for tverrfaglig kjønnsforskning",
+                "en": "Centre for Gender Research"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Oslo",
+            "en": "University of Oslo"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c431adf-214c8f2b-d009-4f0e-8df8-62c80b6517d8",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/185.15.18.0",
+        "https://api.nva.unit.no/cristin/organization/194.64.0.0",
+        "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/7451.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.15.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+        "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+        "https://api.nva.unit.no/cristin/organization/7451.2.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "24773@20754.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/20754.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:42:06.881491691Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "214",
+            "articleNumber": "105864",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "EBDDE2AB-2349-49E0-94F4-EE6DE5A7522C",
+            "year": "2026",
+            "name": "Journal of Structural Geology",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/EBDDE2AB-2349-49E0-94F4-EE6DE5A7522C/2026",
+            "type": "Journal",
+            "onlineIssn": "1873-1201",
+            "printIssn": "0191-8141",
+            "scientificValue": "LevelTwo",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=EBDDE2AB-2349-49E0-94F4-EE6DE5A7522C"
+          },
+          "doi": "https://doi.org/10.1016/j.jsg.2026.105864"
+        },
+        "contributorsCount": 3,
+        "mainTitle": "Predicting fault development in extensional systems using energy optimization: Implications for graben formation, synthetic vs. antithetic faulting, fault spacing, and the low angle normal fault paradox",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Jessica Ann Mc Beck",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56850341700"
+                }
+              ],
+              "orcId": "0000-0002-4465-5522",
+              "id": "https://api.nva.unit.no/cristin/person/857714",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.15.18.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "NJORD senter for studier av jordens fysikk",
+                  "en": "NJORD Centre for Studies of the Physics of the Earth"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for geovitenskap",
+                  "en": "Department of geosciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Gwenn Peron",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "16744865700"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1133359",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7451.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7451.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7451.2.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Fastfjellsgeologi",
+                  "en": "Solid Earth Geology"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for geovitenskap",
+                  "en": "Department of geosciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Aleksandra Anna Smyrak-Sikora",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57202016495"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1796655",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for geovitenskap",
+                  "en": "Department of geosciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Jessica Ann Mc Beck",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56850341700"
+                }
+              ],
+              "orcId": "0000-0002-4465-5522",
+              "id": "https://api.nva.unit.no/cristin/person/857714",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.15.18.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "NJORD senter for studier av jordens fysikk",
+                  "en": "NJORD Centre for Studies of the Physics of the Earth"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for geovitenskap",
+                  "en": "Department of geosciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Gwenn Peron",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "16744865700"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1133359",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7451.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7451.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7451.2.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Fastfjellsgeologi",
+                  "en": "Solid Earth Geology"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for geovitenskap",
+                  "en": "Department of geosciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Aleksandra Anna Smyrak-Sikora",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57202016495"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1796655",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for geovitenskap",
+                  "en": "Department of geosciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "11"
+        },
+        "tags": [
+          "Synthetic",
+          "Rift",
+          "Low angle normal fault",
+          "Graben",
+          "Antithetic",
+          "Energy optimization"
+        ]
+      },
+      "createdDate": "2026-11-30T11:42:05.023020337Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/EBDDE2AB-2349-49E0-94F4-EE6DE5A7522C/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:42:05.904060225Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604599"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533583"
+        },
+        {
+          "sourceName": "scopus@null",
+          "type": "ScopusIdentifier",
+          "value": "2-s2.0-105056474244"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/22139870-8d31-4df9-bc45-14eb68287c4a",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c431adf-214c8f2b-d009-4f0e-8df8-62c80b6517d8",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:42:05.023020337Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/7451.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7451.0.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/7451.2.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Fastfjellsgeologi",
+                "en": "Solid Earth Geology"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7451.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "Noregs geologiske undersøking",
+            "nb": "Norges geologiske undersøkelse",
+            "en": "Geological Survey of Norway"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/194.64.95.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for geovitenskap",
+                    "en": "Department of geosciences"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/194.64.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Fakultet for ingeniørvitenskap",
+                "en": "Faculty of Engineering"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "Noregs teknisk-naturvitskaplege universitet",
+            "nb": "Norges teknisk-naturvitenskapelige universitet",
+            "en": "Norwegian University of Science and Technology"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/185.15.18.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "NJORD senter for studier av jordens fysikk",
+                    "en": "NJORD Centre for Studies of the Physics of the Earth"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det matematisk-naturvitenskapelige fakultet",
+                "en": "Faculty of Mathematics and Natural Sciences"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Oslo",
+            "en": "University of Oslo"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a0ed0eba07-a167102b-5a8a-4ef8-949e-9a66e7de3e02",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+        "https://api.nva.unit.no/cristin/organization/217.8.11.0",
+        "https://api.nva.unit.no/cristin/organization/217.8.0.0",
+        "https://api.nva.unit.no/cristin/organization/217.0.0.0"
+      ],
+      "projects": [
+        {
+          "name": "DISTINGUISH: Decision support using neural networks to predict geological uncertainties when geosteering",
+          "id": "https://api.nva.unit.no/cristin/project/2666498",
+          "type": "ResearchProject"
+        }
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "1766001@2057.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "7c23338e-ba64-47c7-895d-d5b225da762b",
+          "license": {
+            "name": "COPYRIGHT-ACT",
+            "type": "License",
+            "value": "https://nva.sikt.no/license/copyright-act/1.0",
+            "labels": {
+              "nb": "Generelle bruksvilkår",
+              "en": "General Terms of Use"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "uploadDetails": {
+            "type": "UserUploadDetails",
+            "uploadedDate": "2026-11-30T11:38:44.793358046Z",
+            "uploadedBy": "52420@2057.0.0.0"
+          },
+          "size": "429717",
+          "name": "ICML-presentation.pdf",
+          "mimeType": "application/pdf",
+          "publishedDate": "2026-11-30T11:38:57.675089518Z",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:41:05.406395311Z",
+      "fundings": [
+        {
+          "identifier": "344236",
+          "source": {
+            "identifier": "NFR",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/NFR",
+            "type": "FundingSource",
+            "labels": {
+              "nb": "Norges forskningsråd",
+              "en": "Research Council of Norway (RCN)"
+            }
+          },
+          "type": "UnconfirmedFunding",
+          "labels": {
+            "nb": "Norges forskningsråd",
+            "en": "Research Council of Norway (RCN)"
+          }
+        },
+        {
+          "source": {
+            "identifier": "AKERBP",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/AKERBP",
+            "type": "FundingSource",
+            "labels": {
+              "nb": "Aker BP",
+              "en": "Aker BP"
+            }
+          },
+          "type": "UnconfirmedFunding",
+          "labels": {
+            "nb": "Aker BP",
+            "en": "Aker BP"
+          }
+        },
+        {
+          "source": {
+            "identifier": "EQUINOR",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/EQUINOR",
+            "type": "FundingSource",
+            "labels": {
+              "nn": "Equinor",
+              "nb": "Equinor",
+              "en": "Equinor"
+            }
+          },
+          "type": "UnconfirmedFunding",
+          "labels": {
+            "nn": "Equinor",
+            "nb": "Equinor",
+            "en": "Equinor"
+          }
+        }
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "ConferenceLecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "The International Conference on Machine Learning (ICML) ",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "The International Conference on Machine Learning (ICML) Workshop 2026. Decision-Making from Offline Datasets to Online",
+            "place": {
+              "countryCode": "KR",
+              "name": "Seoul",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-07-05T22:00:00Z",
+              "to": "2026-07-10T22:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          }
+        },
+        "contributorsCount": 4,
+        "mainTitle": "Belief-Aware Decision Transformers for Offline-to-Online Decision-Making under Partial Observability: A Geosteering Case Study",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "Sequence-modeling approaches such as Decision Transformers learn offline policies directly from trajectories, but their internal representation of hidden state remains implicit and difficult to inspect or calibrate. We introduce a belief-aware Decision Transformer that makes hidden state explicit within a single offline sequence model: a shared transformer encoder feeds a structured belief head predicting physically meaningful hidden variables, and an action head conditioned on this belief, supervised jointly against simulator ground truth and offline actions. We exemplify the framework in geosteering, where the agent must steer a drilling trajectory through a thin reservoir layer using only noisy indirect measurements, with each decision irreversibly committing part of the well path. Comparing four architectural variants, we find that conditioning the action head on the predicted belief yields the strongest decision quality, while a strict belief bottleneck improves belief calibration at the cost of decisions. These findings suggest that belief structure should inform but not entirely constrain offline policies under structured partial observability, and that physically meaningful beliefs offer a natural interface for future offline-to-online adaptation.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Hibat Errahmen Djecta",
+              "id": "https://api.nva.unit.no/cristin/person/1766001",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Energi og modellering",
+                  "en": "Energy and Modelling"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sergey Alyaev",
+              "id": "https://api.nva.unit.no/cristin/person/51023",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Energi og modellering",
+                  "en": "Energy and Modelling"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Kristian Fossum",
+              "orcId": "https://orcid.org/0000-0001-6834-7877",
+              "id": "https://api.nva.unit.no/cristin/person/399572",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Energi og modellering",
+                  "en": "Energy and Modelling"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Reidar Brumer Bratvold",
+              "id": "https://api.nva.unit.no/cristin/person/34029",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/217.8.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/217.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/217.8.11.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for energiressurser",
+                  "en": "Department of Energy Resources"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Hibat Errahmen Djecta",
+              "id": "https://api.nva.unit.no/cristin/person/1766001",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Energi og modellering",
+                  "en": "Energy and Modelling"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sergey Alyaev",
+              "id": "https://api.nva.unit.no/cristin/person/51023",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Energi og modellering",
+                  "en": "Energy and Modelling"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Kristian Fossum",
+              "orcId": "https://orcid.org/0000-0001-6834-7877",
+              "id": "https://api.nva.unit.no/cristin/person/399572",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Energi og modellering",
+                  "en": "Energy and Modelling"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Reidar Brumer Bratvold",
+              "id": "https://api.nva.unit.no/cristin/person/34029",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/217.8.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/217.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/217.8.11.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for energiressurser",
+                  "en": "Department of Energy Resources"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "5",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "26"
+        },
+        "tags": [
+          "Offline Reinforcement Learning",
+          "Decision Transformer",
+          "Decision Making"
+        ]
+      },
+      "createdDate": "2026-09-29T12:06:00.455228034Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:41:02.670385737Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5579195"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10505963"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/858d32f1-fb0b-4b5c-a02f-118d8294ffc0",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/01a0ed0eba07-a167102b-5a8a-4ef8-949e-9a66e7de3e02",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-09-29T12:12:54.037153497Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/217.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/217.8.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/217.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/217.8.11.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for energiressurser",
+                    "en": "Department of Energy Resources"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/217.8.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det teknisk- naturvitenskapelige fakultet",
+                "en": "Faculty of Science and Technology"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/217.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Stavanger",
+            "en": "University of Stavanger"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/2057.1.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Energi og modellering",
+                "en": "Energy and Modelling"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/2057.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "NORCE Research AS",
+            "en": "NORCE Research AS"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c3ded90-8c2737d0-2700-48ad-b1de-6cff09d87141",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/201.18.0.0",
+        "https://api.nva.unit.no/cristin/organization/201.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/201.18.1.0"
+      ],
+      "projects": [
+        {
+          "name": "Fedrerollen i barnepalliasjon",
+          "id": "https://api.nva.unit.no/cristin/project/2522304",
+          "type": "ResearchProject"
+        }
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "755831@201.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/201.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "type": "NullAssociatedArtifact"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:40:41.125577853Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "ConferenceLecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "Maruzza Foundation",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "7th Maruzza International Congress on Paediatric Palliative Care",
+            "place": {
+              "countryCode": "IT",
+              "name": "Roma",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-10-20T22:00:00Z",
+              "to": "2026-10-22T22:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Fathers’ Experiences of Caring for a Child with a Progressive Life-Limiting Condition",
+        "description": "Konferansepresentasjon 7th Maruzza International Congress on Paediatric Palliative Care",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Marianne Sjuls",
+              "orcId": "https://orcid.org/0009-0006-9301-9027",
+              "id": "https://api.nva.unit.no/cristin/person/755831",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/201.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/201.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/201.18.1.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for helse- og sykepleievitenskap",
+                  "en": "Department of Health and Nursing Science"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Marianne Sjuls",
+              "orcId": "https://orcid.org/0009-0006-9301-9027",
+              "id": "https://api.nva.unit.no/cristin/person/755831",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/201.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/201.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/201.18.1.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for helse- og sykepleievitenskap",
+                  "en": "Department of Health and Nursing Science"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "10",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "23"
+        }
+      },
+      "createdDate": "2026-11-30T11:36:25.744541512Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:40:39.847374806Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604598"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533575"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/c6444456-672e-47eb-b823-7e24cf5d28a8",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3ded90-8c2737d0-2700-48ad-b1de-6cff09d87141",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:40:39.295959740Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/201.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/201.18.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/201.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/201.18.1.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for helse- og sykepleievitenskap",
+                    "en": "Department of Health and Nursing Science"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/201.18.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Fakultet for helse- og idrettsvitenskap",
+                "en": "Faculty of Health and Sport Sciences"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/201.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Agder",
+            "en": "University of Agder"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c417e5a-c9749d5f-95a9-4766-b2f5-69aa3a55b2cc",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.18.3.0",
+        "https://api.nva.unit.no/cristin/organization/185.18.0.15",
+        "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "24773@20754.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/20754.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:40:21.659083294Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "9D9C4C52-D14B-46CA-8278-74BE16EB8D92",
+            "year": "2026",
+            "name": "Journal of Child Psychology and Psychiatry",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/9D9C4C52-D14B-46CA-8278-74BE16EB8D92/2026",
+            "type": "Journal",
+            "onlineIssn": "1469-7610",
+            "printIssn": "0021-9630",
+            "scientificValue": "LevelTwo",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=9D9C4C52-D14B-46CA-8278-74BE16EB8D92"
+          },
+          "doi": "https://doi.org/10.1111/jcpp.70266"
+        },
+        "contributorsCount": 3,
+        "mainTitle": "Does early childhood education and care for infants and toddlers cause behavior problems up to age 8?",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Henrik Daae Zachrisson",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "8867384600"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-9174-4392",
+              "id": "https://api.nva.unit.no/cristin/person/12693",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.18.3.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for spesialpedagogikk",
+                  "en": "Department of Special Needs Education"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Eric Curtis Dearing",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "6603130376"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1086736",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+                "countryCode": "US",
+                "id": "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Boston College"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.18.0.15",
+                "type": "Organization",
+                "labels": {
+                  "nb": "CREATE Senter for forskning på likhet i utdanning",
+                  "en": "CREATE Center for Research on Equality in Education"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Nicolai Borgen",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56056321600"
+                }
+              ],
+              "orcId": "0000-0002-7638-3293",
+              "id": "https://api.nva.unit.no/cristin/person/2478",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.18.3.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for spesialpedagogikk",
+                  "en": "Department of Special Needs Education"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Henrik Daae Zachrisson",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "8867384600"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-9174-4392",
+              "id": "https://api.nva.unit.no/cristin/person/12693",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.18.3.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for spesialpedagogikk",
+                  "en": "Department of Special Needs Education"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Eric Curtis Dearing",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "6603130376"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1086736",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+                "countryCode": "US",
+                "id": "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Boston College"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.18.0.15",
+                "type": "Organization",
+                "labels": {
+                  "nb": "CREATE Senter for forskning på likhet i utdanning",
+                  "en": "CREATE Center for Research on Equality in Education"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Nicolai Borgen",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56056321600"
+                }
+              ],
+              "orcId": "0000-0002-7638-3293",
+              "id": "https://api.nva.unit.no/cristin/person/2478",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.18.3.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for spesialpedagogikk",
+                  "en": "Department of Special Needs Education"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "13"
+        },
+        "tags": [
+          "child care",
+          "Age of entry",
+          "instrumental variable",
+          "two-way fixed-effects",
+          "MoBa",
+          "early childhood education and care",
+          "ECEC",
+          "sleeper effects",
+          "externalizing behavior problems"
+        ]
+      },
+      "createdDate": "2026-11-30T11:40:19.418245140Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/9D9C4C52-D14B-46CA-8278-74BE16EB8D92/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:40:20.664589447Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604597"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533580"
+        },
+        {
+          "sourceName": "scopus@null",
+          "type": "ScopusIdentifier",
+          "value": "2-s2.0-105056484607"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/22139870-8d31-4df9-bc45-14eb68287c4a",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c417e5a-c9749d5f-95a9-4766-b2f5-69aa3a55b2cc",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:40:19.418245140Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/185.18.3.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for spesialpedagogikk",
+                    "en": "Department of Special Needs Education"
+                  }
+                },
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/185.18.0.15",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "CREATE Senter for forskning på likhet i utdanning",
+                    "en": "CREATE Center for Research on Equality in Education"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/185.18.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det utdanningsvitenskapelige fakultet",
+                "en": "Faculty of Educational Sciences"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Oslo",
+            "en": "University of Oslo"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+          "countryCode": "US",
+          "id": "https://api.nva.unit.no/cristin/organization/68400699.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Boston College"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c404499-6b380634-4465-4806-a90a-b2034d324c8a",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/6064.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "1491060@6064.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/6064.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:40:00.399504462Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "190",
+            "pages": {
+              "end": "57",
+              "type": "Range",
+              "begin": "57"
+            },
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "F51FF548-F641-49AB-81C5-B63DD47EE759",
+            "year": "2014",
+            "name": "Environmental Pollution (1987)",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/F51FF548-F641-49AB-81C5-B63DD47EE759/2014",
+            "type": "Journal",
+            "onlineIssn": "1873-6424",
+            "printIssn": "0269-7491",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=F51FF548-F641-49AB-81C5-B63DD47EE759"
+          },
+          "doi": "https://doi.org/10.1016/j.envpol.2014.03.017"
+        },
+        "contributorsCount": 6,
+        "metadataSource": "https://doi.org/10.1016/j.envpol.2014.03.017",
+        "mainTitle": "Mercury exposure in a large subantarctic avian community",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Alice Carravieri",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yves Cherel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Pierre Blévin",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Akvaplan-niva AS",
+                  "en": "Akvaplan-niva AS"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Maud Brault-Favrou",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Olivier Chastel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Paco Bustamante",
+              "orcId": "https://orcid.org/0000-0003-3877-9390",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Alice Carravieri",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yves Cherel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Pierre Blévin",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Akvaplan-niva AS",
+                  "en": "Akvaplan-niva AS"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Maud Brault-Favrou",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Olivier Chastel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Paco Bustamante",
+              "orcId": "https://orcid.org/0000-0003-3877-9390",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "7",
+          "year": "2014",
+          "type": "PublicationDate",
+          "day": "1"
+        }
+      },
+      "createdDate": "2026-11-30T11:38:59.097745040Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/F51FF548-F641-49AB-81C5-B63DD47EE759/2014"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:39:59.322103971Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533579"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604596"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/b25e625a-4b66-4efe-909e-7f842ed2a1b1",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c404499-6b380634-4465-4806-a90a-b2034d324c8a",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:39:58.674402492Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Akvaplan-niva AS",
+            "en": "Akvaplan-niva AS"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c3a5de7-bcd3e49d-0c33-444d-a4f4-eea2daaa1a9a",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/48400694.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.34.12.0",
+        "https://api.nva.unit.no/cristin/organization/194.66.10.0",
+        "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/194.66.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.34.1.0",
+        "https://api.nva.unit.no/cristin/organization/48400401.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.34.0.0",
+        "https://api.nva.unit.no/cristin/organization/186.10.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "643347@7677.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "9405a9da-4734-40a0-ad49-efc94dcc65eb",
+          "license": {
+            "name": "CC-NC-ND",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell-IngenBearbeidelser",
+              "en": "Creative Commons - Attribution-NonCommercial-NoDerivs"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "uploadDetails": {
+            "type": "UserUploadDetails",
+            "uploadedDate": "2026-11-30T11:39:00.632363806Z",
+            "uploadedBy": "643347@7677.0.0.0"
+          },
+          "size": "2650010",
+          "publisherVersion": "PublishedVersion",
+          "name": "1-s2.0-S2095809926005618-main.pdf",
+          "mimeType": "application/pdf",
+          "publishedDate": "2026-11-30T11:39:17.381807774Z",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:39:18.727400822Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "66",
+            "pages": {
+              "end": "314",
+              "type": "Range",
+              "begin": "298"
+            },
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "E0F65C45-F490-42BA-864F-5740B23C4EE7",
+            "year": "2026",
+            "name": "Engineering (Beijing)",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/E0F65C45-F490-42BA-864F-5740B23C4EE7/2026",
+            "type": "Journal",
+            "onlineIssn": "2096-0026",
+            "printIssn": "2095-8099",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=E0F65C45-F490-42BA-864F-5740B23C4EE7"
+          },
+          "doi": "https://doi.org/10.1016/j.eng.2026.08.027"
+        },
+        "contributorsCount": 17,
+        "metadataSource": "https://doi.org/10.1016/j.eng.2026.08.027",
+        "mainTitle": "The Precision Design, Synthesis, and Application of Novel Bioactive Small Molecules to Power the Aquaculture Green Revolution",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "Environmentally friendly bioactive small molecules are structurally defined, low-molecular-weight organic compounds that exert biological effects while posing relatively low risk to human health and the environment. Their chemical synthesis and their application as green inputs in aquaculture provide a key pathway to reduce and replace antibiotics and improve quality and efficiency, thereby supporting the sustainable development of the aquaculture industry. This study systematically reviews research advances in the green synthesis and application of five key bioactive small molecules: short-chain fatty acids (SCFAs), tryptophan metabolites, tricarboxylic acid (TCA) cycle regulators, bile acid derivatives, and the quorum sensing inhibitor bromofuranone C-30. Chemical and physical modifications (e.g., salinization, esterification, and encapsulation) significantly enhance SCFA stability and targeted delivery. Efficient and green synthetic processes, such as Michael addition and Friedel–Crafts alkylation, enable the high-yield, low-cost preparation of indole-3-propionic acid and indole-3-lactic acid (ILA). Furthermore, innovative catalytic oxidation and lactonization routes provide new synthetic strategies for α-ketoglutaric acid and its derivatives. For bile acid derivatives (e.g., ursodeoxycholic acid (UDCA), sodium taurocholate, and 5α/5β-cyprinol sulfate), novel synthetic and extraction processes featuring streamlined steps, mild conditions, and high atom economy have been developed. A novel two-step synthesis of bromofuranone C-30 enables its scalable production, and a nano-encapsulated sustained-release formulation effectively resolves issues of thermal instability and rapid gastric absorption. These advances overcome the traditional extraction bottlenecks of limited raw materials, cumbersome procedures, and low yields. This review offers theoretical and technical perspectives to advance the targeted design, efficient synthesis, and industrial application of green aquaculture inputs, ultimately contributing to a more sustainable industry marked by greater safety and efficiency.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Lijuan Yu",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kina",
+                  "en": "China"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Zhiyong Xue",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kina",
+                  "en": "China"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Yanqing Li",
+              "orcId": "https://orcid.org/0009-0009-4755-088X",
+              "id": "https://api.nva.unit.no/cristin/person/1609010",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "hasPart": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.66.10.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.66.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Fakultet for naturvitenskap",
+                  "en": "Faculty of Natural Sciences"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Min Fu",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Jian Zhang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Lanhui Huang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Zhen Zhang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yuanyuan Yao",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yalin Yang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Chao Ran",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "11",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Kangsen Mai",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400401.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Ocean University of China"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "12",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Shouqi Xie",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400694.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400694.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "13",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Einar Ringø",
+              "id": "https://api.nva.unit.no/cristin/person/56870",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.66.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.66.10.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for biologi",
+                  "en": "Department of Biology"
+                }
+              },
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/186.34.1.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/186.34.12.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Norges fiskerihøgskole",
+                  "en": "Norwegian College of Fishery Science"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "14",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Rolf-Erik Olsen",
+              "id": "https://api.nva.unit.no/cristin/person/426567",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.66.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.66.10.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for biologi",
+                  "en": "Department of Biology"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "15",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "verificationStatus": "Verified",
+              "name": "Jihong Liu Clarke",
+              "orcId": "https://orcid.org/0000-0002-4924-0406",
+              "id": "https://api.nva.unit.no/cristin/person/385593",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Divisjon for miljø og naturressurser",
+                  "en": "Division of Environment and Natural Resources"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "16",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Qianwen Ding",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "17",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Zhigang Zhou",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Lijuan Yu",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kina",
+                  "en": "China"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Zhiyong Xue",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kina",
+                  "en": "China"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Yanqing Li",
+              "orcId": "https://orcid.org/0009-0009-4755-088X",
+              "id": "https://api.nva.unit.no/cristin/person/1609010",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "hasPart": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.66.10.0"
+                  }
+                ],
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.66.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Fakultet for naturvitenskap",
+                  "en": "Faculty of Natural Sciences"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Min Fu",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Jian Zhang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Lanhui Huang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Zhen Zhang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yuanyuan Yao",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yalin Yang",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Chao Ran",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "countryCode": "CN",
+                "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Chinese Academy of Agricultural Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "1"
+        }
+      },
+      "createdDate": "2026-11-30T11:32:32.359226075Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/E0F65C45-F490-42BA-864F-5740B23C4EE7/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:39:15.713380607Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533571"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604595"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/77766640-6066-48ef-a32c-0ba7f32abee9",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3a5de7-bcd3e49d-0c33-444d-a4f4-eea2daaa1a9a",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:39:15.202318331Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/186.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/186.10.0.0"
+                    }
+                  ],
+                  "hasPart": [
+                    {
+                      "partOf": [
+                        {
+                          "id": "https://api.nva.unit.no/cristin/organization/186.34.0.0"
+                        }
+                      ],
+                      "hasPart": [
+                        {
+                          "partOf": [
+                            {
+                              "id": "https://api.nva.unit.no/cristin/organization/186.34.1.0"
+                            }
+                          ],
+                          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+                          "countryCode": "NO",
+                          "id": "https://api.nva.unit.no/cristin/organization/186.34.12.0",
+                          "type": "Organization",
+                          "labels": {
+                            "nb": "Norges fiskerihøgskole",
+                            "en": "Norwegian College of Fishery Science"
+                          }
+                        }
+                      ],
+                      "countryCode": "NO",
+                      "id": "https://api.nva.unit.no/cristin/organization/186.34.1.0",
+                      "type": "Organization",
+                      "labels": {
+                        "nb": "Fakultetsledelse BFE-fak"
+                      }
+                    }
+                  ],
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/186.34.0.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Fakultet for biovitenskap, fiskeri og økonomi",
+                    "en": "Faculty of Biosciences, Fisheries and Economics"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/186.10.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Universitetet i Tromsø - Norges arktiske universitet"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/186.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Tromsø - Norges arktiske universitet",
+            "en": "UiT The Arctic University of Norway"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+          "countryCode": "CN",
+          "id": "https://api.nva.unit.no/cristin/organization/48400713.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Chinese Academy of Agricultural Sciences"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Divisjon for miljø og naturressurser",
+                "en": "Division of Environment and Natural Resources"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Norsk institutt for bioøkonomi",
+            "en": "Norwegian Institute of Bioeconomy Research"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/48400401.0.0.0",
+          "countryCode": "CN",
+          "id": "https://api.nva.unit.no/cristin/organization/48400401.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Ocean University of China"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/48400694.0.0.0",
+          "countryCode": "CN",
+          "id": "https://api.nva.unit.no/cristin/organization/48400694.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Chinese Academy of Sciences"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+          "countryCode": "CN",
+          "id": "https://api.nva.unit.no/cristin/organization/48400000.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Kina",
+            "en": "China"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/194.66.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/194.66.10.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for biologi",
+                    "en": "Department of Biology"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/194.66.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Fakultet for naturvitenskap",
+                "en": "Faculty of Natural Sciences"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "Noregs teknisk-naturvitskaplege universitet",
+            "nb": "Norges teknisk-naturvitenskapelige universitet",
+            "en": "Norwegian University of Science and Technology"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c3fe309-c8a7395f-a8c4-4c56-b792-5006d1f3f02b",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.14.31.30",
+        "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.14.0.0",
+        "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.14.31.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "24773@20754.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/20754.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "074aef04-380f-49cb-9594-37888f31437e",
+          "license": {
+            "name": "CC-BY",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by/4.0",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse",
+              "en": "Creative Commons - Attribution"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "Unknown",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "uploadDetails": {
+            "type": "ImportUploadDetails",
+            "uploadedDate": "2026-11-26T15:42:17.367605976Z"
+          },
+          "size": "7706492",
+          "publisherVersion": "PublishedVersion",
+          "name": "s40494-026-03106-1.pdf",
+          "mimeType": "application/pdf",
+          "type": "PendingOpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:38:42.001174686Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "14",
+            "issue": "1",
+            "articleNumber": "608",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "701FA1A7-4CAE-4EE8-89BB-4979B4308F1C",
+            "year": "2026",
+            "name": "npj Heritage Science",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/701FA1A7-4CAE-4EE8-89BB-4979B4308F1C/2026",
+            "type": "Journal",
+            "onlineIssn": "3059-3220",
+            "scientificValue": "LevelTwo",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=701FA1A7-4CAE-4EE8-89BB-4979B4308F1C"
+          },
+          "doi": "https://doi.org/10.1038/s40494-026-03106-1"
+        },
+        "contributorsCount": 7,
+        "mainTitle": "Imaging the organic binder network in porous paint by Edvard Munch",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Charlotte Nora Stahmann",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "58096981700"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1770624",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.14.31.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.14.31.30",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Konservering",
+                  "en": "Conservation"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Technische Hochschule Köln",
+                  "en": "TH Köln - University of Applied Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "D. Müller",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57221140406"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Julius-Maximilian-Universität Würzburg",
+                  "en": "Julius-Maximilians University of Würzburg"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Fraunhofer-Institut für Integrierte Schaltungen IIS",
+                  "en": "Fraunhofer Institute for Integrated Circuits IIS"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "N. W. Phillips",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55939701400"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+                "countryCode": "AU",
+                "id": "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "CSIRO - Commonwealth Scientific and Industrial Research Organisation"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "countryCode": "CH",
+                "id": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Paul Scherrer Institut",
+                  "en": "Paul Scherrer Institute"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Holler",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56218777200"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "countryCode": "CH",
+                "id": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Paul Scherrer Institut",
+                  "en": "Paul Scherrer Institute"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Muckelbauer",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57306015300"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0007-1137-2036",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Tyskland",
+                  "en": "Germany"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. Storevik Tveit",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55509940400"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Oslo kommune",
+                  "en": "City of Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. S.B. Ferreira",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56212662300"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Technische Hochschule Köln",
+                  "en": "TH Köln - University of Applied Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Charlotte Nora Stahmann",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "58096981700"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1770624",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.14.31.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.14.31.30",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Konservering",
+                  "en": "Conservation"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Technische Hochschule Köln",
+                  "en": "TH Köln - University of Applied Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "D. Müller",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57221140406"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Julius-Maximilian-Universität Würzburg",
+                  "en": "Julius-Maximilians University of Würzburg"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Fraunhofer-Institut für Integrierte Schaltungen IIS",
+                  "en": "Fraunhofer Institute for Integrated Circuits IIS"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "N. W. Phillips",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55939701400"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+                "countryCode": "AU",
+                "id": "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "CSIRO - Commonwealth Scientific and Industrial Research Organisation"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "countryCode": "CH",
+                "id": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Paul Scherrer Institut",
+                  "en": "Paul Scherrer Institute"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Holler",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56218777200"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "countryCode": "CH",
+                "id": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Paul Scherrer Institut",
+                  "en": "Paul Scherrer Institute"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Muckelbauer",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57306015300"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0007-1137-2036",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Tyskland",
+                  "en": "Germany"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. Storevik Tveit",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55509940400"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Oslo kommune",
+                  "en": "City of Oslo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. S.B. Ferreira",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56212662300"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Technische Hochschule Köln",
+                  "en": "TH Köln - University of Applied Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "13"
+        }
+      },
+      "createdDate": "2026-11-30T11:38:34.121561577Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/701FA1A7-4CAE-4EE8-89BB-4979B4308F1C/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:38:35.607538783Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533578"
+        },
+        {
+          "sourceName": "scopus@null",
+          "type": "ScopusIdentifier",
+          "value": "2-s2.0-105056526773"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604594"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/22139870-8d31-4df9-bc45-14eb68287c4a",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3fe309-c8a7395f-a8c4-4c56-b792-5006d1f3f02b",
+      "pendingOpenFileCount": "1",
+      "publishedDate": "2026-11-30T11:38:34.121561577Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14400075.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Technische Hochschule Köln",
+            "en": "TH Köln - University of Applied Sciences"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+          "countryCode": "CH",
+          "id": "https://api.nva.unit.no/cristin/organization/14107401.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Paul Scherrer Institut",
+            "en": "Paul Scherrer Institute"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+          "countryCode": "AU",
+          "id": "https://api.nva.unit.no/cristin/organization/80507400.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "CSIRO - Commonwealth Scientific and Industrial Research Organisation"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14400007.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Julius-Maximilian-Universität Würzburg",
+            "en": "Julius-Maximilians University of Würzburg"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14400000.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Tyskland",
+            "en": "Germany"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/3301.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Oslo kommune",
+            "en": "City of Oslo"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/185.14.0.0"
+                    }
+                  ],
+                  "hasPart": [
+                    {
+                      "partOf": [
+                        {
+                          "id": "https://api.nva.unit.no/cristin/organization/185.14.31.0"
+                        }
+                      ],
+                      "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                      "countryCode": "NO",
+                      "id": "https://api.nva.unit.no/cristin/organization/185.14.31.30",
+                      "type": "Organization",
+                      "labels": {
+                        "nb": "Konservering",
+                        "en": "Conservation"
+                      }
+                    }
+                  ],
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/185.14.31.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for arkeologi, konservering og historie",
+                    "en": "Department of Archaeology, Conservation and History"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/185.14.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det humanistiske fakultet",
+                "en": "Faculty of Humanities"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Oslo",
+            "en": "University of Oslo"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14407452.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Fraunhofer-Institut für Integrierte Schaltungen IIS",
+            "en": "Fraunhofer Institute for Integrated Circuits IIS"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c3a194c-02cbd195-2527-4455-8caf-6d92236d0391",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/6064.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "1491060@6064.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/6064.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:38:01.851726764Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "8",
+            "pages": {
+              "end": "54508",
+              "type": "Range",
+              "begin": "54508"
+            },
+            "issue": "1",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "97E6092D-1A28-4686-82EF-3CC49AAC0197",
+            "year": "2013",
+            "name": "PLOS ONE",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/97E6092D-1A28-4686-82EF-3CC49AAC0197/2013",
+            "type": "Journal",
+            "onlineIssn": "1932-6203",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=97E6092D-1A28-4686-82EF-3CC49AAC0197"
+          },
+          "doi": "https://doi.org/10.1371/journal.pone.0054508"
+        },
+        "contributorsCount": 6,
+        "metadataSource": "https://doi.org/10.1371/journal.pone.0054508",
+        "mainTitle": "Wide Range of Mercury Contamination in Chicks of Southern Ocean Seabirds",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Pierre Blévin",
+              "orcId": "https://orcid.org/0000-0002-5919-0246",
+              "id": "https://api.nva.unit.no/cristin/person/1491060",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Akvaplan-niva AS",
+                  "en": "Akvaplan-niva AS"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Alice Carravieri",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Audrey Jaeger",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Olivier Chastel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Paco Bustamante",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yves Cherel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Pierre Blévin",
+              "orcId": "https://orcid.org/0000-0002-5919-0246",
+              "id": "https://api.nva.unit.no/cristin/person/1491060",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Akvaplan-niva AS",
+                  "en": "Akvaplan-niva AS"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Alice Carravieri",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Audrey Jaeger",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Olivier Chastel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Paco Bustamante",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Yves Cherel",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "1",
+          "year": "2013",
+          "type": "PublicationDate",
+          "day": "17"
+        }
+      },
+      "createdDate": "2026-11-30T11:32:14.796902474Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/97E6092D-1A28-4686-82EF-3CC49AAC0197/2013"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:38:00.787964565Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604593"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533570"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/b25e625a-4b66-4efe-909e-7f842ed2a1b1",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3a194c-02cbd195-2527-4455-8caf-6d92236d0391",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:38:00.332673104Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/6064.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Akvaplan-niva AS",
+            "en": "Akvaplan-niva AS"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c35a490-7268831a-1ea9-4597-9bff-a45648d648f1",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/184.11.0.0",
+        "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+        "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "52868@184.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:37:21.834224341Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "ConferenceLecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "Universitetet i Agder",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "Møte om norsk språk 21 (MONS)",
+            "place": {
+              "countryCode": "NO",
+              "name": "Kristiansand",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-11-24T23:00:00Z",
+              "to": "2026-11-26T23:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          },
+          "doi": "https://dialektbase-sogndal.uib.no/"
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Ta elevane med inn i dialektlaboratoriet",
+        "language": "http://lexvo.org/id/iso639-3/nno",
+        "abstract": "Innlegget gjer greie for og grunngjev kvifor og korleis Dialektbasen for Sogndal https://dialektbase-sogndal.uib.no/ er laga og kan brukast.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ragnhild Lie Anderson",
+              "id": "https://api.nva.unit.no/cristin/person/52868",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for lingvistiske, litterære og estetiske studier",
+                  "en": "Department of Linguistic, Literary and Aesthetic studies"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ragnhild Lie Anderson",
+              "id": "https://api.nva.unit.no/cristin/person/52868",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for lingvistiske, litterære og estetiske studier",
+                  "en": "Department of Linguistic, Literary and Aesthetic studies"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "26"
+        },
+        "tags": [
+          "utforskande arbeid",
+          "dialektlaboratorium",
+          "Sosiolingvistikk"
+        ]
+      },
+      "createdDate": "2026-11-30T11:27:22.768041215Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:37:20.753589364Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533562"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604592"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/03d45f83-fb40-44ac-89bc-e8a425866dbc",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c35a490-7268831a-1ea9-4597-9bff-a45648d648f1",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:37:20.082208094Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for lingvistiske, litterære og estetiske studier",
+                    "en": "Department of Linguistic, Literary and Aesthetic studies"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det humanistiske fakultet",
+                "en": "Faculty of Humanities"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Bergen",
+            "en": "University of Bergen"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    }
+  ],
+  "nextResults": "https://api.nva.unit.no/search/resources?modifiedSince=2026-11-23&aggregation=none&size=10&sort=modifiedDate%3Adesc%2Cidentifier&from=10",
+  "nextSearchAfterResults": "https://api.nva.unit.no/search/resources?modifiedSince=2026-11-23&aggregation=none&size=10&sort=modifiedDate%3Adesc%2Cidentifier&search_after=1796038640753%2C01a22c35a490-7268831a-1ea9-4597-9bff-a45648d648f1",
+  "@context": "https://bibsysdev.github.io/src/search/paginated-search-result.json"
+}

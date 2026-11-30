@@ -1,0 +1,5139 @@
+{
+  "id": "https://api.nva.unit.no/search/resources?createdSince=2026-11-23&aggregation=none&size=10&sort=createdDate%3Adesc%2Cidentifier&from=10",
+  "totalHits": 2829,
+  "hits": [
+    {
+      "identifier": "01a22c394162-7ba7cd61-5161-43c6-8523-5c728fbf848a",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/184.11.0.0",
+        "https://api.nva.unit.no/cristin/organization/184.11.20.0",
+        "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/46400503.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "1336311@184.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "type": "NullAssociatedArtifact"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:36:17.017311165Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "illustrated": "false",
+              "type": "MonographPages"
+            },
+            "type": "Encyclopedia"
+          },
+          "publicationContext": {
+            "isbnList": [
+              "9784835089348"
+            ],
+            "series": {
+              "type": "UnconfirmedSeries"
+            },
+            "publisher": {
+              "valid": "true",
+              "identifier": "28570DAF-0181-434A-9CFB-432E070C29E8",
+              "year": "2026",
+              "name": "Fuji Shuppan",
+              "id": "https://api.nva.unit.no/publication-channels-v2/publisher/28570DAF-0181-434A-9CFB-432E070C29E8/2026",
+              "type": "Publisher",
+              "scientificValue": "Unassigned",
+              "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/nvakanal?pid=28570DAF-0181-434A-9CFB-432E070C29E8"
+            },
+            "type": "Book",
+            "seriesNumber": "2"
+          }
+        },
+        "contributorsCount": 3,
+        "mainTitle": "Kindai Nihon eiyōgaku kankei shiryō shūsei, vol. 2",
+        "description": "Volume two of an eleven-volume documentary collection comprising approximately 4,000 pages of primary sources on the emergence, institutionalization, and dissemination of nutrition science in modern Japan. The series draws extensively on previously inaccessible materials from the Saiki Nutrition Archive, supplemented by reprinted sources identified through international research collaboration. Centered on the pioneering work of Saiki Tadasu (1876–1959), the collection is organized into three thematic sections: the establishment of modern nutrition science, its intellectual and scientific formation, and its practical application and dissemination. Contents include premodern Japanese and Chinese medical texts; European and American scientific publications; Saiki's writings, correspondence, and lectures; institutional journals; research reports; educational materials; and photographs. These sources document the emergence of nutrition science as an independent discipline; the professionalization of nutritional expertise; the implementation of dietary reform in schools, factories, and rural communities; and the circulation of Japanese nutritional knowledge throughout the Japanese Empire and beyond. By recovering a largely neglected history of scientific innovation and transnational knowledge exchange, the collection provides a new foundation for research on food history, the history of science and medicine, public health, and social policy that should contribute to a fundamental reconsideration of Japan's place in the global history of modern nutrition science.\n\n",
+        "language": "http://lexvo.org/id/iso639-3/mul",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Editor"
+            },
+            "identity": {
+              "verificationStatus": "NotVerified",
+              "name": "Ueda Haruka",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "countryCode": "JP",
+                "id": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "The University of Tokyo",
+                  "en": "The University of Tokyo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Editor"
+            },
+            "identity": {
+              "verificationStatus": "NotVerified",
+              "name": "Jin Sung",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "countryCode": "JP",
+                "id": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "The University of Tokyo",
+                  "en": "The University of Tokyo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Editor"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Nathan Edwin Hopson",
+              "id": "https://api.nva.unit.no/cristin/person/1336311",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/184.11.20.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for fremmedspråk",
+                  "en": "Department of Foreign Languages"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Editor"
+            },
+            "identity": {
+              "verificationStatus": "NotVerified",
+              "name": "Ueda Haruka",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "countryCode": "JP",
+                "id": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "The University of Tokyo",
+                  "en": "The University of Tokyo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Editor"
+            },
+            "identity": {
+              "verificationStatus": "NotVerified",
+              "name": "Jin Sung",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "countryCode": "JP",
+                "id": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "The University of Tokyo",
+                  "en": "The University of Tokyo"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Editor"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Nathan Edwin Hopson",
+              "id": "https://api.nva.unit.no/cristin/person/1336311",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/184.11.20.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for fremmedspråk",
+                  "en": "Department of Foreign Languages"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "28"
+        },
+        "npiSubjectHeading": "1168",
+        "tags": [
+          "japan",
+          "archival materials",
+          "collections",
+          "collection",
+          "Saiki Tadasu",
+          "reprints",
+          "nutrition science",
+          "nutrition",
+          "archive"
+        ]
+      },
+      "createdDate": "2026-11-30T11:31:19.522598488Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/publisher/28570DAF-0181-434A-9CFB-432E070C29E8/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:36:15.691825906Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533567"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604591"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/03d45f83-fb40-44ac-89bc-e8a425866dbc",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c394162-7ba7cd61-5161-43c6-8523-5c728fbf848a",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:36:14.948714653Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+          "countryCode": "JP",
+          "id": "https://api.nva.unit.no/cristin/organization/46400503.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "The University of Tokyo",
+            "en": "The University of Tokyo"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/184.11.20.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for fremmedspråk",
+                    "en": "Department of Foreign Languages"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det humanistiske fakultet",
+                "en": "Faculty of Humanities"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Bergen",
+            "en": "University of Bergen"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c36e249-f6b47481-3888-4808-9fa2-052ba2af6e17",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+        "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/44420067.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "643347@7677.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "d1a64104-692b-4a1d-b350-72934be226f2",
+          "license": {
+            "name": "CC-NC-ND",
+            "type": "License",
+            "value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "labels": {
+              "nb": "Creative Commons - Navngivelse-IkkeKommersiell-IngenBearbeidelser",
+              "en": "Creative Commons - Attribution-NonCommercial-NoDerivs"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "NullRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "uploadDetails": {
+            "type": "UserUploadDetails",
+            "uploadedDate": "2026-11-30T11:31:24.510788749Z",
+            "uploadedBy": "643347@7677.0.0.0"
+          },
+          "size": "2128658",
+          "publisherVersion": "PublishedVersion",
+          "name": "s44274-026-01166-5.pdf",
+          "mimeType": "application/pdf",
+          "publishedDate": "2026-11-30T11:31:42.752790787Z",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:31:43.942675229Z",
+      "fundings": [
+        {
+          "identifier": "IND-15/0010",
+          "fundingAmount": {
+            "amount": "0",
+            "currency": "NOK"
+          },
+          "source": {
+            "identifier": "FOREIGNAFFAIRS",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/FOREIGNAFFAIRS",
+            "type": "FundingSource",
+            "labels": {
+              "nb": "Utenriksdepartementet",
+              "en": "Ministry of Foreign Affairs"
+            }
+          },
+          "type": "UnconfirmedFunding"
+        }
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "4",
+            "articleNumber": "619",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "600A7117-E3CD-493F-8C80-95CB514F978C",
+            "year": "2026",
+            "name": "Discover Environment",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/600A7117-E3CD-493F-8C80-95CB514F978C/2026",
+            "type": "Journal",
+            "onlineIssn": "2731-9431",
+            "scientificValue": "LevelOne",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=600A7117-E3CD-493F-8C80-95CB514F978C"
+          },
+          "doi": "https://doi.org/10.1007/s44274-026-01166-5"
+        },
+        "contributorsCount": 11,
+        "metadataSource": "https://doi.org/10.1007/s44274-026-01166-5",
+        "mainTitle": "Environmental impacts and challenges of biodegradable plastic mulches in agricultural soils",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "abstract": "In modern agriculture, mulching has emerged as a fundamental agronomic practice for regulating soil temperature and conserving moisture. This practice has evolved from organic materials such as straw and crop residues, to the widespread use of durable polyethylene (PE) films. However, the use of PE mulches and their persistence cause environmental degradation leading to white pollution. The residues break into microplastics, and pose long-term risks to soil health, biodiversity, and ecosystem. Research indicates that Biodegradable plastic mulches (BDMs) provide agronomic benefits comparable to PE mulches while offering added advantage of in situ biodegradation. BDMs represent a sustainable alternative to conventional PE mulches. Moreover, it eliminates the need for post-harvest retrieval, significantly reducing labour and disposal costs. This review paper analyses the progression from plastic to bioplastic for mulching by evaluating their sources, biodegradability, agronomic benefits, supply chains, environmental impacts, and human health effects. It also explores the constraints in upscaling bioplastics that include high production costs, nascent technologies, feedstock sustainability concerns, and limited industrial capacity. Future research should prioritize ecosystem-specific BDM formulations, enhanced cost-effectiveness, and long-term evaluations supported by robust life-cycle assessments of ecological and human health impacts.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Rahul Tripathi",
+              "orcId": "https://orcid.org/0000-0001-8826-9132",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Aditya Narayan Nayak",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Subham Subhadarshi Sarangi",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Amit Kumar Dash",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Rubina Khanam",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Sangita Mohanty",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Prakash Chandra Jena",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "S. Raghu",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Milon Jyoti Konwar",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Assam Agricultural University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Mehreteab Tesfai",
+              "id": "https://api.nva.unit.no/cristin/person/450449",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Divisjon for miljø og naturressurser",
+                  "en": "Division of Environment and Natural Resources"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "11",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Sekhar Nagothu",
+              "id": "https://api.nva.unit.no/cristin/person/385874",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Divisjon for miljø og naturressurser",
+                  "en": "Division of Environment and Natural Resources"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Rahul Tripathi",
+              "orcId": "https://orcid.org/0000-0001-8826-9132",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Aditya Narayan Nayak",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Subham Subhadarshi Sarangi",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Amit Kumar Dash",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Rubina Khanam",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Sangita Mohanty",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Prakash Chandra Jena",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "S. Raghu",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Indian Council of Agricultural Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "nameType": "Personal",
+              "name": "Milon Jyoti Konwar",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Assam Agricultural University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Mehreteab Tesfai",
+              "id": "https://api.nva.unit.no/cristin/person/450449",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Divisjon for miljø og naturressurser",
+                  "en": "Division of Environment and Natural Resources"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "10",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "31"
+        }
+      },
+      "createdDate": "2026-11-30T11:28:44.105976965Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/600A7117-E3CD-493F-8C80-95CB514F978C/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:31:41.111404293Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533563"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604588"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/77766640-6066-48ef-a32c-0ba7f32abee9",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c36e249-f6b47481-3888-4808-9fa2-052ba2af6e17",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:31:40.272027376Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/7677.4.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Divisjon for miljø og naturressurser",
+                "en": "Division of Environment and Natural Resources"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7677.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Norsk institutt for bioøkonomi",
+            "en": "Norwegian Institute of Bioeconomy Research"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+          "countryCode": "IN",
+          "id": "https://api.nva.unit.no/cristin/organization/44400011.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Assam Agricultural University"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+          "countryCode": "IN",
+          "id": "https://api.nva.unit.no/cristin/organization/44420067.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Indian Council of Agricultural Research"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c35a490-7268831a-1ea9-4597-9bff-a45648d648f1",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/184.11.0.0",
+        "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+        "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "52868@184.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:37:21.834224341Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "ConferenceLecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "Universitetet i Agder",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "Møte om norsk språk 21 (MONS)",
+            "place": {
+              "countryCode": "NO",
+              "name": "Kristiansand",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-11-24T23:00:00Z",
+              "to": "2026-11-26T23:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          },
+          "doi": "https://dialektbase-sogndal.uib.no/"
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Ta elevane med inn i dialektlaboratoriet",
+        "language": "http://lexvo.org/id/iso639-3/nno",
+        "abstract": "Innlegget gjer greie for og grunngjev kvifor og korleis Dialektbasen for Sogndal https://dialektbase-sogndal.uib.no/ er laga og kan brukast.",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ragnhild Lie Anderson",
+              "id": "https://api.nva.unit.no/cristin/person/52868",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for lingvistiske, litterære og estetiske studier",
+                  "en": "Department of Linguistic, Literary and Aesthetic studies"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Ragnhild Lie Anderson",
+              "id": "https://api.nva.unit.no/cristin/person/52868",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for lingvistiske, litterære og estetiske studier",
+                  "en": "Department of Linguistic, Literary and Aesthetic studies"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "26"
+        },
+        "tags": [
+          "utforskande arbeid",
+          "dialektlaboratorium",
+          "Sosiolingvistikk"
+        ]
+      },
+      "createdDate": "2026-11-30T11:27:22.768041215Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:37:20.753589364Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533562"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604592"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/03d45f83-fb40-44ac-89bc-e8a425866dbc",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c35a490-7268831a-1ea9-4597-9bff-a45648d648f1",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:37:20.082208094Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/184.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/184.11.21.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for lingvistiske, litterære og estetiske studier",
+                    "en": "Department of Linguistic, Literary and Aesthetic studies"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/184.11.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det humanistiske fakultet",
+                "en": "Faculty of Humanities"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/184.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Bergen",
+            "en": "University of Bergen"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c355aef-115ec997-186e-4789-9e13-10ba5b8f41bd",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/7437.0.0.0"
+      ],
+      "projects": [
+        {
+          "name": "Inclusion of Children and Youth in Organized Leisure in Local Communities in Norway (ICYVOL)",
+          "id": "https://api.nva.unit.no/cristin/project/2754373",
+          "type": "ResearchProject"
+        }
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "25079@7437.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/7437.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "type": "NullAssociatedArtifact"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:31:15.202812591Z",
+      "fundings": [
+        {
+          "identifier": "320702",
+          "source": {
+            "identifier": "NFR",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/NFR",
+            "type": "FundingSource",
+            "labels": {
+              "nb": "Norges forskningsråd",
+              "en": "Research Council of Norway (RCN)"
+            }
+          },
+          "type": "UnconfirmedFunding",
+          "labels": {
+            "nb": "Norges forskningsråd",
+            "en": "Research Council of Norway (RCN)"
+          }
+        }
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "OtherPresentation"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "Institutt for samfunnsforskning",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "Ingen utenfor? Inkludering av barn og unge",
+            "time": {
+              "from": "2026-11-18T23:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Foreldreinvolvering i barns organiserte fritidsaktiviteter: et spørsmål om ressurser eller erfaring?",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Audun Fladmoe",
+              "orcId": "https://orcid.org/0000-0001-9668-7203",
+              "id": "https://api.nva.unit.no/cristin/person/25079",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7437.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7437.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nn": "Institutt for samfunnsforsking",
+                  "nb": "Institutt for samfunnsforskning",
+                  "en": "Norwegian Institute for Social Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Audun Fladmoe",
+              "orcId": "https://orcid.org/0000-0001-9668-7203",
+              "id": "https://api.nva.unit.no/cristin/person/25079",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7437.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7437.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nn": "Institutt for samfunnsforsking",
+                  "nb": "Institutt for samfunnsforskning",
+                  "en": "Norwegian Institute for Social Research"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "19"
+        }
+      },
+      "createdDate": "2026-11-30T11:27:03.919578410Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:31:14.043310128Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604586"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533561"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/b21d784f-dbd7-4d09-bc60-3584bea585e0",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c355aef-115ec997-186e-4789-9e13-10ba5b8f41bd",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:31:13.419163204Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7437.0.0.0",
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7437.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "Institutt for samfunnsforsking",
+            "nb": "Institutt for samfunnsforskning",
+            "en": "Norwegian Institute for Social Research"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c3546de-4be964fb-8faa-46d9-a30b-99a0ff26395c",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+        "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+        "https://api.nva.unit.no/cristin/organization/12300036.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/44407413.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/72500096.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/68400263.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.15.3.0",
+        "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.15.0.0",
+        "https://api.nva.unit.no/cristin/organization/13705900.0.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "24773@20754.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/20754.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:27:04.309542139Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "715",
+            "articleNumber": "A271",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "29B39B14-C79B-4A31-98BE-89494BF4460C",
+            "year": "2026",
+            "name": "Astronomy and Astrophysics (A & A)",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/29B39B14-C79B-4A31-98BE-89494BF4460C/2026",
+            "type": "Journal",
+            "onlineIssn": "1432-0746",
+            "printIssn": "0004-6361",
+            "scientificValue": "LevelTwo",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=29B39B14-C79B-4A31-98BE-89494BF4460C"
+          },
+          "doi": "https://doi.org/10.1051/0004-6361/202661911"
+        },
+        "contributorsCount": 28,
+        "mainTitle": "LoTSS of dual AGN: Enhanced detectability and prospects for a systematic search",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "Q. D’Amato",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57202290561"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-9948-0897",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "F. Mannucci",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "6701685211"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-4803-2381",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. De Rubeis",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "59162216900"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-0428-2055",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universität Hamburg",
+                  "en": "University of Hamburg"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "I. Prandoni",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55887427800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-9680-7092",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+                "countryCode": "ZA",
+                "id": "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "University of Cape Town"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. De Rosa",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55259057800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5668-6863",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Scialpi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "7004066721"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0006-5100-4986",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Firenze",
+                  "en": "University of Florence"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Trento",
+                  "en": "University of Trento"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Kunert-Bajraszewska",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "8950198500"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6741-9856",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "countryCode": "PL",
+                "id": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Uniwersytet Mikołaja Kopernika w Toruniu",
+                  "en": "Nicolaus Copernicus University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Janiuk",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55893915700"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-1622-3036",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+                "countryCode": "PL",
+                "id": "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Polska Akademia Nauk",
+                  "en": "Polish Academy of Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Krauze",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "59487640800"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0002-5915-4592",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "countryCode": "PL",
+                "id": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Uniwersytet Mikołaja Kopernika w Toruniu",
+                  "en": "Nicolaus Copernicus University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "L. Battistini",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "60277374500"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0000-4901-7987",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Roma Tre",
+                  "en": "Third University of Rome"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "11",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. Bertola",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57218204463"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5487-2830",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "12",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. Bracci",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "58895732600"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0009-0580-2604",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Firenze",
+                  "en": "University of Florence"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "13",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Chakraborty",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57219584974"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/44407413.0.0.0",
+                "countryCode": "IN",
+                "id": "https://api.nva.unit.no/cristin/organization/44407413.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "The Indian Institute of Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "14",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Ceci",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "58976042300"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0002-2613-9564",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Firenze",
+                  "en": "University of Florence"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "15",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Claudia Cicone",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55293765700"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0003-0522-6941",
+              "id": "https://api.nva.unit.no/cristin/person/1154642",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kosmologi",
+                  "en": "Kosmologi"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "16",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "G. Cresci",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "23967893100"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-5281-1417",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "17",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Marconi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "7006873411"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Firenze",
+                  "en": "University of Florence"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "18",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. Marconcini",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57953875900"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "19",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. Nardini",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "35096679900"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-9226-8992",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "20",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Parvatikar",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "58030545100"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "21",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Peca",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57212080815"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0003-2196-3298",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/68400263.0.0.0",
+                "countryCode": "US",
+                "id": "https://api.nva.unit.no/cristin/organization/68400263.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Yale University"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/72500096.0.0.0",
+                "countryCode": "CL",
+                "id": "https://api.nva.unit.no/cristin/organization/72500096.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad 'Diego Portales'",
+                  "en": "'Diego Portales' University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "22",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Rubinur Khatun",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57193557613"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5574-5104",
+              "id": "https://api.nva.unit.no/cristin/person/1465348",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kosmologi",
+                  "en": "Kosmologi"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "23",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "P. Severgnini",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56264899700"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5619-5896",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "24",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. Spingola",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57188818969"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "25",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "L. Ulivi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "7003305712"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0001-3291-5382",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Consejo Superior de Investigaciones Cientificas",
+                  "en": "Spanish National Research Council"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "26",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "G. Venturi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57201649820"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8349-3055",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "27",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. Vignali",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "7006844392"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-8853-9611",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300036.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300036.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Bologna",
+                  "en": "University of Bologna"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "28",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. V. Zanchettin",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57226186974"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-7883-496X",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "Q. D’Amato",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57202290561"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-9948-0897",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "F. Mannucci",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "6701685211"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-4803-2381",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. De Rubeis",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "59162216900"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-0428-2055",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universität Hamburg",
+                  "en": "University of Hamburg"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "I. Prandoni",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55887427800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-9680-7092",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+                "countryCode": "ZA",
+                "id": "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "University of Cape Town"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. De Rosa",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55259057800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5668-6863",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Scialpi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "7004066721"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0006-5100-4986",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Firenze",
+                  "en": "University of Florence"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Trento",
+                  "en": "University of Trento"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Kunert-Bajraszewska",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "8950198500"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6741-9856",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "countryCode": "PL",
+                "id": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Uniwersytet Mikołaja Kopernika w Toruniu",
+                  "en": "Nicolaus Copernicus University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Janiuk",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55893915700"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-1622-3036",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+                "countryCode": "PL",
+                "id": "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Polska Akademia Nauk",
+                  "en": "Polish Academy of Sciences"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Krauze",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "59487640800"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0002-5915-4592",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "countryCode": "PL",
+                "id": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Uniwersytet Mikołaja Kopernika w Toruniu",
+                  "en": "Nicolaus Copernicus University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "L. Battistini",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "60277374500"
+                }
+              ],
+              "orcId": "https://orcid.org/0009-0000-4901-7987",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Università degli Studi di Roma Tre",
+                  "en": "Third University of Rome"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "11"
+        },
+        "tags": [
+          "quasars: general",
+          "techniques: interferometric",
+          "galaxies: evolution",
+          "galaxies: interactions",
+          "galaxies: jets",
+          "galaxies: active"
+        ]
+      },
+      "createdDate": "2026-11-30T11:26:58.782282527Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/29B39B14-C79B-4A31-98BE-89494BF4460C/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:27:02.928880598Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533560"
+        },
+        {
+          "sourceName": "scopus@null",
+          "type": "ScopusIdentifier",
+          "value": "2-s2.0-105056687357"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604580"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/22139870-8d31-4df9-bc45-14eb68287c4a",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3546de-4be964fb-8faa-46d9-a30b-99a0ff26395c",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:26:58.782282527Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+          "countryCode": "PL",
+          "id": "https://api.nva.unit.no/cristin/organization/13100259.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Polska Akademia Nauk",
+            "en": "Polish Academy of Sciences"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/44407413.0.0.0",
+          "countryCode": "IN",
+          "id": "https://api.nva.unit.no/cristin/organization/44407413.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "The Indian Institute of Astrophysics"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12300043.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Università degli Studi di Firenze",
+            "en": "University of Florence"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0"
+                    }
+                  ],
+                  "hasPart": [
+                    {
+                      "partOf": [
+                        {
+                          "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0"
+                        }
+                      ],
+                      "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                      "countryCode": "NO",
+                      "id": "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+                      "type": "Organization",
+                      "labels": {
+                        "nb": "Kosmologi",
+                        "en": "Kosmologi"
+                      }
+                    }
+                  ],
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for teoretisk astrofysikk",
+                    "en": "Institute of Theoretical Astrophysics"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det matematisk-naturvitenskapelige fakultet",
+                "en": "Faculty of Mathematics and Natural Sciences"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Oslo",
+            "en": "University of Oslo"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Istituto Nazionale di Astrofisica",
+            "en": "National Institute for Astrophysics"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+          "countryCode": "ES",
+          "id": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Consejo Superior de Investigaciones Cientificas",
+            "en": "Spanish National Research Council"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+          "countryCode": "PL",
+          "id": "https://api.nva.unit.no/cristin/organization/13100109.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Uniwersytet Mikołaja Kopernika w Toruniu",
+            "en": "Nicolaus Copernicus University"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12300067.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Università degli Studi di Trento",
+            "en": "University of Trento"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/68400263.0.0.0",
+          "countryCode": "US",
+          "id": "https://api.nva.unit.no/cristin/organization/68400263.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Yale University"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/72500096.0.0.0",
+          "countryCode": "CL",
+          "id": "https://api.nva.unit.no/cristin/organization/72500096.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universidad 'Diego Portales'",
+            "en": "'Diego Portales' University"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12300036.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12300036.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Università degli Studi di Bologna",
+            "en": "University of Bologna"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14400277.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universität Hamburg",
+            "en": "University of Hamburg"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12300061.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Università degli Studi di Roma Tre",
+            "en": "Third University of Rome"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+          "countryCode": "ZA",
+          "id": "https://api.nva.unit.no/cristin/organization/35900068.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "University of Cape Town"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c348ea9-eec8f2f2-24cc-45f8-8e10-2410e6cf781b",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/194.62.0.0",
+        "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/194.62.60.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "1313234@194.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/194.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:31:01.967044053Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "ConferenceLecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "Universitetet i Agder",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "21. Møte Om Norsk Språk (MONS21)",
+            "place": {
+              "countryCode": "NO",
+              "name": "Kristiansand",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-11-24T23:00:00Z",
+              "to": "2026-11-26T23:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Substantivsletting etter adjektiv er greit i bestemte fraser men mindre greit i ubestemte. Om nomenfraseellipse, kontrast og reparasjon på norsk.",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Anna Brandal",
+              "id": "https://api.nva.unit.no/cristin/person/1313234",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.62.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.62.60.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for språk og litteratur",
+                  "en": "Department of Language and Literature"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Anna Brandal",
+              "id": "https://api.nva.unit.no/cristin/person/1313234",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/194.62.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/194.62.60.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for språk og litteratur",
+                  "en": "Department of Language and Literature"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "25"
+        }
+      },
+      "createdDate": "2026-11-30T11:26:11.625480717Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:31:00.941774997Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604585"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533559"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/7509c2b8-dcaf-463e-a041-88dd89435f59",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c348ea9-eec8f2f2-24cc-45f8-8e10-2410e6cf781b",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:31:00.548357962Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/194.62.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/194.62.60.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for språk og litteratur",
+                    "en": "Department of Language and Literature"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/194.62.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det humanistiske fakultet",
+                "en": "Faculty of Humanities"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/194.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "Noregs teknisk-naturvitskaplege universitet",
+            "nb": "Norges teknisk-naturvitenskapelige universitet",
+            "en": "Norwegian University of Science and Technology"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c3296e8-48503526-9706-4a92-95d1-eb90f4d389e3",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/191.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/191.10.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "1891900@191.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/191.0.0.0"
+      },
+      "type": "Publication",
+      "associatedArtifacts": [
+        {
+          "identifier": "5a0f9d33-3b54-4f8a-8961-bad3a9dc8397",
+          "license": {
+            "name": "COPYRIGHT-ACT",
+            "type": "License",
+            "value": "https://nva.sikt.no/license/copyright-act/1.0",
+            "labels": {
+              "nb": "Generelle bruksvilkår",
+              "en": "General Terms of Use"
+            }
+          },
+          "rightsRetentionStrategy": {
+            "configuredType": "OverridableRightsRetentionStrategy",
+            "type": "NullRightsRetentionStrategy"
+          },
+          "uploadDetails": {
+            "type": "UserUploadDetails",
+            "uploadedDate": "2026-11-30T11:24:16.697857169Z",
+            "uploadedBy": "1891900@191.0.0.0"
+          },
+          "size": "7507895",
+          "name": "149366-2_Vegard Enerstvedt_Innmat.pdf",
+          "mimeType": "application/pdf",
+          "publishedDate": "2026-11-30T11:26:40.262126590Z",
+          "type": "OpenFile"
+        }
+      ],
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:26:41.309556250Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "illustrated": "false",
+              "pages": "126",
+              "type": "MonographPages"
+            },
+            "type": "DegreePhd"
+          },
+          "publicationContext": {
+            "isbnList": [
+              "9788240505356"
+            ],
+            "series": {
+              "type": "UnconfirmedSeries"
+            },
+            "publisher": {
+              "valid": "true",
+              "identifier": "09EC0A6F-96F5-4462-9E74-1344AE801490",
+              "year": "2026",
+              "name": "Norges Handelshøyskole",
+              "id": "https://api.nva.unit.no/publication-channels-v2/publisher/09EC0A6F-96F5-4462-9E74-1344AE801490/2026",
+              "type": "Publisher",
+              "scientificValue": "Unassigned",
+              "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/nvakanal?pid=09EC0A6F-96F5-4462-9E74-1344AE801490"
+            },
+            "type": "Degree"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Essays on Risk in Shipping Markets",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Vegard Enerstvedt",
+              "id": "https://api.nva.unit.no/cristin/person/1687746",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/191.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/191.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/191.10.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for foretaksøkonomi",
+                  "en": "Department of Business and Management Science"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Vegard Enerstvedt",
+              "id": "https://api.nva.unit.no/cristin/person/1687746",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/191.0.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/191.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/191.10.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Institutt for foretaksøkonomi",
+                  "en": "Department of Business and Management Science"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "year": "2026",
+          "type": "PublicationDate"
+        }
+      },
+      "createdDate": "2026-11-30T11:24:02.664460161Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/publisher/09EC0A6F-96F5-4462-9E74-1344AE801490/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:26:35.612284791Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533558"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604579"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/df45c175-b408-4ba0-bb3f-c0b20c179ccf",
+        "type": "Organization"
+      },
+      "filesStatus": "hasPublicFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c3296e8-48503526-9706-4a92-95d1-eb90f4d389e3",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:26:34.673178428Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/191.0.0.0"
+                }
+              ],
+              "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/191.0.0.0",
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/191.10.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Institutt for foretaksøkonomi",
+                "en": "Department of Business and Management Science"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/191.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "Noregs Handelshøgskole",
+            "nb": "Norges Handelshøyskole",
+            "en": "Norwegian School of Economics"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c318291-db0e730a-de2c-40a4-9d99-32ad4e6a2821",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+        "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+      ],
+      "projects": [
+        {
+          "name": "Bærekraftig verdikjede og materialbruk i vegbygging",
+          "id": "https://api.nva.unit.no/cristin/project/2757725",
+          "type": "ResearchProject"
+        }
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "412553@7401.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/7401.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:25:35.469023355Z",
+      "fundings": [
+        {
+          "identifier": "340901",
+          "source": {
+            "identifier": "NFR",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/NFR",
+            "type": "FundingSource",
+            "labels": {
+              "nb": "Norges forskningsråd",
+              "en": "Research Council of Norway (RCN)"
+            }
+          },
+          "type": "UnconfirmedFunding",
+          "labels": {
+            "nb": "Norges forskningsråd",
+            "en": "Research Council of Norway (RCN)"
+          }
+        }
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "Lecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "-",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "Anleggssamling for Norsk Arbeidsmannsforbund",
+            "place": {
+              "countryCode": "NO",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-11-25T23:00:00Z",
+              "to": "2026-11-25T23:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Bærekraftig verdikjede og materialbruk i vegbygging - Oppsummering av prosjektet",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lillian Uthus Mathisen",
+              "id": "https://api.nva.unit.no/cristin/person/38001",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Infrastruktur",
+                  "en": "Infrastructure"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lillian Uthus Mathisen",
+              "id": "https://api.nva.unit.no/cristin/person/38001",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Infrastruktur",
+                  "en": "Infrastructure"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "26"
+        }
+      },
+      "createdDate": "2026-11-30T11:22:51.921864984Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:25:34.477489544Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604574"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533556"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/668f1338-4026-4668-8ab8-426fd9176abb",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c318291-db0e730a-de2c-40a4-9d99-32ad4e6a2821",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:24:08.663556770Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/7401.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Infrastruktur",
+                    "en": "Infrastructure"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "SINTEF Community",
+                "en": "SINTEF Community"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "SINTEF AS",
+            "nb": "SINTEF AS",
+            "en": "SINTEF"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c301f3f-88a7c522-37bb-4214-9c47-1a6ad45a431b",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+        "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+      ],
+      "projects": [
+        {
+          "name": "Bærekraftig verdikjede og materialbruk i vegbygging",
+          "id": "https://api.nva.unit.no/cristin/project/2757725",
+          "type": "ResearchProject"
+        }
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "412553@7401.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/7401.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:26:04.599717390Z",
+      "fundings": [
+        {
+          "identifier": "340901",
+          "source": {
+            "identifier": "NFR",
+            "id": "https://api.nva.unit.no/cristin/funding-sources/NFR",
+            "type": "FundingSource",
+            "labels": {
+              "nb": "Norges forskningsråd",
+              "en": "Research Council of Norway (RCN)"
+            }
+          },
+          "type": "UnconfirmedFunding",
+          "labels": {
+            "nb": "Norges forskningsråd",
+            "en": "Research Council of Norway (RCN)"
+          }
+        }
+      ],
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "pages": {
+              "type": "NullPages"
+            },
+            "type": "Lecture"
+          },
+          "publicationContext": {
+            "agent": {
+              "name": "-",
+              "type": "UnconfirmedOrganization"
+            },
+            "name": "Teknologidagene 2026",
+            "place": {
+              "countryCode": "NO",
+              "type": "UnconfirmedPlace"
+            },
+            "time": {
+              "from": "2026-11-24T23:00:00Z",
+              "to": "2026-11-24T23:00:00Z",
+              "type": "Period"
+            },
+            "type": "Event"
+          }
+        },
+        "contributorsCount": 1,
+        "mainTitle": "Bærekraftig verdikjede og materialbruk i vegbygging - Oppsummering",
+        "language": "http://lexvo.org/id/iso639-3/nob",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lillian Uthus Mathisen",
+              "id": "https://api.nva.unit.no/cristin/person/38001",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Infrastruktur",
+                  "en": "Infrastructure"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Lillian Uthus Mathisen",
+              "id": "https://api.nva.unit.no/cristin/person/38001",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Infrastruktur",
+                  "en": "Infrastructure"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "25"
+        }
+      },
+      "createdDate": "2026-11-30T11:21:20.959594527Z",
+      "publicationContextUris": [],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:26:03.478573167Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604573"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533554"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/668f1338-4026-4668-8ab8-426fd9176abb",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c301f3f-88a7c522-37bb-4214-9c47-1a6ad45a431b",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:22:27.968871071Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/7401.0.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0"
+                    }
+                  ],
+                  "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/7401.30.30.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Infrastruktur",
+                    "en": "Infrastructure"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/7401.30.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "SINTEF Community",
+                "en": "SINTEF Community"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/7401.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nn": "SINTEF AS",
+            "nb": "SINTEF AS",
+            "en": "SINTEF"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    },
+    {
+      "identifier": "01a22c301d23-d24e35e6-773f-4831-9982-1acc5e5d3176",
+      "contributorOrganizations": [
+        "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+        "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13900227.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/14407465.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12307422.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.15.3.0",
+        "https://api.nva.unit.no/cristin/organization/14400203.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.15.0.0",
+        "https://api.nva.unit.no/cristin/organization/68407446.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+        "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+      ],
+      "modelVersion": "0.23.3",
+      "resourceOwner": {
+        "owner": "24773@20754.0.0.0",
+        "ownerAffiliation": "https://api.nva.unit.no/cristin/organization/20754.0.0.0"
+      },
+      "type": "Publication",
+      "@context": "https://api.nva.unit.no/publication/context",
+      "indexDocumentCreatedAt": "2026-11-30T11:21:24.289822201Z",
+      "entityDescription": {
+        "reference": {
+          "type": "Reference",
+          "publicationInstance": {
+            "volume": "715",
+            "articleNumber": "A275",
+            "type": "AcademicArticle"
+          },
+          "publicationContext": {
+            "identifier": "29B39B14-C79B-4A31-98BE-89494BF4460C",
+            "year": "2026",
+            "name": "Astronomy and Astrophysics (A & A)",
+            "id": "https://api.nva.unit.no/publication-channels-v2/serial-publication/29B39B14-C79B-4A31-98BE-89494BF4460C/2026",
+            "type": "Journal",
+            "onlineIssn": "1432-0746",
+            "printIssn": "0004-6361",
+            "scientificValue": "LevelTwo",
+            "sameAs": "https://kanalregister.hkdir.no/publiseringskanaler/info/tidsskrift?pid=29B39B14-C79B-4A31-98BE-89494BF4460C"
+          },
+          "doi": "https://doi.org/10.1051/0004-6361/202661661"
+        },
+        "contributorsCount": 16,
+        "mainTitle": "The Quasar Feedback Survey: Ionised outflows in type 2 QSOs with MUSE data",
+        "language": "http://lexvo.org/id/iso639-3/eng",
+        "contributors": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Bianchin",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57192698160"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6570-9446",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "countryCode": "BR",
+                "id": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidade Federal de Santa Maria",
+                  "en": "Federal University of Santa Maria"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad de La Laguna",
+                  "en": "University of La Laguna"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Instituto de Astrofisica de Canarias"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. M. Harrison",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55303901800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8618-4223",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Newcastle University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "T. Costa",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56087968100"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6748-2900",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Newcastle University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "V. Mainieri",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "9733332900"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-1047-9583",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "European Southern Observatory"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "R. A. Riffel",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "14021892200"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0003-0483-3723",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "countryCode": "BR",
+                "id": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidade Federal de Santa Maria",
+                  "en": "Federal University of Santa Maria"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "G. Venturi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57201649820"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8349-3055",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Scuola Normale Superiore",
+                  "en": "School of Education Pisa"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "D. Kakkad",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57188731217"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-2603-2639",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "University of Hertfordshire"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. Ramos Almeida",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "26665743300"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8353-649X",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad de La Laguna",
+                  "en": "University of La Laguna"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Instituto de Astrofisica de Canarias"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "P. H. Cezar",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57222631108"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5018-909X",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad de La Laguna",
+                  "en": "University of La Laguna"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Instituto de Astrofisica de Canarias"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "S. Ward",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57222478220"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5345-0900",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+                "countryCode": "US",
+                "id": "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Flatiron Institute",
+                  "en": "Flatiron Institute"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "11",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "A. Girdhar",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57222481183"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-1144-7911",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14400203.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14400203.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Ludwig-Maximilians-Universität München",
+                  "en": "Ludwig-Maximilians-University of Munich"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "12",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "verificationStatus": "Verified",
+              "name": "Stephen John Molyneux",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "6701570990"
+                }
+              ],
+              "id": "https://api.nva.unit.no/cristin/person/1870343",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "partOf": [
+                  {
+                    "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0"
+                  }
+                ],
+                "institutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                "countryCode": "NO",
+                "id": "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Kosmologi",
+                  "en": "Kosmologi"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "13",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "L. Ulivi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "7003305712"
+                }
+              ],
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Consejo Superior de Investigaciones Cientificas",
+                  "en": "Spanish National Research Council"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "14",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "E. P. Farina",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "39261443800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6822-2254",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307422.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307422.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto di Radioastronomia"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/68407446.0.0.0",
+                "countryCode": "US",
+                "id": "https://api.nva.unit.no/cristin/organization/68407446.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Gemini Observatory"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "15",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "J. Mullaney",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "23992840400"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-3126-6712",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900227.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900227.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "University of Sheffield"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "16",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "F. Arrigoni Battaia",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55305706400"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-4770-6137",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14407465.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14407465.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Max-Planck-Institut für Astrophysik",
+                  "en": "Max Planck Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "contributorsPreview": [
+          {
+            "sequence": "1",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "M. Bianchin",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57192698160"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6570-9446",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "true",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "countryCode": "BR",
+                "id": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidade Federal de Santa Maria",
+                  "en": "Federal University of Santa Maria"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad de La Laguna",
+                  "en": "University of La Laguna"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Instituto de Astrofisica de Canarias"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "2",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. M. Harrison",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "55303901800"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8618-4223",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Newcastle University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "3",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "T. Costa",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "56087968100"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-6748-2900",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Newcastle University"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "4",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "V. Mainieri",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "9733332900"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-1047-9583",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+                "countryCode": "DE",
+                "id": "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "European Southern Observatory"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "5",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "R. A. Riffel",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "14021892200"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0003-0483-3723",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "countryCode": "BR",
+                "id": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidade Federal de Santa Maria",
+                  "en": "Federal University of Santa Maria"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "6",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "G. Venturi",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57201649820"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8349-3055",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Scuola Normale Superiore",
+                  "en": "School of Education Pisa"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "countryCode": "IT",
+                "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Istituto Nazionale di Astrofisica",
+                  "en": "National Institute for Astrophysics"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "7",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "D. Kakkad",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57188731217"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0002-2603-2639",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+                "countryCode": "GB",
+                "id": "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "University of Hertfordshire"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "8",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "C. Ramos Almeida",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "26665743300"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-8353-649X",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad de La Laguna",
+                  "en": "University of La Laguna"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Instituto de Astrofisica de Canarias"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "9",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "P. H. Cezar",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57222631108"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5018-909X",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Universidad de La Laguna",
+                  "en": "University of La Laguna"
+                }
+              },
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "countryCode": "ES",
+                "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Instituto de Astrofisica de Canarias"
+                }
+              }
+            ],
+            "type": "Contributor"
+          },
+          {
+            "sequence": "10",
+            "role": {
+              "type": "Creator"
+            },
+            "identity": {
+              "name": "S. Ward",
+              "additionalIdentifiers": [
+                {
+                  "sourceName": "scopus-auid",
+                  "type": "AdditionalIdentifier",
+                  "value": "57222478220"
+                }
+              ],
+              "orcId": "https://orcid.org/0000-0001-5345-0900",
+              "type": "Identity"
+            },
+            "correspondingAuthor": "false",
+            "affiliations": [
+              {
+                "institutionId": "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+                "countryCode": "US",
+                "id": "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+                "type": "Organization",
+                "labels": {
+                  "nb": "Flatiron Institute",
+                  "en": "Flatiron Institute"
+                }
+              }
+            ],
+            "type": "Contributor"
+          }
+        ],
+        "type": "EntityDescription",
+        "publicationDate": {
+          "month": "11",
+          "year": "2026",
+          "type": "PublicationDate",
+          "day": "11"
+        },
+        "tags": [
+          "quasars: emission lines",
+          "galaxies: kinematics and dynamics",
+          "galaxies: active"
+        ]
+      },
+      "createdDate": "2026-11-30T11:21:20.419914015Z",
+      "publicationContextUris": [
+        "https://api.nva.unit.no/publication-channels-v2/serial-publication/29B39B14-C79B-4A31-98BE-89494BF4460C/2026"
+      ],
+      "childPublications": [],
+      "modifiedDate": "2026-11-30T11:21:21.713922956Z",
+      "additionalIdentifiers": [
+        {
+          "sourceName": "scopus@null",
+          "type": "ScopusIdentifier",
+          "value": "2-s2.0-105056613612"
+        },
+        {
+          "sourceName": "nva@null",
+          "type": "CristinIdentifier",
+          "value": "10533555"
+        },
+        {
+          "sourceName": "nva@sikt",
+          "type": "HandleIdentifier",
+          "value": "https://hdl.handle.net/11250/5604571"
+        }
+      ],
+      "publisher": {
+        "id": "https://api.nva.unit.no/customer/22139870-8d31-4df9-bc45-14eb68287c4a",
+        "type": "Organization"
+      },
+      "filesStatus": "noFiles",
+      "id": "https://api.nva.unit.no/publication/01a22c301d23-d24e35e6-773f-4831-9982-1acc5e5d3176",
+      "pendingOpenFileCount": "0",
+      "publishedDate": "2026-11-30T11:21:20.419914015Z",
+      "scientificIndex": {},
+      "topLevelOrganizations": [
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14407465.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14407465.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Max-Planck-Institut für Astrophysik",
+            "en": "Max Planck Institute for Astrophysics"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+          "countryCode": "ES",
+          "id": "https://api.nva.unit.no/cristin/organization/13707405.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Instituto de Astrofisica de Canarias"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+          "countryCode": "ES",
+          "id": "https://api.nva.unit.no/cristin/organization/13700050.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universidad de La Laguna",
+            "en": "University of La Laguna"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12307422.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12307422.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Istituto di Radioastronomia"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+          "countryCode": "GB",
+          "id": "https://api.nva.unit.no/cristin/organization/13900167.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Newcastle University"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+          "countryCode": "ES",
+          "id": "https://api.nva.unit.no/cristin/organization/13705900.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Consejo Superior de Investigaciones Cientificas",
+            "en": "Spanish National Research Council"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14400203.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14400203.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Ludwig-Maximilians-Universität München",
+            "en": "Ludwig-Maximilians-University of Munich"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+          "countryCode": "DE",
+          "id": "https://api.nva.unit.no/cristin/organization/14407404.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "European Southern Observatory"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+          "countryCode": "BR",
+          "id": "https://api.nva.unit.no/cristin/organization/71501091.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universidade Federal de Santa Maria",
+            "en": "Federal University of Santa Maria"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+          "countryCode": "GB",
+          "id": "https://api.nva.unit.no/cristin/organization/13900154.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "University of Hertfordshire"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12307401.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Istituto Nazionale di Astrofisica",
+            "en": "National Institute for Astrophysics"
+          }
+        },
+        {
+          "hasPart": [
+            {
+              "partOf": [
+                {
+                  "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0"
+                }
+              ],
+              "hasPart": [
+                {
+                  "partOf": [
+                    {
+                      "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0"
+                    }
+                  ],
+                  "hasPart": [
+                    {
+                      "partOf": [
+                        {
+                          "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0"
+                        }
+                      ],
+                      "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+                      "countryCode": "NO",
+                      "id": "https://api.nva.unit.no/cristin/organization/185.15.3.4",
+                      "type": "Organization",
+                      "labels": {
+                        "nb": "Kosmologi",
+                        "en": "Kosmologi"
+                      }
+                    }
+                  ],
+                  "countryCode": "NO",
+                  "id": "https://api.nva.unit.no/cristin/organization/185.15.3.0",
+                  "type": "Organization",
+                  "labels": {
+                    "nb": "Institutt for teoretisk astrofysikk",
+                    "en": "Institute of Theoretical Astrophysics"
+                  }
+                }
+              ],
+              "countryCode": "NO",
+              "id": "https://api.nva.unit.no/cristin/organization/185.15.0.0",
+              "type": "Organization",
+              "labels": {
+                "nb": "Det matematisk-naturvitenskapelige fakultet",
+                "en": "Faculty of Mathematics and Natural Sciences"
+              }
+            }
+          ],
+          "countryCode": "NO",
+          "id": "https://api.nva.unit.no/cristin/organization/185.90.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Universitetet i Oslo",
+            "en": "University of Oslo"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+          "countryCode": "IT",
+          "id": "https://api.nva.unit.no/cristin/organization/12300015.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Scuola Normale Superiore",
+            "en": "School of Education Pisa"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/13900227.0.0.0",
+          "countryCode": "GB",
+          "id": "https://api.nva.unit.no/cristin/organization/13900227.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "University of Sheffield"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/68407446.0.0.0",
+          "countryCode": "US",
+          "id": "https://api.nva.unit.no/cristin/organization/68407446.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Gemini Observatory"
+          }
+        },
+        {
+          "affiliationInstitutionId": "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+          "countryCode": "US",
+          "id": "https://api.nva.unit.no/cristin/organization/68420400.0.0.0",
+          "type": "Organization",
+          "labels": {
+            "nb": "Flatiron Institute",
+            "en": "Flatiron Institute"
+          }
+        }
+      ],
+      "status": "PUBLISHED"
+    }
+  ],
+  "nextResults": "https://api.nva.unit.no/search/resources?createdSince=2026-11-23&aggregation=none&size=10&sort=createdDate%3Adesc%2Cidentifier&from=20",
+  "nextSearchAfterResults": "https://api.nva.unit.no/search/resources?createdSince=2026-11-23&aggregation=none&size=10&sort=createdDate%3Adesc%2Cidentifier&search_after=1796037680419%2C01a22c301d23-d24e35e6-773f-4831-9982-1acc5e5d3176",
+  "previousResults": "https://api.nva.unit.no/search/resources?createdSince=2026-11-23&aggregation=none&size=10&sort=createdDate%3Adesc%2Cidentifier&from=0",
+  "@context": "https://bibsysdev.github.io/src/search/paginated-search-result.json"
+}
