@@ -1,32 +1,32 @@
 # E24 – ny forskning
 
-Innhentet: 2026-11-30T12:35:51.061286+00:00
+Innhentet: 2026-11-30T12:40:13.049102+00:00
 
 ```json
 {
-  "collected_at": "2026-11-30T12:35:51.061286+00:00",
+  "collected_at": "2026-11-30T12:40:13.049102+00:00",
   "period_start": "2026-11-27",
   "period_end": "2026-11-30",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 875,
-      "unique_downloaded": 875,
+      "reported": 876,
+      "unique_downloaded": 876,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1604,
-      "unique_downloaded": 1604,
+      "reported": 1606,
+      "unique_downloaded": 1606,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 932,
-      "unique_downloaded": 932,
+      "reported": 933,
+      "unique_downloaded": 933,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
@@ -39,28 +39,28 @@ Innhentet: 2026-11-30T12:35:51.061286+00:00
       "error": null
     }
   },
-  "source_records": 3574,
-  "matched_existing_or_duplicate": 3564,
+  "source_records": 3578,
+  "matched_existing_or_duplicate": 3576,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 1728,
-  "new_history_ids": 10,
+  "unique_in_batch": 1730,
+  "new_history_ids": 2,
   "categories": {
     "A_new_research": 175,
-    "B_newly_registered": 359,
+    "B_newly_registered": 360,
     "C_student_works": 32,
-    "D_archive": 1162
+    "D_archive": 1163
   },
   "archive_reasons": {
     "Eldre arbeid eller metadataoppdatering": 496,
     "Eldre studentarbeid": 119,
-    "Ikke prioritert publikasjonstype": 547
+    "Ikke prioritert publikasjonstype": 548
   },
   "publication_types": {
     "dissertation": 2,
     "preprint": 6,
     "ReportResearch": 55,
     "article": 91,
-    "AcademicArticle": 498,
+    "AcademicArticle": 499,
     "dataset": 16,
     "other": 9,
     "report": 2,
@@ -76,7 +76,7 @@ Innhentet: 2026-11-30T12:35:51.061286+00:00
     "AcademicChapter": 98,
     "ReportBasic": 11,
     "AcademicMonograph": 9,
-    "ConferenceLecture": 182,
+    "ConferenceLecture": 183,
     "AcademicLiteratureReview": 12,
     "DataSet": 1,
     "CaseReport": 1,
@@ -117,9 +117,9 @@ Innhentet: 2026-11-30T12:35:51.061286+00:00
     "peer-review": 4,
     "ExhibitionCatalogChapter": 2
   },
-  "research_candidates": 534,
+  "research_candidates": 535,
   "student_candidates": 32,
-  "research_candidates_without_abstract": 195,
+  "research_candidates_without_abstract": 196,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
