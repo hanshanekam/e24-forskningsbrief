@@ -1092,3 +1092,22 @@ DB.close()
 print("\n--- COLLECTION SUMMARY ---")
 print(json.dumps(summary, ensure_ascii=False, indent=2))
 print("\nForskningsgrunnlag lagret i data/brief.md")
+# Samle forskningsgrunnlaget i én fil
+
+files = [
+    "brief.md",
+    "newly_registered.md",
+    "students.md"
+]
+
+combined = []
+
+for filename in files:
+    combined.append(
+        (P / filename).read_text(encoding="utf-8")
+    )
+
+(P / "daily_brief.md").write_text(
+    "\n\n---\n\n".join(combined),
+    encoding="utf-8"
+)
