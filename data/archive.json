@@ -674,6 +674,16 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 5359,
+    "title": "Partysvensker; GO HARD! En narratologisk studie av unge svenske arbeidsmigranters nærvær i Oslo",
+    "type": "DegreePhd",
+    "publication_date": {
+      "year": "2015",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 85,
     "title": "How producers who supply samples to the music production platform Splice negotiate platform affordances, labor conditions, and competing pressures of creativity and commodification",
     "type": "ConferenceLecture",
@@ -13149,6 +13159,42 @@
     "publication_date": {
       "year": "2025",
       "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 5357,
+    "title": "Local environment and physical active play.",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "5",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 5360,
+    "title": "Translating CLEOPATRA into routine practice: National treatment patterns and survival for patients with HER2-positive metastatic breast cancer",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 5361,
+    "title": "Alzheimer's Disease in a Dish:  Personalized Brain Models for Precision Medicine",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "26"
     },
     "reason": "Ikke prioritert publikasjonstype"
   }

@@ -1,32 +1,32 @@
 # E24 – nyregistrert forskning
 
-Innhentet: 2026-11-30T12:40:13.049102+00:00
+Innhentet: 2026-11-30T12:46:36.138132+00:00
 
 ```json
 {
-  "collected_at": "2026-11-30T12:40:13.049102+00:00",
+  "collected_at": "2026-11-30T12:46:36.138132+00:00",
   "period_start": "2026-11-27",
   "period_end": "2026-11-30",
-  "complete_collection": true,
+  "complete_collection": false,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 876,
-      "unique_downloaded": 876,
+      "reported": 880,
+      "unique_downloaded": 880,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1606,
-      "unique_downloaded": 1606,
-      "missing_vs_reported": 0,
-      "complete": true,
+      "reported": 1613,
+      "unique_downloaded": 1612,
+      "missing_vs_reported": 1,
+      "complete": false,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 933,
-      "unique_downloaded": 933,
+      "reported": 938,
+      "unique_downloaded": 938,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
@@ -39,32 +39,32 @@ Innhentet: 2026-11-30T12:40:13.049102+00:00
       "error": null
     }
   },
-  "source_records": 3578,
-  "matched_existing_or_duplicate": 3576,
+  "source_records": 3593,
+  "matched_existing_or_duplicate": 3586,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 1730,
-  "new_history_ids": 2,
+  "unique_in_batch": 1737,
+  "new_history_ids": 7,
   "categories": {
     "A_new_research": 175,
-    "B_newly_registered": 360,
+    "B_newly_registered": 363,
     "C_student_works": 32,
-    "D_archive": 1163
+    "D_archive": 1167
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 496,
+    "Eldre arbeid eller metadataoppdatering": 498,
     "Eldre studentarbeid": 119,
-    "Ikke prioritert publikasjonstype": 548
+    "Ikke prioritert publikasjonstype": 550
   },
   "publication_types": {
     "dissertation": 2,
     "preprint": 6,
     "ReportResearch": 55,
     "article": 91,
-    "AcademicArticle": 499,
+    "AcademicArticle": 502,
     "dataset": 16,
     "other": 9,
     "report": 2,
-    "DegreePhd": 105,
+    "DegreePhd": 106,
     "ProfessionalArticle": 42,
     "book-chapter": 7,
     "review": 2,
@@ -72,11 +72,11 @@ Innhentet: 2026-11-30T12:40:13.049102+00:00
     "software": 9,
     "NonFictionChapter": 3,
     "BookAnthology": 32,
-    "ReportPolicy": 5,
+    "ReportPolicy": 6,
     "AcademicChapter": 98,
     "ReportBasic": 11,
     "AcademicMonograph": 9,
-    "ConferenceLecture": 183,
+    "ConferenceLecture": 185,
     "AcademicLiteratureReview": 12,
     "DataSet": 1,
     "CaseReport": 1,
@@ -117,13 +117,15 @@ Innhentet: 2026-11-30T12:40:13.049102+00:00
     "peer-review": 4,
     "ExhibitionCatalogChapter": 2
   },
-  "research_candidates": 535,
+  "research_candidates": 538,
   "student_candidates": 32,
-  "research_candidates_without_abstract": 196,
+  "research_candidates_without_abstract": 195,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
 ```
+
+ADVARSEL: Innhentingen er ikke bekreftet komplett.
 
 Nøkkelordscore er ikke en journalistisk vurdering.
 Ingen kandidater er fjernet på grunn av lav score.
@@ -506,6 +508,30 @@ Forfattere: Cecilie Bucher-Johannessen, Ane Sørlie Kværner, Einar Elvbakken Bi
 Metadata: {"source": "NVA", "id": "01a21c4101cc-b22758b7-9e27-4307-9e07-5e6c750322c6", "doi": "10.1186/s13293-026-00985-8", "url": "https://api.nva.unit.no/publication/01a21c4101cc-b22758b7-9e27-4307-9e07-5e6c750322c6", "publication_date": {"month": "9", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-11-27T09:05:52.076422661Z", "modified": "2026-11-27T09:11:18.582293471Z", "authors": ["Cecilie Bucher-Johannessen", "Ane Sørlie Kværner", "Einar Elvbakken Birkeland", "Edoardo Botteri", "Ekaterina Avershina", "Vahid Bemanian", "Geir Svein Hoff", "Kristin Ranheim Randel", "Eivind Hovig", "Paula Marianna Berstad", "Trine Ballestad Rounge"], "institutions": [{"nb": "Senter for rus- og avhengighetsforskning", "en": "Norwegian Centre for Addiction Research"}, {"nb": "Seksjon for ernæringsepidemiologi", "en": "Division of Nutritional Epidemiology"}, {"nb": "Kreftregisteret", "en": "The Cancer Registry of Norway"}, {"nb": "Seksjon for farmakologi og farmasøytisk", "en": "Pharmacology and Pharmaceutical Biosciences"}, {"nb": "Kreftregisteret", "en": "The Cancer Registry of Norway"}, {"nb": "Seksjon for farmakologi og farmasøytisk", "en": "Pharmacology and Pharmaceutical Biosciences"}, {"nb": "Avdeling for tarmscreening", "en": "Department of Colorectal Cancer Screening"}, {"nb": "Stab Fag- og forskning", "en": "Department of Research and Development"}, {"nb": "Klinikk for kirurgi og spesialisert medisin", "en": "Division of Surgery and Specialized Medicine"}, {"nb": "Avdeling for tarmscreening", "en": "Department of Colorectal Cancer Screening"}, {"nb": "Seksjon for tumorbiologi", "en": "Department of Tumor Biology"}, {"nb": "Seksjon for genetikk og evolusjonsbiologi", "en": "Section for Genetics and Evolutionary Biology"}, {"nb": "Institutt for informatikk", "en": "Department for Informatics"}, {"nb": "Avdeling for tarmscreening", "en": "Department of Colorectal Cancer Screening"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Abstract Background The gut microbiome has emerged as a promising source of biomarkers to enhance early detection of colorectal cancer (CRC). However, sex-specific differences in gut microbial profiles and their relationship to CRC risk remain underexplored. Our objective was to investigate sex-specific differences in gut microbial profiles of a CRC-screening population, as well as the potential for sex-specific associations between the gut microbiome and colorectal lesions. Methods This cross-sectional study included 1,034 faecal immunochemical test-positive screening participants aged 55–77 years recruited from the Norwegian CRCbiome study. Shotgun metagenomic sequencing was used to generate taxonomic and functional profiles of the gut microbiome, which were integrated with clinicopathological, demographic, and lifestyle data. Associations between sex, colorectal lesions, and microbial characteristics - including α-diversity, β-diversity, and abundances of bacterial species and functions - were assessed, including their interactions. Results Male participants had significantly higher odds of presenting with both non-advanced (OR: 1.50; 95% CI: 1.00-2.26) and advanced (OR: 1.46; 95% CI: 1.10–1.93) colorectal lesions compared to women. Gut microbial profiles differed markedly by sex, demonstrating compositional shifts and distinct bacterial profiles (13 bacteria and 41 functions more abundant in women, 19 taxa and 58 functions more abundant in men). In women, microbial α- and β-diversity varied across lesion subtypes, whereas no such differences were observed in men. Interaction analyses identified five bacteria and nine functions that were differentially associated with colorectal lesions by sex. Known CRC-associated bacteria showed broadly similar profiles in women and men, however, pks -positive Escherichia coli was associated with CRC in women only. Conclusion This study demonstrates pronounced sex differences in gut microbial profiles and suggests that some microbiome–lesion associations may differ between women and men. These results underscore the importance of considering sex in future microbiome-based CRC research and prevention efforts. Trial Registration The BCSN is registered at clinicaltrials.gov (National clinical trial (NCT) no. 01538550).
+
+## TRICK - Guidelines on data collection from Textile supply  chains for the Digital Product Passport
+Historikk-ID: 5358
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 4
+Type: ReportPolicy
+Forfattere: Gessica Ciaccio, Carla Fité Galan, Piero De Sabbata, Fabio Rossi, Arianna Brutti, Emma Enebog, Catrine Marchall, Traci Kinden, Lor Albrighi, Andrea Ausili , Alessia Azzini, Bridget Baker, Raffaele Bini , Alessandro Canepa, Claudio Capuzzimati , Emanuela Casalini, Sara Casini , Ana Carolina Chaves, Helen Colebourn, Joao Correia, Thiago Costa, Elizabeth Dakin , Quan Deng, Robby Dubus, Karin Eufinger, Thomas Fischer, Sabrina Frontini, Gabriella Alberti Fusi, Miriam Geelhoed, Alessio Gnaccarini, Miguel Gonçalves, Marius Jurt , Ava Kenny-Colwell, Rembrandt Koppelaar, Eliana Kuo, Lorenzo Landi, Anaïs Le Bas , Edwin Maes, Jan Merckx, Francesco Merlino, Francesca Michelini, Nunzio Modesto, Maria Flavia Mogos Utseth, Marta Montanari, Bruno Gabriel Mota , Davide Oliveira, Joao Oliveira, Elisabetta Scaglia, Andreas Schneider, Ana Semedo, Lorenzo Sforzini , Viktoriia Shiraeva, Marta Sobocinska , Olaf Stecken, Dieter Stellmach, Riccardo Stronati , Cesar Toscano, Davide Uberti, Marco Valtolina, Linda Vezzani, Aletta Westra, Ariane Yonta
+
+Metadata: {"source": "NVA", "id": "01a22c4668fb-7cec262a-2a48-43de-a5dd-ba26a8d2fd3f", "doi": "https://www.cencenelec.eu/media/cen-cenelec/cwas/ri/2025/cwa18291_2025.pdf", "url": "https://api.nva.unit.no/publication/01a22c4668fb-7cec262a-2a48-43de-a5dd-ba26a8d2fd3f", "publication_date": {"month": "10", "year": "2025", "type": "PublicationDate", "day": "31"}, "created": "2026-11-30T11:45:41.627866594Z", "modified": "2026-11-30T12:42:04.589279738Z", "authors": ["Gessica Ciaccio", "Carla Fité Galan", "Piero De Sabbata", "Fabio Rossi", "Arianna Brutti", "Emma Enebog", "Catrine Marchall", "Traci Kinden", "Lor Albrighi", "Andrea Ausili ", "Alessia Azzini", "Bridget Baker", "Raffaele Bini ", "Alessandro Canepa", "Claudio Capuzzimati ", "Emanuela Casalini", "Sara Casini ", "Ana Carolina Chaves", "Helen Colebourn", "Joao Correia", "Thiago Costa", "Elizabeth Dakin ", "Quan Deng", "Robby Dubus", "Karin Eufinger", "Thomas Fischer", "Sabrina Frontini", "Gabriella Alberti Fusi", "Miriam Geelhoed", "Alessio Gnaccarini", "Miguel Gonçalves", "Marius Jurt ", "Ava Kenny-Colwell", "Rembrandt Koppelaar", "Eliana Kuo", "Lorenzo Landi", "Anaïs Le Bas ", "Edwin Maes", "Jan Merckx", "Francesco Merlino", "Francesca Michelini", "Nunzio Modesto", "Maria Flavia Mogos Utseth", "Marta Montanari", "Bruno Gabriel Mota ", "Davide Oliveira", "Joao Oliveira", "Elisabetta Scaglia", "Andreas Schneider", "Ana Semedo", "Lorenzo Sforzini ", "Viktoriia Shiraeva", "Marta Sobocinska ", "Olaf Stecken", "Dieter Stellmach", "Riccardo Stronati ", "Cesar Toscano", "Davide Uberti", "Marco Valtolina", "Linda Vezzani", "Aletta Westra", "Ariane Yonta"], "institutions": [{"nb": "SINTEF Manufacturing", "en": "SINTEF Manufacturing"}], "type": "ReportPolicy", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+This CEN Workshop Agreement (CWA) addresses the issues of data collection along textile supply chains in order to facilitate the whole industrial ecosystem (manufacturers, brands, it and service providers, etc.) to meet the increasing needs for faithful information collected along the whole supply chains originated by the evolution of the normative and of the consumers sensibility. This CWA has an important starting point in the results and the activities of some European projects dedicated to circularity, in the textile sector but not only. It is therefore useful to briefly report their characteristics. Furthermore, Annex E reports the standardization baseline of the European projects that contributes to this CWA: TRICK, PESCO-UP and CISUTAC. 
+This CWA was initiated within the framework of the TRICK project, a 3,5-year project funded under the Horizon 2020 program (Grant Agreement No. 958352), ended in 2024. The project consisted of providing a complete, reliable, SME affordable and standard-aware platform to support the adoption, tracing, and demonstration of sustainable and circular approaches, secured by blockchain enabling the enterprises to collect product-secured data. The concept arose from the objective of fighting false green claims of productions within the supply chain: that made necessary and mandatory, looking for a solution that could give traceability validations taking advantage of the benefits of blockchain to promote traceability on textiles. Its uniqueness lies in the innovative solutions developed and validated through real-world industrial use cases, addressing critical sectoral needs. The project’s main achievements include: 
+• An event-based open data model presented in this CEN CWA process, 
+• A Blockchain-enabled platform developed for supply chain data collection, ensuring data immutability and trustworthiness, 
+• A Portfolio of Business Services comprising six key services to address diverse industry requirements, including: 
+- The Preferential Certificate of Origin (PCO), co-developed with the Italian Customs Agency; 
+- The Product Environmental Footprint (PEF) service; 
+- The Circular Assessment service; 
+- The Health Protection service; 
+- The Social Lifecycle Assessment (SLCA) service; 
+- An Anti-Counterfeiting service. 
+In the TRICK project, not all actors within the value chain were directly represented, particularly those  in the downstream segment, such as collectors and sorters. To address this gap, ECOSYSTEX projects played a pivotal role in supporting the CWA initiative. Notably, direct collaborations were established with CISUTAC, PESCO-UP, and CIRPASS 1 and 2, facilitating the integration of insights and expertise from these projects. 
+The CIRPASS project is a collaborative initiative funded by European Union aimed at laying the groundwork for the gradual piloting and deployment of a standards-based DPP in alignment with 1 - the requirements outlined in the Proposal for Ecodesign for Sustainable Product Regulations (ESPR), 2 – with the needs of industry and 3 – with international DPP initiatives. The project focuses on the electronics, batteries, and textile sectors. The primary objective is to build a common understanding of a cross sectoral DPP and to build stakeholders consensus on the DPP adoption scenarios and descriptions including agreements and recommendations across various domains, including data, technical 
+specifications, semantics, organizational structures, and legal frameworks. Cirpass-1 (2022-2024) focused on the DPP roadmap within electronics, batteries, and textile sectors. The sequential Cirpass-2 (2024-2027) brings together different pilot projects from within textiles, electronics, construction and tyres, while supporting DPP deployment in many other sectors thanks to its extensive expert network. 
 
 ## Extractivism and Climate Change as Mass Violence: The Impact of Large-scale Industrial Development, Territory Fragmentation and Unstable Climate on Indigenous Homelands in Canada and Sápmi
 Historikk-ID: 17
@@ -1339,6 +1365,17 @@ Metadata: {"source": "NVA", "id": "01a21be96a3a-5eebfe5d-6898-4c81-a9a4-587df94b
 Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7239826484", "doi": "10.1558/post.36206", "url": "https://doi.org/10.1558/post.36206", "publication_date": "2026-11-25", "authors": ["Fridtjof Leemhuis"], "institutions": ["MF Norwegian School of Theology, Religion and Society"], "type": "article", "topics": ["Libraries, Manuscripts, and Books", "Digital Humanities and Scholarship", "Libraries and Information Services"]}
 
 This article examines the re/dis/binding histories of the British Museum/British Library portion of Codex Sinaiticus, Codex Alexandrinus, Codex Bezae, and the Leipzig portion of Codex Sinaiticus to investigate how majuscule manuscripts were materially reconfigured in Western collections. Focusing on the long 19th century as a formative period, it argues that disbinding, photographic reproduction, and rebinding were not merely technical procedures, but institutional practices shaped by the availability of new technologies and evolving scholarly priorities. Drawing on archival documentation, material evidence, and comparative analysis, the study shows how these interventions restructured codices and reshaped the conditions of access and interpretation. Across the cases examined, these interventions consistently privileged coherence, stability, and visual legibility, even where manuscripts were marked by fragmentation and complex transmission histories. The article thus reframes the modern handling of majuscules as a historically situated process through which manuscripts were continually remade.
+
+## How well can we quantify when 1.5 °C of global warming has been exceeded?
+Historikk-ID: 5355
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 1
+Type: AcademicArticle
+Forfattere: Peter W. Thorne, John M. Nicklas, John J. Kennedy, Bruce Calvert, Baylor Fox-Kemper, Mark T. Richardson, Adrian Simmons, Ed Hawkins, Robert Rhode, Kathryn Cowtan, Nerilie J. Abram, Axel Andersson, Simon Noone, Phillipe Marbaix, Nathan Lenssen, Dirk Olonscheck, Tristram Walsh, Stephen Outten, Ingo Bethke, Bjorn H. Samset, Chris Smith, Anna Pirani, Jan Fuglestvedt, Lavanya Rajamani, Richard A. Betts, Elizabeth C. Kent, Blair Trewin, Colin Morice, Tim Osborn, Samantha N. Burgess, Oliver Geden, Andrew Parnell, Piers M. Forster, Chris Hewitt, Zeke Hausfather, Valerie Masson-Delmotte, Jochem Marotzke, Nathan Gillett, Sonia I. Seneviratne, Gavin A. Schmidt, Duo Chan, Stefan Brönnimann, Andy Reisinger, Matthew Menne, Maisa Rojas Corradi, Christopher Kadow, Peter Huybers, David B. Stephenson, Emily Wallis, Joeri Rogelj, Andrew Schurer, Karen McKinnon, Panmao Zhai, Fatima Driouech, Wilfran Moufouma Okia, Saeed Vazifehkhah, Sophie Szopa, Christopher J. Merchant, Shoji Hirahara, Masayoshi Ishii, Francois A. Engelbrecht, Qingxiang Li, June-Yi Lee, Alex J. Cannon, Christophe Cassou, Karina von Schuckmann, Amir H. Delju, Ellie Murtagh
+
+Metadata: {"source": "NVA", "id": "01a22c758d64-2cce89dc-51cf-4840-b654-adb91826a449", "doi": "10.5194/essd-2025-825", "url": "https://api.nva.unit.no/publication/01a22c758d64-2cce89dc-51cf-4840-b654-adb91826a449", "publication_date": {"month": "1", "year": "2026", "type": "PublicationDate", "day": "28"}, "created": "2026-11-30T12:37:11.140851007Z", "modified": "2026-11-30T12:42:03.509732770Z", "authors": ["Peter W. Thorne", "John M. Nicklas", "John J. Kennedy", "Bruce Calvert", "Baylor Fox-Kemper", "Mark T. Richardson", "Adrian Simmons", "Ed Hawkins", "Robert Rhode", "Kathryn Cowtan", "Nerilie J. Abram", "Axel Andersson", "Simon Noone", "Phillipe Marbaix", "Nathan Lenssen", "Dirk Olonscheck", "Tristram Walsh", "Stephen Outten", "Ingo Bethke", "Bjorn H. Samset", "Chris Smith", "Anna Pirani", "Jan Fuglestvedt", "Lavanya Rajamani", "Richard A. Betts", "Elizabeth C. Kent", "Blair Trewin", "Colin Morice", "Tim Osborn", "Samantha N. Burgess", "Oliver Geden", "Andrew Parnell", "Piers M. Forster", "Chris Hewitt", "Zeke Hausfather", "Valerie Masson-Delmotte", "Jochem Marotzke", "Nathan Gillett", "Sonia I. Seneviratne", "Gavin A. Schmidt", "Duo Chan", "Stefan Brönnimann", "Andy Reisinger", "Matthew Menne", "Maisa Rojas Corradi", "Christopher Kadow", "Peter Huybers", "David B. Stephenson", "Emily Wallis", "Joeri Rogelj", "Andrew Schurer", "Karen McKinnon", "Panmao Zhai", "Fatima Driouech", "Wilfran Moufouma Okia", "Saeed Vazifehkhah", "Sophie Szopa", "Christopher J. Merchant", "Shoji Hirahara", "Masayoshi Ishii", "Francois A. Engelbrecht", "Qingxiang Li", "June-Yi Lee", "Alex J. Cannon", "Christophe Cassou", "Karina von Schuckmann", "Amir H. Delju", "Ellie Murtagh"], "institutions": [{"nb": "Nansen Senter for Miljø og Fjernmåling", "en": "Nansen Environmental and Remote Sensing Center"}, {"nb": "Bjerknessenteret for klimaforskning", "en": "Bjerknes Centre for Climate Research"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Abstract. Parties to the 2015 Paris Agreement agreed to limit the long-term increase in global average temperature to well below 2 °C and pursue efforts to keep temperatures below 1.5 °C relative to pre-industrial levels. As the world is fast approaching the 1.5 °C warming level on a sustained basis, and with 2024 likely the first year that was over 1.5 °C warmer than 1850-1900, there is ever increasing interest in how we will know whether and when 1.5 °C warming since pre-industrial has been reached or exceeded with respect to a long-term average. This paper represents a comprehensive community methodological overview, building on the IPCC 6th assessment. It explains why there is no straightforward answer and proposes clear and reasoned ways forward. Existing challenges are as follows. Firstly, the Paris Agreement text contains definitional ambiguities around 'pre-industrial', 'global average temperature', whether the assessment should be on realised or long-term human-induced warming, and over what time frame the long-term temperature goal applies. Then, there are intrinsic limitations of observational records which get more uncertain further back in time due to data sparsity and measurement heterogeneity. Finally, in a non-stationary climate, multidecadal mean indicators of global temperature change will either lag behind the change or must rely on expected future temperature changes (based on extrapolation, initialized predictions, or scenario-based and constrained projections). Our analysis shows that knowing 'whether we are there yet' is a multifaceted and inherently probabilistic problem that includes information on the definition of a specific level of global warming, temperature changes over multiple timescales, and also potentially includes unpacking the attribution of human-caused changes from observed variations. Given the policy relevance of understanding where the world stands relative to 1.5 °C, or any other level of global warming since pre-industrial, there are a number of practical steps which could be taken to increase specificity in answering this critical question in a timely manner, and inform future monitoring and assessment activities. This paper reviews a broad range of approaches, identifies the most pragmatic, robust and transparent, and clarifies requirements for use in real time including how to handle and represent remaining uncertainties. We show that it is possible by combining lines of evidence and several methodologies to estimate the present long-term warming level without delay in a manner that is robust both in retrospective validation of crossing past warming levels and, critically, to divergent warming futures including potential wildcard impacts of large volcanoes which can mask underlying warming for several years. Results are benchmarked against historical exceedances of 0.5 °C and 1 °C warming. Long-term warming as assessed using the approaches developed herein and data up to and including 2024 stands at 1.40 [1.23–1.58] °C, and underlying human-caused warming stands at 1.34 [1.18–1.50] °C. In IPCC quantified likelihood language this means that it was unlikely that long-term realised warming had exceeded 1.5 °C by the end of 2024 and very unlikely that human-induced warming had exceeded 1.5 °C.
 
 ## Contrasting effects of maternal and paternal heat exposure on reproductive success and offspring performance in zebrafish
 Historikk-ID: 1
@@ -3847,10 +3884,10 @@ Nøkkelordscore: 0
 Type: AcademicArticle
 Forfattere: Ibrahim El Shemy, Maria Letizia Jaccheri, Michail Giannakos, Mila Dimitrova Vulchanova
 
-Metadata: {"source": "NVA", "id": "01a21ca8d5cf-73a6c121-6bce-4392-8af8-833fac97bbc6", "doi": "10.1016/j.ijcci.2026.100861", "url": "https://api.nva.unit.no/publication/01a21ca8d5cf-73a6c121-6bce-4392-8af8-833fac97bbc6", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-11-27T10:59:16.559272280Z", "modified": "2026-11-27T11:01:54.602306073Z", "authors": ["Ibrahim El Shemy", "Maria Letizia Jaccheri", "Michail Giannakos", "Mila Dimitrova Vulchanova"], "institutions": [{"nb": "Institutt for datateknologi og informatikk", "en": "Department of Computer Science"}, {"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}, {"nb": "Institutt for datateknologi og informatikk", "en": "Department of Computer Science"}, {"nb": "SLATE", "en": "SLATE: Centre for the Science of Learning & Technology"}, {"nb": "Institutt for språk og litteratur", "en": "Department of Language and Literature"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a21ca8d5cf-73a6c121-6bce-4392-8af8-833fac97bbc6", "doi": "10.1016/j.ijcci.2026.100861", "url": "https://api.nva.unit.no/publication/01a21ca8d5cf-73a6c121-6bce-4392-8af8-833fac97bbc6", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "25"}, "created": "2026-11-27T10:59:16.559272280Z", "modified": "2026-11-30T12:46:50.354038968Z", "authors": ["Ibrahim El Shemy", "Maria Letizia Jaccheri", "Michail Giannakos", "Mila Dimitrova Vulchanova"], "institutions": [{"nn": "Noregs teknisk-naturvitskaplege universitet", "nb": "Norges teknisk-naturvitenskapelige universitet", "en": "Norwegian University of Science and Technology"}, {"nb": "Institutt for datateknologi og informatikk", "en": "Department of Computer Science"}, {"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}, {"nb": "Institutt for datateknologi og informatikk", "en": "Department of Computer Science"}, {"nb": "SLATE", "en": "SLATE: Centre for the Science of Learning & Technology"}, {"nb": "Institutt for språk og litteratur", "en": "Department of Language and Literature"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7239753594", "doi": "10.1016/j.ijcci.2026.100861", "url": "https://doi.org/10.1016/j.ijcci.2026.100861", "publication_date": "2026-11-25", "authors": ["Ibrahim El Shemy", "Letizia Jaccheri", "Michail Giannakos", "Mila Vulchanova"], "institutions": ["Norwegian University of Science and Technology"], "type": "article", "topics": ["Augmented Reality Applications", "Autism Spectrum Disorder Research", "Assistive Technology in Communication and Mobility"]}
 
-Sammendrag mangler.
+Children with Autism Spectrum Disorder (ASD) often face unique challenges when learning language, particularly with picking up new words. This study dives into the potential of augmented reality (AR) to support word learning in minimally verbal children with ASD and examines how AR can be woven into everyday classroom activities. The case study involved a within-subjects design, where 6 children (3 to 8 years old) used both traditional learning techniques and an AR solution, and a focus group with the three special education teachers who participated in the case study. Over two weeks, the children participated in two different learning interventions: a pictogram-based traditional approach, and MARWL, an AR-based mobile application designed to aid word learning. After these sessions, we employed standard assessments to measure both word retention and active engagement. In the focus group, teachers perceived AR as contributing to children’s motivation, engagement, and attention. Finally, the teachers shared strategies for integrating AR into school routines, emphasizing its potential to make word learning more interactive and engaging than pictogram methods. The results of this study highlight the role of AR in supporting children with ASD word learning and offer a concrete design and practical implications. The findings suggest that AR may offer some potential to improve word learning in autistic children and provide preliminary insights into how it might be integrated into classroom practices to complement traditional teaching methods.
 
 ## Point-of-care ultrasound in Danish general practice following implementation of basic organizational structures: a repeated cross-sectional study
 Historikk-ID: 705
@@ -4675,3 +4712,16 @@ Forfattere: Mashreki Sami, Annelie Hedström, Elisabeth Kvarnström, Petter D. J
 Metadata: {"source": "NVA", "id": "01a22c77a299-f7bbb52d-5a28-4e64-bfdd-137745eedf4a", "doi": "10.2166/wrd.2026.088", "url": "https://api.nva.unit.no/publication/01a22c77a299-f7bbb52d-5a28-4e64-bfdd-137745eedf4a", "publication_date": {"month": "3", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-11-30T12:39:27.641260602Z", "modified": "2026-11-30T12:39:29.156545819Z", "authors": ["Mashreki Sami", "Annelie Hedström", "Elisabeth Kvarnström", "Petter D. Jenssen", "D. T. McCarthy", "Inga Herrmann"], "institutions": [{"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}, {"nb": "University of Guelph"}, {"nb": "Queensland University of Technology"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## MarILCA characterization factors for microplastics, tire particles and cellulosic fibers in life cycle assessment: the PEBBLE method for regionalized physical impacts in marine, freshwater and terrestrial ecosystems
+Historikk-ID: 5356
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Nadim Saadi, Carla Hajjar, Louisa Ospital, Joris T.K. Quik, Elena Corella-Puertas, Anne R. Hids, Marion Lebrun, Juliette Louvet, Yibo Tang, Nils Thonemann, Anne-Marie Boulay
+
+Metadata: {"source": "NVA", "id": "01a22c729bce-ef735712-9d9e-40c7-a12b-76ea5a3c4ae4", "doi": "10.1016/j.resconrec.2026.109193", "url": "https://api.nva.unit.no/publication/01a22c729bce-ef735712-9d9e-40c7-a12b-76ea5a3c4ae4", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-11-30T12:33:58.222181779Z", "modified": "2026-11-30T12:42:22.659327281Z", "authors": ["Nadim Saadi", "Carla Hajjar", "Louisa Ospital", "Joris T.K. Quik", "Elena Corella-Puertas", "Anne R. Hids", "Marion Lebrun", "Juliette Louvet", "Yibo Tang", "Nils Thonemann", "Anne-Marie Boulay"], "institutions": [{"nb": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)", "en": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)"}, {"nb": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)", "en": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)"}, {"nb": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)", "en": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)"}, {"nb": "Rijksinstituut voor Volksgezondheid en Milieu", "en": "National Institute for Public Health and the Environment"}, {"nb": "Danmarks Tekniske Universitet", "en": "Technical University of Denmark"}, {"nb": "Rijksinstituut voor Volksgezondheid en Milieu", "en": "National Institute for Public Health and the Environment"}, {"nb": "Institutt for energi- og prosessteknikk", "en": "Department of Energy and Process Engineering"}, {"nb": "Université Paris-Saclay", "en": "University of Paris-Saclay"}, {"nb": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)", "en": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)"}, {"nb": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)", "en": "The International Reference Center for Life Cycle Assessment and Sustainable Transition (CIRAIG)"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Worldwide, 10 to 40 million tons of microplastics (MPs) are emitted annually into the environment, redistributing across environmental compartments and affecting organisms. Current life cycle impact assessment (LCIA) methods partially account for their impacts on ecosystem quality by considering a limited number of compartments and particles. This study advances the work of the MarILCA group by introducing the PEBBLE method which integrates physical effects of MPs, tire and road wear particles (TRWPs), and cellulosic microfibers across environmental compartments into life cycle assessment (LCA).
+Characterization factors (CFs) are developed for 10 conventional polymers, 6 biodegradable polymers, 6 cellulosic materials, and TRWPs, for multiple shapes and sizes. Particle fate is modelled using the SimpleBox object-oriented (SBoo) model for microparticles, computing fate factors (FFs) in air, terrestrial, freshwater, and marine environments at continental and global scales, following USEtox regionalization. SBoo was improved to account for size and shape effects, refined degradation data, regional marine currents, and biofouling.
+FFs are combined with exposure and effect factors in water, sediments, and terrestrial environments to obtain updated CFs. Uncertainty is quantified using Monte Carlo simulation, and time-horizon-dependent CFs are computed. Results are provided for different LCIA methods: for IMPACT World+ and ReCiPe, CFs representing regional species loss are derived, while for GLAM, the Global Extinction Probability is applied to derive CFs representing global species loss. The results support environmental decision-making for plastics and their alternatives, and aim to be the consolidated version of MarILCA CFs for microparticles, ready for implementation in LCA tools and methods.

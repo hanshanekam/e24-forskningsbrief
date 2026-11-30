@@ -1,27 +1,27 @@
 {
-  "collected_at": "2026-11-30T12:40:13.049102+00:00",
+  "collected_at": "2026-11-30T12:46:36.138132+00:00",
   "period_start": "2026-11-27",
   "period_end": "2026-11-30",
-  "complete_collection": true,
+  "complete_collection": false,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 876,
-      "unique_downloaded": 876,
+      "reported": 880,
+      "unique_downloaded": 880,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1606,
-      "unique_downloaded": 1606,
-      "missing_vs_reported": 0,
-      "complete": true,
+      "reported": 1613,
+      "unique_downloaded": 1612,
+      "missing_vs_reported": 1,
+      "complete": false,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 933,
-      "unique_downloaded": 933,
+      "reported": 938,
+      "unique_downloaded": 938,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
@@ -34,32 +34,32 @@
       "error": null
     }
   },
-  "source_records": 3578,
-  "matched_existing_or_duplicate": 3576,
+  "source_records": 3593,
+  "matched_existing_or_duplicate": 3586,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 1730,
-  "new_history_ids": 2,
+  "unique_in_batch": 1737,
+  "new_history_ids": 7,
   "categories": {
     "A_new_research": 175,
-    "B_newly_registered": 360,
+    "B_newly_registered": 363,
     "C_student_works": 32,
-    "D_archive": 1163
+    "D_archive": 1167
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 496,
+    "Eldre arbeid eller metadataoppdatering": 498,
     "Eldre studentarbeid": 119,
-    "Ikke prioritert publikasjonstype": 548
+    "Ikke prioritert publikasjonstype": 550
   },
   "publication_types": {
     "dissertation": 2,
     "preprint": 6,
     "ReportResearch": 55,
     "article": 91,
-    "AcademicArticle": 499,
+    "AcademicArticle": 502,
     "dataset": 16,
     "other": 9,
     "report": 2,
-    "DegreePhd": 105,
+    "DegreePhd": 106,
     "ProfessionalArticle": 42,
     "book-chapter": 7,
     "review": 2,
@@ -67,11 +67,11 @@
     "software": 9,
     "NonFictionChapter": 3,
     "BookAnthology": 32,
-    "ReportPolicy": 5,
+    "ReportPolicy": 6,
     "AcademicChapter": 98,
     "ReportBasic": 11,
     "AcademicMonograph": 9,
-    "ConferenceLecture": 183,
+    "ConferenceLecture": 185,
     "AcademicLiteratureReview": 12,
     "DataSet": 1,
     "CaseReport": 1,
@@ -112,9 +112,9 @@
     "peer-review": 4,
     "ExhibitionCatalogChapter": 2
   },
-  "research_candidates": 535,
+  "research_candidates": 538,
   "student_candidates": 32,
-  "research_candidates_without_abstract": 196,
+  "research_candidates_without_abstract": 195,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
