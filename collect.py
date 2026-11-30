@@ -634,9 +634,38 @@ for r in records:
 # Publikasjonstyper
 
 STUDENT_TYPES = {
+    "degreemaster",
+    "degreebachelor",
+    "otherstudentwork",
     "masterthesis",
     "bachelorthesis",
     "studentthesis"
+}
+
+RESEARCH_TYPES = {
+    "academicarticle",
+    "academicchapter",
+    "academicmonograph",
+    "academicliteraturereview",
+    "reportresearch",
+    "reportworkingpaper",
+    "reportpolicy",
+    "reportbasic",
+    "degreephd",
+    "professionalarticle",
+    "chapterinreport",
+    "article",
+    "preprint",
+    "review",
+    "report",
+    "workingpaper",
+    "dissertation",
+    "bookchapter",
+    "conferencepaper",
+    "book",
+    "bookanthology",
+    "dataset",
+    "casereport"
 }
 
 EXCLUDED_TYPES = {
@@ -644,30 +673,46 @@ EXCLUDED_TYPES = {
     "presentation",
     "conferencelecture",
     "conferenceposter",
-    "poster",
+    "conferenceabstract",
+    "conferencereport",
+    "otherpresentation",
     "mediainterview",
-    "mediacontribution",
-    "mediaarticle",
-    "podcast",
-    "musicalperformance",
+    "mediapodcast",
+    "mediafeaturearticle",
+    "mediareaderopinion",
+    "mediablogpost",
+    "mediaparticipationinradioortv",
     "musicperformance",
-    "artisticperformance",
-    "artisticproduction",
-    "exhibition",
+    "performingarts",
+    "literaryarts",
+    "visualarts",
+    "otherartisticoutput",
+    "exhibitionproduction",
+    "exhibitioncatalog",
+    "exhibitioncatalogchapter",
+    "movingpicture",
+    "architecture",
+    "map",
     "editorial",
-    "letter",
-    "news",
-    "paratext",
+    "journalletter",
+    "journalleader",
+    "journalissue",
+    "journalreview",
+    "journalcorrigendum",
+    "academiccommentary",
+    "popularsciencearticle",
+    "popularsciencemonograph",
+    "popularsciencechapter",
+    "textbook",
+    "textbookchapter",
+    "encyclopedia",
+    "encyclopediachapter",
+    "introduction",
+    "erratum",
     "peerreview",
     "bookreview",
-    "opinion",
-    "interview",
-    "debatearticle",
-    "popularsciencearticle",
-    "popularsciencelecture",
-    "correction",
-    "retraction",
-    "erratum"
+    "reportbookofabstract",
+    "supplementarymaterials"
 }
 
 
@@ -682,21 +727,23 @@ def type_key(r):
 def type_group(rs):
     types = {type_key(r) for r in rs}
 
-    # NVA kan skille studentarbeider bedre.
     nva_types = {
         type_key(r)
         for r in rs
         if r["source"] == "NVA"
     }
 
-    if nva_types & STUDENT_TYPES:
+    if types & STUDENT_TYPES:
         return "student"
+
+    if nva_types and nva_types <= EXCLUDED_TYPES:
+        return "excluded"
+
+    if types & RESEARCH_TYPES:
+        return "research"
 
     if types and types <= EXCLUDED_TYPES:
         return "excluded"
-
-    if types and types <= STUDENT_TYPES:
-        return "student"
 
     # Ukjente typer beholdes for manuell vurdering.
     return "research"
@@ -988,8 +1035,14 @@ def write_brief(filename, entries, title):
 
 write_brief(
     "brief.md",
-    candidates,
-    "E24 – forskningsgrunnlag"
+    [x for x in candidates if x["category"] == "A"],
+    "E24 – ny forskning"
+)
+
+write_brief(
+    "newly_registered.md",
+    [x for x in candidates if x["category"] == "B"],
+    "E24 – nyregistrert forskning"
 )
 
 write_brief(
