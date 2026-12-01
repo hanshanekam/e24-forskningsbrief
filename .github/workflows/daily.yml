@@ -3,8 +3,7 @@ name: Forskningsinnhenting
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 5 * * *'
-
+    - cron: '17 5 * * *'
 permissions:
   contents: write
 
