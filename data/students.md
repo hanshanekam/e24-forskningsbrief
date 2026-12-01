@@ -1,131 +1,127 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-11-30T12:46:36.138132+00:00
+Innhentet: 2026-12-01T07:49:57.540774+00:00
 
 ```json
 {
-  "collected_at": "2026-11-30T12:46:36.138132+00:00",
-  "period_start": "2026-11-27",
-  "period_end": "2026-11-30",
-  "complete_collection": false,
+  "collected_at": "2026-12-01T07:49:57.540774+00:00",
+  "period_start": "2026-11-28",
+  "period_end": "2026-12-01",
+  "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 880,
-      "unique_downloaded": 880,
+      "reported": 863,
+      "unique_downloaded": 863,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1613,
-      "unique_downloaded": 1612,
-      "missing_vs_reported": 1,
-      "complete": false,
+      "reported": 1540,
+      "unique_downloaded": 1540,
+      "missing_vs_reported": 0,
+      "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 938,
-      "unique_downloaded": 938,
+      "reported": 895,
+      "unique_downloaded": 895,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 163,
-      "unique_downloaded": 163,
+      "reported": 72,
+      "unique_downloaded": 72,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 3593,
-  "matched_existing_or_duplicate": 3586,
+  "source_records": 3370,
+  "matched_existing_or_duplicate": 2800,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 1737,
-  "new_history_ids": 7,
+  "unique_in_batch": 1580,
+  "new_history_ids": 570,
   "categories": {
-    "A_new_research": 175,
-    "B_newly_registered": 363,
-    "C_student_works": 32,
-    "D_archive": 1167
+    "A_new_research": 90,
+    "B_newly_registered": 381,
+    "C_student_works": 31,
+    "D_archive": 1078
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 498,
-    "Eldre studentarbeid": 119,
-    "Ikke prioritert publikasjonstype": 550
+    "Eldre studentarbeid": 129,
+    "Eldre arbeid eller metadataoppdatering": 441,
+    "Ikke prioritert publikasjonstype": 508
   },
   "publication_types": {
-    "dissertation": 2,
-    "preprint": 6,
-    "ReportResearch": 55,
-    "article": 91,
-    "AcademicArticle": 502,
-    "dataset": 16,
-    "other": 9,
-    "report": 2,
-    "DegreePhd": 106,
-    "ProfessionalArticle": 42,
-    "book-chapter": 7,
-    "review": 2,
-    "conference-paper": 7,
-    "software": 9,
-    "NonFictionChapter": 3,
-    "BookAnthology": 32,
-    "ReportPolicy": 6,
-    "AcademicChapter": 98,
-    "ReportBasic": 11,
-    "AcademicMonograph": 9,
-    "ConferenceLecture": 185,
+    "article": 42,
+    "dataset": 7,
+    "AcademicArticle": 482,
+    "ReportPolicy": 4,
+    "dissertation": 1,
+    "report": 1,
+    "preprint": 1,
+    "ReportResearch": 51,
+    "other": 8,
+    "review": 1,
+    "conference-paper": 6,
+    "book-chapter": 2,
+    "software": 4,
+    "ReportBasic": 7,
+    "DegreePhd": 73,
+    "BookAnthology": 45,
+    "ProfessionalArticle": 40,
+    "AcademicChapter": 108,
+    "AcademicMonograph": 6,
+    "ConferenceLecture": 138,
     "AcademicLiteratureReview": 12,
     "DataSet": 1,
-    "CaseReport": 1,
+    "ChapterConferenceAbstract": 1,
     "NonFictionMonograph": 4,
-    "ReportWorkingPaper": 1,
-    "DegreeMaster": 150,
-    "Lecture": 70,
-    "MediaPodcast": 35,
-    "Textbook": 1,
+    "ArtisticDesign": 1,
+    "NonFictionChapter": 1,
+    "DegreeMaster": 154,
+    "DegreeBachelor": 6,
+    "OtherPresentation": 64,
+    "MediaPodcast": 36,
     "StudyProtocol": 3,
-    "MediaInterview": 45,
-    "MediaFeatureArticle": 20,
-    "OtherPresentation": 61,
-    "ConferencePoster": 17,
-    "JournalLetter": 4,
-    "MediaParticipationInRadioOrTv": 15,
-    "PopularScienceArticle": 22,
-    "ConferenceAbstract": 2,
-    "ExhibitionProduction": 11,
+    "MediaInterview": 60,
+    "MediaFeatureArticle": 25,
+    "Lecture": 53,
+    "ConferencePoster": 24,
+    "JournalLetter": 3,
+    "MediaParticipationInRadioOrTv": 13,
+    "ConferenceAbstract": 3,
+    "ExhibitionProduction": 13,
     "ConferenceReport": 1,
-    "MediaReaderOpinion": 7,
+    "PopularScienceArticle": 19,
+    "MovingPicture": 2,
+    "VisualArts": 13,
     "TextbookChapter": 2,
     "Encyclopedia": 2,
-    "MusicPerformance": 20,
-    "VisualArts": 2,
-    "editorial": 3,
-    "Introduction": 1,
+    "MusicPerformance": 14,
+    "editorial": 2,
+    "MediaReaderOpinion": 4,
+    "Introduction": 2,
     "PopularScienceChapter": 3,
-    "PopularScienceMonograph": 3,
-    "MediaBlogPost": 4,
-    "MovingPicture": 1,
+    "PopularScienceMonograph": 1,
     "JournalIssue": 1,
     "Map": 1,
     "JournalLeader": 2,
-    "OtherStudentWork": 1,
-    "PerformingArts": 1,
-    "book-review": 1,
-    "peer-review": 4,
-    "ExhibitionCatalogChapter": 2
+    "peer-review": 3,
+    "ExhibitionCatalogChapter": 2,
+    "MediaBlogPost": 1,
+    "ReportBookOfAbstract": 1
   },
-  "research_candidates": 538,
-  "student_candidates": 32,
-  "research_candidates_without_abstract": 195,
+  "research_candidates": 471,
+  "student_candidates": 31,
+  "research_candidates_without_abstract": 205,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
 ```
-
-ADVARSEL: Innhentingen er ikke bekreftet komplett.
 
 Nøkkelordscore er ikke en journalistisk vurdering.
 Ingen kandidater er fjernet på grunn av lav score.
@@ -133,65 +129,39 @@ Tidligere innhentet betyr ikke journalistisk vurdert.
 
 # Kategori C
 
-## Energy-Optimal Mission Planning with Feasibility-Aware Kinematic Path Refinement in Maritime Navigation
-Historikk-ID: 830
-Kategori: C – Studentarbeid
-Nøkkelordscore: 17
-Type: DegreeMaster
-Forfattere: Fossen, Thor Inge, Bernhardsen, Stian
-
-Metadata: {"source": "NVA", "id": "01a21bcded3d-8303fac4-7a02-4dd5-bfe8-fa7845bd9dbf", "url": "https://api.nva.unit.no/publication/01a21bcded3d-8303fac4-7a02-4dd5-bfe8-fa7845bd9dbf", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "03"}, "created": "2026-11-27T07:00:10.173013201Z", "modified": "2026-11-27T07:00:13.460057612Z", "authors": ["Fossen, Thor Inge", "Bernhardsen, Stian"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Maritim transport står for over 80% av den globale handelen (Wang, 2025), og Den internasjonale sjøfartsorganisasjonen (IMO) har plassert utslippsreduksjon og integrering av autonome teknologier i sentrum av sin strategiske agenda for 2024 til 2029 (International Maritime Organization, 2024). Energieffektiv oppdragsplanlegging er én komponent i denne retningen, men i komplekse kystmiljøer som norskekysten må baner være kinematisk gjennomførbare for et gitt fartøy og økonomisk med hensyn til energikostnader knyttet til vindens påvirkning. Eksisterende tilnærminger behandler vanligvis enten energimålet eller målet om kinematisk gjennomførbarhet isolert, og sammenligner sjelden finjusteringsstrategier direkte under et felles energikriterium. Denne avhandlingen utvikler og evaluerer en tomoduls planleggingspipeline for maritime fartøy som opererer i statiske hindringsfelt utsatt for vindforstyrrelser.
-
-Den første modulen er en energioptimal viapunktbasert oppdragsplanlegger som bygger et quadtree-basert okkupasjonsrutenett direkte fra geospatiale polygondata og anvender A*- eller Theta*-grafsøk, med Blendermanns vindkraft- modell innebygd i kostnadsfunksjonen.
-
-Den andre modulen er et oppsett for banegjennomførbarhet og finjustering som interpolerer den resulterende viapunktsekvensen til en krumningsbegrenset bane ved bruk av én av tre utskiftbare metoder: energibevisste Dubins-baner, energioptimalisert klotoide-interpolasjon løst med Nelder-Mead, eller et ikke-lineært programmeringsproblem (NLP) løst med IPOPT.
-
-Rammeverket ble evaluert på tvers av fire fartøytyper og et spekter av vindforhold. Under det felles energikriteriet reduserer Theta* banekostnaden med gjennomsnittlig 14,45% sammenlignet med A*, men har en betydelig høyere beregningstid, mens Dubins- og NLP-finjustering konvergerer til nærmest identisk energi på gjennomførbare baner, men skiller seg i skalerbarhet og determinisme. Klotoide-interpolasjon klarer ikke å konvergere i trange korridorer og anbefales derfor ikke for operasjonell bruk. Resultatene etablerer et modulært, energibevisst grunnlag for maritim navigasjon under vindforstyrrelser.
-
-Ved bruk av energioptimalisert A*- eller Theta*-søk på et quadtree-basert okkupasjonsrutenett kombinert med tre krumningsbegrensede finjusterings- metoder (Dubins, klotoide og NLP), utvikler denne avhandlingen en tomoduls energioptimal oppdragsplanlegger for maritime fartøy, evaluert på tvers av to søkealgoritmer, fire fartøytyper og tre finjusteringsmetoder under en enkelt vindenergimodell.
-
-## Retail Attention and Market Quality on the Oslo Stock Exchange: Evidence from Newsletter Dissemination of Analyst Recommendations
-Historikk-ID: 566
-Kategori: C – Studentarbeid
-Nøkkelordscore: 9
-Type: DegreeMaster
-Forfattere: A. Theodor Gjelsten, Sivert Måseidvåg
-
-Metadata: {"source": "NVA", "id": "01a21d312f4f-e23e7b0e-0799-4b8c-8a90-b99900598662", "url": "https://api.nva.unit.no/publication/01a21d312f4f-e23e7b0e-0799-4b8c-8a90-b99900598662", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-11-27T13:28:12.367465530Z", "modified": "2026-11-27T13:47:01.398470215Z", "authors": ["A. Theodor Gjelsten", "Sivert Måseidvåg"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-We ask whether disseminating analyst recommendations through the BørsXtra newsletter affects retail trading, market quality, and return predictability on Oslo Børs. From intraday trade-and-quote data cov-ering 2020–2024, we exploit the newsletter’s staggered two-tier release to isolate the marginal effect of dissemination. Trading front-loads into the event-day morning; the 14:00 release modestly improves mar-ket quality—spreads tighten, volatility declines, and adverse selection does not rise—consistent with disseminating already-public informa-tion, not informed trading. The effect is not concentrated in high-retail stocks. Retail order imbalance positively predicts returns over three to twenty days, but no more strongly when aligned with the call. Democratized access improves trading conditions without sharpening the informed–uninformed asymmetry.
-
-## Time Series Momentum in Nordic Equity Markets
-Historikk-ID: 522
+## Evaluating Spiking Motion Compensation and Integrated Trajectory Prediction for Energy Efficient RGB Event Object Detection
+Historikk-ID: 5376
 Kategori: C – Studentarbeid
 Nøkkelordscore: 5
 Type: DegreeMaster
-Forfattere: Sanna Bergljot Stenslie Thorud, Jacob Flaa
+Forfattere: Zelek, John, Haddow, Pauline, Schøyen, Edvard, Jensen, Kristian Vaula
 
-Metadata: {"source": "NVA", "id": "01a21d752e1d-3824f414-9f21-4576-a817-78188baf91e6", "url": "https://api.nva.unit.no/publication/01a21d752e1d-3824f414-9f21-4576-a817-78188baf91e6", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-11-27T14:42:28.505438118Z", "modified": "2026-11-27T14:45:55.723699426Z", "authors": ["Sanna Bergljot Stenslie Thorud", "Jacob Flaa"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2306760c3-4fcd13c5-bb75-4097-b0d3-4eb383a1a977", "url": "https://api.nva.unit.no/publication/01a2306760c3-4fcd13c5-bb75-4097-b0d3-4eb383a1a977", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-01T07:00:11.074695833Z", "modified": "2026-12-01T07:00:14.845600747Z", "authors": ["Zelek, John", "Haddow, Pauline", "Schøyen, Edvard", "Jensen, Kristian Vaula"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This thesis investigates whether time-series momentum (TSMOM) generates robust returns at the individual-stock level in the four Nordic equity markets. Following Moskowitz et al. (2012) and Fang et al. (2022), we form a long-short strategy that buys stocks with positive past returns and sells those with negative past returns. Based on monthly data from 1990 to 2026, we find that a stock’s own past twelve-month return positively predicts its future return, and that the strategy earns annualized Sharpe ratios between 0.75 and 1.30 across the four markets. The returns survive adjustment for the Fama-French five factors and the cross-sectional momentum factor. The effect is concentrated outside the large–cap segment, and constant-volatility scaling improves risk-adjusted performance in every market. The profit also survives transaction costs well above plausible institutional levels.
+Persepsjonssystemer for autonome kjøretøy må kunne oppdage andre trafikanter og forutsi hvordan de vil bevege seg, samtidig som kravene til responstid og energibruk på ressursbegrenset maskinvare overholdes. Konvensjonelle kameraer fanger opp tekstur og detaljer i bildet som objektgjenkjenning er avhengig av. De registrerer imidlertid bilder med en fast bildefrekvens og fungerer dårligere ved raske bevegelser og svært krevende lysforhold. Hendelsesbaserte kameraer fungerer derimot godt under raske bevegelser og krevende lysforhold, fordi de har en tidsoppløsning på mikrosekundnivå og stort dynamisk omfang. Hendelsesdataene er derimot glisne og inneholder ingen informasjon om det absolutte lysnivået, og det er derfor naturlig å kombinere de to sensortypene. Eksisterende fusjonsmetoder omformer imidlertid den asynkrone hendelsesstrømmen til tette tensorer, noe som fører til at den detaljerte tidsinformasjonen går tapt. De estimerer dessuten bevegelse for å justere hendelsene til tidspunktet for RGB-bildet, men forkaster deretter estimatet og beregner bevegelsen på nytt i et separat sporingssteg.
 
-## Electric Vehicle Adoption Among Young Adults in Norway
-Historikk-ID: 826
+Denne oppgaven presenterer SMCM-MCFNet, en detektor som kombinerer bildeinformasjon fra RGB-bildet med bevegelsesinformasjon fra hendelsesdataene i én felles YOLOX-backbone. Arkitekturen bygger på to sentrale designvalg. For det første utføres bevegelseskompensasjonen direkte på den glisne hendelsesstrømmen ved hjelp av en modul basert på spiking nevrale nettverk. For det andre gjenbrukes bevegelsesfeltet i detektoren for å forutsi objektenes bevegelser på kort sikt. Bevegelsesfeltet forkastes dermed ikke, og trenger heller ikke beregnes på nytt i en separat sporingsmodell. Arkitekturen bygger på en strukturert litteraturgjennomgang og evalueres på DSEC-Detection ved å sammenligne den med en RGB-baseline og etablerte metoder for fusjon av RGB- og hendelsesdata.
+
+På valideringssettet til DSEC-Detection oppnår fusjonsmodellen en mean average precision på 0.416, målt over intersection-over-union-terskler fra 0,5 til 0.95. RGB-baselinen oppnår til sammenligning 0.389. Modellen forutsier samtidig bevegelsesbanen til hvert oppdaget objekt 250 ms frem i tid, med en gjennomsnittlig forskyvningsfeil på 4.17 piksler. Til sammenligning har en prediktor basert på konstant hastighet en gjennomsnittlig forskyvningsfeil på 12.17 piksler. Ved å gjenbruke det samme bevegelsesestimatet til både deteksjon og prediksjon, i stedet for å utføre oppgavene med separate modeller koblet i serie, reduseres beregningskostnaden med omtrent halvparten. Dette gjør det også mulig å varsle om forestående kollisjoner tidligere enn med objektdeteksjon alene. Resultatene på PEOD-datasettet, som har høyere oppløsning, viser videre at god selvveiledet justering ikke nødvendigvis gir en hendelsesrepresentasjon som egner seg for objektdeteksjon. Oppgaven undersøker også hvordan riktig skalering av det estimerte bevegelsesfeltet og tiltak for økt robusthet kan gi stabil trening av detektoren. Funnene gir et grunnlag for å velge og bruke spiking moduler for bevegelseskompensasjon.
+
+Ved å estimere bevegelsen én gang i den glisne hendelsesstrømmen og gjenbruke estimatet til både justering av hendelsene og prediksjon av bevegelsesbaner, unngår arkitekturen den doble bevegelsesberegningen i kaskadebaserte persepsjonssystemer. Målet er å kombinere objektdeteksjon med bevegelsesprediksjon på plattformer med begrenset energi- og regnekapasitet.
+
+## Evaluating Spiking Motion Compensation and Integrated Trajectory Prediction for Energy Efficient RGB-Event Object Detection
+Historikk-ID: 5377
 Kategori: C – Studentarbeid
 Nøkkelordscore: 5
 Type: DegreeMaster
-Forfattere: Martin Falk, Ellingsen, Sofie Lehn Hultgren
+Forfattere: Haddow, Pauline, Zelek, John, Jensen, Kristian Vaula, Schøyen, Edvard
 
-Metadata: {"source": "NVA", "id": "01a21bcdf8a4-26323bd8-6cbc-4d84-9524-a08281b59097", "url": "https://api.nva.unit.no/publication/01a21bcdf8a4-26323bd8-6cbc-4d84-9524-a08281b59097", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-11-27T07:00:13.092692105Z", "modified": "2026-11-27T07:00:14.741712574Z", "authors": ["Martin Falk", "Ellingsen, Sofie Lehn Hultgren"], "institutions": [{"nb": "Institutt for økonomi og IT", "en": "Department of Business and IT"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a230675e46-77484cb2-5a08-4e17-978d-0f79f3f56d99", "url": "https://api.nva.unit.no/publication/01a230675e46-77484cb2-5a08-4e17-978d-0f79f3f56d99", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-01T07:00:10.438171466Z", "modified": "2026-12-01T07:00:14.630473853Z", "authors": ["Haddow, Pauline", "Zelek, John", "Jensen, Kristian Vaula", "Schøyen, Edvard"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
+Persepsjonssystemer for autonome kjøretøy må kunne oppdage andre trafikanter og forutsi hvordan de vil bevege seg, samtidig som kravene til responstid og energibruk på ressursbegrenset maskinvare overholdes. Konvensjonelle kameraer fanger opp tekstur og detaljer i bildet som objektgjenkjenning er avhengig av. De registrerer imidlertid bilder med en fast bildefrekvens og fungerer dårligere ved raske bevegelser og svært krevende lysforhold. Hendelsesbaserte kameraer fungerer derimot godt under raske bevegelser og krevende lysforhold, fordi de har en tidsoppløsning på mikrosekundnivå og stort dynamisk omfang. Hendelsesdataene er derimot glisne og inneholder ingen informasjon om det absolutte lysnivået, og det er derfor naturlig å kombinere de to sensortypene. Eksisterende fusjonsmetoder omformer imidlertid den asynkrone hendelsesstrømmen til tette tensorer, noe som fører til at den detaljerte tidsinformasjonen går tapt. De estimerer dessuten bevegelse for å justere hendelsene til tidspunktet for RGB-bildet, men forkaster deretter estimatet og beregner bevegelsen på nytt i et separat sporingssteg.
 
-This master’s thesis examines factors associated with electric vehicle (EV) purchase intentions and actual EV ownership among young Norwegian consumers, with particular attention to social exposure, location, and sustainability importance. The study also explores the motivations young consumers consider when selecting a vehicle and whether stated sustainability attitudes correspond with EV-related choices. The analysis uses survey data collected from 507 respondents aged 16 to 29 in Norway. The quantitative analysis includes 428 respondents aged 18 to 29, while the analysis of actual ownership and sustainability importance is restricted to 208 respondents who own a vehicle. Binary probit models are used to examine EV purchase intentions and actual ownership, while an ordered probit model investigates sustainability importance. Qualitative responses are analysed to identify recurring themes in vehicle-choice motivations.
+Denne oppgaven presenterer SMCM-MCFNet, en detektor som kombinerer bildeinformasjon fra RGB-bildet med bevegelsesinformasjon fra hendelsesdataene i én felles YOLOX-backbone. Arkitekturen bygger på to sentrale designvalg. For det første utføres bevegelseskompensasjonen direkte på den glisne hendelsesstrømmen ved hjelp av en modul basert på spiking nevrale nettverk. For det andre gjenbrukes bevegelsesfeltet i detektoren for å forutsi objektenes bevegelser på kort sikt. Bevegelsesfeltet forkastes dermed ikke, og trenger heller ikke beregnes på nytt i en separat sporingsmodell. Arkitekturen bygger på en strukturert litteraturgjennomgang og evalueres på DSEC-Detection ved å sammenligne den med en RGB-baseline og etablerte metoder for fusjon av RGB- og hendelsesdata.
 
-The results show that living in Oslo is positively and statistically significantly associated with both EV purchase intentions and actual EV ownership. Having close family or friends who own an EV is also positively and statistically significantly associated with purchase intentions. However, for actual EV ownership, only the association with friends’ EV ownership is statistically significant. The sustainability analysis shows that women report significantly higher sustainability importance than men, while location and the other included socioeconomic characteristics are not statistically significant. The qualitative findings indicate that price and practicality are prominent considerations when young consumers evaluate vehicle choices.
+På valideringssettet til DSEC-Detection oppnår fusjonsmodellen en mean average precision på 0.416, målt over intersection-over-union-terskler fra 0,5 til 0.95. RGB-baselinen oppnår til sammenligning 0.389. Modellen forutsier samtidig bevegelsesbanen til hvert oppdaget objekt 250 ms frem i tid, med en gjennomsnittlig forskyvningsfeil på 4.17 piksler. Til sammenligning har en prediktor basert på konstant hastighet en gjennomsnittlig forskyvningsfeil på 12.17 piksler. Ved å gjenbruke det samme bevegelsesestimatet til både deteksjon og prediksjon, i stedet for å utføre oppgavene med separate modeller koblet i serie, reduseres beregningskostnaden med omtrent halvparten. Dette gjør det også mulig å varsle om forestående kollisjoner tidligere enn med objektdeteksjon alene. Resultatene på PEOD-datasettet, som har høyere oppløsning, viser videre at god selvveiledet justering ikke nødvendigvis gir en hendelsesrepresentasjon som egner seg for objektdeteksjon. Oppgaven undersøker også hvordan riktig skalering av det estimerte bevegelsesfeltet og tiltak for økt robusthet kan gi stabil trening av detektoren. Funnene gir et grunnlag for å velge og bruke spiking moduler for bevegelseskompensasjon.
 
-Overall, the findings suggest that EV purchase intentions, actual EV ownership, and sustainability importance are associated with partly different characteristics. The results also highlight a possible distinction between stated sustainability attitudes and EV-related choices, although the analysis does not directly establish an attitude-behaviour gap or causal relationships.
-
-Keywords: Electric vehicles; EV ownership; Purchase intentions; Young Norwegian adults; Social exposure; Sustainability attitudes; Probit regression.
-
+Ved å estimere bevegelsen én gang i den glisne hendelsesstrømmen og gjenbruke estimatet til både justering av hendelsene og prediksjon av bevegelsesbaner, unngår arkitekturen den doble bevegelsesberegningen i kaskadebaserte persepsjonssystemer. Målet er å kombinere objektdeteksjon med bevegelsesprediksjon på plattformer med begrenset energi- og regnekapasitet.
 
 ## Deep Learning for Seabed Detection with Conformal Prediction Bounds in Dual-Frequency EK80 Echosounder Data
 A Repeated-Route Case Study on the M/F Bastø Electric
@@ -236,54 +206,16 @@ The effect of regime conditioning is algorithm-dependent and concentrated in spe
 Two methodological points follow. First, aggregate metrics hide where regime conditioning actually operates: the effect is asymmetric across regimes, and only a per-regime decomposition reveals it. Second, judging whether the regime signal helps an algorithm requires that algorithm to converge stably on the underlying task first. The PPO/A2C contrast observed here is mainly a difference in measurability, not evidence that regime conditioning is universally helpful or inert.
 
 
-## Using Graph Neural Networks in High Energy Physics Data Analysis
-Historikk-ID: 546
+## The Struggle for "Expat" Status: Identity, Capital, and Geopolitical Exile in the Norwegian Migration
+Historikk-ID: 5380
 Kategori: C – Studentarbeid
 Nøkkelordscore: 3
-Type: DegreeMaster
-Forfattere: Øystein Helmersen Vikane
+Type: DegreeBachelor
+Forfattere: Zvonovskii, Gleb
 
-Metadata: {"source": "NVA", "id": "01a21d48c65c-a724f51b-b34d-48ab-a0bd-c050032aabb3", "url": "https://api.nva.unit.no/publication/01a21d48c65c-a724f51b-b34d-48ab-a0bd-c050032aabb3", "publication_date": {"year": "2023", "type": "PublicationDate"}, "created": "2026-11-27T13:53:58.364860331Z", "modified": "2026-11-27T13:57:01.813202366Z", "authors": ["Øystein Helmersen Vikane"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a230674e82-c32c9d90-ebfb-46dc-b826-850b0ceac82e", "url": "https://api.nva.unit.no/publication/01a230674e82-c32c9d90-ebfb-46dc-b826-850b0ceac82e", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "06"}, "created": "2026-12-01T07:00:06.402405319Z", "modified": "2026-12-01T07:00:10.273164116Z", "authors": ["Zvonovskii, Gleb"], "institutions": [{"nb": "Institutt for global utvikling og samfunnsplanlegging", "en": "Department of Global Development and Planning"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-The ATLAS experiment at CERN is designed to deepen our understanding of fundamental particles and to potentially discover new entities, such as dark matter. This ambitious objective requires a multifaceted approach, with a significant emphasis on data analysis to identify any deviations from known physics paradigms. 
-
-This thesis delves into the intricate domain of jet tagging within particle physics, emphasizing the potential of graph neural networks (GNNs) in particle identification. By employing these advanced computational techniques, the research aims to enhance the differentiation between standard and anomalous events, especially in contexts suggestive of novel particle signatures. 
-
-Through a rigorous analysis, this study seeks to evaluate and test various graph neural networks, focusing on their adaptability and performance in the realm of jet tagging. Utilizing simulated data, the research provides a controlled environment for these evaluations, ensuring the methodologies are refined and that the machine learning algorithms are primed for real-world data scenarios. 
-
-In a comparative approach, the models developed in this research will undergo training and testing using the same datasets that have been employed by some of the most successful models in this domain. This strategy ensures a direct and fair comparison, with the end goal of ascertaining the potential improvements brought about by the proposed methodologies. The culmination of this thesis will present a comprehensive analysis, juxtaposing the performance of the developed models against existing state-of-the-art approaches in jet tagging.
-
-## Probin the i-process, with the 130Te(a,d)132I
-A nuclear reaction study of 132I relevant to intermediate neutron-capture nucleosynthesis
-Historikk-ID: 829
-Kategori: C – Studentarbeid
-Nøkkelordscore: 3
-Type: DegreeMaster
-Forfattere: Ann-Cecilie Larsen, Maria Markova, Therese Einskau Mørk
-
-Metadata: {"source": "NVA", "id": "01a21bcdf247-db5772a0-728b-4fcc-be37-f1529a5f5d31", "url": "https://api.nva.unit.no/publication/01a21bcdf247-db5772a0-728b-4fcc-be37-f1529a5f5d31", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-11-27T07:00:11.463052811Z", "modified": "2026-11-27T07:00:12.534544760Z", "authors": ["Ann-Cecilie Larsen", "Maria Markova", "Therese Einskau Mørk"], "institutions": [{"nb": "Fysisk institutt", "en": "Department of physics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-In this experiment, the nuclear level density (NLD) and γ-ray strength func-
-tion (GSF) of 132I were be measured using the Oslo Method. The reaction
-130Te(α, d)132I was studied at the Oslo Cyclotron Laboratory (OCL) us-
-ing a 30 MeV α beam. Charged ejectiles were detected with SiRi, a silicon
-particle-telescope array, while coincident γ-rays were measured with OSCAR,
-a LaBr3(Ce) detector array. The particle-γ coincidence data were unfolded
-and subjected to the first-generation method before the nuclear level density
-(NLD) and the γ-ray strength function (GSF) were extracted.
-As direct neutron resonance information is unavailable for 132I, the ab-
-solute normalization was constrained using the systematics of neighbouring
-nuclei. Both the Gilbert & Cameron and rigid-moment-of-inertia (RMI)
-spin-cutoff models were considered. The extracted NLD shows a smooth
-increase with excitation energy, while the GSF exhibits a pronounced low-
-energy enhancement below approximately 2 MeV and additional resonance-
-like strength at higher γ-ray energies. The GC and RMI normalizations yield
-very similar overall NLD and GSF shapes.
-The experimentally constrained NLD and GSF were subsequently used as
-input to TALYS-2.2 to calculate the 131I(n, γ)132I cross section, Maxwellian-
-Averaged cross section (MACS), and astrophysical reaction rate. The results
-provide experimentally informed constraints on a nuclear-capture reaction
-relevant to i-process nucleosynthesis.
+Sammendrag mangler.
 
 ## Inkludering - mellom store ord og små øyeblikk
 
@@ -322,54 +254,67 @@ Resultatene viser at pedagogisk personale har ulike erfaringer med og behov for 
 Samlet sett synliggjør studien at samarbeid og veiledning for elever med nedsatt hørsel i kombinasjon med andre funksjonsnedsettelser er et komplekst område. Funnene understreker betydningen av å se veiledningsbehov og samarbeid i sammenheng med både kompetansen til det pedagogiske personalet og rammene rundt det tverrfaglige arbeidet. Studien kan dermed bidra med kunnskap om hvordan samarbeid og veiledning rundt denne elevgruppen oppleves fra pedagogisk personales perspektiv.
 
 
-## Physics-Informed Neural
-Quantum States for
-Quantum Dots
-Historikk-ID: 825
+## Developing and implementing AI capabilities for competitive advantage
+Historikk-ID: 5371
 Kategori: C – Studentarbeid
 Nøkkelordscore: 2
 Type: DegreeMaster
-Forfattere: Morten Hjorth-Jensen, Aleksander Sekkelsten
+Forfattere: Espen Olsen, Kjørmo, Steven, Hjørungnes, Jon Svanes
 
-Metadata: {"source": "NVA", "id": "01a21bcdfc6c-72bf862b-3cfe-447c-9b5a-c86b9e24b8f7", "url": "https://api.nva.unit.no/publication/01a21bcdfc6c-72bf862b-3cfe-447c-9b5a-c86b9e24b8f7", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-11-27T07:00:14.060202104Z", "modified": "2026-11-27T07:00:19.761728377Z", "authors": ["Morten Hjorth-Jensen", "Aleksander Sekkelsten"], "institutions": [{"nb": "Fysisk institutt", "en": "Department of physics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a230681408-b4a03a4d-e8cc-402f-bd7b-70828065742f", "url": "https://api.nva.unit.no/publication/01a230681408-b4a03a4d-e8cc-402f-bd7b-70828065742f", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-01T07:00:56.968881158Z", "modified": "2026-12-01T07:00:58.280632065Z", "authors": ["Espen Olsen", "Kjørmo, Steven", "Hjørungnes, Jon Svanes"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}, {"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-A neural network used as a variational wavefunction is judged by its energy. When that energy stalls, or
-two networks reach it by different routes, the number cannot say why: the representation may be wrong
-for the problem, the optimiser may be failing, the samples that define the loss may no longer describe
-the state, or the physics may have become harder. This thesis tries to tell those explanations apart in
-the two-dimensional harmonic quantum dot, for N ∈ {2, 6, 12, 20} electrons, from the compact droplet
-at ω = 1 to the Wigner molecule at ω = 10−3.
-The ansatz is a Slater determinant dressed by a neural Jastrow correlator, which reshapes the ampli-
-tude, and a coordinate backflow, which reshapes the nodes. Trained by residual pretraining and stochastic
-reconfiguration, it agrees to within 0.05% with published reference energies at the confinements where
-we compare with them, ω = 1, 0.5 and 0.1; below that, for N ≥ 6, its energies are predictions.
-The correlator can be separable, encoding each particle and each pair independently before pooling
-them, or message-passing, letting the particles exchange information first. The two reach the same energy,
-but not the same state. The message-passing correlator carries a local-energy variance lower by a factor
-of 1.2–3.4 at every confinement, and its leading tangent directions lie almost entirely within a handful of
-physical collective modes (breathing, quadrupole, correlation hole), where a separable network of equal or
-greater size leaves close to half of its tangent weight outside them. Stochastic reconfiguration and Adam
-agree to four decimals on models whose metric has condition numbers of 107–1010; the failures suggest
-that natural-gradient preconditioning pays when the metric can be estimated from a batch, not merely
-when it is ill-conditioned.
-On its own, the strong-form residual that a physics-informed network would minimise could not train
-the backflow in any variant we tried: its learning signal lies at the nodes, where the local energy diverges,
-and it stalls near 0.3%. A weak form, the variational energy gradient estimated by importance sampling
-from an analytic proposal, keeps the Markov chain out of the gradient and has no such floor. With a
-proposal refitted during training it trains the six-electron dot, on every seed and across the whole range
-of confinement, to within 0.35% of the reference or, where there is none, of our own energies. Where it
-fails, it fails through its samples: a fixed proposal collapses in the Wigner regime, to 1.5 effective samples
-of 4096.
-Read as instruments, the trained states resolve the crossover shell by shell. Radial shells form and
-stiffen across the whole range, and the six-electron ring approaches its classical radius to within 1.7%.
-Angular order does not keep pace: n-fold order within the shells stays at its random-angle value down
-to ω = 0.1 and becomes large only at ω = 10−3, where the twelve-electron dot is predominantly a
-(3, 9) molecule and the twenty-electron dot a (1, 7, 12) one. Those measurements return to the solver. A
-proposal built from the measured shell geometry raises the effective sample size fifteen- to thirtyfold over
-the fixed one, and carries a Markov-chain-free cascade of converged six-electron states to ω = 0.0035,
-below which a converged state no longer survives the step to a weaker trap.
-Every state is the lowest found at fixed spin projection, the architecture and optimiser comparisons
-rest mainly on N =6, and the benchmark references also guide pretraining.
+
+This thesis examines how companies develop and implement artificial intelligence (AI) capabilities and how these capabilities may contribute to competitive advantage, through a case study of one knowledge-intensive maritime electronics company. The study adopts a qualitative, interpretivist single-case design and is based on eight semi-structured interviews across roles and functions in Norway, the United States, and company-level activities. The material was analyzed abductively using an adapted template analysis approach, combining empirical coding with subsequent interpretation through organizational AI capability, the resource-based view, dynamic capabilities, and organizational ambidexterity. The findings show that organizational AI capability depends less on access to AI technology alone than on the repeatable combination of technology, data, technical competence, domain expertise, organizational learning, governance, and existing work practices. AI use and experimentation are evident across several activities, but the transfer of local learning into shared, repeatable practice remains uneven. Domain expertise plays a dual role in helping define relevant problems before AI is applied and by supporting evaluation of AI-generated outputs afterwards. Operational delivery pressures, uneven knowledge sharing, data integration challenges, and differences between formal safeguards and enacted governance shape how AI initiatives become embedded. Participants report on clear task-level benefits, including faster work, improved information access, development support, and selected customer-related opportunities. However, these accounts are self-reported and do not constitute independent measures of productivity, customer outcomes, or competitive performance. The study therefore concludes that AI may contribute to competitive differentiation when combined with firm-specific data, expertise, relationships, and organizational capabilities, but the available evidence does not establish sustained competitive advantage. The contribution lies in showing how useful local AI use may develop into organizational capability under the constraints of knowledge-intensive, project-based work.
+
+
+## Den medisinske evakueringskjeden
+Historikk-ID: 5373
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Almklov, Petter Grytten, Lauten, Anna Øie
+
+Metadata: {"source": "NVA", "id": "01a23067773a-e6733e5f-e331-4483-a066-1ab0d81c0e57", "url": "https://api.nva.unit.no/publication/01a23067773a-e6733e5f-e331-4483-a066-1ab0d81c0e57", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-01T07:00:16.826653698Z", "modified": "2026-12-01T07:00:17.852766082Z", "authors": ["Almklov, Petter Grytten", "Lauten, Anna Øie"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Petroleumssektoren i Norskehavet opererer i et av verdens mest krevende maritime miljøer. Når en arbeidstaker blir alvorlig syk eller skadet, utgjør den medisinske evakueringskjeden den kritiske forbindelsen til helsevesenet på land. Kjeden er et sammensatt, tverrorganisatorisk beredskapssystem som sikrer et uavbrutt pasientforløp fra installasjon, via SAR-helikopter til mottakende sykehus.
+Denne studien er en kvalitativ enkelcasestudie med to innebygde analyseenheter. 
+Studiens problemstilling er: Hvordan organiseres den medisinske evakueringskjeden fra offshore til sykehus?
+
+Datainnsamlingen bygger på en dokumentanalyse og kvalitative intervjuer med offshoresykepleiere og SAR-sykepleiere. Empirien er analysert gjennom mønstersammenligning av hendelsesforløpet, samt tematisk analyse av kontekstuelle og relasjonelle betingelser.
+Studiens funn viser 1) at evakueringskjeden skifter modus etter situasjonens hastegrad. I rolige forløp følges en hieratisk, lineær og prosedyrestyrt praksis. I akutte forløp følges en desentralisert, parallell og relasjonelt styrt praksis. 2) viser at evakueringskjeden er robust under normale operative forhold, men blir sårbar ved langvarig uvær, kapasitetsbegrensninger og høy arbeidsbelastning. 3) viser at aktørene klarer å holde tempo i pasientforløpet gjennom faglig ekspertise, improvisasjon og et kontinuerlig artikulasjonsarbeid. 
+
+Studiens hovedfunn er at den medisinske evakueringskjeden fra offshoreinstallasjonen til sykehuset fungerer gjennom et kontinuerlig samspill mellom den formelle strukturen, og en selvorganisert, situasjonstilpasset koordineringspraksis. Kjeden opprettholder funksjonen nettopp fordi disse to organiseringene utfyller hverandre. 
+
+
+## Form og åpne rom
+Historikk-ID: 5378
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Skovmand, Keld, Haug, Anders
+
+Metadata: {"source": "NVA", "id": "01a230675a4c-621c44bd-c8a5-4170-bb1a-555a542d665b", "url": "https://api.nva.unit.no/publication/01a230675a4c-621c44bd-c8a5-4170-bb1a-555a542d665b", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T07:00:09.419808427Z", "modified": "2026-12-01T07:00:13.190624058Z", "authors": ["Skovmand, Keld", "Haug, Anders"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne masteroppgaven undersøker hvordan og hvorfor barn og unge investerer seg selv i ulike former for engasjement, med utgangspunkt i de teoretiske rammeverkene til Laurent Thévenot og Jan Frode Haugseth. Engasjementsteori, som tradisjonelt har blitt anvendt på økonomiske og sosiologiske fenomener, er fortsatt relativt ny innenfor utdanningskontekster. Likevel får den stadig større anerkjennelse blant pedagoger som et verdifullt perspektiv for å kunne forstå elevenes deltakelse og investeringer som handlende subjekter.
+Oppgaven benytter dette teoretiske rammeverket for å undersøke hvordan yngre barn navigerer og investerer i ulike former for engasjement på tvers av flere domener, eller engasjementsregimer, slik Thévenot omtaler det. Ved å fremheve mangfoldet av engasjementer – fra personlige og affektive til kollektive og normative – søker oppgaven å belyse hvordan barns handlinger og forpliktelser formes både av individuelle erfaringer og større sosiale kontekster.
+Sentralt står forståelsen av klasserommet som et intersubjektivt rom hvor elever og lærere sammen konstruerer mening og forhandler om former for deltakelse. Med utgangspunkt i Gert Biestas forståelse av utdanning som noe som grunnleggende preges av risiko og subjektiveringsprosesser, og Hannah Arendts tanke om handling som et unikt uttrykk for den menneskelige naturen, blir skolen betraktet som et sted hvor elever ikke bare sosialiseres eller undervises, men også utfordres til å tre frem som subjekter. Innenfor dette intersubjektive fellesskapet innebærer den relasjonelle dynamikken mellom lærer og elev en grad av åpenhet og uforutsigbarhet, der engasjement ikke fullt ut kan forutsies eller kontrolleres. Denne dynamikken kan enten muliggjøre eller begrense fremveksten av engasjement, og påvirker ikke bare hvilke former for engasjement som blir mulige, men også hvordan de blir anerkjent og verdsatt.
+Denne oppgaven bygger på praksisfortellinger fra mitt eget liv som lærer i grunnskolen, og det er dette som er grunnlaget for de videre analysene. Med denne tilnærmingen ønsker jeg å bidra til en utvidet anvendelse av engasjementsteorien, hvor også yngre barns skolehverdag og barnas komplekse og situerte investeringer i skolens former og den sosiale samhandlingen blir belyst. 
+
+
+
+## Tverrsanselig komposisjon - et forsøk på å beskrive en prosess
+Historikk-ID: 5683
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Klaus Ellerhusen Holm
+
+Metadata: {"source": "NVA", "id": "01a22c893667-8fb90205-405c-4cd0-8c24-ea2b1bbb1441", "url": "https://api.nva.unit.no/publication/01a22c893667-8fb90205-405c-4cd0-8c24-ea2b1bbb1441", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-11-30T12:58:39.591036794Z", "modified": "2026-11-30T13:38:32.295584407Z", "authors": ["Klaus Ellerhusen Holm"], "institutions": [{"nb": "Norges musikkhøgskole", "en": "Norwegian Academy of Music"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag: 
+I mitt masterprosjekt undersøker jeg hvordan smakssansen og kunnskap om gastronomi kan brukes som en inspirasjonskilde til å skape ny musikk. Jeg undersøker også hvordan selve smaksopplevelsen, samt rutiner og ritualer knyttet til kjøkkenområdet kan fungere som en generativ ressurs i komposisjonsprosessen. Samtidig ser jeg på hvordan smak som en sanselig opplevelse kan brukes som en del av komponistens utvidede verktøykasse. 
+Motivasjonen for prosjektet springer ut av min egen nysgjerrighet og interesse for smak, samt hvordan man som komponist kan bruke spesialkunnskap og personlige interesser som en ressurs i det skapende arbeidet. Å dyrke egne interesser kan bidra til å forme en tydeligere identitet som komponist, og kan samtidig styrke opplevelsen av eierskap og motivasjon i det kompositoriske arbeidet. Det å nyttiggjøre seg egne interesser kan være en måte å etablere et mer personlig forhold til det musikalske materialet på, samtidig som det kan gi et pusterom fra å måtte forholde seg til komposisjonshistoriens store omfang og tyngde.
+Gjennom praksis, teori og filosofi ønsker jeg å utforske mulighetene og utfordringene ved å arbeide med tverrsanselig komposisjon. Her finner jeg støtte i Gernot Böhmes tanker om å utvikle en «ny estetikk», samtidig som jeg har latt meg inspirere av Hans-Georg Gadamers beskrivelse av «spillet» mellom verket, utøverne og publikum. I tillegg til at Maurice Merleau- Pontys tanker om fenomenologi og den sanselige opplevelsen har hatt stor direkte innflytelse på min egen praksis. 
 
 ## Interventional Causal Discovery on Lithium-ion Batteries
 Historikk-ID: 420
@@ -426,56 +371,57 @@ Under stråletestingen produserte prototypen det forventede trykkavhengige elekt
 Det samlede dokumentasjonsgrunnlaget støtter klassifiseringen av den redesignede detektoren som en kvalifisert prototype for den gjennomførte kontrollerte trykk- og stråletestkampanjen. Kvalifikasjon for rutinemessig installasjon og drift gjenstår inntil den resterende strukturelle verifikasjonen, den kvantitative lekkasjetestingen, dokumentasjonen, samsvarsvurderingen og de formelle godkjenningsaktivitetene er fullført.
 
 
-## Dividends as a Characteristic, Not a Premium
-Historikk-ID: 542
+## Forebygging av spiseforstyrrelser
+Forsknings- og erfaringsbasert utvikling av en workshop for lærere
+Historikk-ID: 5375
 Kategori: C – Studentarbeid
 Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Anders Hagen Høglien, Magnus Haugland Halvorsen
+Forfattere: Andreassen, Øyvind Soltun, Haugseth, Jan Frode, Melbo, Viktoria Haga
 
-Metadata: {"source": "NVA", "id": "01a21d50dc2f-36a0e168-1619-42dd-9cde-80f4690cbc75", "url": "https://api.nva.unit.no/publication/01a21d50dc2f-36a0e168-1619-42dd-9cde-80f4690cbc75", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-11-27T14:02:48.238997017Z", "modified": "2026-11-27T14:05:59.808821603Z", "authors": ["Anders Hagen Høglien", "Magnus Haugland Halvorsen"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a230676247-facc7d20-4d95-4d11-8c8f-a5965853a4c7", "url": "https://api.nva.unit.no/publication/01a230676247-facc7d20-4d95-4d11-8c8f-a5965853a4c7", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T07:00:11.463105448Z", "modified": "2026-12-01T07:00:14.992924724Z", "authors": ["Andreassen, Øyvind Soltun", "Haugseth, Jan Frode", "Melbo, Viktoria Haga"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Whether dividend-paying stocks earn a distinct premium or merely proxy for firm characteristics remains unsettled, especially in small equity markets. We test this question on the Oslo Stock Exchange from 2003 to 2024 by constructing a long–short portfolio of persis-tent high-dividend payers minus high price-to-book growth firms and estimating alphas with locally constructed asset-pricing fac-tors. The spread is large and significant under equal weighting, with a five-factor alpha of 2.08 percent per month, but insignifi-cant under value weighting. Decomposition shows that the effect is driven by speculative growth underperformance, not abnormal dividend returns. The result is robust to liquidity, size, and sector controls. Dividend payment therefore acts as a marker of firm ma-turity rather than an independent return source.
+Denne masteroppgaven undersøker hvordan spiseforstyrrelser kan forebygges i videregående 
+skole, og utvikler en workshop som skal styrke læreres kompetanse i møte med sårbare 
+elever. Arbeidet bygger på ulike kunnskapsformer, og kombinerer forskningsteori og 
+erfaringsbasert kunnskap om anoreksi. Kunnskapsgrunnlaget viser at kroppsmisnøye, 
+vektstigma og sosiale medier utgjør sentrale risikofaktorer for ungdom med genetisk sårbarhet 
+for spiseforstyrrelser. Oppgaven identifiserer undervisningspraksiser som kan være utløsende, 
+særlig kaloritelling, utregning av kroppsmasseindeks og moraliserende språk om bra og 
+dårlig mat. Det presenteres helsefremmende alternativer basert på oppbygging av kroppsbilde 
+gjennom lærernes holdninger og språkbruk, mediekritikk, og kritisk blikk på vektstigma og 
+slankekulturen. Resultatet er en workshop som gir lærere økt kunnskapsgrunnlag, konkrete 
+strategier, og undervisningsopplegg utviklet med inspirasjon fra det evidensbaserte 
+programmet Confident Body, Confident Child og den norske adapsjonen Trygg i kroppen. 
+Oppgaven konkluderer med at lærere, gjennom økt kunnskap og bevissthet om utvikling og 
+forekomst av spiseforstyrrelser, kan være viktige aktører i forebyggingen av spiseforstyrrelser 
+i skolen. 
 
-## Exploring Uncertainty Quantification in Neural Networks with Monte Carlo Dropout
-Historikk-ID: 551
+## Temperature Limits to Sea Urchin Overgrazing in the Arctic (Masters Thesis)
+Historikk-ID: 5383
 Kategori: C – Studentarbeid
 Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Andreas Valen
+Forfattere: Victoria Westmark Sønnichsen, Karen Filbee-Dexter,  Per Juel Hansen
 
-Metadata: {"source": "NVA", "id": "01a21d42c8dc-ef506133-1c12-48fb-aca0-92857d2065d7", "url": "https://api.nva.unit.no/publication/01a21d42c8dc-ef506133-1c12-48fb-aca0-92857d2065d7", "publication_date": {"year": "2024", "type": "PublicationDate"}, "created": "2026-11-27T13:47:25.788105623Z", "modified": "2026-11-27T13:53:37.840247108Z", "authors": ["Andreas Valen"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23063934d-3fc72796-d59d-4688-9a67-0d181cb3e3ea", "url": "https://api.nva.unit.no/publication/01a23063934d-3fc72796-d59d-4688-9a67-0d181cb3e3ea", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-01T06:56:01.869610776Z", "modified": "2026-12-01T07:04:26.874245703Z", "authors": ["Victoria Westmark Sønnichsen", "Karen Filbee-Dexter", " Per Juel Hansen"], "institutions": [{"nb": "Bunnsamfunn", "en": "Benthic communities"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-The integration of machine learning models, especially deep learning, in Software Engineering introduces complexities in ensuring system reliability. This thesis explores uncertainty quantification to enhance the dependability of MLdriven software systems. Using Monte Carlo dropout techniques, we approximate Bayesian neural networks to explore prediction uncertainties. Our study employs a simulated dataset of energy deposits from proton-proton collisions at the ATLAS Experiment at CERN, aiming to classify these deposits using
-convolutional neural networks. Key findings reveal a direct correlation between class imbalance in training data and increased uncertainty for underrepresented classes. This suggests that balancing training data could significantly impact the uncertainty distribution. An exploratory analysis with human-readable data, such as images of cats and dogs, indicates a potential link between feature visibility and model uncertainty when confidence is low.
-
-Overall, this research contributes to developing more reliable ML-driven software systems, providing insights into managing uncertainties inherent in these
-models.
-
-
-## Innføring av Pasientens legemiddelliste (PLL) ved Otta legekontor
-Historikk-ID: 552
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: James Currie, Henrik Hansten Due, Katharina Haakenstad, Laura Veshi, Ingeborg Nord Holmgren, Ieva Sadziute, Ulrikke Holler Thomassen, Henriette C. Jodal
-
-Metadata: {"source": "NVA", "id": "01a21d428d0d-ad801722-372e-4a9e-8964-f86e9b78cdf2", "url": "https://api.nva.unit.no/publication/01a21d428d0d-ad801722-372e-4a9e-8964-f86e9b78cdf2", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-11-27T13:47:10.477855921Z", "modified": "2026-11-27T13:51:50.182440045Z", "authors": ["James Currie", "Henrik Hansten Due", "Katharina Haakenstad", "Laura Veshi", "Ingeborg Nord Holmgren", "Ieva Sadziute", "Ulrikke Holler Thomassen", "Henriette C. Jodal"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Formålet med kvalitetsforbedringsarbeidet er å se på hvordan innføringen av Pasientens legemiddelliste (PLL) kan organiseres ved Otta legekontor for å sikre en mest mulig oppdatert legemiddelliste, redusere legemiddelavvik og styrke pasientsikkerheten. Kunnskapsgrunnlaget vårt bygger på tre enkeltstudier og nasjonal erfaringsoppsummering fra Helsedirektoratet. Studiene av Manskow og Kristiansen (2021), Josendal et al. (2021), Wang og Manskow (2024) og Helsedirektoratets rapport Kunnskap og erfaringer med pasientens legemiddelliste belyser utfordringer ved dagens praksis og erfaringer med innføring av en felles elektronisk legemiddelliste. Kunnskapsgrunnlaget viser at manglende felles legemiddelliste fører til tidkrevende manuelt arbeid, dårlig samhandling og økt risiko for feilbehandling. Innføringen av en felles elektronisk legemiddelliste kan redusere avvik og bedre kvaliteten på behandlingen. Tiltakene vi foreslår omfatter samstemming av legemiddellister før implementering, teknisk klargjøring, opplæring og gradvis innføring av PLL. Kvalitetsindikatorene skal måle legenes opplæring i og bruk av PLL, samt andel pasienter med opprettede PLL-er og samsvar med pasientens faktiske legemiddelbruk. Vi foreslår at innføringen av PLL organiseres som et lokalt kvalitetsforbedringsprosjekt med en prosjektgruppe ledet av kommuneoverlegen, i tillegg til innføring av en superbruker blant legene. Vi anbefaler innføring av PLL ved Otta legekontor på bakgrunn av at de kan bidra til færre legemiddelavvik og bedre pasientsikkerheten. For at PLL skal lykkes, er det avgjørende med god opplæring, tydelig ansvarsfordeling, koordinering og kontinuerlig oppfølging av bruk og kvalitet på legemiddellistene.
-
-## A New Look at the Multiple Chromosomal Inversions in Atlantic Cod: Expanding Our Understanding of Their Evolutionary Role
-Historikk-ID: 831
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Kjetill Sigurd Jakobsen, Ole Kristian Tørresen, Siv Nam Khang Hoff, Sissel Jentoft, Mark Lesther Valuz Reyes
-
-Metadata: {"source": "NVA", "id": "01a21bcde7af-81b021fd-ca4e-4992-8619-4491839e6536", "url": "https://api.nva.unit.no/publication/01a21bcde7af-81b021fd-ca4e-4992-8619-4491839e6536", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-11-27T07:00:08.751628314Z", "modified": "2026-11-27T07:00:11.418256992Z", "authors": ["Kjetill Sigurd Jakobsen, Ole Kristian Tørresen, Siv Nam Khang Hoff, Sissel Jentoft", "Mark Lesther Valuz Reyes"], "institutions": [{"nb": "Institutt for biovitenskap", "en": "Department of Biosciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Atlantic cod (Gadus morhua) is a keystone and economically important species in the northern Atlantic Ocean. Given that it lives in a wide range of heterogeneous environments across northern waters, research into its genetic diversity across different populations is warranted to fully uncover what enables it to adapt to these environments. The generation of the first version of the Atlantic cod genome using the Roche sequencing technology together with population-genomic data revealed four larger chromosomal inversions on chromosomes 1, 2, 7, and 12. These inversions have been linked to local adaptation as well as differences in the life histories between the migratory Northeast Arctic cod and the non-migratory Norwegian coastal cod ecotypes. Thanks to the advent of long-read sequencing technologies such as those from Pacific Biosciences and Oxford Nanopore Technologies, more recent versions of this species' reference genomes have provided clearer resolution of differences in its genomic characteristics. In a recent study, additional putative inversions on chromosomes 4, 10, 11, 17, and 19 were identified. Using a newly generated reference genome of an individual acquired from the Oslofjord, genomically similar to that of the North Sea cod, I could not confirm their existence. In contrast, when comparing the assembly to other ecotypes and populations, I was able to confirm the well-known inversions, revealing that this Oslofjord NSC-like cod individual displayed the homozygote state of the ancestral (non-inverted) arrangement on chromosome 1, homozygote state of the derived (inverted) arrangement on chromosome 12, while heterozygous for the inversions on chromosomes 2 and 7. I also detected putative new, smaller inversions on chromosomes 1, 2, 7, and 12.
-Furthermore, gene ontology enrichment analysis suggested that well-known inversions on chromosomes 2, 7, and 12 may be associated with oxygen, temperature, and salinity responses, temperature regulation, and detoxification, while the putative new, smaller inversions point to immune and dietary responses. Moreover, I used a repeat library from a previous study to generate a transposable element list for breakpoint analysis. This identified predominantly long interspersed nuclear elements and long terminal repeat retrotransposons, with DNA transposons also present in the well-known inversions. However, without statistical comparisons to background levels, I could not establish their enrichment or involvement in inversion formation. This study elucidates the genomic characteristics of an individual Oslofjord NSC-like cod. Further population data analysis is needed to support the key findings and fully explain this species’ adaptations, which can ultimately have implications for proper management.
-
+The rapid warming of the Arctic is predicted to drive large transformations of marine ecosys
+tems such as kelp forests in the Arctic region. Sea urchin barrens as alternative stable states of 
+kelp forests are documented widely in subarctic and temperate regions, however, not in the 
+high Arctic region, where environmental factors such as low temperature might be limiting 
+destructive grazing behaviours. Previous studies have investigated the effect of temperature 
+on grazing rates and activity levels of the green sea urchin, Strongylocentrotus droe
+bachiensis, parameters relevant to overgrazing, but have failed to include what happens at 
+near-zero temperatures, which occur in high Arctic regions. This thesis investigated, through 
+laboratory experiments conducted in Tromsø in March and August 2025, the role of tempera
+ture across two seasons in regulating S. droebachiensis grazing rates on sugar kelp, Saccha
+rina latissima, and activity levels in the middle to low end of the species’ thermal tolerance. 
+The thesis demonstrated that grazing rates followed a non-linear relationship with tempera
+ture, and at near-zero temperatures grazing was only marginally present if at all. Similarly, 
+sea urchin activity declined at lower temperatures. These findings highlight how warming of 
+the Arctic region may lead to increases in sea urchin activity levels and grazing rates, thereby 
+potentially making Arctic kelp forest more susceptible to overgrazing
 
 ## "Kan vi gjøre dette igjen?"
 En studie av fjerdeklassingers motivasjon for skriving
@@ -539,7 +485,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Lubbad, Raed, Muskulus, Michael, Streicher, Maximilian, Rivera, Álvaro Gallardo, Ruyssinck, Marie-Alexis
 
-Metadata: {"source": "NVA", "id": "01a22b4101b9-1da442f8-681f-4112-b6f6-35fe826e4c10", "url": "https://api.nva.unit.no/publication/01a22b4101b9-1da442f8-681f-4112-b6f6-35fe826e4c10", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-11-30T07:00:10.297787957Z", "modified": "2026-11-30T07:00:20.251755255Z", "authors": ["Lubbad, Raed", "Muskulus, Michael", "Streicher, Maximilian", "Rivera, Álvaro Gallardo", "Ruyssinck, Marie-Alexis"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a22b4101b9-1da442f8-681f-4112-b6f6-35fe826e4c10", "url": "https://api.nva.unit.no/publication/01a22b4101b9-1da442f8-681f-4112-b6f6-35fe826e4c10", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-11-30T07:00:10.297787957Z", "modified": "2026-12-01T07:00:10.497116410Z", "authors": ["Lubbad, Raed", "Muskulus, Michael", "Streicher, Maximilian", "Rivera, Álvaro Gallardo", "Ruyssinck, Marie-Alexis"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2028-08-01
 
@@ -605,50 +551,6 @@ Metadata: {"source": "NVA", "id": "01a220f442db-284aa79c-63cb-4331-9f15-1b08a770
 
 --- Abstract and files will be published: 2028-10-01
 
-## Speculative Bubbles and Trading Performance: Evaluating Bubble Detection Methods in Technology and AI Stocks
-Historikk-ID: 528
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Joachim Aaby Vinje, Trym Mygland Synnes
-
-Metadata: {"source": "NVA", "id": "01a21d5e3f42-09e46258-8634-4243-8725-e739a1f63751", "url": "https://api.nva.unit.no/publication/01a21d5e3f42-09e46258-8634-4243-8725-e739a1f63751", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-11-27T14:17:25.570765092Z", "modified": "2026-11-27T14:33:47.255093107Z", "authors": ["Joachim Aaby Vinje", "Trym Mygland Synnes"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This study examines how bubble detection methods can become a profitable trading strategy. The analysis replicates the frame-work developed by Potrykus (2024) on the NQINTEL sample and extends it to NASDAQ-100 firms by adding LPPL and HMM. The results show that speculative behavior can be identified using quantitative methods and that bubble signals are often followed by weaker future returns. However, no single method consistently pro-vides a reliable trading signal. Instead, the methods appear most useful when combined, as they capture different aspects of specula-tive behavior. Overall, the findings suggest that bubble detection is more effective at identifying speculative risk than predicting ex-actly when a bubble will end.
-
-## Assessing Model Robustness and Performance through Noise: A Case Study using data from the ATLAS experiment
-Historikk-ID: 544
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Isabel Foster
-
-Metadata: {"source": "NVA", "id": "01a21d4bb66b-bbc024cb-e5d0-4a1a-aee5-01a162db080b", "url": "https://api.nva.unit.no/publication/01a21d4bb66b-bbc024cb-e5d0-4a1a-aee5-01a162db080b", "publication_date": {"year": "2023", "type": "PublicationDate"}, "created": "2026-11-27T13:57:10.891379784Z", "modified": "2026-11-27T13:59:17.975938555Z", "authors": ["Isabel Foster"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Multibody modelling and simulation of a Formula Student race car
-Historikk-ID: 827
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Egeland, Olav, Bisal, Soraj Singh
-
-Metadata: {"source": "NVA", "id": "01a21bcdf88e-db630543-1d27-40c5-834a-ee30f285502b", "url": "https://api.nva.unit.no/publication/01a21bcdf88e-db630543-1d27-40c5-834a-ee30f285502b", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-11-27T07:00:13.070041494Z", "modified": "2026-11-29T07:00:12.384966403Z", "authors": ["Egeland, Olav", "Bisal, Soraj Singh"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
---- Abstract and files will be published: 2029-06-11
-
-## Exploring Hardware Sharing in DirectX Compliant Accelerators for Floating Point Texture Filtering
-Historikk-ID: 828
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Kjeldsberg, Per Gunnar, Fielding, Edvard, Castellanos, Luis Jalabert, Grelland, Inge
-
-Metadata: {"source": "NVA", "id": "01a21bcdf43b-cc62506c-510b-4c86-a5b0-73f7f11d350b", "url": "https://api.nva.unit.no/publication/01a21bcdf43b-cc62506c-510b-4c86-a5b0-73f7f11d350b", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-11-27T07:00:11.963431749Z", "modified": "2026-11-29T07:00:10.378366238Z", "authors": ["Kjeldsberg, Per Gunnar", "Fielding, Edvard", "Castellanos, Luis Jalabert", "Grelland, Inge"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
---- Abstract and files will be published: 2027-06-11
-
 ## 'Conveying authenticity'. A case study on the performance of Luciano Berio's Folk Songs
 Historikk-ID: 5321
 Kategori: C – Studentarbeid
@@ -661,3 +563,89 @@ Metadata: {"source": "NVA", "id": "01a22c109251-985477fe-7406-452f-a9fc-55105f00
 Abstract - 
 This project examines how singers within the classical music tradition can engage with folkbased repertoire in ways that address questions of authenticity. Using Luciano Berio’s Folk Songs (1964) as a case study, it asks: How can I, as a singer–researcher, develop and use working methods for performing music that is betwixt and between folk music and art music and still try to convey authenticity? Focusing on two songs from the cycle, the study combines philological and musical analysis with comparative listening to recordings, investigating how performers handle style, timbre, tempo and freedom. Semi‑structured interviews with singers who have performed Folk Songs provide further insight into their choices and ideas about authenticity, which are then reflected upon in relation to my own practice. The theoretical framework draws on Victor Turner’s concept of ritual and Dwight Conquergood’s view of performance as embodied, dialogic engagement with culture. The project suggests that a sense of authenticity on stage can emerge when performers develop informed working frameworks – grounded in sustained research into language, sources and performance practice – and let these guide their interpretative decisions.
 
+
+## Designing for Social Interaction Across Locations: Further Development of Roamio
+Historikk-ID: 5369
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeBachelor
+Forfattere: Koray Canlar, Nils Seiersten, Ljunggren, Hans Emil Lincoln
+
+Metadata: {"source": "NVA", "id": "01a2306815aa-d12c01f3-d395-4764-8b50-de13827862cf", "url": "https://api.nva.unit.no/publication/01a2306815aa-d12c01f3-d395-4764-8b50-de13827862cf", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "27"}, "created": "2026-12-01T07:00:57.386307560Z", "modified": "2026-12-01T07:00:58.872372724Z", "authors": ["Koray Canlar", "Nils Seiersten", "Ljunggren, Hans Emil Lincoln"], "institutions": [{"nb": "Institutt for produktdesign", "en": "Department of Product Design"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+This bachelor project examines how Roamio's existing social features could be designed to support interaction between digital nomads across different locations. Building on earlier user research and the existing design concept, the project analyses Events, Community and Contacts and explores how they could form a more coherent social experience.
+
+The design process involved reviewing relevant research and existing platforms, developing wireframes and interaction flows, and conducting an informal walkthrough with a fellow student. The project resulted in refined interface proposals and an interactive mobile prototype developed using Superapp.dev. The current implementation includes event browsing and selected event-related interactions, using local sample data rather than a live backend. Community, Contacts and full messaging remain areas for further development.
+
+The evaluation was limited to one informal session and did not involve participants recruited specifically as digital nomads. The project therefore does not establish whether Roamio improves social connection or reduces loneliness. Its main contribution is a more developed design proposal showing how the platform's existing features could work together. Further evaluation with digital nomads is needed to determine whether the proposed interactions meet their needs.
+
+
+## Sakana Jakken
+Historikk-ID: 5370
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeBachelor
+Forfattere: Kristin Støren Wigum, Hoogstad, David Adrian Silvergieter
+
+Metadata: {"source": "NVA", "id": "01a230681596-29689a44-9e8c-44df-8ad5-57cb58455831", "url": "https://api.nva.unit.no/publication/01a230681596-29689a44-9e8c-44df-8ad5-57cb58455831", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "28"}, "created": "2026-12-01T07:00:57.366068683Z", "modified": "2026-12-01T07:00:58.382188515Z", "authors": ["Kristin Støren Wigum", "Hoogstad, David Adrian Silvergieter"], "institutions": [{"nb": "Institutt for produktdesign", "en": "Department of Product Design"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Sakana jakken er spesiell, men ikke på grunn av dens passform, lukkemekanisme eller kontrast knappene av metall. Det som gjør jaken spesiell er stoffet. Dette stoffets fiber er ulovlig å høste i Norge. Dette fibret er Hamp. 
+
+Etter en lang undersøkelse om klesfibre og den livssyklus, kom jeg fram til at Hamp er det mest miljøvennlige. Denne jakken er skapt for å sette lys på fibretes styrker og dens skjønnhet, noe som har blitt satt i skyggen av dens misforstående historikk.
+
+
+## Kunnskap i Danmark, Sverige og England - 1970-2030. En Diskursanalyse
+Historikk-ID: 5374
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Turid Løyte Harboe., Jan Christian Lian.
+
+Metadata: {"source": "NVA", "id": "01a230676ee3-28cd6592-59bf-4905-a292-e8a7810eba00", "url": "https://api.nva.unit.no/publication/01a230676ee3-28cd6592-59bf-4905-a292-e8a7810eba00", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-01T07:00:14.691333358Z", "modified": "2026-12-01T07:00:15.464896647Z", "authors": ["Turid Løyte Harboe.", "Jan Christian Lian."], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne oppgavens formål er å undersøke kunnskapsdiskursen og hvordan den fremkommer i prosessdokumenter knyttet til læreplaner i Sverige, Danmark og England i tidsperioden 1970-2030. Dette gjøres ved å undersøke uttalelser som omtaler kunnskap og læring knyttet til grunnskolenivå. Tolkningene av uttalelsene vil sees i lys av de ideologiske tradisjonene kommunitarisme og neoliberalisme, med et fokus på å trekke frem momenter som ansees å ha en tilknytning til disse tradisjonene.
+Teorien for oppgaven omhandler plassen kommunitarisme og neoliberalisme har i oppgaven og undersøkelsesfeltet. Det blir også løftet frem teorier og tanker knyttet til ideologi, kunnskap og diskurs og hvordan disse blir forstått og brukt i oppgaven. Det tas bruk av en diskursanalytisk tilnærming i oppgaven, basert på en foucaultiansk tradisjon. Tilnærmingen tar bruk av utvalgte, etablerte begreper fra diskursfeltet. Analysen er delt i tre hoveddeler knyttet til tidsperiodene dokumentene tilhører, og blir behandlet kronologisk. Gjennom drøftingen er fokuset på de diskursive momentene som tolkes å fremtre i uttalelsene fra analysen. Tolkningene drøftes i lys av teori om prosessdokumentene, landområdene og noen fremtredende begreper. Gjennomgangen i drøftingen gjøres delvis kronologisk, for å utdype omkring den røde tråden som går gjennom oppgaven, men noen sammenligninger og sammenhenger mellom uttalelser og forhold knyttet til prosessdokumentene fremtrer. Formålet med oppgaven er ikke å beskrive hendelsesforløpet, men å skape et klarere, helhetlig bilde av kunnskapsdiskursen.
+Avslutningen tar for seg de diskursive momentene som fremtrer i analysen og tolkningen, og forsøker å gi et oppsummerende bilde på deres posisjon og betydning. I denne oppgaven sees individualisme og «fellesskap» som diskursive momenter, og dette blir sett i sammenheng med ideen om «eleven», som en konkret person og som en postulert del av fellesskapet.
+
+## Bruk av fedmemedikamenter blant pasienter operert med Roux-en-Y gastrisk bypass eller sleeve gastrektomi i Helse Midt-Norge i perioden 2010–2015
+Historikk-ID: 5379
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Sandvik, Jorunn, Svennevik, Sara
+
+Metadata: {"source": "NVA", "id": "01a23067596f-84a3c828-cedd-4419-81c8-d7a84aa05cf3", "url": "https://api.nva.unit.no/publication/01a23067596f-84a3c828-cedd-4419-81c8-d7a84aa05cf3", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T07:00:09.198624964Z", "modified": "2026-12-01T07:00:13.363658229Z", "authors": ["Sandvik, Jorunn", "Svennevik, Sara"], "institutions": [{"nn": "Noregs teknisk-naturvitskaplege universitet", "nb": "Norges teknisk-naturvitenskapelige universitet", "en": "Norwegian University of Science and Technology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Bakgrunn
+Fedme er en kronisk, residiverende og multifaktoriell sykdom forbundet med betydelig sykdomsbyrde, redusert livskvalitet og økt mortalitet. Ved alvorlig fedme er Roux-en-Y gastrisk bypass (RYGB) og sleeve gastrektomi (SG) veletablerte og effektive behandlingsmetoder. Selv om fedmekirurgi gir betydelig vektreduksjon hos mange pasienter, vil enkelte oppleve utilstrekkelig vekttap eller sekundær vektoppgang og ha behov for ytterligere behandling. Til tross for økende bruk av farmakologisk fedmebehandling er kunnskapsgrunnlaget om bruk av slike legemidler etter RYGB og SG begrenset. 
+
+Formålet med denne studien er å undersøke og sammenligne bruk av fedmemedikamenter 
+10–15 år etter RYGB og SG, samt å undersøke faktorer assosiert med slik legemiddelbruk.
+
+Metode
+I denne studien ble data fra 685 pasienter som deltok i tverrsnittsstudien Bariatric Surgery Observation Study Part 2 (BAROBS2), analysert. Studiepopulasjonen bestod av pasienter som hadde gjennomgått RYGB eller SG i perioden 2010–2015 ved St. Olavs hospital, Namsos sykehus og Ålesund sjukehus. Data ble innhentet gjennom spørreskjema, blodprøver og kliniske undersøkelser i perioden 2023–2025.
+
+Resultater
+I løpet av de 10–15 årene etter fedmekirurgi hadde om lag to av fem pasienter brukt minst ett fedmemedikament. Bruken var høyere blant pasienter som hadde gjennomgått SG enn blant pasienter som hadde gjennomgått RYGB og høyere blant kvinner enn menn. 
+
+Konklusjon
+En betydelig andel av pasientene som hadde gjennomgått RYGB eller SG, hadde brukt eller brukte fedmemedikamenter i løpet av de 10–15 årene etter operasjon. Funnene understreker betydningen av langsiktig og individuelt tilpasset oppfølging etter fedmekirurgi. 
+
+## A Space Journey
+Historikk-ID: 5576
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ingvild Isaksen 
+
+Metadata: {"source": "NVA", "id": "01a22cf641d5-d4f4dfc8-1925-4c8a-ab78-a79d161acbc1", "doi": "https://arkivet.space/about-the-work", "url": "https://api.nva.unit.no/publication/01a22cf641d5-d4f4dfc8-1925-4c8a-ab78-a79d161acbc1", "publication_date": {"year": "2020", "type": "PublicationDate"}, "created": "2026-11-30T14:57:45.941183917Z", "modified": "2026-11-30T15:10:08.045803127Z", "authors": ["Ingvild Isaksen "], "institutions": [{"nb": "Høgskolen i Østfold", "en": "Østfold University of Applied Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+A Space Journey is an intimate experience between you and the space you choose to go on the journey with, and for a brief moment to the world outside you both. However it is also a story of how places affect us, the process of letting go of a place dear to us and how these places can live on with us if we invite them to. 
+
+This performance is a physical and imaginary experience shifting between being a story, a workshop and a reflection of the space you find yourself in. You are led through your own room via a written guide,  following steps with various sensing exercises inviting you to touch, translate, move, and be moved by your surroundings. Gradually a meeting point of several spaces around and within you emerge. 
+
+Be ready for a surprise! 
+
+Journeys are not available at the moment, but you can try the test-run.
