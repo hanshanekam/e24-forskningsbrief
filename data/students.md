@@ -1,131 +1,134 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-04T05:57:03.569429+00:00
+Innhentet: 2026-12-05T14:21:52.827591+00:00
 
 ```json
 {
-  "collected_at": "2026-12-04T05:57:03.569429+00:00",
-  "period_start": "2026-12-01",
-  "period_end": "2026-12-04",
+  "collected_at": "2026-12-05T14:21:52.827591+00:00",
+  "period_start": "2026-12-02",
+  "period_end": "2026-12-05",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1416,
-      "unique_downloaded": 1416,
+      "reported": 1519,
+      "unique_downloaded": 1519,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 2523,
-      "unique_downloaded": 2523,
+      "reported": 2400,
+      "unique_downloaded": 2400,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 1479,
-      "unique_downloaded": 1479,
+      "reported": 1586,
+      "unique_downloaded": 1586,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 253,
-      "unique_downloaded": 253,
+      "reported": 325,
+      "unique_downloaded": 325,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 5671,
-  "matched_existing_or_duplicate": 4830,
+  "source_records": 5830,
+  "matched_existing_or_duplicate": 4865,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2715,
-  "new_history_ids": 841,
+  "unique_in_batch": 2657,
+  "new_history_ids": 965,
   "categories": {
-    "A_new_research": 306,
-    "B_newly_registered": 541,
-    "C_student_works": 55,
-    "D_archive": 1813
+    "A_new_research": 360,
+    "B_newly_registered": 580,
+    "C_student_works": 63,
+    "D_archive": 1654
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 699,
-    "Eldre studentarbeid": 61,
-    "Ikke prioritert publikasjonstype": 1053
+    "Eldre arbeid eller metadataoppdatering": 558,
+    "Eldre studentarbeid": 60,
+    "Ikke prioritert publikasjonstype": 1036
   },
   "publication_types": {
-    "article": 179,
-    "AcademicArticle": 829,
-    "ReportResearch": 96,
-    "ProfessionalArticle": 93,
-    "preprint": 23,
-    "dissertation": 5,
-    "AcademicChapter": 126,
-    "review": 5,
-    "software": 5,
-    "ReportWorkingPaper": 8,
-    "data-paper": 1,
-    "dataset": 6,
-    "AcademicMonograph": 12,
+    "article": 243,
+    "ReportResearch": 92,
+    "AcademicArticle": 714,
+    "DegreePhd": 40,
+    "dissertation": 9,
+    "preprint": 35,
+    "retraction": 2,
     "book-chapter": 8,
-    "report": 4,
-    "other": 4,
-    "DegreePhd": 35,
-    "DataSet": 10,
-    "book": 1,
+    "ReportWorkingPaper": 11,
+    "data-paper": 1,
+    "dataset": 8,
+    "review": 5,
+    "software": 7,
+    "AcademicChapter": 112,
+    "ProfessionalArticle": 80,
+    "DataSet": 8,
     "conference-paper": 4,
-    "BookAnthology": 37,
-    "AcademicLiteratureReview": 27,
-    "ReportBasic": 7,
+    "report": 2,
+    "other": 2,
+    "AcademicMonograph": 15,
+    "BookAnthology": 40,
+    "AcademicLiteratureReview": 26,
     "ReportPolicy": 8,
+    "ReportBasic": 9,
+    "NonFictionChapter": 12,
     "StudyProtocol": 2,
-    "NonFictionMonograph": 4,
-    "NonFictionChapter": 6,
-    "DegreeMaster": 109,
-    "DegreeBachelor": 7,
-    "ConferenceLecture": 248,
-    "MediaPodcast": 17,
-    "Lecture": 232,
-    "MediaReaderOpinion": 9,
+    "NonFictionMonograph": 2,
+    "DegreeMaster": 121,
+    "DegreeBachelor": 2,
+    "MediaInterview": 79,
+    "Lecture": 214,
+    "MediaPodcast": 73,
+    "MediaReaderOpinion": 13,
     "OtherPresentation": 120,
-    "erratum": 2,
-    "MediaInterview": 104,
-    "JournalLetter": 17,
-    "JournalLeader": 11,
-    "PopularScienceArticle": 43,
-    "MediaFeatureArticle": 111,
-    "MediaBlogPost": 13,
-    "JournalReview": 4,
-    "ConferencePoster": 36,
+    "ConferenceLecture": 215,
+    "MediaFeatureArticle": 122,
+    "JournalLeader": 13,
+    "JournalLetter": 9,
+    "PopularScienceArticle": 29,
+    "JournalReview": 3,
     "MediaParticipationInRadioOrTv": 19,
     "ConferenceReport": 4,
-    "Introduction": 4,
-    "conference-abstract": 3,
-    "Textbook": 7,
-    "ExhibitionProduction": 9,
-    "MusicPerformance": 6,
-    "MovingPicture": 2,
+    "ConferencePoster": 33,
+    "ExhibitionProduction": 11,
+    "VisualArts": 5,
+    "MediaBlogPost": 12,
+    "PerformingArts": 5,
+    "MusicPerformance": 5,
+    "editorial": 3,
     "ConferenceAbstract": 6,
-    "ExhibitionCatalogChapter": 5,
-    "TextbookChapter": 2,
+    "Textbook": 7,
+    "ExhibitionCatalogChapter": 2,
+    "TextbookChapter": 5,
     "Encyclopedia": 1,
     "ExhibitionCatalog": 1,
-    "EncyclopediaChapter": 1,
-    "PerformingArts": 4,
-    "PopularScienceMonograph": 1,
-    "PopularScienceChapter": 2,
-    "editorial": 3,
-    "VisualArts": 2,
+    "PopularScienceChapter": 1,
+    "Introduction": 5,
     "JournalCorrigendum": 1,
-    "Map": 1,
+    "Map": 2,
+    "MovingPicture": 2,
     "CaseReport": 1,
-    "peer-review": 2
+    "peer-review": 5,
+    "erratum": 1,
+    "PopularScienceMonograph": 2,
+    "JournalIssue": 1,
+    "OtherArtisticOutput": 4,
+    "EncyclopediaChapter": 1,
+    "book-review": 1,
+    "supplementary-materials": 1
   },
-  "research_candidates": 847,
-  "student_candidates": 55,
-  "research_candidates_without_abstract": 295,
+  "research_candidates": 940,
+  "student_candidates": 63,
+  "research_candidates_without_abstract": 329,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -184,6 +187,7 @@ Type: DegreeMaster
 Forfattere: Kille, Benjamin, Arntsen, Stian Fagerli, Knudsen, Johan, Skorstad, Skjalg
 
 Metadata: {"source": "NVA", "id": "01a2358db922-795cf87e-b4ca-4257-b06a-b3d20e876309", "url": "https://api.nva.unit.no/publication/01a2358db922-795cf87e-b4ca-4257-b06a-b3d20e876309", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-02T07:00:10.145984758Z", "modified": "2026-12-02T07:00:14.183685040Z", "authors": ["Kille, Benjamin", "Arntsen, Stian Fagerli", "Knudsen, Johan", "Skorstad, Skjalg"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda71a4-ebb63f75-4c60-41f2-8fcc-f727cda4e2ac", "url": "https://api.nva.unit.no/publication/01a23fda71a4-ebb63f75-4c60-41f2-8fcc-f727cda4e2ac", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-04T07:00:10.266081382Z", "modified": "2026-12-04T07:00:15.583833477Z", "authors": ["Kille, Benjamin", "Arntsen, Stian Fagerli", "Knudsen, Johan", "Skorstad, Skjalg"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Maskinlæring brukes i økende grad som beslutningsstøtte i banksektoren, blant annet til prediksjon av kundefrafall. Moderne svartboksmodeller kan oppnå høy prediktiv ytelse, men deres manglende transparens kan svekke tillit og skape utfordringer knyttet til regelverk som General Data Protection Regulation (GDPR) og EUs KI-forordning. Forklarbar kunstig intelligens (XAI) forsøker å løse disse utfordringene gjennom to hovedparadigmer: post-hoc-metoder, som brukes til å forklare svartboksmodeller i etterkant av prediksjonen, og glassboksmodeller, som er implisitt forklarbare. Denne masteroppgaven sammenligner disse paradigmene i lys av kundefrafallsprediksjon. I tillegg undersøker den hvordan finansrådgivere opplever sammensatte forklaringer basert på variabelbidrag og kontrafaktiske forslag.
 
@@ -192,6 +196,17 @@ I samarbeid med SpareBank 1 SMN utviklet vi en XAI-pipeline og evaluerte fire kl
 EBM oppnådde konkurrerende resultater med svartboksmodellene på de viktigste metrikkene for begge datasettene, mens logistisk regresjon presterte betydelig svakere på autentisk data. Forklaringsanalysen viste at enighet og stabilitet i større grad var avhengig av modellstruktur enn forklaringsparadigme. Ikke-lineære modeller produserte likere variabelrangeringer seg imellom enn med logistisk regresjon, og EBM ga de mest stabile globale rangeringene under stratifisert 5-fold kryssvalidering. I brukertesten vurderte rådgiverne forklaringene hovedsakelig ut fra hvor handlingsrettede og realistiske de kontrafaktiske forslagene var. På autentisk data foretrakk rådgiverne EBM med DiCE ovenfor XGBoost med SHAP og DiCE. På syntetisk data var preferansene mer balanserte og i større grad avhengige av den enkelte kundeinstansen.
 
 Masteroppgaven viser at enkelte glassboksmodeller med høy kapasitet, som EBM, evner både konkurransedyktig prediktiv ytelse og transparente forklaringer for prediksjon av kundefrafall i banksektoren. Den viser også at forklaringenes praktiske verdi for rådgivere i mindre grad avhenger av selve forklaringsparadigmet, og i større grad av hvor gjennomførbare de kontrafaktiske forslagene er.
+
+## The Macroeconomic Effects of Declining Petroleum Investment in Norway
+Historikk-ID: 8564
+Kategori: C – Studentarbeid
+Nøkkelordscore: 8
+Type: DegreeMaster
+Forfattere: Nora Vestgården Berg, Sofie Constance Tunsberg Sandvik
+
+Metadata: {"source": "NVA", "id": "01a2412f2d63-00e26334-584f-4234-af06-5c15fc432173", "url": "https://api.nva.unit.no/publication/01a2412f2d63-00e26334-584f-4234-af06-5c15fc432173", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-04T13:12:20.579887204Z", "modified": "2026-12-04T13:37:58.068278384Z", "authors": ["Nora Vestgården Berg", "Sofie Constance Tunsberg Sandvik"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+The transition to a low-carbon economy is expected to reduce the importance of petroleum activities in many resource-rich countries. This thesis examines the macroeconomic consequences of declining oil and gas investment in Norway, with a particular focus on mainland economic activity. Using Jordà’s (2005) Local Projection methodology and quarterly Norwegian data, with a baseline estimation sample covering 1991Q1-2019Q4, the study estimates the dynamic effects of a negative oil investment shock on mainland GDP, unemployment, gross fixed capital formation and total industry output. In addition, a stylized scenario analysis is used to illustrate the implications of a gradual 30 percent reduction in petroleum investment. The results suggest that lower oil investment is associated with weaker mainland GDP and higher unemployment, while the responses of gross fixed capital formation and total industry output are more uncertain. Overall, the findings suggest that petroleum investment remains closely linked to economic activity in Norway and that a gradual transition may help limit economic adjustment costs.
 
 ## Consumers' Perceived Authenticity of Brand Activism: A Persuasion Knowledge Perspective
 Historikk-ID: 7633
@@ -204,34 +219,17 @@ Metadata: {"source": "NVA", "id": "01a23c638875-376a2ccc-9437-4ec6-8c34-7f9d6bd8
 
 The role of brands in society has undergone a significant transformation through the years, shifting from neutral market players to active participants in social, political, and environmental causes. In response to growing pressures, they have engaged in sociopolitical activism in various forms, from small acts such as social media tweets, to large-scale initiatives such as CEO rebellion against Trump advisory councils and Levi’s Pride Month 2025 campaign. These efforts are examples of brand activism, “business efforts to promote, impede, or direct social, political, economic and/or environmental reform with the desire to improve society” (Sarkar and Kotler, 2018). The defining characteristic of brand activism is its focus on partisan causes (Vredenburg et al., 2020) such as gender equality, abortion, LGBTQIA+. This is because corporate social responsibility (CSR) is no longer enough, businesses are trusted with tackling societal problems and expected to take a stance when faced with a political or controversial issue (Edelman, 2022; Edelman, 2024).
 
-## Financial valuation of Norsk Kjernekraft AS and the potential of small modular nuclear reactors
-Historikk-ID: 6648
-Kategori: C – Studentarbeid
-Nøkkelordscore: 6
-Type: DegreeMaster
-Forfattere: Konrad Samuelsen, Nikolai André Sælid Karlsen
-
-Metadata: {"source": "NVA", "id": "01a2315edcd1-7a4795e4-a492-4743-9d05-0504538f942b", "url": "https://api.nva.unit.no/publication/01a2315edcd1-7a4795e4-a492-4743-9d05-0504538f942b", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T11:30:30.224981418Z", "modified": "2026-12-01T11:35:03.252994495Z", "authors": ["Konrad Samuelsen", "Nikolai André Sælid Karlsen"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This thesis assesses the ï¬nancial viability of Norsk Kjernekraft AS (NK), the first private company pursuing a subsidy-free small modular reactor (SMR) program in Norway. As Norwegian hydropower nears its development limit and demand for firm, low-carbon power rises, the central question is whether NK's announced ten-SPV program is value-accretive at NK's 40 percent equity stake without public support, and under what conditions that viability holds.
- 
-The program comprises ten special-purpose vehicles (SPVs): thirty-eight BWRX-300 reactors along the Norwegian coast and one SEALER-55 reactor on Svalbard. Free cash flows are modeled for each SPV and aggregated to the holding company using a sum-of-the-parts approach. Cost assumptions are anchored to the BWRX-300 final investment decision and adjusted for Wright's Law learning effects across the global fleet. The discount rate follows a three-phase WACC that explicitly prices first-of-a-kind execution risk. The base case is stress-tested using discrete scenarios, a Monte Carlo simulation, and an additive real-options layer, with results triangulated against adjusted present value (APV), economic value added (EVA), and a value-cost-ratio (VCR) lens. 
-
-The base-case NK equity value is NOK 27,978 million, rising to NOK 34,711 million when the compound abandonment option is included and falling to NOK 22,191 million on a probability-weighted basis. APV and EVA serve as cross-checks rather than additive components, and the valuation remains positive across all methods. The Monte Carlo simulation estimates the probability of a positive outcome near 90 percent, and every SPV has a value-cost ratio above one, with the portfolio at 1.26x. Learning rates, power prices, construction costs, and financing conditions are the primary value drivers. 
-
-The program is value-accretive without subsidies, provided the realized PPA price, the cost of capital, and the global learning rate remain within their documented ranges, supported by long-term bilateral power purchase agreements and cost reductions from standardized, repeated deployments. The principal residual exposures are the NOK 139 billion equity raise, construction and regulatory execution, and four spillover risks held outside the discounted-cash-flow construct. Overall, NK's announced SMR portfolio has the potential to create substantial shareholder value if the company executes its planned fleet strategy. 
-
-## Arbeidsalliansen i systemperspektiv: Hvordan oppfatter PP-rådgivere det å jobbe systemrettet i samarbeid med skoler og barnehager?
+## Arbeidsalliansen i systemperspektiv - Hvordan oppfatter PP-rådgivere det å jobbe systemrettet i samarbeid med skoler og barnehager?
 Historikk-ID: 7564
 Kategori: C – Studentarbeid
 Nøkkelordscore: 6
 Type: DegreeMaster
-Forfattere: Karl Henrik Storhaug Reinås, Ekaterina Ryabova, Ivar Bråten
+Forfattere: Karl Henrik Storhaug Reinås, Ivar Bråten
 
 Metadata: {"source": "NVA", "id": "01a23db05fc6-f863439e-d0b3-428c-9fac-d7d450a95b36", "url": "https://api.nva.unit.no/publication/01a23db05fc6-f863439e-d0b3-428c-9fac-d7d450a95b36", "publication_date": {"month": "8", "year": "2021", "type": "PublicationDate", "day": "1"}, "created": "2026-12-03T20:54:58.754122499Z", "modified": "2026-12-03T21:04:36.317308360Z", "authors": ["Karl Henrik Storhaug Reinås", "Ekaterina Ryabova", "Ivar Bråten"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "019c929405a1-56e3a02a-5574-4bec-aa91-5051e7683004", "url": "https://api.nva.unit.no/publication/019c929405a1-56e3a02a-5574-4bec-aa91-5051e7683004", "publication_date": {"year": "2021", "type": "PublicationDate"}, "created": "2026-02-25T02:15:00.257869756Z", "modified": "2026-12-04T12:30:38.487020680Z", "authors": ["Karl Henrik Storhaug Reinås", "Ivar Bråten"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "modified_since"}
 
-Behovet for og ønsket om systemrettet rådgivning ser ut til å øke, men innenfor PPtjenesten jobber PP-rådgivere likevel mest individuelt. Vi ville undersøke hvorvidt PPrådgivere ønsket mer systemrettet arbeid i samarbeid med skoler og barnehager. Vi satte fokus på noen av de spesifikke deltemaene som inngår i PP-rådgiveres opplevelse av å jobbe systemrettet med ansatte i barnehager og skoler. I undersøkelsen var disse deltemaene arbeidsalliansen, PP-rådgivernes opplevde kompetanse og støtte, samt opplevelser av samarbeidet med ansatte i skoler og barnehager. Ved å benyttet et forklarende sekvensielt blandet metodedesign der kvalitative intervjuer brukes til å utdype resultatene fra en kvantitativ spørreskjemaundersøkelse, har vi tatt utgangspunkt i problemstilling: Hvordan oppfatter PP-rådgivere det å jobbe systemrettet i samarbeid med skoler og barnehager? I spørreundersøkelsen deltok 157 PP-rådgivere (21 menn og 136 kvinner) med erfaringen fra 0.5 til 35 år. I den semistrukturerte intervjuundersøkelsen deltok fem kvinnelige PP-rådgivere som hadde erfaring med å jobbe systemrettet fra 8 til 12 år. Resultatene viste at PP-rådgiverne ønsket å jobbe mer systemrettet, men de også uttrykte et
-ønske om å beholde et visst fokus på individrettet arbeid. Selv om det var ulike måter å forstå systemarbeid på, hadde informantene i intervjuene en felles forståelse av at systemarbeid handlet om et gruppenivå heller enn arbeid med enkeltbarn. I sin forståelse av arbeidsalliansen la PP-rådgiverne vekt på å skape felles mål for å oppnå et godt samarbeid, og tillit ble ansett som viktig i samarbeidet med skoler og barnehage. Til slutt fant vi en sammenheng mellom vektlegging av arbeidsallianse og opplevd kompetanse og opplevd støtte i spørreundersøkelsen. Både opplevd kompetanse og opplevd støtte predikerte hver for seg en sterkere vektlegging av arbeidsalliansen. Intervjuene støttet også oppunder en slik forståelse. Funnene om at økt kompetanse på og støtte for å drive systemrettet arbeid bidro til en økt vektlegging av arbeidsalliansen, noe som kunne tyde på hvor viktig arbeidsalliansen ser ut til å være hvis man skal lykkes med systemarbeid. Resultatene fra dette prosjektet kan danne bakgrunn for videre forskning på følgende områder: 1) relasjonskompetanse i systemrettet arbeid med fokus på arbeidsalliansen mellom PP-tjenesten og skoler og barnehager; 2) hvordan opplevd kompetanse og opplevd støtte fra ledelse og kolleger i PP-tjenesten henger sammen med økt vektlegging av arbeidsalliansen og 3) holdninger til og forståelsen av systemrettet arbeid hos ansatte i barnehager og skoler for å kunne få et mer helhetlig bilde.
+Behovet for og ønsket om systemrettet rådgivning ser ut til å øke, men innenfor PP-tjenesten jobber PP-rådgivere likevel mest individuelt. Vi ville undersøke hvorvidt PP-rådgivere ønsket mer systemrettet arbeid i samarbeid med skoler og barnehager. Vi satte fokus på noen av de spesifikke deltemaene som inngår i PP-rådgiveres opplevelse av å jobbe systemrettet med ansatte i barnehager og skoler. I undersøkelsen var disse deltemaene arbeidsalliansen, PP-rådgivernes opplevde kompetanse og støtte, samt opplevelser av samarbeidet med ansatte i skoler og barnehager. Ved å benyttet et forklarende sekvensielt blandet metodedesign der kvalitative intervjuer brukes til å utdype resultatene fra en kvantitativ spørreskjemaundersøkelse, har vi tatt utgangspunkt i problemstilling: Hvordan oppfatter PP-rådgivere det å jobbe systemrettet i samarbeid med skoler og barnehager? I spørreundersøkelsen deltok 157 PP-rådgivere (21 menn og 136 kvinner) med erfaringen fra 0.5 til 35 år. I den semistrukturerte intervjuundersøkelsen deltok fem kvinnelige PP-rådgivere som hadde erfaring med å jobbe systemrettet fra 8 til 12 år. Resultatene viste at PP-rådgiverne ønsket å jobbe mer systemrettet, men de også uttrykte et ønske om å beholde et visst fokus på individrettet arbeid. Selv om det var ulike måter å forstå systemarbeid på, hadde informantene i intervjuene en felles forståelse av at systemarbeid handlet om et gruppenivå heller enn arbeid med enkeltbarn. I sin forståelse av arbeidsalliansen la PP-rådgiverne vekt på å skape felles mål for å oppnå et godt samarbeid, og tillit ble ansett som viktig i samarbeidet med skoler og barnehage. Til slutt fant vi en sammenheng mellom vektlegging av arbeidsallianse og opplevd kompetanse og opplevd støtte i spørreundersøkelsen. Både opplevd kompetanse og opplevd støtte predikerte hver for seg en sterkere vektlegging av arbeidsalliansen. Intervjuene støttet også oppunder en slik forståelse. Funnene om at økt kompetanse på og støtte for å drive systemrettet arbeid bidro til en økt vektlegging av arbeidsalliansen, noe som kunne tyde på hvor viktig arbeidsalliansen ser ut til å være hvis man skal lykkes med systemarbeid. Resultatene fra dette prosjektet kan danne bakgrunn for videre forskning på følgende områder: 1) relasjonskompetanse i systemrettet arbeid med fokus på arbeidsalliansen mellom PP-tjenesten og skoler og barnehager; 2) hvordan opplevd kompetanse og opplevd støtte fra ledelse og kolleger i PP-tjenesten henger sammen med økt vektlegging av arbeidsalliansen og 3) holdninger til og forståelsen av systemrettet arbeid hos ansatte i barnehager og skoler for å kunne få et mer helhetlig bilde.
 
 ## Does Country-by-Country Reporting Reduce Multinational Tax Avoidance? Evidence from Effective Tax Rates Around CbCR Implementation
 Historikk-ID: 7818
@@ -276,39 +274,40 @@ changes in tax avoidance proxies, rather than direct evidence on the geographic 
 
 
 
-## Evaluating Spiking Motion Compensation and Integrated Trajectory Prediction for Energy Efficient RGB Event Object Detection
-Historikk-ID: 5376
+## Development and Characterization of a Laboratory Spray-Quench System for Controlled Heat-Treatment Studies of Aluminium Alloys
+Historikk-ID: 8983
 Kategori: C – Studentarbeid
-Nøkkelordscore: 5
+Nøkkelordscore: 6
 Type: DegreeMaster
-Forfattere: Zelek, John, Haddow, Pauline, Schøyen, Edvard, Jensen, Kristian Vaula
+Forfattere: Tronvoll, Sigmund Arntsønn, Sariyarlioglu, Eren Can, Svendsen, Ole Johan
 
-Metadata: {"source": "NVA", "id": "01a2306760c3-4fcd13c5-bb75-4097-b0d3-4eb383a1a977", "url": "https://api.nva.unit.no/publication/01a2306760c3-4fcd13c5-bb75-4097-b0d3-4eb383a1a977", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-01T07:00:11.074695833Z", "modified": "2026-12-01T07:00:14.845600747Z", "authors": ["Zelek, John", "Haddow, Pauline", "Schøyen, Edvard", "Jensen, Kristian Vaula"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda92ea-7e4bd8b0-f03d-4ba5-b82a-92a9e80152a3", "url": "https://api.nva.unit.no/publication/01a23fda92ea-7e4bd8b0-f03d-4ba5-b82a-92a9e80152a3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "04"}, "created": "2026-12-04T07:00:18.794473460Z", "modified": "2026-12-04T07:00:19.538558874Z", "authors": ["Tronvoll, Sigmund Arntsønn", "Sariyarlioglu, Eren Can", "Svendsen, Ole Johan"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Persepsjonssystemer for autonome kjøretøy må kunne oppdage andre trafikanter og forutsi hvordan de vil bevege seg, samtidig som kravene til responstid og energibruk på ressursbegrenset maskinvare overholdes. Konvensjonelle kameraer fanger opp tekstur og detaljer i bildet som objektgjenkjenning er avhengig av. De registrerer imidlertid bilder med en fast bildefrekvens og fungerer dårligere ved raske bevegelser og svært krevende lysforhold. Hendelsesbaserte kameraer fungerer derimot godt under raske bevegelser og krevende lysforhold, fordi de har en tidsoppløsning på mikrosekundnivå og stort dynamisk omfang. Hendelsesdataene er derimot glisne og inneholder ingen informasjon om det absolutte lysnivået, og det er derfor naturlig å kombinere de to sensortypene. Eksisterende fusjonsmetoder omformer imidlertid den asynkrone hendelsesstrømmen til tette tensorer, noe som fører til at den detaljerte tidsinformasjonen går tapt. De estimerer dessuten bevegelse for å justere hendelsene til tidspunktet for RGB-bildet, men forkaster deretter estimatet og beregner bevegelsen på nytt i et separat sporingssteg.
+De mekaniske egenskapene til aluminiumslegeringer i 2xxx-, 6xxx- og 7xxx-serien påvirkes i stor grad av eventuell varmebehandling og de tilhørende bråkjølingsparameterne. For å muliggjøre systematiske undersøkelser av hvordan kjølehastighet påvirker materialegenskaper under kontrollerte laboratorieforhold, er det utviklet en bråkjølingsrigg gjennom et samarbeid mellom Hydro Aluminium og Institutt for Maskinteknikk og Produksjon ved Norges teknisk-naturvitenskapelige universitet (NTNU). Dette arbeidet har fokusert på videreutvikling og karakterisering av systemet, med særlig vekt på temperaturuniformitet under oppvarming, kjøleytelse, kjøleuniformitet og fremtidig styrt kontroll ved pulsbreddemodulert (PWM) spraykjøling.
+Flere endringer ble implementert og deres effekt målt og vurdert gjennom ulike eksperiment. Temperaturuniformitet under oppvarming ble undersøkt ved hjelp av termisk avbildning av endrede prøvegeometrier, mens kjøleprosessen ble karakterisert ved hjelp av termoelementer, vannstrømningsmålinger, PWM-kartleggingseksperimenter og mekanisk karakterisering av varmebehandlede prøver av 6005-aluminiumslegeringen. Innvirkningen av dysekonfigurasjon, overlapp mellom sprayer, vanntrykk, vannmengde, PWM-frekvens og pulsbreddeforhold (duty cycle) ble undersøkt. Mikrohardhetsmålinger og strekkprøver ble gjennomført for å vurdere systemets egnethet for fremtidige undersøkelser av mekaniske egenskaper.
+Resultatene viste at de modifiserte prøvegeometriene ga betydelig forbedret temperaturuniformitet under oppvarming ved å redusere temperaturgradientene i lengderetningen på den midtre delen av prøvestykket. Ved å montere spraydysene direkte til ventilene ble PWM-reguleringen betydelig forbedret; vannpulsene ble i vesentlig mindre grad dempet. Innenfor det praktiske arbeidsområdet til Bürkert-ventilene viste kjølehastigheten seg å være hovedsakelig avhengig av duty cycle, mens PWM-frekvensen hadde relativt liten innvirkning. Kjølehastigheter over 200 °C/s ble oppnådd under flere tester. Undersøkelser av kjøleuniformitet viste at overlappende spraystråler økte kjøleintensiteten, men samtidig gjorde kjølefeltet mer komplekst. Mikrohardhetsmålingene viste liten eller ingen følsomhet for kjølehastighet, og resultatene fra strekkprøvene ble sannsynligvis påvirket av usikkerheter under varmebehandlingen som fulgte etter bråkjøling. Det var derfor ikke mulig å trekke noen sikre konklusjoner om hvor følsom 6005-legeringen er for bråkjølingshastigheten.
+Arbeidet etablerer et forbedret eksperimentelt labutstyr for fremtidige studier av bråkjøling av aluminiumslegeringer og danner et grunnlag for videre implementering av mer avansert sprayutstyr og lukket sløyfe-regulering av kjølehastighet.
 
-Denne oppgaven presenterer SMCM-MCFNet, en detektor som kombinerer bildeinformasjon fra RGB-bildet med bevegelsesinformasjon fra hendelsesdataene i én felles YOLOX-backbone. Arkitekturen bygger på to sentrale designvalg. For det første utføres bevegelseskompensasjonen direkte på den glisne hendelsesstrømmen ved hjelp av en modul basert på spiking nevrale nettverk. For det andre gjenbrukes bevegelsesfeltet i detektoren for å forutsi objektenes bevegelser på kort sikt. Bevegelsesfeltet forkastes dermed ikke, og trenger heller ikke beregnes på nytt i en separat sporingsmodell. Arkitekturen bygger på en strukturert litteraturgjennomgang og evalueres på DSEC-Detection ved å sammenligne den med en RGB-baseline og etablerte metoder for fusjon av RGB- og hendelsesdata.
-
-På valideringssettet til DSEC-Detection oppnår fusjonsmodellen en mean average precision på 0.416, målt over intersection-over-union-terskler fra 0,5 til 0.95. RGB-baselinen oppnår til sammenligning 0.389. Modellen forutsier samtidig bevegelsesbanen til hvert oppdaget objekt 250 ms frem i tid, med en gjennomsnittlig forskyvningsfeil på 4.17 piksler. Til sammenligning har en prediktor basert på konstant hastighet en gjennomsnittlig forskyvningsfeil på 12.17 piksler. Ved å gjenbruke det samme bevegelsesestimatet til både deteksjon og prediksjon, i stedet for å utføre oppgavene med separate modeller koblet i serie, reduseres beregningskostnaden med omtrent halvparten. Dette gjør det også mulig å varsle om forestående kollisjoner tidligere enn med objektdeteksjon alene. Resultatene på PEOD-datasettet, som har høyere oppløsning, viser videre at god selvveiledet justering ikke nødvendigvis gir en hendelsesrepresentasjon som egner seg for objektdeteksjon. Oppgaven undersøker også hvordan riktig skalering av det estimerte bevegelsesfeltet og tiltak for økt robusthet kan gi stabil trening av detektoren. Funnene gir et grunnlag for å velge og bruke spiking moduler for bevegelseskompensasjon.
-
-Ved å estimere bevegelsen én gang i den glisne hendelsesstrømmen og gjenbruke estimatet til både justering av hendelsene og prediksjon av bevegelsesbaner, unngår arkitekturen den doble bevegelsesberegningen i kaskadebaserte persepsjonssystemer. Målet er å kombinere objektdeteksjon med bevegelsesprediksjon på plattformer med begrenset energi- og regnekapasitet.
-
-## Evaluating Spiking Motion Compensation and Integrated Trajectory Prediction for Energy Efficient RGB-Event Object Detection
-Historikk-ID: 5377
+## Of Garbage and Governance
+Historikk-ID: 8986
 Kategori: C – Studentarbeid
-Nøkkelordscore: 5
+Nøkkelordscore: 6
 Type: DegreeMaster
-Forfattere: Haddow, Pauline, Zelek, John, Jensen, Kristian Vaula, Schøyen, Edvard
+Forfattere: Coates, Kenneth, Havard, Valerie Michele LeBlanc
 
-Metadata: {"source": "NVA", "id": "01a230675e46-77484cb2-5a08-4e17-978d-0f79f3f56d99", "url": "https://api.nva.unit.no/publication/01a230675e46-77484cb2-5a08-4e17-978d-0f79f3f56d99", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-01T07:00:10.438171466Z", "modified": "2026-12-01T07:00:14.630473853Z", "authors": ["Haddow, Pauline", "Zelek, John", "Jensen, Kristian Vaula", "Schøyen, Edvard"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda8540-368fdb7a-ea5f-4138-99c5-526e12a2da15", "url": "https://api.nva.unit.no/publication/01a23fda8540-368fdb7a-ea5f-4138-99c5-526e12a2da15", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-04T07:00:15.296352923Z", "modified": "2026-12-04T07:00:18.188402161Z", "authors": ["Coates, Kenneth", "Havard, Valerie Michele LeBlanc"], "institutions": [{"nb": "Senter for samiske studier", "en": "Centre for Sami Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Persepsjonssystemer for autonome kjøretøy må kunne oppdage andre trafikanter og forutsi hvordan de vil bevege seg, samtidig som kravene til responstid og energibruk på ressursbegrenset maskinvare overholdes. Konvensjonelle kameraer fanger opp tekstur og detaljer i bildet som objektgjenkjenning er avhengig av. De registrerer imidlertid bilder med en fast bildefrekvens og fungerer dårligere ved raske bevegelser og svært krevende lysforhold. Hendelsesbaserte kameraer fungerer derimot godt under raske bevegelser og krevende lysforhold, fordi de har en tidsoppløsning på mikrosekundnivå og stort dynamisk omfang. Hendelsesdataene er derimot glisne og inneholder ingen informasjon om det absolutte lysnivået, og det er derfor naturlig å kombinere de to sensortypene. Eksisterende fusjonsmetoder omformer imidlertid den asynkrone hendelsesstrømmen til tette tensorer, noe som fører til at den detaljerte tidsinformasjonen går tapt. De estimerer dessuten bevegelse for å justere hendelsene til tidspunktet for RGB-bildet, men forkaster deretter estimatet og beregner bevegelsen på nytt i et separat sporingssteg.
 
-Denne oppgaven presenterer SMCM-MCFNet, en detektor som kombinerer bildeinformasjon fra RGB-bildet med bevegelsesinformasjon fra hendelsesdataene i én felles YOLOX-backbone. Arkitekturen bygger på to sentrale designvalg. For det første utføres bevegelseskompensasjonen direkte på den glisne hendelsesstrømmen ved hjelp av en modul basert på spiking nevrale nettverk. For det andre gjenbrukes bevegelsesfeltet i detektoren for å forutsi objektenes bevegelser på kort sikt. Bevegelsesfeltet forkastes dermed ikke, og trenger heller ikke beregnes på nytt i en separat sporingsmodell. Arkitekturen bygger på en strukturert litteraturgjennomgang og evalueres på DSEC-Detection ved å sammenligne den med en RGB-baseline og etablerte metoder for fusjon av RGB- og hendelsesdata.
+This thesis examines how colonial history, governance arrangements, and institutional capacity shape solid waste management in two Inuit regions: Nunavut and Greenland. It argues that Arctic geography, remoteness, high transportation costs, short construction seasons, and small dispersed communities are important constraints, but they do not fully explain why waste systems develop differently across the Arctic. By comparing Nunavut and Greenland, the thesis shows that infrastructure outcomes are also shaped by the relationship between political authority, fiscal capacity, municipal organization, technical expertise, and territorial coordination.
 
-På valideringssettet til DSEC-Detection oppnår fusjonsmodellen en mean average precision på 0.416, målt over intersection-over-union-terskler fra 0,5 til 0.95. RGB-baselinen oppnår til sammenligning 0.389. Modellen forutsier samtidig bevegelsesbanen til hvert oppdaget objekt 250 ms frem i tid, med en gjennomsnittlig forskyvningsfeil på 4.17 piksler. Til sammenligning har en prediktor basert på konstant hastighet en gjennomsnittlig forskyvningsfeil på 12.17 piksler. Ved å gjenbruke det samme bevegelsesestimatet til både deteksjon og prediksjon, i stedet for å utføre oppgavene med separate modeller koblet i serie, reduseres beregningskostnaden med omtrent halvparten. Dette gjør det også mulig å varsle om forestående kollisjoner tidligere enn med objektdeteksjon alene. Resultatene på PEOD-datasettet, som har høyere oppløsning, viser videre at god selvveiledet justering ikke nødvendigvis gir en hendelsesrepresentasjon som egner seg for objektdeteksjon. Oppgaven undersøker også hvordan riktig skalering av det estimerte bevegelsesfeltet og tiltak for økt robusthet kan gi stabil trening av detektoren. Funnene gir et grunnlag for å velge og bruke spiking moduler for bevegelseskompensasjon.
+Greenland’s movement from Danish colonial administration to Home Rule and Self-Government produced a more continuous institutional framework for organizing public services. Although Greenland continues to face colonial legacies, fiscal dependence, logistical barriers, and uneven local capacity, recent waste reforms demonstrate the value of municipal coordination, intermunicipal governance through ESANI, regional waste-to-energy infrastructure, transfer stations, shipping systems, and national planning. Nunavut followed a different path. Nunavut was created through Inuit land-claims mobilization and public government was a major political achievement, but responsibility for foundational services has remained dispersed across federal, territorial, municipal, and Inuit organizations. As a result, hamlets often carry frontline responsibility for water, sewage, roads, emergency response, and waste management without the fiscal, administrative, technical, and infrastructural support required to deliver those services consistently.
 
-Ved å estimere bevegelsen én gang i den glisne hendelsesstrømmen og gjenbruke estimatet til både justering av hendelsene og prediksjon av bevegelsesbaner, unngår arkitekturen den doble bevegelsesberegningen i kaskadebaserte persepsjonssystemer. Målet er å kombinere objektdeteksjon med bevegelsesprediksjon på plattformer med begrenset energi- og regnekapasitet.
+Using solid waste management as a practical lens, the thesis develops three related concepts. “Calibrated neglect” describes the historical pattern through which Inuit communities were incorporated into Canadian sovereignty and administration without comparable investment in housing, sanitation, waste systems, and other basic services. “Hollow autonomy” describes the contemporary gap between formal political authority and the material capacity needed to exercise that authority. “Infrastructure justice” reframes waste, water, housing, energy, transportation, and communications as conditions that make reconciliation and self-determination livable in everyday life.
+
+The comparison concludes that Nunavut’s waste crisis should not be treated as a narrow technical problem or as evidence of local failure. Repeated landfill fires, hazardous-waste accumulation, aging infrastructure, and the Iqaluit water crisis reveal a broader governance problem: political recognition has not been matched by stable implementation systems. Greenland does not provide a model that Nunavut can simply copy, but it shows that coordinated planning, regional scale, sustained investment, and shared infrastructure can change what is possible in remote Arctic contexts. For Nunavut, improving solid waste management therefore requires treating waste as a foundational public service supported by territorial leadership, stable financing, operator training, hazardous-waste removal, regional logistics, and infrastructure designed for Arctic conditions.
+
+
+
 
 ## Samsvar og misforhold i lederansettelser
 Historikk-ID: 6299
@@ -336,44 +335,60 @@ Et sentralt funn er skillet mellom forhold som må dokumenteres eller tydelig av
 Oppgaven konkluderer med at gode lederansettelser ikke først og fremst handler om å finne den beste kandidaten isolert sett, men om å sikre at arbeidsgiver og arbeidstaker etablerer en realistisk og felles forståelse av rollen før ansettelsen. En god lederansettelse handler derfor om at riktig kandidat sier ja til riktig rolle, på riktig grunnlag.
 
 
-## Implementation of 2D Barcode Technology in the Food Retail Supply Chain
-Historikk-ID: 6622
+## Funksjonstenking i møte med teknologi: en litteraturanalyse av representasjonsoverganger og undervisningspraksis
+Historikk-ID: 8430
 Kategori: C – Studentarbeid
 Nøkkelordscore: 5
 Type: DegreeMaster
-Forfattere: Jorunn Maria Skudal, Marie Heggelien
+Forfattere: Hansen, Alec
 
-Metadata: {"source": "NVA", "id": "01a23171c017-7445c775-cac6-4646-8794-114677916b4b", "url": "https://api.nva.unit.no/publication/01a23171c017-7445c775-cac6-4646-8794-114677916b4b", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T11:51:08.055617871Z", "modified": "2026-12-01T11:55:05.180417438Z", "authors": ["Jorunn Maria Skudal", "Marie Heggelien"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500dda8-dafe483b-21f7-47a9-914d-7271674857e7", "url": "https://api.nva.unit.no/publication/01a24500dda8-dafe483b-21f7-47a9-914d-7271674857e7", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-05T07:00:14.376110737Z", "modified": "2026-12-05T07:00:17.735921497Z", "authors": ["Hansen, Alec"], "institutions": [{"nb": "Fakultet for lærerutdanning og pedagogikk", "en": "Faculty of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This thesis examines the implementation of 2D barcode technology in a vertically integrated Norwegian food retail supply chain. 2D barcodes enable product-level information, such as expiry dates and batch numbers, to be embedded directly in the barcode, creating opportunities for improved traceability and reduced food waste. However, the value of the technology depends not only on formal adoption but on whether it becomes integrated into operational routines, digital infrastructure, and coordination processes across the supply chain. 
 
-The study adopts a qualitative case study design, using semi-structured interviews with management representatives, operational representatives, and external experts. The analysis was further supported by internal organisational documents and contextual insights from prior engagement with the focal actor. Through thematic analysis, the empirical material was examined to identify patterns in how 2D barcode technology was implemented, used, and understood across the supply chain.
- 
-The findings show that implementation unfolded gradually, from formal adoption to consistent operational use and scalability. Within selected internal routines, 2D barcode technology had created operational value, particularly through improved date control and product-level traceability. However, the implementation remained in a transition phase, where parallel barcode systems, transition friction, and uneven market readiness limited progress toward scalable implementation. The study identifies user acceptance, digital infrastructure, organisational alignment, and market readiness as key conditions shaping the implementation process.
- 
-The thesis contributes to research on digital traceability and technology implementation by distinguishing between consistent operational use and scalable implementation. It shows that standardised traceability technologies create value when product-level information becomes readable, coordinated, and usable across routines, systems, and supply chain actors. 
+Denne masteroppgaven undersøker hvordan forskningslitteraturen beskriver digitale verktøy som støtte for funksjonstenking, og hvilke undervisningspraksiser som knyttes til støtten. Oppmerksomheten er rettet mot overganger mellom situasjoner eller verbal beskrivelse, tabell, graf og formel. Studien er en kvalitativ litteraturstudie av åtte forskningsartikler. Analysemåten er teoristyrt kvalitativ innholdsanalyse med en deduktiv tilnærming. Janviers rammeverk og forskningsspørsmålene styrer kodingen og den tematiske sammenligningen.
 
-## Choosing the Exit: Company, Fund, and Market Determinants of Private Equity Exit Routes in the Nordic Region
-Historikk-ID: 6735
+ Analysen viser at digitale verktøy gjør funksjonssammenhenger tilgjengelige gjennom flere representasjoner og dynamiske endringer. Parameterverdier kobles til grafiske trekk, størrelser til koordinater og data til modeller. Elevbeskrivelsene viser samtidig at riktige framstillinger kan følges av ufullstendige forklaringer. Elevene må derfor tolke forbindelsene også når verktøyet utfører beregningen eller tegner grafen. Undervisningspraksisene omfatter arbeidsrekkefølger der aktivitetene bygger på hverandre, sammenligning som følges av matematisk forklaring, og lærerens valg av ressurser og oppfølging.
+
+ Oppgaven konkluderer med at digitale verktøy kan gi rom for å undersøke funksjonssammenhenger når undervisningen retter arbeidet mot hva representasjonene betyr. Teknisk avlastning må derfor ses sammen med arbeidet for å forstå forbindelsene. Funnene gir grunnlag for undervisningsvalg som gjelder bestemte overganger. Rekkevidden vurderes med hensyn til artiklenes forskjellige datagrunnlag og relevansen for 5.-10. trinn.
+
+
+## Strategiske elementer og forbedring av forhandlingsforberedelse og forhandlingsresultat
+Historikk-ID: 8982
 Kategori: C – Studentarbeid
 Nøkkelordscore: 5
 Type: DegreeMaster
-Forfattere: Ole Breistøl, Harald Andreas Reigstad
+Forfattere: Håkon Brydøy, Vere, Pål
 
-Metadata: {"source": "NVA", "id": "01a230fbfc27-3b3baa67-06c3-42a8-a82d-9a1286eb54a6", "url": "https://api.nva.unit.no/publication/01a230fbfc27-3b3baa67-06c3-42a8-a82d-9a1286eb54a6", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T09:42:30.183258103Z", "modified": "2026-12-01T09:46:09.451867037Z", "authors": ["Ole Breistøl", "Harald Andreas Reigstad"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda9381-d91c47e2-d107-4c24-8b51-cee9ada69c94", "url": "https://api.nva.unit.no/publication/01a23fda9381-d91c47e2-d107-4c24-8b51-cee9ada69c94", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-04T07:00:18.945664681Z", "modified": "2026-12-04T07:00:20.028948865Z", "authors": ["Håkon Brydøy", "Vere, Pål"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Our thesis examines the determinants of private equity exit route choice for Nordic portfolio companies. We use a hand-collected sample of 177 private equity exits between 2010 and 2025 to es-timate a multinomial logit model. The model is used to study how market conditions, fund characteristics, and portfolio com-pany attributes influence the choice between an initial public offer-ing, trade sale, and secondary buyout. Portfolio company size and fund size are the strongest predictors of IPO exits, both significant at 1% level, while fund age supports the need-to-exit mechanism documented in prior literature. Profitability and market condi-tions carry limited explanatory power. Our findings suggest that company-level and fund-level characteristics dominate over market timing in the Nordic context, with McFadden pseudo-R2 values of 0.13 compared with 0.04 for market conditions alone, contrasting European evidence on the primacy of market conditions.
 
-## Public Short-Sale Disclosures and Abnormal Stock Returns: A Synthetic Control Study of the European Markets
-Historikk-ID: 6699
+Anleggsbransjen har i de seneste årene vært preget av høy prisvekst, høy andel av konkurser og et marked i sterk konkurranse om jobbene. Entreprenørene må søke vinnerstrategier som gjør dem konkurransedyktige til enhver tid for å vinne frem i markedet. Som total- eller hovedentreprenør er man ofte avhengig av underentreprenører eller leverandører for å oppfylle krav, kompetanse eller gjennomføringsevne i kontrakten opp mot en byggherre. For at disse avtalene skal forløpe etter hensikt med økonomi, avtalt fremdrift og andre underliggende krav, er entreprenøren avhengig av oversikt, løpende og fokusert tilnærming til avtalene og god samhandling med leverandørene for å nå målene isolert sett i prosjektet, men også på selskapsnivå over tid.
+
+Studien skal undersøke forhandlingsforberedelser og forhandlingsresultater ut fra et teoretisk perspektiv og tilnærming og praksis blant aktører i dag med formål å finne forbedringsmuligheter gjennom et tenkt forhandlingsrammeverk. Problemstillingen er som følger:
+
+"På hvilken måte og under hvilke betingelser kan et strategisk forhandlingsrammeverk basert på prosjektets overordnede styringsrammer – POST, forhandlingsteori og prosjektleders kompass bidra til bedre forhandlingsforberedelser og bedre forhandlingsresultater i anleggsbransjen?"
+
+Den er videre konkretisert i tre forskningsspørsmål. Oppgaven benytter kvalitativ metode som forskningsdesign, og tilnærmingen mellom teori og empiri er deduktiv. Det er foretatt fem semistrukturerte intervjuer med personer med forskjellige roller på entreprenørsiden av anleggsbransjen med den hensikt å anskaffe data på eksisterende praksis og betraktninger av innhold og forutsetninger rundt et forhandlingsrammeverk.
+
+Funnene viser at gode forhandlingsforberedelser krever tydelig mandat, oversikt over prosjektets mål og økonomi, kunnskap om leveransen og leverandøren i tillegg til vurdering og vektlegging av alternativer, tillit og forhold utover pris. Praksisen varierer noe i systematikk og prioriteringer, men det er likevel i hovedsak enighet om nytten og behov for et rammeverk som samler prosjektstyring, innkjøpsprosedyrer og forhandlingsteori. Dette under forutsetning at rammeverket er enkelt, fleksibelt og tilpasningsdyktig til prosjekttype, kompleksitet, prosjektstadium og rolle som bruker det.
+
+Studien konkluderer med at et strategisk forhandlingsrammeverk basert på POST, forhandlingsteori og prosjektleders kompass potensielt kan bidra til bedre forhandlingsforberedelser og forhandlingsresultater ved å samle prosjektets mål, rammer, forhandlingsmessige vurderinger og operative prosjektlederoppgaver i et felles beslutningsgrunnlag. Studien kan ikke dokumentere en effekt av rammeverket da oppgaven har fremstilt, men ikke utprøvd en pilot av et faktisk forhandlingsrammeverk.
+
+
+## Innovasjon i norske bedrifter etter GDPR: barriere eller katalysator?
+Historikk-ID: 8991
 Kategori: C – Studentarbeid
-Nøkkelordscore: 4
+Nøkkelordscore: 5
 Type: DegreeMaster
-Forfattere: Arya Karimi Shakari, Sebastian Kjos Mork
+Forfattere: Engst, Benjamin Gerhard, Dao, Catherine Thy
 
-Metadata: {"source": "NVA", "id": "01a2311b433d-5669b0f9-90ee-4fc9-9141-df8f521c9372", "url": "https://api.nva.unit.no/publication/01a2311b433d-5669b0f9-90ee-4fc9-9141-df8f521c9372", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T10:16:39.997786037Z", "modified": "2026-12-01T10:21:17.295973152Z", "authors": ["Arya Karimi Shakari", "Sebastian Kjos Mork"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda7516-e787efc5-c3c1-42a1-9cd8-91e36eaa1868", "url": "https://api.nva.unit.no/publication/01a23fda7516-e787efc5-c3c1-42a1-9cd8-91e36eaa1868", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-04T07:00:11.157502653Z", "modified": "2026-12-04T07:00:11.157502653Z", "authors": ["Engst, Benjamin Gerhard", "Dao, Catherine Thy"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This thesis examines whether public net short interest disclosures are followed by abnormal stock returns in European equity markets. We analyze public net short interest episodes from 2012 to 2025 using a stock‐level Synthetic Control Method, where each treated stock is compared with a same‐country synthetic counterfactual constructed from untreated donor stocks. Across 5,468 events, we find that treated stocks underperform their synthetic controls by 3.19% over the 90 trading days following disclosure. The effect is statistically significant, re‐mains negative after excluding the weakest synthetic control matches, and is stronger for larger monetary net short interest changes and smaller firms. We conclude that public net short interest disclosures are associated with subse‐quent underperformance, but the effect is heterogeneous across events.
+I forkant av innføringen av nye EU-regelverk i Norge er det ofte betydelig oppmerksomhet rundt hvilke muligheter og utfordringer reguleringene kan medføre. Etter at regelverkene er implementert, er det derimot mindre kunnskap om hvordan de påvirker virksomheter over tid. Denne masteroppgaven undersøker derfor problemstillingen, i hvilken grad påvirker GDPR innovasjonsaktiviteten i norske bedrifter? Studien retter oppmerksomheten mot hvordan personvernreguleringen påvirker virksomheters utvikling av produkter, tjenester, arbeidsprosesser og teknologiske løsninger.
+Studien er gjennomført som en kvalitativ, komparativ casestudie av to offentlige virksomheter i transportsektoren. Datamaterialet består av seks semistrukturerte dybdeintervjuer og er analysert gjennom en hovedsakelig deduktiv tematisk analyse. Det teoretiske rammeverket bygger på innovasjonsteori, Technology-Organization-Environment-rammeverket (TOE) og Porter-hypotesen. Disse perspektivene brukes til å undersøke hvilken form de GDPR-relaterte endringene tar, hvordan virksomhetenes teknologiske og organisatoriske forutsetninger påvirker innovasjonsarbeidet, og hvorvidt reguleringen kan virke både fremmende og begrensende på innovasjon. 
+Funnene viser at GDPR påvirker innovasjonsaktiviteten i begge virksomhetene, men at påvirkningen er sammensatt. De GDPR-relaterte endringene kommer hovedsakelig til uttrykk gjennom tilpasninger av eksisterende systemer, arbeidsprosesser og databruk, og fremstår derfor i hovedsak som inkrementelle fremfor radikale. Samtidig viser sammenlikningen at virksomhetsstørrelse alene ikke forklarer hvordan GDPR påvirker innovasjonsarbeidet. Teknologisk og organisatorisk kompleksitet, tilgang på interne og eksterne ressurser og hvordan regelverket fortolkes og praktiseres, fremstår som sentrale forhold. GDPR ble både knyttet til nye arbeidsmåter, tekniske tilpasninger og mer strukturert databruk, og til økt tidsbruk, tolkningsutfordringer, risikoaversjon og kostnader.
+Studien viser dermed at GDPR verken kan forstås som ikke utelukkende en barriere eller en driver for innovasjon. Reguleringen former først og fremst rammene for hvordan innovasjonsarbeidet gjennomføres, mens virkningen avhenger av virksomhetenes forutsetninger og hvordan kravene håndteres i praksis. Oppgaven bidrar dermed med empirisk kunnskap om forholdet mellom GDPR og innovasjon i en norsk kontekst, et område hvor tidligere forskning fortsatt er begrenset. 
+
 
 ## An analysis of the implementation and use of artificial intelligence in the audit process
 Historikk-ID: 7683
@@ -398,30 +413,82 @@ review, validation and judgement. However, AI-generated outputs do not replace a
 responsibility. The thesis concludes that AI can contribute positively to the audit process when
 supported by reliable data, strong governance, audit trail, competence and professional scepticism.
 
-## The Struggle for "Expat" Status: Identity, Capital, and Geopolitical Exile in the Norwegian Migration
-Historikk-ID: 5380
+## Development and Evaluation of an Operator Interface for a Teleoperated Cutting Arm in Ship Recycling
+Historikk-ID: 8431
 Kategori: C – Studentarbeid
-Nøkkelordscore: 3
-Type: DegreeBachelor
-Forfattere: Zvonovskii, Gleb
-
-Metadata: {"source": "NVA", "id": "01a230674e82-c32c9d90-ebfb-46dc-b826-850b0ceac82e", "url": "https://api.nva.unit.no/publication/01a230674e82-c32c9d90-ebfb-46dc-b826-850b0ceac82e", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "06"}, "created": "2026-12-01T07:00:06.402405319Z", "modified": "2026-12-01T07:00:10.273164116Z", "authors": ["Zvonovskii, Gleb"], "institutions": [{"nb": "Institutt for global utvikling og samfunnsplanlegging", "en": "Department of Global Development and Planning"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Geographical Differences in Venture Capital Performance
-Historikk-ID: 6725
-Kategori: C – Studentarbeid
-Nøkkelordscore: 3
+Nøkkelordscore: 4
 Type: DegreeMaster
-Forfattere: Bastien Moureau
+Forfattere: Dahl, Yngve, Sitompul, Taufik Akbar, Sundgot, Magnus
 
-Metadata: {"source": "NVA", "id": "01a23106a460-aa6fdd30-da5b-426b-bc59-52c261b76280", "url": "https://api.nva.unit.no/publication/01a23106a460-aa6fdd30-da5b-426b-bc59-52c261b76280", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T09:54:08.608787916Z", "modified": "2026-12-01T09:56:36.082179287Z", "authors": ["Bastien Moureau"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500dafc-9b8fa748-3265-4fca-8884-a7bf56afce67", "url": "https://api.nva.unit.no/publication/01a24500dafc-9b8fa748-3265-4fca-8884-a7bf56afce67", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-05T07:00:13.691847476Z", "modified": "2026-12-05T07:00:19.257765573Z", "authors": ["Dahl, Yngve", "Sitompul, Taufik Akbar", "Sundgot, Magnus"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This thesis aims to investigate both the magnitude and the sources of geographic differences in venture capital performance across North America, Europe, and Asia, over the span of 12 years (from 2006 to 2018). The analysis is built based on a Preqin sample of 1,257 funds and on five performance metrics 
-(Total Value to Paid-In; Distributions to Paid-In; Internal Rate of Return; the Kaplan-Schoar Public Market Equivalent; and Direct Alpha), with standard errors clustered at the fund-manager level. The public-market adjustment is implemented for each region, with Nasdaq-100 for the US, STOXX Europe 600 Tech for Europe, and MSCI Emerging Markets for Asia. There are also macroeconomic composites based on country weights that mirror the empirical composition of each sub-regional sample. 
+Skipsopphugging innebærer ofte skjæring av stål inne i trange deler av et skip, der arbeidere kan møte farlige atmosfærer, ustabile strukturer og få rømningsveier. Én løsning som er under utvikling, er en fjernstyrt robotarm for skjæring som kan la arbeidet utføres fra trygg avstand. For at et slikt system skal være nyttig i praksis, vil operatørene trenge et grensesnitt som er tilgjengelig og brukbart for arbeidet deres. Denne masteroppgaven presenterer design, implementering og evaluering av et slikt grensesnitt.
 
-I find three main results. European funds underperform their North American peers, by approximately 13.8% in relative terms on TVPI and 31% in relative terms on DPI. However, the gap is not statistically significant for Direct Alpha calculations. This is thus considered a benchmark gap, rather than a value creation gap. Asian funds deliver a Direct Alpha of 19.6 percentage points of annualized log-excess return over North American funds against their regional benchmark. This advantage is large and robust on raw multiples, survives opportunity-cost controls and influence trimming. However, it is benchmark-conditional: against a common global benchmark, the premium shrinks to a non-significant 2.8 percentage points, and is in any case concentrated in the 2015–2018 cohort. The structure of performance differs across regions. Indeed, the fund-size penalty and the early-stage premium are each three times larger in Asia than in North America. These findings are two manifestations of the same mechanism: the institutional architecture of the financial environment in which VC funds operate. In Europe, shallow public exit markets both depress fund distributions and lift the local benchmark. In Asia, the absence of mature intermediation infrastructure leaves room for skilled managers to deliver large alpha. The policy consequences differ by actor: limited partners should overweight Asian early-stage exposure rather than underweight Europe, while regulators should focus on deepening European exit markets and building intermediation infrastructure in Asia. 
+Grensesnittet har to moduser som deler en felles visning av systemstatus. I planleggingsmodus tegner operatøren opp en skjæringsplan og bekrefter den, før systemet utfører skjæringen. I manuell modus styrer operatøren armen kontinuerlig, for tilfeller der planleggeren ikke kan håndtere oppgaven. Begge modusene styres med en haptisk penn med krafttilbakemelding. Grensesnittet ble bygget som en simulatorbasert prototype og testet i en brukbarhetsstudie med fem deltakere fra fire anlegg i skjæreindustrien, gjennomført på stedet. Studien kombinerte målinger logget av simulatoren, standard spørreskjemaer for brukbarhet og arbeidsbelastning, tenke-høyt-metode, observasjon og en diskusjon ved slutten av hver økt.
+
+Planleggingsmodusen var lett å komme i gang med. Fire av de fem deltakerne fullførte skjæreoppgavene i planleggingsmodus godt innenfor tidsgrensen. I manuell modus gjorde alle fem delvis fremgang på skjæreoppgavene, men ingen fullførte innenfor tiden. Alle fem opplevde planleggingsmodusen som enklere og mindre krevende, også operatørene som var minst erfarne med data. Den manuelle modusen var vanskeligere, dels fordi stødig manuell styring er en ferdighet som krever øvelse, og dels på grunn av unngåelige feil i grensesnittet: kontroller som virket før forutsetningene for dem var oppfylt, tilbakemeldinger som ikke forklarte hvorfor en handling ble avvist, og manglende respons når armen traff et hinder. Todelingen i moduser begrunnes ut fra teori om supervisory control (overordnet styring) og vises som gjennomførbar i ett vanskelig enkelttilfelle, heller enn å være testet på tvers av utvalget.
+
+Oppgaven bidrar med et grensesnittdesign og begrunnelsen bak det, en fungerende prototype og funn fra en brukergruppe som sjelden inkluderes i studier av denne typen. Med utgangspunkt i de sikkerhetsrelaterte feilene i manuell modus legger oppgaven fram en konkret retning for redesign, forankret i etablerte designprinsipper. Planleggingsdelen av grensesnittet viste seg brukbar for førstegangsbrukere fra skjæreindustrien ved første møte, og den manuelle delen har en tydelig, sikkerhetsforankret vei mot å bli det.
+
+## Strategiske beslutningsprosesser i små teknologibaserte B2Btjenesteselskaper
+Historikk-ID: 8433
+Kategori: C – Studentarbeid
+Nøkkelordscore: 4
+Type: DegreeMaster
+Forfattere: Aspelund, Arild, Kvalvåg, Odd Gustav Waage
+
+Metadata: {"source": "NVA", "id": "01a24500d023-5d57cd0a-d840-470e-b21f-921026baeb0b", "url": "https://api.nva.unit.no/publication/01a24500d023-5d57cd0a-d840-470e-b21f-921026baeb0b", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-05T07:00:10.915077778Z", "modified": "2026-12-05T07:00:19.662516506Z", "authors": ["Aspelund, Arild", "Kvalvåg, Odd Gustav Waage"], "institutions": [{"nb": "Seksjon for etter- og videreutdanning", "en": "Centre for Continuing Education and Professional Development"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne masteroppgaven undersøker hvordan strategiske valg tas i små teknologibaserte B2B-tjenesteselskaper, og i hvilken grad disse beslutningsprosessene samsvarer med planbaserte strategimodeller beskrevet i litteraturen. Studien bygger på en kvalitativ, komparativ casestudie av tre virksomheter, basert på semistrukturerte intervjuer med sentrale beslutningstakere.
+
+Oppgaven tar utgangspunkt i strategilitteratur om planlagt og fremvoksende strategi, strategy-as-practice, strategiske beslutninger under usikkerhet, små og mellomstore virksomheter, samt effectuation og causation. Det empiriske materialet er analysert gjennom en Gioia-inspirert datastruktur og komparativ analyse på tvers av casene.
+
+Studien viser at strategiske beslutningsprosesser i de undersøkte virksomhetene ikke kan forstås som enten planbaserte eller fremvoksende. I stedet fremstår de som hybride strategiprosesser hvor planlagte og situasjonsbaserte elementer kombineres. Et hovedfunn er at slike hybride prosesser får ulike uttrykk mellom virksomhetene. Analysen identifiserer tre uttrykk for hybrid strategiprosess: plandominert hybrid, situasjonsdominert hybrid og balansert hybrid.
+
+Den plandominerte hybriden kjennetegnes ved at strategien fungerer som et filter for beslutninger. Den situasjonsdominerte hybriden kjennetegnes ved at strategisk retning i større grad utvikles gjennom handling, kundedialog, testing og læring. Den balanserte hybriden kjennetegnes ved at formelle strategiprosesser og situasjonsbaserte vurderinger sameksisterer.
+
+Oppgaven bidrar dermed til å nyansere skillet mellom planlagt og fremvoksende strategi ved å vise hvordan små teknologibaserte B2B-virksomheter kombinerer plan, situasjon, erfaring og tilpasning på ulike måter. Praktisk peker funnene på betydningen av at ledere, styrer og eiere forstår hvilken strategiprosess virksomheten faktisk praktiserer.
+
+
+## Studying the Transformation of Nutritional Input into Macromolecular Biomass Composition in iJL1678b-ME
+Historikk-ID: 8993
+Kategori: C – Studentarbeid
+Nøkkelordscore: 4
+Type: DegreeMaster
+Forfattere: Almaas, Eivind, Asare, Celina Hansen
+
+Metadata: {"source": "NVA", "id": "01a23fda7233-015d7af7-618c-4e6c-87a1-b0c837914690", "url": "https://api.nva.unit.no/publication/01a23fda7233-015d7af7-618c-4e6c-87a1-b0c837914690", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-04T07:00:10.418962559Z", "modified": "2026-12-04T07:00:14.794247744Z", "authors": ["Almaas, Eivind", "Asare, Celina Hansen"], "institutions": [{"nb": "Fakultet for naturvitenskap", "en": "Faculty of Natural Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Genomskalamodeller av metabolisme og genuttrykk (ME-modeller) gjør det mulig å undersøke miljø-avhengig biomassesammensetning ved hjelp av fluksbalanseanalyse (FBA). I denne oppgaven undersøkes forholdet mellom næringsmiljø og biomassesammensetningen predikert av ME-modellen iJL1678b-ME for Escherichia coli.
+
+To ulike optimeringsløsere ble evaluert for å sikre en pålitelig pipeline for datagenerering. Optimaliseringsløseren Gurobi med dobbel presisjon ble sammenlignet med QMINOS med firedobbel presisjon. Selv om Gurobi betydlig reduserte beregningstiden og ga objektivverdier som ga tilsvarende optimale vekstrater som QMINOS, viste påfølgende analyser at Gurobi genererte ustabile løsninger. Dette understreker betydningen av numerisk presisjon ved optimering av ME-modeller, og QMINOS ble derfor valgt for videre FBA-simuleringer.  
+
+FBA simuleringer ble vellykket utført i tolv in silico-vekstmiljøer, hvor tilgang på oksygen ble variert sammen med tilgang på utvalgte karbon- eller nitrogenkilder. Statistiske analyser viste at biomassesammensetningen i all hovedsak var styrt av vekstrate, der den første hovedkomponenten forklarte 92,7% av den observerte
+variansen. Den geometriske strukturen i næringsmiljøet ble svakt bevart i biomassesammensetningen predikert av iJL1678b-ME, noe som tyder på at ulike næringsbetingelser transformeres til lignende relative biomassesammensetninger.
+
+
+Det ble var likevel nok informasjon om næringsmiljøet som ble gjenspeilet i biomassesammensetningen, som gjorde det mulig med omvendt prediksjon ved bruk av maskinlæring (ML). En to-stegs klassifiserings ML-pipeline, oppnåde en overordnet F1-score på 0.71 med RandomForest, mens de isolerte klassiffiseringsmodellene for karbon- og nitrogenkilder oppnådde F1-score på henholdsvis 0,82 og 0,88.
+ncRNA var den viktigste prediktive variabelen på tvers av alle RandomForest modeller, som indikerer at ncRNA fanget opp mesteparten av signalet fra næringsmiljøet.
+
+Funnene tyder på at iJL1678b-ME predikerer en biomassesammensetning som i stor grad avhenger av vekstrate, noe som delvis gjenspeiler formulringer av ulike parametre i modellen. Resultatene er imidlertid begrenset til de utvalgte in silico-miljøene, og de observerte feil-klassifiseringene gjort av ML, tyder på at karbonkilder som er metabolsk like kan være vanskelige å skille basert på biomassesammensetning
+alene. Å utvide analysen til et mer variert sett av næringsmiljøer kan derfor bidra til en mer omfattende karakterisering av transfomasjonen fra næringsmiljøet til biomassesammensetning
+
+## Space Mission Planning for GNSS-Radio Frequency Interference Detection and Localization from Low Earth Orbit Satellite
+Historikk-ID: 8994
+Kategori: C – Studentarbeid
+Nøkkelordscore: 4
+Type: DegreeMaster
+Forfattere: Birkeland, Roger, Lindmoen, Anita Bueno
+
+Metadata: {"source": "NVA", "id": "01a23fda69ec-9fd048a4-476c-4b16-8a9c-df42df775ad4", "url": "https://api.nva.unit.no/publication/01a23fda69ec-9fd048a4-476c-4b16-8a9c-df42df775ad4", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-04T07:00:08.300849338Z", "modified": "2026-12-04T07:00:14.126943577Z", "authors": ["Birkeland, Roger", "Lindmoen, Anita Bueno"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Global Navigation Satellite Systems (GNSS) er en kritisk del av moderne infrastruktur, og støtter anvendelser som spenner fra forbrukernavigasjon til luftfart, maritim drift og tidssynkronisering av kommunikasjonsnettverk. Ved mottak er GNSS-signaler ekstremt svake, noe som gjør dem sårbare for radiofrekvensinterferens (RFI), inkludert jamming og spoofing. Eksisterende bakkebaserte overvåkingsnettverk gir begrenset geografisk dekning, noe som motiverer utviklingen av rombasert overvåking fra lav jordbane (LEO).
+
+Målet med denne oppgaven er å gjennomføre en innledende rommisjonsanalyse og utvikle et design for en GNSS-RFI-deteksjons- og lokaliseringsnyttelast i LEO, med et interesseområde som dekker Barentshavet og den nordnorske kysten. Arbeidet følger en systemingeniørtilnærming strukturert rundt V-modellen og den firetrinns designprosessen fra Space Mission Analysis and Design-håndboken og NASAs Systems Engineering Handbook. Omfanget dekker venstre side av V-modellen, som omfatter interessentforventninger, kravsdefinisjon, logisk dekomposisjon og definisjon av designløsning. Verifikasjonsaktiviteter er overlatt til fremtidig arbeid.
+
+Det foreslåtte designet er basert på en 550 km høyde og en bane med 97,28° inklinasjon, med en bakkestasjon på Svalbard. Nyttelasten støtter flere deteksjonsalgoritmer, hvorav tre vurderes i denne oppgaven: Chi-kvadrat Goodness of Fit-testen, Automatic Gain Control-overvåking og Snapshot Acquisition. For lokalisering ble Angle-of-Arrival med en 3x1 antennearray valgt for det foreslåtte designet. Tre konsepter for operasjoner ble utviklet og evaluert mot hverandre i en trade matrix, hvor Konsept 3, Incremental Refinement, oppnådde den høyeste vektede scoren. Dette konseptet balanserer lav nedlinkforsinkelse med tilstrekkelig lokaliseringsnøyaktighet ved å kombinere et deteksjonspass med et påfølgende optimalisert lokaliseringspass i samme bane.
+
+Det foreslåtte konseptet ble videre evaluert gjennom en analyse av nyttelastens strømbudsjett. Sentrale uavklarte punkter som videreføres inkluderer kravet om 1 km lokaliseringsnøyaktighet, som gjenstår å bekrefte, samt gjennomførbarheten av den nødvendige holdningsjusteringsmanøveren mellom passasjene.
 
 ## Framveksten av et industriborgerskap i Kristiania 1840-1875
 Historikk-ID: 7870
@@ -476,54 +543,6 @@ Forfattere: Dønvold, Kristian
 Metadata: {"source": "NVA", "id": "01a23ab41983-10ef5974-1976-4955-9236-c271c222f108", "url": "https://api.nva.unit.no/publication/01a23ab41983-10ef5974-1976-4955-9236-c271c222f108", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-03T07:00:11.257079694Z", "modified": "2026-12-03T07:00:19.990717361Z", "authors": ["Dønvold, Kristian"], "institutions": [{"nb": "Institutt for sosiologi og sosialt arbeid", "en": "Department of Sociology and Social Work"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
-
-## Developing and implementing AI capabilities for competitive advantage
-Historikk-ID: 5371
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Espen Olsen, Kjørmo, Steven, Hjørungnes, Jon Svanes
-
-Metadata: {"source": "NVA", "id": "01a230681408-b4a03a4d-e8cc-402f-bd7b-70828065742f", "url": "https://api.nva.unit.no/publication/01a230681408-b4a03a4d-e8cc-402f-bd7b-70828065742f", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-01T07:00:56.968881158Z", "modified": "2026-12-01T07:00:58.280632065Z", "authors": ["Espen Olsen", "Kjørmo, Steven", "Hjørungnes, Jon Svanes"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}, {"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-This thesis examines how companies develop and implement artificial intelligence (AI) capabilities and how these capabilities may contribute to competitive advantage, through a case study of one knowledge-intensive maritime electronics company. The study adopts a qualitative, interpretivist single-case design and is based on eight semi-structured interviews across roles and functions in Norway, the United States, and company-level activities. The material was analyzed abductively using an adapted template analysis approach, combining empirical coding with subsequent interpretation through organizational AI capability, the resource-based view, dynamic capabilities, and organizational ambidexterity. The findings show that organizational AI capability depends less on access to AI technology alone than on the repeatable combination of technology, data, technical competence, domain expertise, organizational learning, governance, and existing work practices. AI use and experimentation are evident across several activities, but the transfer of local learning into shared, repeatable practice remains uneven. Domain expertise plays a dual role in helping define relevant problems before AI is applied and by supporting evaluation of AI-generated outputs afterwards. Operational delivery pressures, uneven knowledge sharing, data integration challenges, and differences between formal safeguards and enacted governance shape how AI initiatives become embedded. Participants report on clear task-level benefits, including faster work, improved information access, development support, and selected customer-related opportunities. However, these accounts are self-reported and do not constitute independent measures of productivity, customer outcomes, or competitive performance. The study therefore concludes that AI may contribute to competitive differentiation when combined with firm-specific data, expertise, relationships, and organizational capabilities, but the available evidence does not establish sustained competitive advantage. The contribution lies in showing how useful local AI use may develop into organizational capability under the constraints of knowledge-intensive, project-based work.
-
-
-## Den medisinske evakueringskjeden
-Historikk-ID: 5373
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Almklov, Petter Grytten, Lauten, Anna Øie
-
-Metadata: {"source": "NVA", "id": "01a23067773a-e6733e5f-e331-4483-a066-1ab0d81c0e57", "url": "https://api.nva.unit.no/publication/01a23067773a-e6733e5f-e331-4483-a066-1ab0d81c0e57", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-01T07:00:16.826653698Z", "modified": "2026-12-01T07:00:17.852766082Z", "authors": ["Almklov, Petter Grytten", "Lauten, Anna Øie"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Petroleumssektoren i Norskehavet opererer i et av verdens mest krevende maritime miljøer. Når en arbeidstaker blir alvorlig syk eller skadet, utgjør den medisinske evakueringskjeden den kritiske forbindelsen til helsevesenet på land. Kjeden er et sammensatt, tverrorganisatorisk beredskapssystem som sikrer et uavbrutt pasientforløp fra installasjon, via SAR-helikopter til mottakende sykehus.
-Denne studien er en kvalitativ enkelcasestudie med to innebygde analyseenheter. 
-Studiens problemstilling er: Hvordan organiseres den medisinske evakueringskjeden fra offshore til sykehus?
-
-Datainnsamlingen bygger på en dokumentanalyse og kvalitative intervjuer med offshoresykepleiere og SAR-sykepleiere. Empirien er analysert gjennom mønstersammenligning av hendelsesforløpet, samt tematisk analyse av kontekstuelle og relasjonelle betingelser.
-Studiens funn viser 1) at evakueringskjeden skifter modus etter situasjonens hastegrad. I rolige forløp følges en hieratisk, lineær og prosedyrestyrt praksis. I akutte forløp følges en desentralisert, parallell og relasjonelt styrt praksis. 2) viser at evakueringskjeden er robust under normale operative forhold, men blir sårbar ved langvarig uvær, kapasitetsbegrensninger og høy arbeidsbelastning. 3) viser at aktørene klarer å holde tempo i pasientforløpet gjennom faglig ekspertise, improvisasjon og et kontinuerlig artikulasjonsarbeid. 
-
-Studiens hovedfunn er at den medisinske evakueringskjeden fra offshoreinstallasjonen til sykehuset fungerer gjennom et kontinuerlig samspill mellom den formelle strukturen, og en selvorganisert, situasjonstilpasset koordineringspraksis. Kjeden opprettholder funksjonen nettopp fordi disse to organiseringene utfyller hverandre. 
-
-
-## Form og åpne rom
-Historikk-ID: 5378
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Skovmand, Keld, Haug, Anders
-
-Metadata: {"source": "NVA", "id": "01a230675a4c-621c44bd-c8a5-4170-bb1a-555a542d665b", "url": "https://api.nva.unit.no/publication/01a230675a4c-621c44bd-c8a5-4170-bb1a-555a542d665b", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T07:00:09.419808427Z", "modified": "2026-12-01T07:00:13.190624058Z", "authors": ["Skovmand, Keld", "Haug, Anders"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne masteroppgaven undersøker hvordan og hvorfor barn og unge investerer seg selv i ulike former for engasjement, med utgangspunkt i de teoretiske rammeverkene til Laurent Thévenot og Jan Frode Haugseth. Engasjementsteori, som tradisjonelt har blitt anvendt på økonomiske og sosiologiske fenomener, er fortsatt relativt ny innenfor utdanningskontekster. Likevel får den stadig større anerkjennelse blant pedagoger som et verdifullt perspektiv for å kunne forstå elevenes deltakelse og investeringer som handlende subjekter.
-Oppgaven benytter dette teoretiske rammeverket for å undersøke hvordan yngre barn navigerer og investerer i ulike former for engasjement på tvers av flere domener, eller engasjementsregimer, slik Thévenot omtaler det. Ved å fremheve mangfoldet av engasjementer – fra personlige og affektive til kollektive og normative – søker oppgaven å belyse hvordan barns handlinger og forpliktelser formes både av individuelle erfaringer og større sosiale kontekster.
-Sentralt står forståelsen av klasserommet som et intersubjektivt rom hvor elever og lærere sammen konstruerer mening og forhandler om former for deltakelse. Med utgangspunkt i Gert Biestas forståelse av utdanning som noe som grunnleggende preges av risiko og subjektiveringsprosesser, og Hannah Arendts tanke om handling som et unikt uttrykk for den menneskelige naturen, blir skolen betraktet som et sted hvor elever ikke bare sosialiseres eller undervises, men også utfordres til å tre frem som subjekter. Innenfor dette intersubjektive fellesskapet innebærer den relasjonelle dynamikken mellom lærer og elev en grad av åpenhet og uforutsigbarhet, der engasjement ikke fullt ut kan forutsies eller kontrolleres. Denne dynamikken kan enten muliggjøre eller begrense fremveksten av engasjement, og påvirker ikke bare hvilke former for engasjement som blir mulige, men også hvordan de blir anerkjent og verdsatt.
-Denne oppgaven bygger på praksisfortellinger fra mitt eget liv som lærer i grunnskolen, og det er dette som er grunnlaget for de videre analysene. Med denne tilnærmingen ønsker jeg å bidra til en utvidet anvendelse av engasjementsteorien, hvor også yngre barns skolehverdag og barnas komplekse og situerte investeringer i skolens former og den sosiale samhandlingen blir belyst. 
-
-
 
 ## Concentration is not control China’s rare earth licensing regime and weaponized interdependence
 Historikk-ID: 6298
@@ -593,57 +612,55 @@ Arbeidet etablerer RFSoC-plattformen som utgangspunkt for videre utvikling av mo
 ved NTNU Small Satellite Lab (SSL) og gir verktøyene som trengs for kommende kampanjer
 for overvåking av interferens.
 
-## Forebygging av spiseforstyrrelser
-Forsknings- og erfaringsbasert utvikling av en workshop for lærere
-Historikk-ID: 5375
+## Konstruktive tilbakemeldinger og mestring: 
+«Tett lagfølelse gjør at de ikke er redde for å si fra».
+Historikk-ID: 8429
 Kategori: C – Studentarbeid
-Nøkkelordscore: 1
+Nøkkelordscore: 2
 Type: DegreeMaster
-Forfattere: Andreassen, Øyvind Soltun, Haugseth, Jan Frode, Melbo, Viktoria Haga
+Forfattere: Firing, Kristian, Jensen, Jane Serine
 
-Metadata: {"source": "NVA", "id": "01a230676247-facc7d20-4d95-4d11-8c8f-a5965853a4c7", "url": "https://api.nva.unit.no/publication/01a230676247-facc7d20-4d95-4d11-8c8f-a5965853a4c7", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T07:00:11.463105448Z", "modified": "2026-12-01T07:00:14.992924724Z", "authors": ["Andreassen, Øyvind Soltun", "Haugseth, Jan Frode", "Melbo, Viktoria Haga"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500ddb6-99652f53-920f-4d86-a860-cca73340fb7a", "url": "https://api.nva.unit.no/publication/01a24500ddb6-99652f53-920f-4d86-a860-cca73340fb7a", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-05T07:00:14.390166525Z", "modified": "2026-12-05T07:00:15.465640459Z", "authors": ["Firing, Kristian", "Jensen, Jane Serine"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Denne masteroppgaven undersøker hvordan spiseforstyrrelser kan forebygges i videregående 
-skole, og utvikler en workshop som skal styrke læreres kompetanse i møte med sårbare 
-elever. Arbeidet bygger på ulike kunnskapsformer, og kombinerer forskningsteori og 
-erfaringsbasert kunnskap om anoreksi. Kunnskapsgrunnlaget viser at kroppsmisnøye, 
-vektstigma og sosiale medier utgjør sentrale risikofaktorer for ungdom med genetisk sårbarhet 
-for spiseforstyrrelser. Oppgaven identifiserer undervisningspraksiser som kan være utløsende, 
-særlig kaloritelling, utregning av kroppsmasseindeks og moraliserende språk om bra og 
-dårlig mat. Det presenteres helsefremmende alternativer basert på oppbygging av kroppsbilde 
-gjennom lærernes holdninger og språkbruk, mediekritikk, og kritisk blikk på vektstigma og 
-slankekulturen. Resultatet er en workshop som gir lærere økt kunnskapsgrunnlag, konkrete 
-strategier, og undervisningsopplegg utviklet med inspirasjon fra det evidensbaserte 
-programmet Confident Body, Confident Child og den norske adapsjonen Trygg i kroppen. 
-Oppgaven konkluderer med at lærere, gjennom økt kunnskap og bevissthet om utvikling og 
-forekomst av spiseforstyrrelser, kan være viktige aktører i forebyggingen av spiseforstyrrelser 
-i skolen. 
+Å mestre tilbakemelding er litt av en kunst. Formålet med oppgaven er et forsøk på å finne ut noe om hva de gjør de som mestrer denne kunsten. Fordi tilbakemelding er så viktig for samarbeidet og måloppnåelse i organisasjoner. Uten mestring blir det lett til kritikk som er ubrukelig for læring, og river ned istedenfor å bygge relasjoner, tillit og motivasjon. Oppgavens problemstilling er: «Hvordan mestre prosessen med å gi og motta konstruktive tilbakemeldinger som medarbeider og leder?».
+Spurkelands relasjonsledelse (Spurkeland, 2013, s. 2007), Øiestads dypdykk i det å bygge hverandre gjennom tilbakemelding (Øiestad, 2019) og Amys forskning om psykologisk trygghet (Edmondson & Kerrissey, 2025) har vært sentrale kilder i arbeidet.
+Studiet ble utført som et kasus studie ved kvalitativ metode og intervjuer, for å studere fenomenet konstruktiv tilbakemelding. Jeg intervjuet fire ledere og tre medarbeidere i et stort IT-selskap. Intervjuene ble gjennomført ved semistrukturert metode, å samtale rundt innholdet i spørsmålene, og i størst mulig grad lytte og lede inn på temaene. Ved en beskrivende, deskriptiv fenomenologisk tilnærming siktet jeg mot å forstå informantenes tanker, følelser og atferd i forhold til konstruktive tilbakemeldinger (Dalland & Dalland, 2024, s. 56–57). Men også å forstå sammenhengen mellom individ, relasjon, tillit, kultur og struktur i dette selskapet.  Intervjuene ble analysert ved hjelp av NVivo og jeg fant fem hovedkategorier Organisasjonsstruktur og form, Individuelle forskjeller, Team trygghet, Relasjon og tillit og Tilbakemeldingskultur. Kategoriene ble videre analysert og presentert sammen med underkategorier.
+Det viktigste funnet var betydningen av trygghet i teamet og en ledelse som aktivt ønsker å skape en god tilbakemeldingskultur. Tiden og systematikken som ble lagt ned for å bli kjent med den enkelte for å skape relasjon, trygghet og tillit, fremstod som avgjørende. Dette bidrar til et godt arbeidsmiljø. 
+Studiens bidrag er det overordnede blikket på mestring av konstruktive tilbakemeldinger i denne utvalgte organisasjonen som er studiens kasus. Ved hjelp av dette selskapet har jeg klart å vise at mestringen henger sammen med både struktur, kultur, teamtrygghet og relasjon og tillit. Dette viser at når organisasjonen tenker tilbakemelding i alle ledd, så er ikke måten du sier det på så avgjørende. Dette gir gode innspill til hvordan sammenhengen er mellom individ, relasjon/tillit og struktur/kultur, og at lagfølelsen som bygges er sentral. Funnene viser at tillit, relasjoner og psykologisk trygghet fremstår som de mest sentrale faktorene for hvordan tilbakemeldinger håndteres. Samtidig som tryggheten ikke utvikles uavhengig av organisasjonen. Gjennom strukturer som faste samtaler, lederoppfølging og en kultur som vektlegger åpenhet og læring, skapes rammer som gjør det mulig å bygge tillit og gode relasjoner. Det er utfordrende og sårbart å gi konstruktive tilbakemeldinger, og fokuset på måten en skal gi og motta ofte så overveldende at en lett kan la være. Når tryggheten er høy, oppleves formen på tilbakemeldingen som mindre avgjørende, fordi medarbeiderne stoler på avsenderens hensikt. Der relasjonene er svakere, blir derimot formulering og form viktigere. Det er ikke bare et individuelt anliggende. Struktur og kultur fremstår derfor som en ytre ramme som muliggjør utviklingen av tillit og psykologisk trygghet, mens tillit og trygghet på sin side påvirker hvordan tilbakemeldinger forstås og håndteres i praksis. 
 
-## Temperature Limits to Sea Urchin Overgrazing in the Arctic (Masters Thesis)
-Historikk-ID: 5383
+
+## "Vi er på en måte én leder"
+Mellomlederes erfaringer med delt lederskap som relasjonell praksis
+Historikk-ID: 8432
 Kategori: C – Studentarbeid
-Nøkkelordscore: 1
+Nøkkelordscore: 2
 Type: DegreeMaster
-Forfattere: Victoria Westmark Sønnichsen, Karen Filbee-Dexter,  Per Juel Hansen
+Forfattere: Firing, Kristian, Lund, Camilla Sørlie
 
-Metadata: {"source": "NVA", "id": "01a23063934d-3fc72796-d59d-4688-9a67-0d181cb3e3ea", "url": "https://api.nva.unit.no/publication/01a23063934d-3fc72796-d59d-4688-9a67-0d181cb3e3ea", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-01T06:56:01.869610776Z", "modified": "2026-12-01T07:04:26.874245703Z", "authors": ["Victoria Westmark Sønnichsen", "Karen Filbee-Dexter", " Per Juel Hansen"], "institutions": [{"nb": "Bunnsamfunn", "en": "Benthic communities"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500d037-2a6b9e23-ccb5-4073-b894-e8e0027a5df0", "url": "https://api.nva.unit.no/publication/01a24500d037-2a6b9e23-ccb5-4073-b894-e8e0027a5df0", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-05T07:00:10.934634663Z", "modified": "2026-12-05T07:00:20.710630391Z", "authors": ["Firing, Kristian", "Lund, Camilla Sørlie"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-The rapid warming of the Arctic is predicted to drive large transformations of marine ecosys
-tems such as kelp forests in the Arctic region. Sea urchin barrens as alternative stable states of 
-kelp forests are documented widely in subarctic and temperate regions, however, not in the 
-high Arctic region, where environmental factors such as low temperature might be limiting 
-destructive grazing behaviours. Previous studies have investigated the effect of temperature 
-on grazing rates and activity levels of the green sea urchin, Strongylocentrotus droe
-bachiensis, parameters relevant to overgrazing, but have failed to include what happens at 
-near-zero temperatures, which occur in high Arctic regions. This thesis investigated, through 
-laboratory experiments conducted in Tromsø in March and August 2025, the role of tempera
-ture across two seasons in regulating S. droebachiensis grazing rates on sugar kelp, Saccha
-rina latissima, and activity levels in the middle to low end of the species’ thermal tolerance. 
-The thesis demonstrated that grazing rates followed a non-linear relationship with tempera
-ture, and at near-zero temperatures grazing was only marginally present if at all. Similarly, 
-sea urchin activity declined at lower temperatures. These findings highlight how warming of 
-the Arctic region may lead to increases in sea urchin activity levels and grazing rates, thereby 
-potentially making Arctic kelp forest more susceptible to overgrazing
+Denne studien undersøker problemstillingen: «Hvordan opplever mellomledere å dele lederskapet?» Bakgrunnen er et økende behov for kunnskap om delt lederskap i norsk arbeidsliv, særlig i helsesektoren og andre sektorer med høye krav til faglig kvalitet og kontinuitet. Selv om delt lederskap tas i bruk i stadig flere organisasjoner, er det empiriske grunnlaget fortsatt begrenset, spesielt i nordisk kontekst. 
+Studien har et fenomenologisk design og bygger på semistrukturerte dybdeintervjuer med seks mellomledere i et norsk privat medisinsk laboratorium. Analysearbeidet har vært inspirert av prinsipper fra stegvis-deduktiv induktiv metode (SDI) gjennom en kontinuerlig veksling mellom empirisk materiale og teoretiske perspektiver. De teoretiske perspektivene er hentet fra forskning på delt lederskap, relasjonell praksis, psykologisk trygghet, dialog og organisatoriske paradokser. 
+Analysen viser at delt lederskap i hovedsak erfares som en relasjonell praksis, der kvaliteten på relasjonen mellom lederne er viktigere enn den formelle organiseringen. Tre dimensjoner fremstår som særlig sentrale, nemlig hvordan ansvar deles og forhandles, hvordan kommunikasjon og dialog fyller ulike funksjoner i hverdagen, og hvordan lederne selv utvikler koordineringsformer i praksis. Disse koordineringsformene utvikles i en organisasjonsstruktur som i begrenset grad er tilpasset en delt ledermodell. Studien viser også at antallet ledere i konstellasjonen påvirker samhandlingen. 
+På bakgrunn av disse funnene utvikles en analytisk modell som beskriver overgangen fra individuelt til relasjonelt forankret lederskap. Et sentralt teoretisk bidrag er forståelsen av at ansvar ikke primært er individuelt forankret, men noe som formes og bæres i fellesskap mellom lederne. Studien viser videre at dette samspillet forutsetter utvikling og vedlikehold av felles verdier, psykologisk trygghet og tillit. 
+
+
+## Kan kostnader ved idrett ha betydning for idrettsglede
+Historikk-ID: 8984
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Karlsen, Tom Erik Forsberg
+
+Metadata: {"source": "NVA", "id": "01a23fda9009-5dee410e-7be8-45d4-8171-83f0131ae969", "url": "https://api.nva.unit.no/publication/01a23fda9009-5dee410e-7be8-45d4-8171-83f0131ae969", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "23"}, "created": "2026-12-04T07:00:18.057188025Z", "modified": "2026-12-04T07:00:21.099676563Z", "authors": ["Karlsen, Tom Erik Forsberg"], "institutions": [{"nb": "Institutt for folkehelse- og idrettsvitenskap", "en": "Department of Public Health and Sport Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne masteroppgaven undersøker hvilken måte kostnader ved organisert idrett kan påvirke opplevelsen av idrettsglede blant unge idrettsutøvere. Tidligere forskning har vist hvordan idrettsglede kan knyttes til ulike knyttes til ulike faktorer som mestring, prestasjon og sosial tilhørighet, men økonomiske resurser kan for enkelte utøvere ha betydning for deltakelse. Denne studien er ute etter utøvernes egne beskrivelse av idrettsglede, og hvordan kostnader kan ses i denne sammenheng. Det er gjennomført kvalitativt semistrukturerte intervjuer med syv ungdommer i alderen 16-19 år fra en mindre kommune på Vestlandet. Deltakeren er eller har nylig vært aktive i organisert idrett. Tematisk analyse er brukt for å analysere data, med abduktiv tilnærming. Funnene fra analyse er diskutert i lys av Pierre Bourdieus begreper habitus, kapital, felt og doxa
+
+Funnene viste at individuelle prestasjoner, utvikling av egne ferdigheter og bekreftelse på prestasjoner var sentrale kilder til idrettsglede. Samtidig har det sosiale miljøet i laget stor betydning, både gjennom selve aktiviteten, men også opplevelsene rundt. Egne ambisjoner sammen med lagets ambisjoner indikerte også å kunne ha en betydning. Når disse funnene ble sett sammen med funn for kostnader viste det derimot store variasjoner, der det kunne ha stor betydning for utøvere, spesielt utøvere fra individuelle idretter og mindre for andre. Enkelte opplevde kostnader som lite begrensende, mens andre beskrev hvordan utstyr, deltakelse på cuper og bekledning kan få betydning for deres opplevelser av idretten.
+
+Studien viser at kostnader kan ha betydning for idrettsgleden. Den sterkeste sammenhengen mellom utstyr og betydningen for idrettsglede var deltakere som hadde behov for bekreftelse av egne ferdigheter ved å gjøre det bra på konkurranser. Samtidig bidrar studien til å vise hvordan kostnader også kan ha betydning for idrettslige prestasjoner og sosial tilhørighet.
+
 
 ## Implementering av systematisk legemiddelsamstemming ved nevrologisk avdeling, Ullevål sykehus
 Historikk-ID: 6044
@@ -681,69 +698,6 @@ Metadata: {"source": "NVA", "id": "01a2358dbb8b-ceebe941-82d1-444b-babf-6af9a668
 Med en økende utivkling av ubemannede robotsystemer er det naturlig å ønske at de er så robuste og troverdige som mulig. En av måtene å nå et slikt mål er å ha et nøyaktig rammeverk for tidssynkronisering i systemet. I denne rapporten refererer tidssynkronisering til å anskaffe og sette tidsstempler som representerer den tiden nærmest når en sensor tar en måling. Metoden for tidssynkronisering som undersøkes i denne rapporten, er basert på maskinvarebasert synkronisering ved bruk av et SentiBoard. SentiBoardet og programvaren som bruker det, har blitt utviklet av SentiSystems. SentiBoardet er utstyrt med en mikrokontroller med avbruddsfunksjonalitet som lagrer når sensorer som et kamera og en lidar begynner sine målinger. Det er delvis gjort ved å konfigurere sensorer til å sende ut synkroniseringssignaler på en GPIO-pin. SentiBoardets interne klokke er et 32-bits register som opererer på 100 MHz, noe som gir en oppløsning på 10 ns. I tillegg har SentiBoardet blitt brukt som et medium for å strømme IMU og GNSS data videre til vertsmaskinen. Til slutt har alle sensorene i robotsystemet en tilkobling til SentiBoardet for å øke nøyaktigheten til tidsstemplene.
 
 Evalueringen av tidssynkroniseringen er basert på en multimodal SLAM-algoritme utviklet av Unified Autonomy Stack. I denne forskningen, kommer SLAM-input fra en STIM300 IMU, Ouster lidar og odometri data fra et Visual-Inertial Odometry rammeverk. Sensorene er montert på et firehjuls kjøretøy, og dataen er samlet inn under en kjøretur på en solfylt dag langs en bred vei. Datasettet inkluderer både SentiBoard og ROS tidsstemplede data, med GNSS data som en referanse til odometridataene. Funnene bekreftet at det tidssynkroniserte og den usynkroniserte SLAM odometrien hadde betydelige forskjeller. Det var utfordringer som oppsto med datasettet, blant annet et IC signal som var ustabilt, uforventet oppførsel i SentiBoardets interne klokke, og mangel på GNSS RTK- og basestasjonsdata. GNSS dataene fungerte derfor som en referanse for å se om SLAM-odometriene ga en liknende bane. Resultatene bekreftet at tidssynkronisering har betydning for multimodal SLAM. I noen oppsett førte den usynkroniserte dataen til at SLAM estimatoren divergerte. Til slutt viser arbeidet at robotikkfeltet har nytte av videre forskning på tidssynkronisering. Der utvikling av et lett-integrerende maskinvarebasert synkroniseringsrammeverk burde være en prioritet.
-
-## How do Norwegian controllers design and implement internal control systems to prevent fraud and corruption in collaborations with high-risk countries?
-Historikk-ID: 6513
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Dilek Celik, Kaja Helene Aarø
-
-Metadata: {"source": "NVA", "id": "01a231c86803-3308966a-a5a4-4ef6-bbe1-7d5a639e1d6c", "url": "https://api.nva.unit.no/publication/01a231c86803-3308966a-a5a4-4ef6-bbe1-7d5a639e1d6c", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T13:25:47.139881040Z", "modified": "2026-12-01T13:30:46.211260057Z", "authors": ["Dilek Celik", "Kaja Helene Aarø"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-How do Norwegian controllers design and implement internal control systems to prevent fraud and corruption in collaborations with high-risk countries?
-
-This study examines how Norwegian companies manage fraud and corruption risk in collaboration with partners operating in high-risk countries. Such collaborations may expose companies to increased corruption risk, making compliance and responsible cooperation more difficult to maintain. Since involvement in fraud or corruption can have severe consequences, companies must implement mechanisms that prevent or reduce such risks. 
-
-To mitigate these risks, companies rely on internal control mechanisms involving several organizational functions. This study examines how such mechanisms are implemented in practice. The research question is: How do Norwegian controllers design and implement internal control mechanisms to prevent fraud and corruption in collaborations with high-risk countries? 
-
-The study applies a qualitative research design based on nine in-depth interviews with experienced professionals involved in managing fraud, corruption risk and internal control in collaborations with high-risk countries. 
-
-The findings indicate that the design and implementation of internal control mechanisms rely on a combination of technical, risk management, governance and behavioral competencies. Internal controls are designed through situation based risk assessments and implemented through processes such as due diligence, monitoring, auditing and partner evaluation. The findings further indicate that prevention and detection depend on both financial and non-financial indicators, while organizational responses vary depending on the specific cases. 
-
-Overall, this thesis suggests that controllers, through their competencies in accounting, management control and internal control, may play an important role in the design, implementation and continuous improvement of fraud and corruption risk management systems. 
-
-## Mellom autonomi og kontroll:
-Kontrollkommisjonens betydning for profesjonelt skjønn i psykisk helsevern.
-Historikk-ID: 6627
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Jørn Henning Høyset
-
-Metadata: {"source": "NVA", "id": "01a2316c7ef2-c7130404-a814-4957-8aff-3ab4e8c06701", "url": "https://api.nva.unit.no/publication/01a2316c7ef2-c7130404-a814-4957-8aff-3ab4e8c06701", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "06"}, "created": "2026-12-01T11:45:23.698101263Z", "modified": "2026-12-01T11:59:26.158850762Z", "authors": ["Jørn Henning Høyset"], "institutions": [{"nb": "Institutt for global helse og samfunnsmedisin", "en": "Department of Global Public Health and Primary Care"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Bakgrunn: Kontrollkommisjonen har en sentral rolle som rettssikkerhetsmekanisme i psykisk helsevern. Samtidig er det begrenset kunnskap om hvordan spesialister opplever kontrollkommisjonens betydning for profesjonell praksis. 
-
-Hensikt: Formålet med studien var å undersøke hvordan spesialister i psykisk helsevern opplever kontrollkommisjonens betydning for profesjonelt skjønn, autonomi og ansvarliggjøring. 
-
- Metode: Studien har et kvalitativt forskningsdesign. Data ble samlet inn gjennom semistrukturerte intervjuer med seks medlemmer av kontrollkommisjoner og fem spesialister i psykisk helsevern. Intervjudataene ble analysert ved hjelp av tematisk analyse etter Braun og Clarke. 
-
- Resultater: Funnene viser at kontrollkommisjonen oppleves som en viktig rettssikkerhetsmekanisme. Samtidig påvirker kontrollen spesialistenes skjønnsutøvelse gjennom økte krav til dokumentasjon, begrunnelse og juridisk bevissthet. Kontrollkommisjonen beskrives både som kontrollinstans og som en arena for læring og refleksjon. 
-
- Konklusjon: Studien viser at kontrollkommisjonens arbeid bidrar til økt ansvarliggjøring og etterprøvbarhet, samtidig som profesjonelt skjønn fortsatt står sentralt i beslutningsprosessene. Kontroll og autonomi fremstår som gjensidig avhengige snarere enn motstridende størrelser. 
-
-## Did passive investing lead to higher abnormal returns?
-Historikk-ID: 6716
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Håkon Julius Størholt, Bendic Alexander Utvaag
-
-Metadata: {"source": "NVA", "id": "01a23110688d-65d49174-d48e-49d1-b71e-0b1c9dd1028e", "url": "https://api.nva.unit.no/publication/01a23110688d-65d49174-d48e-49d1-b71e-0b1c9dd1028e", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-01T10:04:48.653826132Z", "modified": "2026-12-01T10:08:55.920211567Z", "authors": ["Håkon Julius Størholt", "Bendic Alexander Utvaag"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-We show that the large increase in the share of passive funds did not lead to an increase in mutual fund abnormal returns. On a panel of roughly 30,000 U.S. equity funds, we find no relationship between the passive share and fund alpha. This result is robust to subsample analysis and consistent with the extension to achievable alpha. Our findings are consistent with the Berk-Green mechanism of fund manager competition rather than the price discovery of Grossman-Stiglitz.
-
-## Kampen om helsetjenestens prioriterte styringsideer
-Historikk-ID: 7609
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Karl Henrik Storhaug Reinås, Haldor Byrkjeflot
-
-Metadata: {"source": "NVA", "id": "01a23d0eb78d-b0c1e6ec-f2e7-4fb4-9975-f88850c4a650", "url": "https://api.nva.unit.no/publication/01a23d0eb78d-b0c1e6ec-f2e7-4fb4-9975-f88850c4a650", "publication_date": {"month": "8", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-03T17:58:24.397540245Z", "modified": "2026-12-03T21:13:21.739264511Z", "authors": ["Karl Henrik Storhaug Reinås", "Haldor Byrkjeflot"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for sosiologi og samfunnsgeografi", "en": "Department of Sociology and Human Geography"}], "type": "DegreeMaster", "status": "PUBLISHED", "links": ["https://nva.sikt.no/registration/019fdb850b2f-78847c65-b19a-4277-96a3-d390e79ab678"], "retrieved_via": "published_since"}
-
-Denne masteroppgaven undersøker hvordan sentrale styringsideer i norske helse- og sykehustaler omtales, utvikles og reartikuleres i perioden 2013–2026, med særlig vekt på spenningen mellom politisk samfunnsstyring og helsefaglig profesjonsstyring. Studien tar utgangspunkt i fire sentrale styringstrender: den sosialdemokratiske velferdsstaten, ny offentlig styring (New Public Management), personsentrert omsorg og presisjonsmedisin. Formålet er å analysere hvordan disse ideene diskursivt konstrueres i helse- og sykehustaler holdt av norske helse- og omsorgsministre, og hvilke implikasjoner dette har for styring, faglig autonomi og demokratisk handlingsrom i helsetjenesten. Empirisk bygger studien på en kritisk diskursanalyse av helse- og sykehustaler fra perioden, med særlig fokus på spesialisthelsetjenesten og sykehusenes organisering. Analysen anvender Norman Faircloughs tredimensjonale modell, som muliggjør en systematisk kobling mellom tekstnivå, diskursiv praksis og sosial praksis. For å belyse de demokratiske konsekvensene av diskursive endringer kombineres diskursanalysen med demokratiteoretiske perspektiver fra Habermas, Mouffe og Rancière. Funnene viser en tydelig diskursiv utvikling over tid. I tidlige taler artikuleres spenningen mellom sosialdemokratisk velferdsstat og markedsbaserte styringsformer eksplisitt, og politiske prioriteringer framstår som gjenstand for konflikt og valg. Over tid reartikuleres imidlertid denne spenningen. Klassiske styringsverktøy fra ny offentlig styring videreføres, men legitimeres i økende grad gjennom sosialdemokratisk språk om fellesskap, pasientens beste og bærekraft. Samtidig integreres faglig autonomi diskursivt som en ressurs i styringssystemet, snarere enn som en potensiell motmakt. Personsentrert omsorg og presisjonsmedisin framstår på den ene siden som faglige innovasjoner med potensial til å utfordre standardisering og ovenfra-og-ned-styring. På den andre siden viser analysen at disse perspektivene i stor grad innlemmes i eksisterende styringslogikker og fungerer som hegemoniske konsensusbegreper. Dermed bidrar de til å legitimere styring snarere enn å åpne for grunnleggende politisk uenighet. Studien introduserer begrepet demokratisk risiko for å beskrive en situasjon der høy legitimitet, bred konsensus og sterk styringskapasitet samtidig bidrar til å innsnevre det politiske rommet. I lys av demokratiteori argumenteres det for at norsk helsepolitikk i økende grad beveger seg mot et post-politisk styringsregime, der konflikt oversettes til tekniske og administrative spørsmål. Oppgaven bidrar dermed til litteraturen om offentlig styring og velferdsstat ved å vise hvordan demokratisk sårbarhet kan oppstå gjennom styringens suksess, snarere enn gjennom dens sammenbrudd.
 
 ## Parenthood and Leadership Trajectories: Evidence from Norway
 Historikk-ID: 7749
@@ -870,74 +824,58 @@ Discussion part explained how critical thinking was described in the curricula a
 
 Consequently, even though critical thinking is globally recognised as being important in upper secondary school education, there are differences in contexts and difficulties in fostering critical thinking in the classroom. To overcome challenges and foster critical thinking, teacher agency will be a crucial factor. Therefore, it is desirable to focus on activating teacher agency in each context. This small-scale study makes an important contribution to the curriculum development and deeper understanding of fostering critical thinking comprehensively in upper secondary school education.
 
-## Designing for Social Interaction Across Locations: Further Development of Roamio
-Historikk-ID: 5369
+## Når fellesskap gjøres: En antropologisk studie av relasjoner, ritualer og tilhørighet i Pinsemenigheten Betel
+Historikk-ID: 8437
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeBachelor
-Forfattere: Koray Canlar, Nils Seiersten, Ljunggren, Hans Emil Lincoln
-
-Metadata: {"source": "NVA", "id": "01a2306815aa-d12c01f3-d395-4764-8b50-de13827862cf", "url": "https://api.nva.unit.no/publication/01a2306815aa-d12c01f3-d395-4764-8b50-de13827862cf", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "27"}, "created": "2026-12-01T07:00:57.386307560Z", "modified": "2026-12-01T07:00:58.872372724Z", "authors": ["Koray Canlar", "Nils Seiersten", "Ljunggren, Hans Emil Lincoln"], "institutions": [{"nb": "Institutt for produktdesign", "en": "Department of Product Design"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-This bachelor project examines how Roamio's existing social features could be designed to support interaction between digital nomads across different locations. Building on earlier user research and the existing design concept, the project analyses Events, Community and Contacts and explores how they could form a more coherent social experience.
-
-The design process involved reviewing relevant research and existing platforms, developing wireframes and interaction flows, and conducting an informal walkthrough with a fellow student. The project resulted in refined interface proposals and an interactive mobile prototype developed using Superapp.dev. The current implementation includes event browsing and selected event-related interactions, using local sample data rather than a live backend. Community, Contacts and full messaging remain areas for further development.
-
-The evaluation was limited to one informal session and did not involve participants recruited specifically as digital nomads. The project therefore does not establish whether Roamio improves social connection or reduces loneliness. Its main contribution is a more developed design proposal showing how the platform's existing features could work together. Further evaluation with digital nomads is needed to determine whether the proposed interactions meet their needs.
-
-
-## Sakana Jakken
-Historikk-ID: 5370
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeBachelor
-Forfattere: Kristin Støren Wigum, Hoogstad, David Adrian Silvergieter
-
-Metadata: {"source": "NVA", "id": "01a230681596-29689a44-9e8c-44df-8ad5-57cb58455831", "url": "https://api.nva.unit.no/publication/01a230681596-29689a44-9e8c-44df-8ad5-57cb58455831", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "28"}, "created": "2026-12-01T07:00:57.366068683Z", "modified": "2026-12-01T07:00:58.382188515Z", "authors": ["Kristin Støren Wigum", "Hoogstad, David Adrian Silvergieter"], "institutions": [{"nb": "Institutt for produktdesign", "en": "Department of Product Design"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Sakana jakken er spesiell, men ikke på grunn av dens passform, lukkemekanisme eller kontrast knappene av metall. Det som gjør jaken spesiell er stoffet. Dette stoffets fiber er ulovlig å høste i Norge. Dette fibret er Hamp. 
-
-Etter en lang undersøkelse om klesfibre og den livssyklus, kom jeg fram til at Hamp er det mest miljøvennlige. Denne jakken er skapt for å sette lys på fibretes styrker og dens skjønnhet, noe som har blitt satt i skyggen av dens misforstående historikk.
-
-
-## Kunnskap i Danmark, Sverige og England - 1970-2030. En Diskursanalyse
-Historikk-ID: 5374
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Turid Løyte Harboe., Jan Christian Lian.
+Forfattere: Thomassen, Hans Martin, Stølhaug, Karoline
 
-Metadata: {"source": "NVA", "id": "01a230676ee3-28cd6592-59bf-4905-a292-e8a7810eba00", "url": "https://api.nva.unit.no/publication/01a230676ee3-28cd6592-59bf-4905-a292-e8a7810eba00", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-01T07:00:14.691333358Z", "modified": "2026-12-01T07:00:15.464896647Z", "authors": ["Turid Løyte Harboe.", "Jan Christian Lian."], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500cf41-c694a797-7d0d-46b2-8156-eb25ff387f1b", "url": "https://api.nva.unit.no/publication/01a24500cf41-c694a797-7d0d-46b2-8156-eb25ff387f1b", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-05T07:00:10.689230329Z", "modified": "2026-12-05T07:00:20.138485777Z", "authors": ["Thomassen, Hans Martin", "Stølhaug, Karoline"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Denne oppgavens formål er å undersøke kunnskapsdiskursen og hvordan den fremkommer i prosessdokumenter knyttet til læreplaner i Sverige, Danmark og England i tidsperioden 1970-2030. Dette gjøres ved å undersøke uttalelser som omtaler kunnskap og læring knyttet til grunnskolenivå. Tolkningene av uttalelsene vil sees i lys av de ideologiske tradisjonene kommunitarisme og neoliberalisme, med et fokus på å trekke frem momenter som ansees å ha en tilknytning til disse tradisjonene.
-Teorien for oppgaven omhandler plassen kommunitarisme og neoliberalisme har i oppgaven og undersøkelsesfeltet. Det blir også løftet frem teorier og tanker knyttet til ideologi, kunnskap og diskurs og hvordan disse blir forstått og brukt i oppgaven. Det tas bruk av en diskursanalytisk tilnærming i oppgaven, basert på en foucaultiansk tradisjon. Tilnærmingen tar bruk av utvalgte, etablerte begreper fra diskursfeltet. Analysen er delt i tre hoveddeler knyttet til tidsperiodene dokumentene tilhører, og blir behandlet kronologisk. Gjennom drøftingen er fokuset på de diskursive momentene som tolkes å fremtre i uttalelsene fra analysen. Tolkningene drøftes i lys av teori om prosessdokumentene, landområdene og noen fremtredende begreper. Gjennomgangen i drøftingen gjøres delvis kronologisk, for å utdype omkring den røde tråden som går gjennom oppgaven, men noen sammenligninger og sammenhenger mellom uttalelser og forhold knyttet til prosessdokumentene fremtrer. Formålet med oppgaven er ikke å beskrive hendelsesforløpet, men å skape et klarere, helhetlig bilde av kunnskapsdiskursen.
-Avslutningen tar for seg de diskursive momentene som fremtrer i analysen og tolkningen, og forsøker å gi et oppsummerende bilde på deres posisjon og betydning. I denne oppgaven sees individualisme og «fellesskap» som diskursive momenter, og dette blir sett i sammenheng med ideen om «eleven», som en konkret person og som en postulert del av fellesskapet.
+Denne masteroppgaven bygger på seks måneders feltarbeid i Pinsemenigheten Betel i Trondheim, etterfulgt av ett års skrive- og analysearbeid ved Institutt for sosialantropologi, NTNU. Gjennom deltakende observasjon og intervjuer undersøker jeg hvordan relasjoner, tilhørighet og fellesskap utvikles i en menighet som har vokst fra 17 til over 1000 medlemmer. Menigheten består av personer med ulike nasjonale, kulturelle og språklige bakgrunner.
 
-## Bruk av fedmemedikamenter blant pasienter operert med Roux-en-Y gastrisk bypass eller sleeve gastrektomi i Helse Midt-Norge i perioden 2010–2015
-Historikk-ID: 5379
+Oppgaven viser at fellesskapet i Betel formes gjennom mer enn gudstjenestene alene. Huskirker, praktisk arbeid, ritualer og sosiale aktiviteter skaper miljøer der medlemmer blir kjent med hverandre, utvikler relasjoner og finner en plass i menigheten. Studien viser at det kulturelle mangfoldet åpner for ulike former for tilhørighet, men også skaper spenninger knyttet til språk, religiøse uttrykksformer og organiseringen av fellesskapet. Menigheten må derfor kontinuerlig forholde seg til disse forskjellene samtidig som den søker å opprettholde visjonen om ett samlet fellesskap.
+
+Et gjennomgående funn er at tilhørighet ikke følger automatisk av tro eller medlemskap, men utvikles gjennom gjentatt deltakelse, omsorg, ritualer og praktisk tjeneste. De samme praksisene som styrker relasjoner og fellesskap, kan også etablere forventninger og grenser for deltakelse. Tilhørighet fremstår derfor som en relasjonell prosess der medlemmene kan ha ulike muligheter til å delta, bli anerkjent og utvikle nære forbindelser over tid.
+
+## Et utviklingsøkologisk perspektiv på resiliens hos lærere: Et scoping review
+Historikk-ID: 8989
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Sandvik, Jorunn, Svennevik, Sara
+Forfattere: Grøtting, Elin Gjerdet
 
-Metadata: {"source": "NVA", "id": "01a23067596f-84a3c828-cedd-4419-81c8-d7a84aa05cf3", "url": "https://api.nva.unit.no/publication/01a23067596f-84a3c828-cedd-4419-81c8-d7a84aa05cf3", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T07:00:09.198624964Z", "modified": "2026-12-01T07:00:13.363658229Z", "authors": ["Sandvik, Jorunn", "Svennevik, Sara"], "institutions": [{"nn": "Noregs teknisk-naturvitskaplege universitet", "nb": "Norges teknisk-naturvitenskapelige universitet", "en": "Norwegian University of Science and Technology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda7d2c-2d016051-8bf8-403c-b724-e01e41e7a24b", "url": "https://api.nva.unit.no/publication/01a23fda7d2c-2d016051-8bf8-403c-b724-e01e41e7a24b", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "08"}, "created": "2026-12-04T07:00:13.227453451Z", "modified": "2026-12-04T07:00:20.764382583Z", "authors": ["Grøtting, Elin Gjerdet"], "institutions": [{"nb": "Fakultet for lærerutdanning og pedagogikk", "en": "Faculty of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Bakgrunn
-Fedme er en kronisk, residiverende og multifaktoriell sykdom forbundet med betydelig sykdomsbyrde, redusert livskvalitet og økt mortalitet. Ved alvorlig fedme er Roux-en-Y gastrisk bypass (RYGB) og sleeve gastrektomi (SG) veletablerte og effektive behandlingsmetoder. Selv om fedmekirurgi gir betydelig vektreduksjon hos mange pasienter, vil enkelte oppleve utilstrekkelig vekttap eller sekundær vektoppgang og ha behov for ytterligere behandling. Til tross for økende bruk av farmakologisk fedmebehandling er kunnskapsgrunnlaget om bruk av slike legemidler etter RYGB og SG begrenset. 
 
-Formålet med denne studien er å undersøke og sammenligne bruk av fedmemedikamenter 
-10–15 år etter RYGB og SG, samt å undersøke faktorer assosiert med slik legemiddelbruk.
+Bakgrunn: Flere lærere enn før vurderer stadig å bytte jobb og lærere rapporterer økt stress og belastning. Samtidig er det mange som velger å bli i yrket. Det trengs mer forskning på hvem disse lærerne er og hvordan de selv og systemet rundt kan hjelpe flere til å utvikle en resiliens, som gjør at de takler stress og motgang bedre.
 
-Metode
-I denne studien ble data fra 685 pasienter som deltok i tverrsnittsstudien Bariatric Surgery Observation Study Part 2 (BAROBS2), analysert. Studiepopulasjonen bestod av pasienter som hadde gjennomgått RYGB eller SG i perioden 2010–2015 ved St. Olavs hospital, Namsos sykehus og Ålesund sjukehus. Data ble innhentet gjennom spørreskjema, blodprøver og kliniske undersøkelser i perioden 2023–2025.
+Forskningsspørsmål: Formålet med denne studien var å samle det som er gjort av forskning på resiliens hos grunnskolelærere og se hvilke beskyttende faktorer og risikofaktorer som dominerer i forskningens funn.
 
-Resultater
-I løpet av de 10–15 årene etter fedmekirurgi hadde om lag to av fem pasienter brukt minst ett fedmemedikament. Bruken var høyere blant pasienter som hadde gjennomgått SG enn blant pasienter som hadde gjennomgått RYGB og høyere blant kvinner enn menn. 
+Relevanskriterier: Min scoping review inkluderte studier som handler om resiliens hos grunnskolelæreren i en lærerhverdag som ligner den norske. Jeg ville unngå studier, der ekstreme situasjoner som krig og COVID påvirket i stor grad. Studiene måtte være fagfellevurderte og publisert med åpen tilgang (open access), det vil si fritt tilgjengelige for lesere uten betalingsmur.
 
-Konklusjon
-En betydelig andel av pasientene som hadde gjennomgått RYGB eller SG, hadde brukt eller brukte fedmemedikamenter i løpet av de 10–15 årene etter operasjon. Funnene understreker betydningen av langsiktig og individuelt tilpasset oppfølging etter fedmekirurgi. 
+Søkekilder: Jeg har gjort litteratursøk i databasene Oria, Google Scholar og Idunn. Som supplement gjennomgikk jeg referanselistene i et par oversiktsartikler (reviews).
+
+Analysetilnærming: Jeg har brukt en deduktiv tematisk analyse i min studie, fordi jeg har Bronfenbrenners utviklingsøkologiske modell som teoretisk rammeverk. Temaene i studiene ble derfor sortert etter nivåene i modellen
+
+Resultater: I studien ble 14 studier fra ulike land inkludert. Det kom fram både beskyttende faktorer og risikofaktorer som påvirker utviklingen av resiliens og disse lå innenfor flere nivåer i Bronfenbrenners modell. De beskyttende faktorene var blant annet mestringstro, egenomsorg, støtte fra kolleger og familie, positiv skolekultur og et godt arbeidsmiljø. Risikofaktorene var relatert til stress grunnet for mange oppgaver og negativ skolekultur.
+
+Konklusjoner: Denne studien konkluderer med at det er flest beskyttende faktorer, både på individnivå og nivåer rundt læreren som kommer fram i studiene om hvordan lærere utvikler resiliens. Det trengs mer forskning på feltet, særlig i norsk kontekst.
+
+
+## Vurdering og elevgrupper
+Historikk-ID: 8990
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Ruud, Asle Gustav
+
+Metadata: {"source": "NVA", "id": "01a23fda7ce6-6f238c73-8656-4439-8c1e-0b9c3f0faff6", "url": "https://api.nva.unit.no/publication/01a23fda7ce6-6f238c73-8656-4439-8c1e-0b9c3f0faff6", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "23"}, "created": "2026-12-04T07:00:13.157558465Z", "modified": "2026-12-04T07:00:15.955341836Z", "authors": ["Ruud, Asle Gustav"], "institutions": [{"nb": "Institutt for folkehelse- og idrettsvitenskap", "en": "Department of Public Health and Sport Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne studien tar for seg hvordan vurdering i kroppsøving er blitt som den er blitt i styringsdokumentene og hvordan feil bruk av vurdering er med å skape usikkerhet for elevene og svekke deres muligheter for læring og utvikling. Studien stiller derfor spørsmålet; Hvilken forståelse har kroppsøvingslærere om bruk av vurdering, og hvordan brukes det i arbeid med ulike elevgrupper? For å svare på dette brukes det formativ vurderings teori gjennom Black og William (2009) og vurdering slik den fremstilles i styringsdokumentene. Det er en kvalitativ studie med casedesign som bruker observasjon og intervju for innsamling av data. Resultatene er skrevet frem gjennom tematisk analyse og diskutert gjennom formativ vurderingsteori, styringsdokumenter og tidligere forskning. Til slutt trekkes det konklusjoner mellom en for bred vurderingsfremstilling, lærernes skjønn, manglende dybdeforståelse og tilretteleggelse for elevene.
+
 
 ## Mellom opplysning og påvirkning: En kvalitativ analyse av Matprats kommunikasjon om kjøtt, helse og bærekraft
 Historikk-ID: 6296
@@ -1031,36 +969,6 @@ Forfattere: Théa Grunwald
 
 Metadata: {"source": "NVA", "id": "01a2357a9960-7f15da45-45a0-4600-a579-cea8911974dd", "url": "https://api.nva.unit.no/publication/01a2357a9960-7f15da45-45a0-4600-a579-cea8911974dd", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-02T06:39:16.832109039Z", "modified": "2026-12-02T06:41:47.407873177Z", "authors": ["Théa Grunwald"], "institutions": [{"nb": "Universitetet i Tromsø - Norges arktiske universitet", "en": "UiT The Arctic University of Norway"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 Metadata: {"source": "NVA", "id": "01a23579360c-d29f79e0-a64d-4897-88bf-298be5e28adc", "url": "https://api.nva.unit.no/publication/01a23579360c-d29f79e0-a64d-4897-88bf-298be5e28adc", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-02T06:37:45.868612176Z", "modified": "2026-12-02T06:39:07.197979161Z", "authors": ["Théa Grunwald"], "type": "OtherPresentation", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Røykesluttpakke etter gjennomgått PCI - Ringerike sykehus
-Historikk-ID: 6457
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Basam Anwar, Julie Mæland Bolstad, Mari Bergsjø Østby, Leo Dommersnes Sundström, Ingeborg Janshaug Halvorsen, Jana Leonchanka, Lise Roll-Sneve, Anette Røysland, Frederik Emil Juul
-
-Metadata: {"source": "NVA", "id": "01a231eec38f-31db1b2b-0693-49a8-a208-67369ed0fc10", "url": "https://api.nva.unit.no/publication/01a231eec38f-31db1b2b-0693-49a8-a208-67369ed0fc10", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-01T14:07:40.943836916Z", "modified": "2026-12-01T14:11:45.139363234Z", "authors": ["Basam Anwar", "Julie Mæland Bolstad", "Mari Bergsjø Østby", "Leo Dommersnes Sundström", "Ingeborg Janshaug Halvorsen", "Jana Leonchanka", "Lise Roll-Sneve", "Anette Røysland", "Frederik Emil Juul"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Perkutan koronar intervensjon (PCI) er en viktig behandlingsmetode for hjerteinfarkt og angina pectoris (1). Røyking etter PCI øker sykelighet og dødelighet, og nasjonale retningslinjer (2) anbefaler at pasienter med kjent hjerte- og karsykdom tilbys strukturert røykeslutthjelp og vurdering av legemidler. Ved Ringerike sykehus mangler strukturert røykeslutthjelp. Dette kvalitetsforbedringsprosjektet undersøker: “hvordan øke andelen pasienter som slutter å røyke etter gjennomgått PCI?”. 
-
-Kunnskapsgrunnlaget består av nasjonale retningslinjer (2), kliniske oppslagsverk (3,4) og ti randomiserte kontrollerte studier (RCT) (5–13) om legemidler, motiverende samtaler og oppfølging etter utskrivelse. Helsedirektoratet (2) og BMJ Best Practice (4) anbefaler alle tre tiltakene. En norsk studie (14) viste signifikant høyere røykfrihet etter seks måneder (49,5 % mot 24,5 %), mens de øvrige studiene viste varierende, men ofte positiv effekt. Overførbarheten er noe begrenset, men kunnskapsgrunnlaget støtter en standardisert røykesluttpakke under innleggelse. 
-
-Røykesluttpakken gjelder røykende pasienter innlagt ved Ringerike sykehus etter PCI for akutt koronarsyndrom (AKS). Den omfatter en strukturert samtale basert på motiverende intervju, vurdering av legemidler og en oppfølgingsplan med henvisning til frisklivssentral ved samtykke. Fastlegen overtar legemiddeloppfølgingen, mens sykehuset ringer pasienten etter én uke og følger opp etter tre og seks måneder. Gjennomføring måles ved journalgjennomgang og røykfrihet ved selvrapportering. Målet er at minst 95 % har fått en dokumentert røykesluttsamtale før utskrivelse seks måneder etter innføring med delmål på 60 % etter tre måneder.
-
-For at forbedringsprosjektet skal kunne gjennomføres må det opprettes en gruppe som har ansvar for å lede og koordinere kvalitetsforbedringsprosjektet, og ansatte og ledelsen ved sykehuset må involveres. En fast ansatt sykepleier foreslås som prosjektleder, og noen sykepleiere får opplæring i røykesluttsamtaler. 
-
-Systematisk røykesluttveiledning og oppfølging kan bli et viktig bidrag til bedre sekundærforebygging hos pasienter som har gjennomgått PCI på Ringerike sykehus. 
-
-## ZnO Photocatalysis for Ciprofloxacin Degradation: A Critical Review of Performance, Mechanisms and Research Gaps
-Historikk-ID: 6628
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Ahmed Falah Mohsen Shalan Al-Akrawy
-
-Metadata: {"source": "NVA", "id": "01a2316c2621-eec12578-b730-4667-8b12-2334fb031f74", "url": "https://api.nva.unit.no/publication/01a2316c2621-eec12578-b730-4667-8b12-2334fb031f74", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-01T11:45:00.961139957Z", "modified": "2026-12-01T11:45:18.279400796Z", "authors": ["Ahmed Falah Mohsen Shalan Al-Akrawy"], "institutions": [{"nb": "Kjemisk institutt", "en": "Department of Chemistry"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
 
@@ -1192,3 +1100,223 @@ Forfattere: Kirsten Sivesind, Julie Alstadnes Malme, Kent Alexander Johannessen
 Metadata: {"source": "NVA", "id": "01a23ab41bf5-3b63ac56-07e1-4ec9-b434-9386250ee3b8", "url": "https://api.nva.unit.no/publication/01a23ab41bf5-3b63ac56-07e1-4ec9-b434-9386250ee3b8", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-03T07:00:11.892460690Z", "modified": "2026-12-03T07:00:21.582203493Z", "authors": ["Kirsten Sivesind", "Julie Alstadnes Malme", "Kent Alexander Johannessen"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Sammendrag og filene vil publiseres: 2028-10-01
+
+## Hovedtittel: Individsentrert kollektivisme?
+Undertittel: Det Norske skolesystemets pedagogiske og politisk-kulturelle utgangspunkt for videre utvikling i lys av to demokratiske statsforvaltningsmodeller: Republikansk og Statsliberalt.
+Historikk-ID: 8434
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Kirsten Sivesind, Trym Xcaesar Sivesindtaajet
+
+Metadata: {"source": "NVA", "id": "01a24500d00a-b916de32-6880-49a1-bc23-a02f0904521c", "url": "https://api.nva.unit.no/publication/01a24500d00a-b916de32-6880-49a1-bc23-a02f0904521c", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-05T07:00:10.890167259Z", "modified": "2026-12-05T07:00:18.572835260Z", "authors": ["Kirsten Sivesind", "Trym Xcaesar Sivesindtaajet"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag 
+Denne masteroppgaven undersøker hvilket pedagogisk og politisk-kulturelt utgangspunkt vi har for å utvikle det norske skolesystemet. Premisset er at skolen ikke bare skal være en arena for overføring av kunnskap, men en dannende samfunnsinstitusjon hvor ulike ideer om mennesket, staten, frihet, likhet og fellesskap får pedagogiske følger. Oppgaven søker derfor å utvikle en bredere forståelse av den norske skolens grunnlag og betingelser gjennom dens idéhistoriske utvikling og undersøker hvordan ulike historiske reformbaner preger skolens samtidige samfunnsmandat. 
+Studien er ment å være en teoretisk og historisk-komparativ dokumentanalyse med en hermeneutisk tilnærming. Analysen beveger seg mellom norsk skolehistorie, demokratisk statsforvaltningsteori, pedagogisk teori og styringsdokumenter. Historiske reformbaner brukes for å undersøke hvordan skolens struktur, formål og innhold har utviklet seg, i lys av to demokratiske statsforvaltningsmodeller; Republikansk og Statsliberalt. Her benyttes David Helds Models of Democracy fra 1996 som utgangspunkt for forståelse av de to idétypiske statsforvaltningsmodellene. For å skape forståelse for skolen som en republikansk institusjon tar oppgaven utgangspunkt i Tröhler, Popkewitz og Labarees analyser av sammenhengen mellom politisk kultur, skole og borgerdannelse i Schooling and the making of citizens in the long nineteenth century: Comparative visions fra 2011. Stefan Hopmanns (2026) forståelse av didaktik, bildung og restrained teaching brukes i for å kaste et statsliberalt lys over den norske skolen.
+Gjennom oppgavens historiske  analyse kommer det frem at norsk skoleutvikling vanskelig kan forstås som en lineær bevegelse fra noe til noe annet. Om en setter opp linjer fra kollektivisme til individualisme, enhetsskole til fellesskole, eller fra sterk til svak statlig styring vil en miste store deler av den historiske spenningen. Den norske skolens utvikling er snarere preget av gjentatte forsøk på å skape noen felles institusjonelle rammer gjennom politiske og pedagogiske ideer. Spenningene mellom kvalifisering og muligheter, innhold og kompetanse, likhet og differensiering, sentral styring og pedagogisk autonomi, felles kultur og individuell utvikling går igjen gjennom reformhistorien og får forskjellige uttrykk i ulike perioder. Det er her de to demokratiske statsforvaltningsmodellene kan kaste verdifullt lys på reformhistorien. 
+
+Gjennomgang og analyse av skolens formåls- og læreplandokumenter viser hvordan republikanske og statsliberale trekk eksisterer samtidig. Men er det egentlig mulig å opprettholde begge idealene samtidig, eller vil noen valg umuliggjøre andre? Den kontemporære skolen har et tydelig kollektivt og normativt samfunnsmandat. Den skal formidle demokratiske verdier, legge til rette for deltagelse og bidra til å opprettholde et felles politisk og kulturelt grunnlag. Samtidig begrunnes dette systemet gjennom den enkelte elevens menneskeverd, utviklingsmuligheter, kritiske tenkning, medvirkning og selvstendighet. Statlig styring og individuell frihet blir dermed et demokratisk paradoks framfor dikotomiske motsetninger. Institusjonell styring kan skape betingelser for reell frihet, samtidig som omfattende standardisering og resultatstyring kan begrense pedagogisk handlingsrom og muligheten for åpne danningsprosesser. 
+Denne dobbeltheten mellom fellesskap og individualisme samler jeg under overskriften “individsentrert kollektivisme”. Begrepet betegner ikke en etablert teori eller en entydig klassifikasjon av norsk skole. Det beskriver snarere et system hvor individuell utvikling organiseres gjennom en fellesskaplig institusjon, samtidig som den kollektive institusjonen i betydelig grad legitimeres gjennom individets frihet, rettigheter og utviklingsmuligheter. 
+Oppgaven konkluderer med at det pedagogiske og politisk-kulturelle utgangspunktet for videre skoleutvikling ikke finnes i valget mellom individ og fellesskap, styring og frihet eller kvalifisering og danning. Utgangspunktet ligger i selve spenningsfeltet mellom dem. Framtidig skoleutvikling krever derfor bevissthet rundt hvilke historiske og normative forutsetninger reformer bygger på, hva statens rolle burde være, og hvilken demokratisk dannelse skolen burde fordre.
+
+
+## Understanding Developers’ Perceptions of Information Security Risks in Generative AI–Assisted Software Development in an IT SME
+Historikk-ID: 8435
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Vikash KATTA, Christian SCHUCAN, Nasser, Shvan
+
+Metadata: {"source": "NVA", "id": "01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "url": "https://api.nva.unit.no/publication/01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-05T07:00:10.764227166Z", "modified": "2026-12-05T07:00:17.594686004Z", "authors": ["Vikash KATTA", "Christian SCHUCAN", "Nasser, Shvan"], "institutions": [{"nb": "Institutt for informasjonsteknologi og kommunikasjon", "en": "Department of Computer Science and Communication"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract will be published: 2028-11-09
+
+## Læreres erfaringer med tilrettelegging for jenter med ADHD: En kvalitativ studie av læreres erfaringer i skolen
+Historikk-ID: 8436
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Jørgen Smedsrud, Frida Felicia Vennerød-Diesen, Mia Nordkvelle
+
+Metadata: {"source": "NVA", "id": "01a24500cf57-a5616848-af3e-4084-b04c-873f25ef9618", "url": "https://api.nva.unit.no/publication/01a24500cf57-a5616848-af3e-4084-b04c-873f25ef9618", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-05T07:00:10.701079983Z", "modified": "2026-12-05T07:00:18.076406658Z", "authors": ["Jørgen Smedsrud", "Frida Felicia Vennerød-Diesen", "Mia Nordkvelle"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Engasjement eller distansering? En studie av unge voksnes opplevelse av innhold fra humanitære organisasjoner på sosiale medier
+Historikk-ID: 8438
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Maria Utheim, Amalie Solem 
+
+Metadata: {"source": "NVA", "id": "01a24500ce2c-0c953488-befc-4f68-8b68-ef1ce8411bd8", "url": "https://api.nva.unit.no/publication/01a24500ce2c-0c953488-befc-4f68-8b68-ef1ce8411bd8", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-05T07:00:10.411510893Z", "modified": "2026-12-05T07:00:17.385443041Z", "authors": ["Maria Utheim", "Amalie Solem "], "institutions": [{"nb": "Institutt for medier og kommunikasjon", "en": "Department of Media and Communication"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag og filene vil publiseres: 2027-06-15
+
+## Techniques for Improving Performance of YOLO-Based Object Detectors Trained on Imbalanced Synthetic Aperture Sonar Datasets. Comparative Analysis on The Effects of Data Augmentation, Synthetic Data, Finetuning and Architectural Modifications for an Object Detection Pipeline
+Historikk-ID: 8439
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Narada Warakagoda., Zedan Hussain.
+
+Metadata: {"source": "NVA", "id": "01a24500c750-2ec276e1-ce3c-4d3a-ad04-eee480a1ba71", "url": "https://api.nva.unit.no/publication/01a24500c750-2ec276e1-ce3c-4d3a-ad04-eee480a1ba71", "publication_date": {"month": "05", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-05T07:00:08.656840383Z", "modified": "2026-12-05T07:00:14.440461088Z", "authors": ["Narada Warakagoda.", "Zedan Hussain."], "institutions": [{"nb": "Institutt for informatikk", "en": "Department for Informatics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+ Object detection on Synthetic Aperture Sonar (SAS) images poses unique challenges compared to optical imagery. Datasets are small and severely class-imbalanced, and the physical image formation process produces statistics that differ fundamentally from natural photographs. This thesis investigates techniques for improving YOLOv3u detection performance on a four-class SAS dataset, covering data augmentation, synthetic minority-class oversampling, and transformer-based detection.
+
+Augmentation substantially improves both aggregate mAP50 and minority-class recall. A physically surprising finding is that horizontal flipping, the non-physical range flip in these images, is the primary driver of improvement, while the physically plausible vertical flip degrades minority-class recall below the baseline. This inverts the pattern established for SAS classification in prior work and suggests that augmentation benefit is not determined by physical plausibility alone. Complex augmentation strategies including mosaic and mixup can also improve recall, but at the cost of bounding box localization quality.
+
+Generative minority-class oversampling via DeepSMOTE substantially improves oil drum recall and reduces the dominant failure mode: misclassification of oil drums as clutter rather than complete detection failure. An end-to-end transformer-based detector, RT-DETR, achieves aggregate performance broadly comparable to the unaugmented baseline, with indications that extended training would yield further improvement. YOLOv3u remains the practical choice, due to comparable results at a lower per-epoch compute.
+
+## Multidisiplinært team for oppfølging av voksne pasienter med korttarmsyndrom
+Historikk-ID: 8542
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Mille Brun Marthinsen, Maria Gahrsen, Jonas Simonsen, Mari Elise Kolstad, Mehmet Eris, Hoang Long Gia Nguyen, Ksenia Gorlova, Yuichi Mori
+
+Metadata: {"source": "NVA", "id": "01a2416738e5-d79a423d-4664-4bbf-917d-1aa924e5f529", "url": "https://api.nva.unit.no/publication/01a2416738e5-d79a423d-4664-4bbf-917d-1aa924e5f529", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-04T14:13:33.541465441Z", "modified": "2026-12-04T14:16:28.835148638Z", "authors": ["Mille Brun Marthinsen", "Maria Gahrsen", "Jonas Simonsen", "Mari Elise Kolstad", "Mehmet Eris", "Hoang Long Gia Nguyen", "Ksenia Gorlova", "Yuichi Mori"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Risikobasert hanskebruk i akuttmottaket etter FHIs reviderte retningslinjer fra 2026
+Historikk-ID: 8581
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ida Benjaminsen, Kristine Flaatten, Oscar Philip Kiepiela, Halima Khawaja Maqsood, Peter Rønn Stensæth, Sarah Louise Bakken Taylor, Oda Urseth, Kjetil Kjeldstad Garborg
+
+Metadata: {"source": "NVA", "id": "01a241189971-cfcfc714-0dca-4d8f-8950-3a05dd7ace98", "url": "https://api.nva.unit.no/publication/01a241189971-cfcfc714-0dca-4d8f-8950-3a05dd7ace98", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-04T12:47:40.913915004Z", "modified": "2026-12-04T12:50:38.007518101Z", "authors": ["Ida Benjaminsen", "Kristine Flaatten", "Oscar Philip Kiepiela", "Halima Khawaja Maqsood", "Peter Rønn Stensæth", "Sarah Louise Bakken Taylor", "Oda Urseth", "Kjetil Kjeldstad Garborg"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Kan Danmarks 360-graders feedbackmodell av leger i spesialisering ha plass i det norske helsevesenet? - plan for pilotstudie på en ortopedisk avdeling
+Historikk-ID: 8594
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Frida Sky Aabech, Hans Erling Skallevold, Henrik Romundstad, Kashaf Mobeen, Kristine Røn Gisholt, Marie Hestenes Helgheim, Nora Sannes, Therese Noodt, Liv Ariane Augestad
+
+Metadata: {"source": "NVA", "id": "01a241112802-de3213a2-f55f-4b56-b4b0-06471e56ce2b", "url": "https://api.nva.unit.no/publication/01a241112802-de3213a2-f55f-4b56-b4b0-06471e56ce2b", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-04T12:39:33.122906413Z", "modified": "2026-12-04T12:43:35.677757866Z", "authors": ["Frida Sky Aabech", "Hans Erling Skallevold", "Henrik Romundstad", "Kashaf Mobeen", "Kristine Røn Gisholt", "Marie Hestenes Helgheim", "Nora Sannes", "Therese Noodt", "Liv Ariane Augestad"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Resisting Constitutive Reconfiguration: An Ontological Explanation of Backlash
+Historikk-ID: 8681
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Sofia Karlsen
+
+Metadata: {"source": "NVA", "id": "01a240c67da0-a6286e61-d099-44fe-be76-f1c6f4adf3d4", "url": "https://api.nva.unit.no/publication/01a240c67da0-a6286e61-d099-44fe-be76-f1c6f4adf3d4", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-04T11:17:59.840921211Z", "modified": "2026-12-04T11:18:12.930804105Z", "authors": ["Sofia Karlsen"], "institutions": [{"nb": "Institutt for filosofi og førstesemesterstudier", "en": "Department of Philosophy"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Developing a Language Server
+Protocol (LSP) Implementation
+for Semantic Interoperability
+Historikk-ID: 8682
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Eivind Sulen
+
+Metadata: {"source": "NVA", "id": "01a240c63325-07f43067-8c7b-4f60-a21f-bbcf2a3dff44", "url": "https://api.nva.unit.no/publication/01a240c63325-07f43067-8c7b-4f60-a21f-bbcf2a3dff44", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-04T11:17:40.772934751Z", "modified": "2026-12-04T11:17:54.434902057Z", "authors": ["Eivind Sulen"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Informatics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+In software, interoperability is when different programs or services work to-
+gether. As every program has its own requirements, they adopt solutions that
+are inherently incompatible with each other. The best solution for one problem
+will not fit all others. Many tools have been developed to alleviate this, and
+among them is CorrLang, the Correspondence Language. It is a tool and pro-
+gramming language with the purpose of reading data from incompatible sources,
+and defining rules (correspondences) to align the data. CorrLang, as the name
+implies, is a programming language. Programming languages are expressive,
+giving the user huge freedom to address their needs, but they can be difficult
+to work with. Creating a program requires extensive manual typing and do not
+provide much user feedback in and of themselves. For this reason, programmers
+have adopted complex tools that automate parts of the development process,
+and provide the user with more feedback and features than a simple text editor
+would. The modern embodiment of this is the Integrated development environ-
+ment, or IDE. These features, however, need to be developed for each language
+specifically, and do not yet exist for CorrLang.
+This thesis implements some of these standardized features through the Cor-
+rLang language server, named corr-ls. It is a program that attaches to the code
+editor to provide features that improve the developer experience. Corr-ls lever-
+ages the Language Server Protocol (LSP) to make the features available for any
+supported code editor or IDE. The goal of the project was twofold: Provide a
+concrete implementation to demonstrate the feasibility of a language server for
+this unique language, and evaluate the extent to which LSP lets corr-ls express
+CorrLang’s specific needs.
+
+## De usynlige barna
+En kvalitativ studie om hvordan tre kontaktlærere opplever stille elever og reflekterer over inkludering i undervisningen på småskoletrinnet
+Historikk-ID: 8985
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Moen, Torill, Holtan, Irmelin Sande
+
+Metadata: {"source": "NVA", "id": "01a23fda8586-6e442546-8b13-4496-a8e9-a6955e584692", "url": "https://api.nva.unit.no/publication/01a23fda8586-6e442546-8b13-4496-a8e9-a6955e584692", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "26"}, "created": "2026-12-04T07:00:15.366329031Z", "modified": "2026-12-04T07:00:18.675377448Z", "authors": ["Moen, Torill", "Holtan, Irmelin Sande"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne masteroppgaven undersøker hvordan kontaktlærere på småtrinnet opplever elever med stille atferd, og hvordan de reflekterer over inkludering av de stille barna i undervisningen. Bakgrunnen for studien er at elever med et stille atferdsuttrykk kan være mindre synlige i skolehverdagen, og at deres behov ikke nødvendigvis kommer til uttrykk. Formålet har vært å få økt innsikt i kontaktlæreres opplevelser, refleksjoner og erfaringer rundt denne elevgruppen, med særlig søkelys på å se elevene, relasjoner, trygghet, støtte, deltakelse og inkludering. Studien har også som hensikt å løfte frem lærerstemmen. Studiens problemstilling er: Hvordan opplever tre kontaktlærere på småskoletrinnet elever med stille atferd, og hvordan reflekterer de over inkludering av elever med stille atferd i undervisningen?
+
+Studien har en kvalitativ tilnærming, ved bruk av dybdeintervju som datainnsamlingsmetode. Forskningsprosjektet har et fenomenologisk perspektiv, der forskerens ønske er å forstå forskningsdeltakernes opplevelser, erfaringer og refleksjoner knyttet til elever med stille atferd. Datamaterialet ble analysert tematisk, og analysen resulterte i tre kjernekategorier: «Å være stille i skolehverdagen», «å bli sett og forstått» og «inkludering gjennom trygg deltakelse». Funnene har blitt drøftet med bakgrunn i sosiokulturell teori, som utgjør studiens overordnede teoretiske fundament, samt annen relevant teori og forskning. 
+
+Funnene viser at lærerne opplever stille atferd som sammensatt og situasjonsavhengig. Viktigheten av å se hele eleven er noe som fremstilles som svært viktig hos alle kontaktlærerne som ble intervjuet. Det pekes også på utfordringer knyttet til det å vite hva disse elevene trenger og å vite hvordan de har det som vanskelig. Lærerne opplever at disse elevene kan bli «usynlige» i klasserommet. Lærerne legger stor vekt på relasjon til eleven, og at ansvaret for å etablere en god relasjon i stor grad ligger hos den profesjonelle voksne. Trygghet pekes på som en sentral forutsetning for deltakelse. Tydelige rammer, forutsigbarhet, bevisst gruppesammensetning, støtte fra trygge medelever og voksne og gradvis tilrettelegging av muntlige aktiviteter, trekkes frem som betydningsfulle. Inkludering forstås av kontaktlærerne som mer enn bare fysisk tilstedeværelse i klasserommet, men også som elevens egen opplevelse av tilhørighet, å bli sett og hørt og å få mulighet til å delta i fellesskapet. 
+
+Kontaktlærerne i studien peker på at inkludering av elever med stille atferd krever at de ser elevens væremåte i sammenheng med situasjonen og miljøet rundt eleven. Kjennskap til den enkelte, relasjonell trygghet og individuelt tilpasset støtte, nevnes som sentrale forutsetninger for at eleven skal få reelle muligheter til deltakelse i undervisningen. 
+
+
+
+## Styringens betydning og anvendelsen av Supplier Collaboration Index
+Historikk-ID: 8987
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Håkon Brydøy, Homnes, Pål, Johannesen, Guro Røyneberg
+
+Metadata: {"source": "NVA", "id": "01a23fda7e43-0fc1842e-6872-4c51-af73-b5a71c81e857", "url": "https://api.nva.unit.no/publication/01a23fda7e43-0fc1842e-6872-4c51-af73-b5a71c81e857", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-04T07:00:13.506950456Z", "modified": "2026-12-04T07:00:16.861542579Z", "authors": ["Håkon Brydøy", "Homnes, Pål", "Johannesen, Guro Røyneberg"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}, {"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+I denne oppgaven har vi undersøkt hvordan governance, prosjektets styringsform og rammebetingelser kan påvirke leverandørsamarbeidet, med Nye Stavanger universitetssjukehus (Nye SUS) som case. De fem dimensjonene i Supplier Collaboration Index (SCI) er brukt som analytiske linser for å belyse de ulike sidene ved samarbeidet. Vi vurderer også i hvilken grad SCI egner seg som verktøy for å forstå og følge opp leverandørsamhandling i store offentlige byggeprosjekter.
+
+Vi har benyttet en kvalitativ metode i denne studien. Teoretisk har vi bygget på Müllers project governance rammeverk, Karlsen sin teori om prosjekters styringsformer og ulike teorier om kontrakter, tillit og samarbeid. Det empiriske grunnlaget består av seks intervjuer, hvor tre av dem er med leverandører som har vært involvert i prosjektet, ulike offentlig tilgjengelige dokumenter og dommen i tvistesaken mellom Bravida og Helse Stavanger. Byggherren takket nei til intervju, og materialet er derfor mer belyst fra leverandørsiden.
+
+I analysen så vi at de fleste styringsformene var til stede i form av møter, varsling og rapportering. Utfordringen var derimot at informasjonen ikke førte til en handling. Etter hvert som rammebetingelsene ble strammere, mistet byggherrens representanter fullmakt til å ta avgjørelser. Sakene måtte løftes til toppledelsen, og avtaler ble overprøvd. Fordi prosjektet hadde delt ut over hundre kontrakter og tegningene stadig ble endret, var fagene helt avhengige av å bli koordinert. Når byggherren verken hadde kapasitet eller kompetanse til å avklare sakene raskt, brukte partene i stedet tiden på å sikre egne krav og dokumentere ansvar. Erfaringene var allikevel varierende.
+
+Dimensjonene i SCI har hjulpet oss å skille mellom ulike sider av samarbeidet. Dimensjonene er brukt som analytiske linser, og ikke som et måleverktøy. Vår vurdering er at SCI kan være et nyttig verktøy i prosjekter hvor partene har en høy grad av gjensidig avhengighet og må løse problemer sammen. For at SCI-målingen skal gi verdi, må målingen knyttes til en bestemt kontrakt og fase i prosjektet. I tillegg er det nødvendig at resultatene av målingen undersøkes og forstås, og at resultatene når dem som kan ta de nødvendige beslutningene. Vi anbefaler en avgrenset utprøving som undersøker hver for seg om SCI gir innsikt utover eksisterende rapportering, og om den videre oppfølgingen bidrar til å gjøre samarbeidet bedre.
+
+
+## An FPGA-Accelerated Phase-Correlation Engine for Sub-Pixel Speckle Displacement Estimation
+Historikk-ID: 8988
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Hjelme, Dag Roar, Slettemoen, Gudmund, Njølstad, Tormod, Hagos, Miki Tecle
+
+Metadata: {"source": "NVA", "id": "01a23fda7da7-5076d19c-a472-4e79-9589-03f33f593fb9", "url": "https://api.nva.unit.no/publication/01a23fda7da7-5076d19c-a472-4e79-9589-03f33f593fb9", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-04T07:00:13.351191527Z", "modified": "2026-12-05T07:00:09.256845839Z", "authors": ["Hjelme, Dag Roar", "Slettemoen, Gudmund", "Njølstad, Tormod", "Hagos, Miki Tecle"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract will be published: 2028-06-22
+
+## Teacher Persistence through a Behavioral Systems Perspective: Self-Efficacy, Resilience, and Organizational Systems
+Historikk-ID: 8992
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Joshua Lawrence, Fabiola Monteiro Søreng 
+
+Metadata: {"source": "NVA", "id": "01a23fda7278-33cacd81-e19c-4b3c-a8a7-417e4bcb7d3d", "url": "https://api.nva.unit.no/publication/01a23fda7278-33cacd81-e19c-4b3c-a8a7-417e4bcb7d3d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-04T07:00:10.487505731Z", "modified": "2026-12-05T07:00:13.195142452Z", "authors": ["Joshua Lawrence", "Fabiola Monteiro Søreng "], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract will be published: 2027-10-01
+
+## Akutt smertebehandling av LAR-pasienter i akuttmottak – Et kvalitetsforbedringsprosjekt
+Historikk-ID: 8995
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Mari Lillejord Wulfsberg, Alen Colic, Charlotte Skolbekken, Emilie Mo, Helene Stuve Buraas, Silje Ripel, Krystian Andrzej Dziedzic, Vennila Chelliah, Yuichi Mori
+
+Metadata: {"source": "NVA", "id": "01a23fda1b9f-98fda8e9-7421-4146-805d-4735e3aac945", "url": "https://api.nva.unit.no/publication/01a23fda1b9f-98fda8e9-7421-4146-805d-4735e3aac945", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-04T06:59:48.255523928Z", "modified": "2026-12-04T07:03:04.752354879Z", "authors": ["Mari Lillejord Wulfsberg", "Alen Colic", "Charlotte Skolbekken", "Emilie Mo", "Helene Stuve Buraas", "Silje Ripel", "Krystian Andrzej Dziedzic", "Vennila Chelliah", "Yuichi Mori"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
