@@ -1,134 +1,132 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-05T14:21:52.827591+00:00
+Innhentet: 2026-12-06T14:25:06.849183+00:00
 
 ```json
 {
-  "collected_at": "2026-12-05T14:21:52.827591+00:00",
-  "period_start": "2026-12-02",
-  "period_end": "2026-12-05",
+  "collected_at": "2026-12-06T14:25:06.849183+00:00",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-06",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1519,
-      "unique_downloaded": 1519,
+      "reported": 1286,
+      "unique_downloaded": 1286,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 2400,
-      "unique_downloaded": 2400,
+      "reported": 1932,
+      "unique_downloaded": 1932,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 1586,
-      "unique_downloaded": 1586,
+      "reported": 1343,
+      "unique_downloaded": 1343,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 325,
-      "unique_downloaded": 325,
+      "reported": 208,
+      "unique_downloaded": 208,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 5830,
-  "matched_existing_or_duplicate": 4865,
+  "source_records": 4769,
+  "matched_existing_or_duplicate": 4585,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2657,
-  "new_history_ids": 965,
+  "unique_in_batch": 2085,
+  "new_history_ids": 184,
   "categories": {
-    "A_new_research": 360,
-    "B_newly_registered": 580,
-    "C_student_works": 63,
-    "D_archive": 1654
+    "A_new_research": 238,
+    "B_newly_registered": 467,
+    "C_student_works": 53,
+    "D_archive": 1327
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 558,
-    "Eldre studentarbeid": 60,
-    "Ikke prioritert publikasjonstype": 1036
+    "Eldre arbeid eller metadataoppdatering": 419,
+    "Ikke prioritert publikasjonstype": 881,
+    "Eldre studentarbeid": 27
   },
   "publication_types": {
-    "article": 243,
-    "ReportResearch": 92,
-    "AcademicArticle": 714,
-    "DegreePhd": 40,
-    "dissertation": 9,
-    "preprint": 35,
+    "article": 181,
+    "AcademicArticle": 514,
+    "ReportResearch": 62,
+    "dissertation": 7,
+    "preprint": 17,
     "retraction": 2,
-    "book-chapter": 8,
-    "ReportWorkingPaper": 11,
-    "data-paper": 1,
-    "dataset": 8,
-    "review": 5,
-    "software": 7,
-    "AcademicChapter": 112,
-    "ProfessionalArticle": 80,
-    "DataSet": 8,
+    "book-chapter": 3,
+    "ReportWorkingPaper": 10,
+    "review": 3,
+    "software": 5,
+    "dataset": 5,
+    "DegreePhd": 28,
+    "AcademicChapter": 102,
+    "ProfessionalArticle": 58,
+    "DataSet": 3,
     "conference-paper": 4,
-    "report": 2,
-    "other": 2,
-    "AcademicMonograph": 15,
-    "BookAnthology": 40,
-    "AcademicLiteratureReview": 26,
-    "ReportPolicy": 8,
-    "ReportBasic": 9,
-    "NonFictionChapter": 12,
-    "StudyProtocol": 2,
-    "NonFictionMonograph": 2,
-    "DegreeMaster": 121,
+    "AcademicMonograph": 9,
+    "other": 1,
+    "AcademicLiteratureReview": 21,
+    "BookAnthology": 39,
+    "ReportPolicy": 6,
+    "ReportBasic": 13,
+    "NonFictionChapter": 25,
+    "NonFictionMonograph": 1,
+    "ArtisticDesign": 2,
+    "DegreeMaster": 78,
     "DegreeBachelor": 2,
-    "MediaInterview": 79,
-    "Lecture": 214,
+    "MediaInterview": 82,
+    "Lecture": 157,
     "MediaPodcast": 73,
-    "MediaReaderOpinion": 13,
-    "OtherPresentation": 120,
-    "ConferenceLecture": 215,
-    "MediaFeatureArticle": 122,
-    "JournalLeader": 13,
-    "JournalLetter": 9,
-    "PopularScienceArticle": 29,
-    "JournalReview": 3,
+    "MediaReaderOpinion": 12,
+    "OtherPresentation": 96,
+    "ConferenceLecture": 162,
+    "MediaFeatureArticle": 108,
+    "JournalLeader": 11,
+    "Architecture": 14,
+    "PopularScienceArticle": 22,
     "MediaParticipationInRadioOrTv": 19,
-    "ConferenceReport": 4,
-    "ConferencePoster": 33,
-    "ExhibitionProduction": 11,
+    "JournalLetter": 6,
+    "ConferencePoster": 20,
+    "ExhibitionProduction": 10,
     "VisualArts": 5,
-    "MediaBlogPost": 12,
-    "PerformingArts": 5,
-    "MusicPerformance": 5,
+    "MediaBlogPost": 13,
+    "JournalReview": 2,
+    "PerformingArts": 1,
     "editorial": 3,
-    "ConferenceAbstract": 6,
-    "Textbook": 7,
-    "ExhibitionCatalogChapter": 2,
-    "TextbookChapter": 5,
+    "StudyProtocol": 2,
     "Encyclopedia": 1,
-    "ExhibitionCatalog": 1,
     "PopularScienceChapter": 1,
     "Introduction": 5,
+    "MusicPerformance": 26,
+    "Textbook": 3,
     "JournalCorrigendum": 1,
     "Map": 2,
-    "MovingPicture": 2,
+    "TextbookChapter": 4,
+    "MovingPicture": 5,
     "CaseReport": 1,
-    "peer-review": 5,
-    "erratum": 1,
-    "PopularScienceMonograph": 2,
+    "PopularScienceMonograph": 3,
     "JournalIssue": 1,
     "OtherArtisticOutput": 4,
     "EncyclopediaChapter": 1,
-    "book-review": 1,
-    "supplementary-materials": 1
+    "ConferenceAbstract": 1,
+    "peer-review": 3,
+    "supplementary-materials": 1,
+    "ConferenceReport": 1,
+    "ExhibitionCatalog": 1,
+    "ExhibitionCatalogChapter": 1
   },
-  "research_candidates": 940,
-  "student_candidates": 63,
-  "research_candidates_without_abstract": 329,
+  "research_candidates": 705,
+  "student_candidates": 53,
+  "research_candidates_without_abstract": 254,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -307,32 +305,6 @@ Using solid waste management as a practical lens, the thesis develops three rela
 The comparison concludes that Nunavut’s waste crisis should not be treated as a narrow technical problem or as evidence of local failure. Repeated landfill fires, hazardous-waste accumulation, aging infrastructure, and the Iqaluit water crisis reveal a broader governance problem: political recognition has not been matched by stable implementation systems. Greenland does not provide a model that Nunavut can simply copy, but it shows that coordinated planning, regional scale, sustained investment, and shared infrastructure can change what is possible in remote Arctic contexts. For Nunavut, improving solid waste management therefore requires treating waste as a foundational public service supported by territorial leadership, stable financing, operator training, hazardous-waste removal, regional logistics, and infrastructure designed for Arctic conditions.
 
 
-
-
-## Samsvar og misforhold i lederansettelser
-Historikk-ID: 6299
-Kategori: C – Studentarbeid
-Nøkkelordscore: 5
-Type: DegreeMaster
-Forfattere: Espen Olsen, Byberg, Øyvind
-
-Metadata: {"source": "NVA", "id": "01a2358dd555-a24717d4-20d3-40a2-9d29-bd5a90f47349", "url": "https://api.nva.unit.no/publication/01a2358dd555-a24717d4-20d3-40a2-9d29-bd5a90f47349", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-02T07:00:17.365560247Z", "modified": "2026-12-02T07:00:18.718648950Z", "authors": ["Espen Olsen", "Byberg, Øyvind"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Denne masteroppgaven undersøker hvordan samsvar og misforhold oppstår mellom arbeidsgiver og arbeidstaker i lederansettelser. Bakgrunnen er at lederroller ofte er brede, sammensatte og krevende å avklare før ansettelse. Dette kan føre til at partene går inn i arbeidsforholdet med ulike forventninger til rolle, ansvar, mandat og resultater.
-
-Problemstillingen er:
-Hvordan oppstår samsvar og misforhold mellom arbeidsgiver og arbeidstaker i lederansettelser, og hvilke suksesskriterier og fallgruver kjennetegner dette samspillet?
-
-Studien bygger på et kvalitativt forskningsdesign. Datagrunnlaget består av intervjuer med åtte informanter som har erfaring med lederansettelser, enten som arbeidsgiver eller arbeidstaker. I tillegg er tre stillingsannonser brukt som supplerende dokumentmateriale. Datamaterialet er analysert ved hjelp av tematisk analyse.
-
-Det teoretiske rammeverket bygger på rolleforståelse, person–job fit, selvpresentasjon, rolleforventninger og psykologisk kontrakt. Perspektivene brukes for å forstå hvordan forventninger etableres, tolkes og eventuelt brytes i lederansettelser.
-Materialet tyder på at misforhold ofte oppstår når partene tror de har en felles forståelse av rollen, men i realiteten legger ulike forventninger til grunn. Lederroller beskrives ofte med mange samtidige ansvarsområder, som strategi, drift, økonomi, personalledelse, salg, vekst og utvikling. Dersom arbeidsgiver ikke tydeliggjør hva som faktisk er viktigst, kan kandidaten få et annet bilde av rollen enn det arbeidsgiver egentlig forventer.
-
-Materialet tyder også på at både arbeidsgiver og arbeidstaker bidrar til et positivt bilde av matchen. Arbeidsgiver ønsker å fremstå attraktiv, mens kandidaten ønsker å fremstå kompetent og motivert. Dette kan skape en opplevd match som ikke er tilstrekkelig testet mot realitetene.
-Et sentralt funn er skillet mellom forhold som må dokumenteres eller tydelig avklares, og forhold som kan vurderes gjennom skjønn og tillit. Hovedoppgave, resultatkrav, mandat, økonomisk situasjon, salgs- eller vekstansvar og organisatoriske utfordringer bør avklares tydelig før ansettelse. Motivasjon, personlig egnethet, kjemi og utviklingspotensial må i større grad vurderes gjennom dialog, referanser og skjønn.
-
-Oppgaven konkluderer med at gode lederansettelser ikke først og fremst handler om å finne den beste kandidaten isolert sett, men om å sikre at arbeidsgiver og arbeidstaker etablerer en realistisk og felles forståelse av rollen før ansettelsen. En god lederansettelse handler derfor om at riktig kandidat sier ja til riktig rolle, på riktig grunnlag.
 
 
 ## Funksjonstenking i møte med teknologi: en litteraturanalyse av representasjonsoverganger og undervisningspraksis
@@ -544,43 +516,6 @@ Metadata: {"source": "NVA", "id": "01a23ab41983-10ef5974-1976-4955-9236-c271c222
 
 Sammendrag mangler.
 
-## Concentration is not control China’s rare earth licensing regime and weaponized interdependence
-Historikk-ID: 6298
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Thomas Michael Sattich, Karlsen, Herman Hagen
-
-Metadata: {"source": "NVA", "id": "01a2358dd56e-88a6c118-36e1-497d-848b-7d5813031bef", "url": "https://api.nva.unit.no/publication/01a2358dd56e-88a6c118-36e1-497d-848b-7d5813031bef", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-02T07:00:17.390264301Z", "modified": "2026-12-02T07:00:17.985633903Z", "authors": ["Thomas Michael Sattich", "Karlsen, Herman Hagen"], "institutions": [{"nb": "Institutt for medie- og samfunnsfag", "en": "Department of Media and Social Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Abstract
-China accounts for roughly 91% of global output of refined magnet rare earths, and 94% of
-permanent magnet production. In April of 2025 it brought seven medium and heavy rare earth
-elements under an export licensing regime, and within two months production lines in
-European industry were halted in a dispute that the European Union was not itself party to.
-This thesis asks to what extent the licensing regime has turned China’s dominance in rare
-earth processing into a tool of weaponized interdependence and how vulnerable this leaves
-the Union.
-The question is answered by comparing two episodes: the interruption to Japanese access to
-processed rare earth following the Senkaku boat collision incident of 2010, and the disruption
-faced by European industry beginning in April of 2025. China’s share of global processing
-was much the same in both incidents, so what varies between them is the regulatory apparatus
-built around that dominance. Each episode is assessed against five criteria derived from
-Farrell and Newman’s account of weaponized interdependence, drawing on published legal
-instruments, official documents, trade statistics, and industry reporting.
-The finding is that the concentration of rare earth refining alone is not enough to produce
-coercion. In 2010 China held the same position of dominance as in 2025, but lacked the
-institutions needed to make the supply act according to Beijing’s wishes, and so material
-continued to reach Japan through routes the state could not close. By 2025 the licensing
-regime supplies what was missing, offering a toolset with the capability of controlling
-exports, and both the chokepoint and panopticon effects operate. The European Union’s
-ability to escape this regime depends on the speed at which it diversifies its supply, with the
-European Commission’s own projection leaving the Union 80% dependent on China for
-permanent magnets in 2030, and with the Chinese export controls on processing technology
-designed to slow that diversification.
-
-
 ## Design of a GNSS-R Radio Capture Pipeline
 Historikk-ID: 7970
 Kategori: C – Studentarbeid
@@ -661,43 +596,6 @@ Funnene viste at individuelle prestasjoner, utvikling av egne ferdigheter og bek
 
 Studien viser at kostnader kan ha betydning for idrettsgleden. Den sterkeste sammenhengen mellom utstyr og betydningen for idrettsglede var deltakere som hadde behov for bekreftelse av egne ferdigheter ved å gjøre det bra på konkurranser. Samtidig bidrar studien til å vise hvordan kostnader også kan ha betydning for idrettslige prestasjoner og sosial tilhørighet.
 
-
-## Implementering av systematisk legemiddelsamstemming ved nevrologisk avdeling, Ullevål sykehus
-Historikk-ID: 6044
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Elisabeth Asta Mathisen, Emran Safi, Herman Grødem, Else Skagestad, Aria Dlawer Barzenje, Subrat Wagle, Sona Rezaei-Tireshabankare, Ingerid Bentsen, Mette Kalager
-
-Metadata: {"source": "NVA", "id": "01a237050366-47d5e3fb-34ab-4fcb-9981-189e9a4beec6", "url": "https://api.nva.unit.no/publication/01a237050366-47d5e3fb-34ab-4fcb-9981-189e9a4beec6", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "2"}, "created": "2026-12-02T13:50:05.158336537Z", "modified": "2026-12-02T13:55:13.244424915Z", "authors": ["Elisabeth Asta Mathisen", "Emran Safi", "Herman Grødem", "Else Skagestad", "Aria Dlawer Barzenje", "Subrat Wagle", "Sona Rezaei-Tireshabankare", "Ingerid Bentsen", "Mette Kalager"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Tema/problemstilling 
-Legemiddelrelaterte skader er blant de hyppigste på norske sykehus. Dagens lovverk stiller krav til LMS når en pasient legges inn på sykehus. Likevel har vi opplevd at systematisk LMS ofte mangler. Dette kvalitetsforbedringsprosjektet tar sikte på å innføre en intern kontroll av LMS ved Nevrologisk avdeling på Ullevål sykehus. 
-
-Kunnskapsgrunnlag
-Helsedirektoratet anbefaler i nasjonale råd at LMS gjennomføres innen 24 timer etter innleggelse på sykehus. Vi har i tillegg søkt etter metaanalyser og systematiske oversikter i PubMed som undersøker effekten av LMS. Forskningen viser færre legemiddelavvik med LMS, såfremt den er strukturert, tverrfaglig eller digitalt støttet. Dokumentasjonen for redusert pasientskade er begrenset. 
-
-Tiltak og kvalitetsindikator 
-Som tiltak foreslås en prosedyre for intern kontroll av gjennomført LMS under visitt første dag på sengepost, der LMS blir fast tema på avdelingens tverrfaglige møte hver morgen. Kvalitetsindikatorene er andel pasienter med dokumentert LMS i Metavision 24 timer etter ankomst til sengeposten og antall legemiddelavvik.  
-
-Ledelse og organisering 
-Prosjektet følger Modell for kvalitetsforbedring og gjennomføres med PUKK-sykluser. En prosjektgruppe med leger og sykepleiere fra hver sengepost leder arbeidet. Prosjektleder koordinerer implementering og evaluering. Vi foreslår et ettårig prosjekt med jevnlige målinger og justeringer. Mulig motstand møtes med tydelig ansvarsfordeling og informasjon om tiltakets nytte. 
-
-Konklusjon 
-Det overordnede målet med prosjektet er bedre pasientsikkerhet. Prosjektet kan innføres med begrensede ressurser, og vi ser flere fordeler enn ulemper med implementering. Vi anbefaler derfor at prosjektet gjennomføres. 
-
-## Hardware synchronization in Multimodal SLAM
-Historikk-ID: 6301
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Gryte, Kristoffer, Johansen, Tor Arne, Bryne, Torleiv Håland, Moumen, Adam Godtland
-
-Metadata: {"source": "NVA", "id": "01a2358dbb8b-ceebe941-82d1-444b-babf-6af9a668f5e3", "url": "https://api.nva.unit.no/publication/01a2358dbb8b-ceebe941-82d1-444b-babf-6af9a668f5e3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-02T07:00:10.762837738Z", "modified": "2026-12-02T07:00:14.528047902Z", "authors": ["Gryte, Kristoffer", "Johansen, Tor Arne", "Bryne, Torleiv Håland", "Moumen, Adam Godtland"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Med en økende utivkling av ubemannede robotsystemer er det naturlig å ønske at de er så robuste og troverdige som mulig. En av måtene å nå et slikt mål er å ha et nøyaktig rammeverk for tidssynkronisering i systemet. I denne rapporten refererer tidssynkronisering til å anskaffe og sette tidsstempler som representerer den tiden nærmest når en sensor tar en måling. Metoden for tidssynkronisering som undersøkes i denne rapporten, er basert på maskinvarebasert synkronisering ved bruk av et SentiBoard. SentiBoardet og programvaren som bruker det, har blitt utviklet av SentiSystems. SentiBoardet er utstyrt med en mikrokontroller med avbruddsfunksjonalitet som lagrer når sensorer som et kamera og en lidar begynner sine målinger. Det er delvis gjort ved å konfigurere sensorer til å sende ut synkroniseringssignaler på en GPIO-pin. SentiBoardets interne klokke er et 32-bits register som opererer på 100 MHz, noe som gir en oppløsning på 10 ns. I tillegg har SentiBoardet blitt brukt som et medium for å strømme IMU og GNSS data videre til vertsmaskinen. Til slutt har alle sensorene i robotsystemet en tilkobling til SentiBoardet for å øke nøyaktigheten til tidsstemplene.
-
-Evalueringen av tidssynkroniseringen er basert på en multimodal SLAM-algoritme utviklet av Unified Autonomy Stack. I denne forskningen, kommer SLAM-input fra en STIM300 IMU, Ouster lidar og odometri data fra et Visual-Inertial Odometry rammeverk. Sensorene er montert på et firehjuls kjøretøy, og dataen er samlet inn under en kjøretur på en solfylt dag langs en bred vei. Datasettet inkluderer både SentiBoard og ROS tidsstemplede data, med GNSS data som en referanse til odometridataene. Funnene bekreftet at det tidssynkroniserte og den usynkroniserte SLAM odometrien hadde betydelige forskjeller. Det var utfordringer som oppsto med datasettet, blant annet et IC signal som var ustabilt, uforventet oppførsel i SentiBoardets interne klokke, og mangel på GNSS RTK- og basestasjonsdata. GNSS dataene fungerte derfor som en referanse for å se om SLAM-odometriene ga en liknende bane. Resultatene bekreftet at tidssynkronisering har betydning for multimodal SLAM. I noen oppsett førte den usynkroniserte dataen til at SLAM estimatoren divergerte. Til slutt viser arbeidet at robotikkfeltet har nytte av videre forskning på tidssynkronisering. Der utvikling av et lett-integrerende maskinvarebasert synkroniseringsrammeverk burde være en prioritet.
 
 ## Parenthood and Leadership Trajectories: Evidence from Norway
 Historikk-ID: 7749
@@ -877,101 +775,6 @@ Metadata: {"source": "NVA", "id": "01a23fda7ce6-6f238c73-8656-4439-8c1e-0b9c3f0f
 Denne studien tar for seg hvordan vurdering i kroppsøving er blitt som den er blitt i styringsdokumentene og hvordan feil bruk av vurdering er med å skape usikkerhet for elevene og svekke deres muligheter for læring og utvikling. Studien stiller derfor spørsmålet; Hvilken forståelse har kroppsøvingslærere om bruk av vurdering, og hvordan brukes det i arbeid med ulike elevgrupper? For å svare på dette brukes det formativ vurderings teori gjennom Black og William (2009) og vurdering slik den fremstilles i styringsdokumentene. Det er en kvalitativ studie med casedesign som bruker observasjon og intervju for innsamling av data. Resultatene er skrevet frem gjennom tematisk analyse og diskutert gjennom formativ vurderingsteori, styringsdokumenter og tidligere forskning. Til slutt trekkes det konklusjoner mellom en for bred vurderingsfremstilling, lærernes skjønn, manglende dybdeforståelse og tilretteleggelse for elevene.
 
 
-## Mellom opplysning og påvirkning: En kvalitativ analyse av Matprats kommunikasjon om kjøtt, helse og bærekraft
-Historikk-ID: 6296
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Frode Alfnes, Johnsen, Petter
-
-Metadata: {"source": "NVA", "id": "01a2358dd80d-d060a0ce-2d71-436f-a871-206afd0359e5", "url": "https://api.nva.unit.no/publication/01a2358dd80d-d060a0ce-2d71-436f-a871-206afd0359e5", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "19"}, "created": "2026-12-02T07:00:18.061824633Z", "modified": "2026-12-02T07:00:19.515096342Z", "authors": ["Frode Alfnes", "Johnsen, Petter"], "institutions": [{"nb": "Handelshøgskolen", "en": "School of Economics and Business"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Målet med denne oppgaven har vært å undersøke hvordan Matprat, Opplysningskontoret for egg og kjøtt (OEK), kommuniserer om kjøtt, helse og bærekraft, og hvordan organisasjonen framstiller og begrunner sin rolle som opplysningsaktør i den norske matdebatten. Studien er en kvalitativ casestudie av et strategisk utvalg formidlende artikler fra matprat.no og ni kronikker og debattinnlegg. Analysen suppleres med en komparativ analyse av 277 middagsforslag i ukemenyer fra Matprat og tre andre aktører over ti uker i 2026, samt fem semistrukturerte ekspertintervjuer. Tekst- og diskursanalysen utgjør hoveddelen av studien, mens intervjuene brukes som eksterne aktørperspektiver i drøftingen.
-
-Analysen viser at rødt kjøtt framstilles som en selvfølgelig del av norsk mat, kosthold og måltider. I formidlingen på matprat.no ligger denne plassen ofte som en premiss, knyttet til helhet, balanse og norske naturforhold. Når plassen utfordres, tar Matprat standpunkt i det offentlige ordskiftet og forsvarer den åpent. I tekstene om helse inngår rødt kjøtt i en helhetlig framstilling av et balansert kosthold, der kostrådenes øvre grense for rødt kjøtt får liten plass. I debattinnleggene rettes kritikken særlig mot kunnskapsgrunnlaget for en lavere grense. Bærekraft knyttes til norsk matproduksjon og bruk av norske ressurser, mens spørsmålet om hvor mye kjøtt som bør spises, i liten grad blir stilt. I det undersøkte utvalget gir Matprats ukemenyer kjøtt større plass enn menyene til de tre andre aktørene, men sammenligningen viser ikke hvorfor.
-
-Oppgavens hovedfunn er at Matprats tekster gir rødt kjøtt en plass i to former: som premiss i formidlingen og som standpunkt i debatten. Jeg tolker dette som en grenseflate mellom opplysningsrollen og oppdraget om å bidra til avsetning av norskprodusert egg og kjøtt. Studien belyser hvordan tekstene er bygd opp og hvilke posisjoner de etablerer. Den gir ikke grunnlag for å fastslå avsenderens hensikter eller kommunikasjonens virkninger på leserne.
-
-
-## Mellom faglighet og følelser – sykepleierens erfaring med traumemottak av barn
-Historikk-ID: 6297
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Silje Helen Krabbe, Sveen, Kim Olsen
-
-Metadata: {"source": "NVA", "id": "01a2358dd74d-e5bbcf59-dd1a-45b3-a429-a2666be746d4", "url": "https://api.nva.unit.no/publication/01a2358dd74d-e5bbcf59-dd1a-45b3-a429-a2666be746d4", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-02T07:00:17.869627886Z", "modified": "2026-12-02T07:00:19.268091017Z", "authors": ["Silje Helen Krabbe", "Sveen, Kim Olsen"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2358dd716-af879e59-dba4-4dc4-b564-14679a2f2afb", "url": "https://api.nva.unit.no/publication/01a2358dd716-af879e59-dba4-4dc4-b564-14679a2f2afb", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-02T07:00:17.814250372Z", "modified": "2026-12-02T07:00:18.813522426Z", "authors": ["Silje Helen Krabbe", "Jensen, Maria Isabell"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
---- Sammendrag og filene vil publiseres: 2027-09-12
-
-## Street-level bureaucrats perceptions of accountability pressure and the use of discretion
-Historikk-ID: 6300
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Zuber, Christina, Gänzle, Stefan, Stangborli, Jonas Kristian
-
-Metadata: {"source": "NVA", "id": "01a2358dbee0-68be0c1f-5d46-43a2-8786-b929420a9840", "url": "https://api.nva.unit.no/publication/01a2358dbee0-68be0c1f-5d46-43a2-8786-b929420a9840", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-02T07:00:11.616417862Z", "modified": "2026-12-02T07:00:14.876331329Z", "authors": ["Zuber, Christina", "Gänzle, Stefan", "Stangborli, Jonas Kristian"], "institutions": [{"nb": "Institutt for statsvitenskap og ledelsesfag", "en": "Department of Political Science and Management"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-This thesis examines how street-level bureaucrats in German naturalisation offices perceive and narrate the relationship between accountability pressure and their use of discretion, and how local political context can shape this relationship. Building on Lipsky's (1980) theory of street-level bureaucracy, the study draws on three literatures, namely discretion, accountability regimes, and the emerging factor of political pressure, that have not previously been combined at the micro-level in this particular administrative context. By using a directed qualitative content analysis, the study looks at twelve semi-structured interviews with caseworkers from conservative and progressive naturalisation offices in Bavaria and North Rhine-Westphalia, which is secondary data drawn from the AdmInCit-qual dataset.
-
-The findings show that formal-hierarchical accountability very much dictate caseworkers' accounts across the entire sample, and is accompanied by a consistent pattern of discretion denial while also describing decisions that constitute it. Contrary to the expectation that accountability pressure suppresses value-based reasoning, normative discretion instead remains constant throughout the material, and is expressed through hedged, defensive, or denial-adjacent language as opposed to being removed from the account. Political orientation shapes the tone of the political-accountability language and the essential content of normative reasoning, but not the underlying grammar through which accountability and discretion are described, with office-level and individual factors proving equally, if not even more consequential. Political-principal accountability is broadly visibly distinguishable from formal-hierarchical accountability, but this boundary does however consistently breaks down at the level of regional government, revealing a genuine institutional ambiguity as opposed to a coding artefact.
-
-The thesis thus contributes an integrated analytical framework treating discretion, accountability, and political pressure as co-determining forces in the perceptions of frontline decision-making, provides new qualitative evidence on a rather underexamined administrative domain, and develops a coding approach suited to contexts where professional culture actively suppresses the acknowledgment of discretion. The findings carry implications for how the politics–administration divide is understood and sustained at the German frontline, and by extension, street-level bureaucrats to some degree.
-
-
-## Characterization of Annealed (Cr and N) Co-Doped TiO₂ Thin Films
-Historikk-ID: 6302
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Reenaas, Turid, Karlsen, Magnus Sandviknes
-
-Metadata: {"source": "NVA", "id": "01a2358dba1f-47c86b9e-d3d8-4edd-ac30-7835b58957f5", "url": "https://api.nva.unit.no/publication/01a2358dba1f-47c86b9e-d3d8-4edd-ac30-7835b58957f5", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-02T07:00:10.398584518Z", "modified": "2026-12-02T07:00:15.429743619Z", "authors": ["Reenaas, Turid", "Karlsen, Magnus Sandviknes"], "institutions": [{"nb": "Fakultet for naturvitenskap", "en": "Faculty of Natural Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne oppgaven undersøker hvordan co-doping med Cr og N, samt etterfølgende gløding, påvirker krystalliniteten i TiO₂-tynnfilmer deponert på Si-substrat med pulsed laser deposition. Det fantes to serier av filmer deponert ved 550 °C og 700 °C, men hovedfokuset i oppgaven er 550 °C-serien. Røntgendiffraksjon (XRD) ble brukt som hovedmetode for å vurdere struktur og krystallinitet, mens røntgenfotoelektronspektroskopi (XPS) ble brukt som støttende informasjon for utvalgte prøver. Filmene i 550 °C-serien ble sammenlignet i ikke-glødet tilstand og etter gløding ved 1000 °C i O₂ og N₂, med målinger både fra sentrum og kant av filmen.
-
-De ikke-glødede filmene viser en tydelig avhengighet av dopantkonsentrasjon. Prøvene med 0 og 2 at.% har de klarest definerte diffraksjonsspektrene, mens 4 og 8 at.%-prøvene har svakere, bredere og mindre veldefinerte diffraksjonsspektre. Den samme hovedforskjellen mellom lav og høy dopantkonsentrasjon er også synlig i referansemålingene som ble gjort før kløyving av filmene. Etter gløding forbedres krystalliniteten i begge atmosfærer, spesielt for filmene med lav dopantkonsentrasjon, der rutilrelaterte diffraksjonstopper blir skarpere og tydeligere. Ved høyere dopantkonsentrasjon endres filmenes krystallinske karakter. Særlig diffraksjonsspektrene fra 4 og 8 at.%-filmene inneholder ekstra refleksjoner som ikke kan forklares med en enkel rutil-anatase-beskrivelse.
-
-Målingene viser også at prøvene fra sentrum av filmene generelt gir sterkere og tydeligere filmrelaterte diffraksjonssignaler enn kantprøvene, noe som stemmer med den radielle gradienten i materialfordeling som forventes fra PLD-plumen. XPS-resultatene brukes som støttende sammenligningsgrunnlag og viser at de tydeligste glødeinduserte endringene ved 8 at.% kommer fra oksygenbidraget, spesielt etter O₂-gløding. Samlet viser resultatene at gløding kan forbedre krystalliniteten i filmene, men at høy dopantkonsentrasjon samtidig gjør den strukturelle responsen mindre ren og mer knyttet til dopantrelatert omorganisering, med mulige nye Cr-inneholdende faser i tillegg til forbedret krystallinitet.
-
-
-## Former språket forståelsen?. En kritisk diskursanalyse av hvordan religiøs radikalisering og ekstremisme fremstilles i et utvalg av læreverk for religion og etikk på vg3.
-Historikk-ID: 6304
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Tone Hagerup, Pirashangi Saravani
-
-Metadata: {"source": "NVA", "id": "01a2358db1e8-f1006b22-e8eb-410b-bd4c-631f64cbc833", "url": "https://api.nva.unit.no/publication/01a2358db1e8-f1006b22-e8eb-410b-bd4c-631f64cbc833", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-02T07:00:08.296368275Z", "modified": "2026-12-02T07:00:16.414820425Z", "authors": ["Tone Hagerup", "Pirashangi Saravani"], "institutions": [{"nb": "Institutt for lærerutdanning og skoleforskning", "en": "Department of Teacher Education and School Research"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne masteroppgaven undersøker hvilke diskurser som kommer til uttrykk i fremstillingen av religiøs radikalisering og ekstremisme i et utvalg av læreverk for religion og etikk på vg3. 
-
-Læreverk er med på å forme forståelser, og det er dermed interessant å se hvilke diskurser disse forståelsene bygger på. I religion- og etikkfaget er religiøs radikalisering og ekstremisme et tema som kan virke betent, men som også er svært dagsaktuelt. Å undersøke hvordan læreverk omtaler og fremstiller disse fenomenene er dermed særlig relevant og danner utgangspunktet for denne studien. Forskningsspørsmålene i studien er: Hvilke religioner knyttes til radikalisering og ekstremisme i læreverkenes fremstilling, og forekommer det skjevheter i fremstillingen? Hvordan forholder læreverkene seg til læreplanens krav om kritisk refleksjon over kilder, normer og definisjonsmakt?
-
-Den metodiske tilnærmingen som er valgt er kritisk diskursanalyse av Fairclough. Utvalget består av tre læreverk som er gjeldende for læreplanverket LK20 for religion og etikk på vg3. Det har blitt gjennomført en analyse av hvert enkelt læreverk for å se hvilke diskurser som kommer til uttrykk. Funnene fra analysen ses videre i lys av de teoretiske tilnærmingene som har blitt presentert i studien.  
-
-De mest sentrale funnene er at islam særlig kobles til religiøse konflikter, og til religiøs radikalisering og ekstremisme. Analysen viser imidlertid at læreverkene forsøker å forholde seg til kravet om kritisk refleksjon, ved å nyansere fremstillingene. Likevel er det fortsatt skjevheter som viser at etablerte diskurser fortsatt preger fremstillingen. Læreverkene forholder seg også ulikt til læreplanens krav om kritisk refleksjon over kilder, normer og definisjonsmakt. 
-
-  
-
-
-
-## Validation and Application of Ex Vivo Tissue Slices to Assess Cumulative Impacts of Chemical Pollutants and Stress on the Killer Whale (Orcinus Orca) Transcriptome
-Historikk-ID: 6310
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Théa Grunwald
-
-Metadata: {"source": "NVA", "id": "01a2357a9960-7f15da45-45a0-4600-a579-cea8911974dd", "url": "https://api.nva.unit.no/publication/01a2357a9960-7f15da45-45a0-4600-a579-cea8911974dd", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-02T06:39:16.832109039Z", "modified": "2026-12-02T06:41:47.407873177Z", "authors": ["Théa Grunwald"], "institutions": [{"nb": "Universitetet i Tromsø - Norges arktiske universitet", "en": "UiT The Arctic University of Norway"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a23579360c-d29f79e0-a64d-4897-88bf-298be5e28adc", "url": "https://api.nva.unit.no/publication/01a23579360c-d29f79e0-a64d-4897-88bf-298be5e28adc", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-02T06:37:45.868612176Z", "modified": "2026-12-02T06:39:07.197979161Z", "authors": ["Théa Grunwald"], "type": "OtherPresentation", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
 ## An Auditor’s Contribution to Fraud: Biases in Fraud Detection and Reporting, and Their Impact on the Offender´s Crime Convenience
 Historikk-ID: 7640
 Kategori: C – Studentarbeid
@@ -1128,7 +931,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Vikash KATTA, Christian SCHUCAN, Nasser, Shvan
 
-Metadata: {"source": "NVA", "id": "01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "url": "https://api.nva.unit.no/publication/01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-05T07:00:10.764227166Z", "modified": "2026-12-05T07:00:17.594686004Z", "authors": ["Vikash KATTA", "Christian SCHUCAN", "Nasser, Shvan"], "institutions": [{"nb": "Institutt for informasjonsteknologi og kommunikasjon", "en": "Department of Computer Science and Communication"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "url": "https://api.nva.unit.no/publication/01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-05T07:00:10.764227166Z", "modified": "2026-12-06T07:00:17.276458737Z", "authors": ["Vikash KATTA", "Christian SCHUCAN", "Nasser, Shvan"], "institutions": [{"nb": "Institutt for informasjonsteknologi og kommunikasjon", "en": "Department of Computer Science and Communication"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2028-11-09
 
@@ -1295,7 +1098,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Hjelme, Dag Roar, Slettemoen, Gudmund, Njølstad, Tormod, Hagos, Miki Tecle
 
-Metadata: {"source": "NVA", "id": "01a23fda7da7-5076d19c-a472-4e79-9589-03f33f593fb9", "url": "https://api.nva.unit.no/publication/01a23fda7da7-5076d19c-a472-4e79-9589-03f33f593fb9", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-04T07:00:13.351191527Z", "modified": "2026-12-05T07:00:09.256845839Z", "authors": ["Hjelme, Dag Roar", "Slettemoen, Gudmund", "Njølstad, Tormod", "Hagos, Miki Tecle"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda7da7-5076d19c-a472-4e79-9589-03f33f593fb9", "url": "https://api.nva.unit.no/publication/01a23fda7da7-5076d19c-a472-4e79-9589-03f33f593fb9", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-04T07:00:13.351191527Z", "modified": "2026-12-06T07:00:11.861455909Z", "authors": ["Hjelme, Dag Roar", "Slettemoen, Gudmund", "Njølstad, Tormod", "Hagos, Miki Tecle"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2028-06-22
 
@@ -1306,7 +1109,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Joshua Lawrence, Fabiola Monteiro Søreng 
 
-Metadata: {"source": "NVA", "id": "01a23fda7278-33cacd81-e19c-4b3c-a8a7-417e4bcb7d3d", "url": "https://api.nva.unit.no/publication/01a23fda7278-33cacd81-e19c-4b3c-a8a7-417e4bcb7d3d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-04T07:00:10.487505731Z", "modified": "2026-12-05T07:00:13.195142452Z", "authors": ["Joshua Lawrence", "Fabiola Monteiro Søreng "], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a23fda7278-33cacd81-e19c-4b3c-a8a7-417e4bcb7d3d", "url": "https://api.nva.unit.no/publication/01a23fda7278-33cacd81-e19c-4b3c-a8a7-417e4bcb7d3d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-04T07:00:10.487505731Z", "modified": "2026-12-06T07:00:10.243873746Z", "authors": ["Joshua Lawrence", "Fabiola Monteiro Søreng "], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2027-10-01
 
