@@ -1,136 +1,137 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-06T14:25:06.849183+00:00
+Innhentet: 2026-12-07T16:59:15.871176+00:00
 
 ```json
 {
-  "collected_at": "2026-12-06T14:25:06.849183+00:00",
-  "period_start": "2026-12-03",
-  "period_end": "2026-12-06",
-  "complete_collection": true,
+  "collected_at": "2026-12-07T16:59:15.871176+00:00",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-07",
+  "complete_collection": false,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1286,
-      "unique_downloaded": 1286,
-      "missing_vs_reported": 0,
-      "complete": true,
+      "reported": 1566,
+      "unique_downloaded": 1565,
+      "missing_vs_reported": 1,
+      "complete": false,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1932,
-      "unique_downloaded": 1932,
+      "reported": 2467,
+      "unique_downloaded": 2467,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 1343,
-      "unique_downloaded": 1343,
+      "reported": 1639,
+      "unique_downloaded": 1639,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 208,
-      "unique_downloaded": 208,
+      "reported": 147,
+      "unique_downloaded": 147,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 4769,
-  "matched_existing_or_duplicate": 4585,
+  "source_records": 5818,
+  "matched_existing_or_duplicate": 4657,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2085,
-  "new_history_ids": 184,
+  "unique_in_batch": 2523,
+  "new_history_ids": 1161,
   "categories": {
-    "A_new_research": 238,
-    "B_newly_registered": 467,
-    "C_student_works": 53,
-    "D_archive": 1327
+    "A_new_research": 176,
+    "B_newly_registered": 562,
+    "C_student_works": 44,
+    "D_archive": 1741
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 419,
-    "Ikke prioritert publikasjonstype": 881,
-    "Eldre studentarbeid": 27
+    "Eldre arbeid eller metadataoppdatering": 454,
+    "Ikke prioritert publikasjonstype": 1143,
+    "Eldre studentarbeid": 144
   },
   "publication_types": {
-    "article": 181,
-    "AcademicArticle": 514,
-    "ReportResearch": 62,
-    "dissertation": 7,
-    "preprint": 17,
-    "retraction": 2,
-    "book-chapter": 3,
-    "ReportWorkingPaper": 10,
+    "preprint": 13,
+    "data-paper": 1,
+    "AcademicArticle": 580,
+    "article": 155,
+    "ReportResearch": 47,
+    "dissertation": 5,
+    "BookAnthology": 53,
+    "book-chapter": 4,
+    "software": 6,
     "review": 3,
-    "software": 5,
-    "dataset": 5,
-    "DegreePhd": 28,
-    "AcademicChapter": 102,
-    "ProfessionalArticle": 58,
-    "DataSet": 3,
-    "conference-paper": 4,
-    "AcademicMonograph": 9,
-    "other": 1,
-    "AcademicLiteratureReview": 21,
-    "BookAnthology": 39,
-    "ReportPolicy": 6,
-    "ReportBasic": 13,
-    "NonFictionChapter": 25,
+    "dataset": 7,
+    "AcademicChapter": 119,
+    "ProfessionalArticle": 53,
+    "ReportWorkingPaper": 6,
+    "DegreePhd": 31,
+    "AcademicLiteratureReview": 16,
+    "ReportBasic": 22,
+    "ReportPolicy": 2,
+    "DataSet": 19,
+    "NonFictionChapter": 28,
+    "AcademicMonograph": 10,
+    "StudyProtocol": 1,
     "NonFictionMonograph": 1,
-    "ArtisticDesign": 2,
-    "DegreeMaster": 78,
-    "DegreeBachelor": 2,
-    "MediaInterview": 82,
-    "Lecture": 157,
-    "MediaPodcast": 73,
-    "MediaReaderOpinion": 12,
-    "OtherPresentation": 96,
-    "ConferenceLecture": 162,
-    "MediaFeatureArticle": 108,
-    "JournalLeader": 11,
-    "Architecture": 14,
-    "PopularScienceArticle": 22,
-    "MediaParticipationInRadioOrTv": 19,
-    "JournalLetter": 6,
-    "ConferencePoster": 20,
-    "ExhibitionProduction": 10,
-    "VisualArts": 5,
-    "MediaBlogPost": 13,
-    "JournalReview": 2,
+    "ArtisticDesign": 3,
+    "ChapterConferenceAbstract": 1,
+    "SoftwareSourceCode": 5,
+    "DegreeMaster": 133,
+    "MediaFeatureArticle": 42,
+    "MediaInterview": 113,
+    "Lecture": 275,
+    "OtherPresentation": 122,
+    "PopularScienceArticle": 29,
+    "ConferenceLecture": 258,
+    "JournalLeader": 8,
+    "DegreeBachelor": 55,
+    "Architecture": 24,
+    "ConferenceReport": 2,
+    "ConferencePoster": 42,
+    "JournalLetter": 11,
+    "MediaParticipationInRadioOrTv": 23,
+    "MediaPodcast": 77,
+    "MediaReaderOpinion": 13,
+    "VisualArts": 6,
+    "ExhibitionProduction": 6,
+    "MediaBlogPost": 16,
+    "JournalReview": 5,
     "PerformingArts": 1,
-    "editorial": 3,
-    "StudyProtocol": 2,
+    "PopularScienceMonograph": 5,
+    "MovingPicture": 9,
+    "editorial": 1,
+    "conference-paper": 1,
     "Encyclopedia": 1,
-    "PopularScienceChapter": 1,
-    "Introduction": 5,
-    "MusicPerformance": 26,
-    "Textbook": 3,
-    "JournalCorrigendum": 1,
-    "Map": 2,
-    "TextbookChapter": 4,
-    "MovingPicture": 5,
-    "CaseReport": 1,
-    "PopularScienceMonograph": 3,
-    "JournalIssue": 1,
+    "Map": 1,
+    "JournalIssue": 2,
     "OtherArtisticOutput": 4,
+    "TextbookChapter": 4,
+    "MusicPerformance": 27,
     "EncyclopediaChapter": 1,
+    "Introduction": 3,
+    "Textbook": 5,
     "ConferenceAbstract": 1,
-    "peer-review": 3,
-    "supplementary-materials": 1,
-    "ConferenceReport": 1,
+    "peer-review": 1,
+    "ExhibitionCatalogChapter": 2,
     "ExhibitionCatalog": 1,
-    "ExhibitionCatalogChapter": 1
+    "PopularScienceChapter": 1,
+    "erratum": 1
   },
-  "research_candidates": 705,
-  "student_candidates": 53,
-  "research_candidates_without_abstract": 254,
+  "research_candidates": 738,
+  "student_candidates": 44,
+  "research_candidates_without_abstract": 270,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
 ```
+
+ADVARSEL: Innhentingen er ikke bekreftet komplett.
 
 Nøkkelordscore er ikke en journalistisk vurdering.
 Ingen kandidater er fjernet på grunn av lav score.
@@ -138,42 +139,71 @@ Tidligere innhentet betyr ikke journalistisk vurdert.
 
 # Kategori C
 
-## How do trade shocks affect exchange rate dynamics in a small open economy, and has this relationship changed over time?
-Historikk-ID: 7636
+## Bad News in Bad Times: State-Dependent and Sector-Heterogeneous Stock-Market Responses to Norwegian Unemployment Surprises
+Historikk-ID: 9631
 Kategori: C – Studentarbeid
-Nøkkelordscore: 12
+Nøkkelordscore: 10
 Type: DegreeMaster
-Forfattere: Natalia Riseth, Christian Holtermann Holst
+Forfattere: Tor Eivind Høyne, Anders Sletner
 
-Metadata: {"source": "NVA", "id": "01a23c5aeb41-3f7dfd88-8e6b-431d-9f06-809301b27548", "url": "https://api.nva.unit.no/publication/01a23c5aeb41-3f7dfd88-8e6b-431d-9f06-809301b27548", "publication_date": {"year": "2027", "type": "PublicationDate"}, "created": "2026-12-03T14:42:01.152976495Z", "modified": "2026-12-03T14:46:49.147108771Z", "authors": ["Natalia Riseth", "Christian Holtermann Holst"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a250d8750f-e399a2ee-0c9f-4840-8096-98fed62e6608", "url": "https://api.nva.unit.no/publication/01a250d8750f-e399a2ee-0c9f-4840-8096-98fed62e6608", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T14:11:32.751578595Z", "modified": "2026-12-07T14:14:41.132545047Z", "authors": ["Tor Eivind Høyne", "Anders Sletner"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-In international macroeconomics, understanding how external trade shocks transmit through an open
-economy has become a central topic. While all economies are exposed to global disturbances, small
-open economies are facing increased consequences as trade represents a large share of GDP and
-domestic policy has limited capacity to protect the economy from world price movements (Mendoza,
-1995; Kose and Riezman, 2001). Moreover, because of export revenues being concentrated in a single
-commodity, the exposure to global disturbances is higher. A sharp movement in the world price of that
-commodity can shift national income as well as inflation and the external balance, which then increase
-pressure on the macroeconomic system. Norway is a great example of this. In 2025, crude oil accounted
-for roughly 20% of Norway's total GDP and made up 62% of total goods exported in 2023 (Norsk
-Petroleum, 2026). When an economy is structured like this, the real effective exchange rate plays a
-central role as an absorber of shocks, by increasing when commodity export prices rise and depreciating
-when they fall, it distributes the adjustment across the economy in comparison to forcing it entirely
-through domestic prices and wages. Empirical evidence from comparable commodity exporting small
-open economies confirms that the exchange rate does indeed act as the primary channel through which
-terms-of-trade shocks propagate (Broda, 2004; Bjørnland, 2009), making the relationship between oil
-prices and the Norwegian krone directly relevant for monetary policy, fiscal planning, and
-macroeconomic stability.
+We examine how the Oslo Stock Exchange responds to Norwegian unemployment news. In the United States, Boyd et al. (2005) show that the response depends on the business cycle: a higher-than-expected figure raises share prices in expansions, when it signals looser monetary policy, but lowers them in contractions, when weaker cash flows dominate. We ask two questions: (i) Do these results replicate in a small and open economy like Norway? (ii) Going beyond Boyd et al., is the reaction stronger for non-essential than for essential firms? This follows from Engel's law: because discretionary spending is more income-elastic, the cash flows, and hence the share prices, of non-essential firms should respond more strongly to unemployment news (Andreolli et al., 2024). We adapt the announcement-effect design of Boyd et al. (2005) to Norwegian conditions, measuring the surprise as a real-time forecast error, dating the cycle by the sign of a real-time output gap, and controlling for oil. We also construct a Norwegian registered unemployment release-date series and two value-weighted sector indices, essential and non-essential. The broad market does not move on the announcement day. On the next trading day, a one-standard-deviation upward surprise is associated with a fall of roughly 0.3 per cent in low-cycle months. The high-cycle response is positive but insignificant; even so, a Wald test rejects equality of the two states. The evidence refines rather than contradicts Boyd et al. (2005). Both sector indices also display this two-sided pattern on the next trading day, yet the cross-sector difference that Engel's law would predict is small and statistically insignificant. 
 
-This thesis raises the question of how terms-of-trade shocks affect exchange rate dynamics in Norway,
-and equally important, whether and how this relationship has changed over time. We use oil price
-movements as a proxy for terms-of-trade shocks throughout, motivated by the dominant role of oil in
-Norway's export structure. Considering that oil and gas prices drive a large share of variation in Norway's
-export revenues, movements in the oil price capture the primary source of terms-of-trade variation for
-the Norwegian economy. The central contribution that this paper provides is the studying of time
-variation in this relationship. Norway's macroeconomic structure went through a major transformation
-in 2001 with the simultaneous adoption of inflation targeting by Norges Bank as well as the formalization
-of the fiscal spending rule for petroleum revenues.
+## Psykologisk trygghet i arbeidsinkluderingsbransjen: En kvalitativ studie av lederes erfaringer
+Historikk-ID: 10085
+Kategori: C – Studentarbeid
+Nøkkelordscore: 10
+Type: DegreeMaster
+Forfattere: Fikse, Camilla, Draveng Dretvik, Morten
+
+Metadata: {"source": "NVA", "id": "01a24f4d893e-358f24ae-bae0-498f-a548-a9300f073fb4", "url": "https://api.nva.unit.no/publication/01a24f4d893e-358f24ae-bae0-498f-a548-a9300f073fb4", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "03"}, "created": "2026-12-07T07:00:11.197874094Z", "modified": "2026-12-07T07:00:22.766128604Z", "authors": ["Fikse, Camilla", "Draveng Dretvik, Morten"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag
+Psykologisk trygghet løftes i forskning frem som en viktig forutsetning for læring, samarbeid, innovasjon og prestasjon. Samtidig finnes det begrenset forskning om hvordan ledere i arbeidsinkluderingsbransjen konkret arbeider med å skape slike arbeidsmiljøer. Denne masteroppgaven søker derfor å bidra med økt innsikt i lederes erfaringer og praksiser innenfor en sektor med et viktig samfunnsoppdrag knyttet til arbeid, inkludering og deltakelse.
+På denne bakgrunnen undersøker masteroppgaven hvordan ledere i arbeidsinkluderingsbransjen opplever at de bygger psykologisk trygghet blant sine medarbeidere. Studien tar utgangspunkt i følgende problemstilling:
+Hvordan opplever ledere i arbeidsinkluderingsbransjen at de bygger psykologisk trygghet?
+Studien er gjennomført med et kvalitativt forskningsdesign og bygger på semistrukturerte dybdeintervjuer med ledere i arbeidsinkluderingsbransjen. Datamaterialet er analysert ved hjelp av Tjoras stegvis-deduktive-induktive analysemodell (SDI).
+Funnene viser at lederne i liten grad opplever psykologisk trygghet som et resultat av enkeltstående tiltak. De beskriver trygghet som et relasjonelt fenomen som utvikles og vedlikeholdes gjennom daglig samhandling over tid. Lederne fremhever særlig tilgjengelighet, tillit, respekt og små handlinger i hverdagen som sentrale i arbeidet med å bygge relasjoner hvor medarbeidere opplever at de kan uttrykke synspunkter, stille spørsmål og vise usikkerhet.
+Videre viser studien at lederne fremhever aktiv kulturbygging, opplevelse av tilhørighet og en kultur preget av respekt og likeverd som sentrale elementer i arbeidet med å bygge psykologisk trygghet. De legger også vekt på å involvere medarbeiderne, gi dem reelle påvirkningsmuligheter og skape handlingsrom for ansvar og utvikling. Funnene tyder på at psykologisk trygghet kan skape et rom hvor medarbeidere tør å uttrykke seg, mens involvering og myndiggjøring bidrar til at de faktisk tar dette rommet i bruk gjennom aktiv deltakelse, ansvarstaking og initiativ.
+Lederne fremhever også betydningen av å møte feil og usikkerhet med nysgjerrighet, refleksjon og læring fremfor skyld og sanksjoner. En slik læringsorientert håndtering ser ut til å redusere terskelen for å innrømme feil, be om hjelp og dele utfordringer. Samtidig opplever lederne i liten grad psykologisk trygghet og prestasjon som motsetninger. De beskriver i stedet arbeidet med psykologisk trygghet som en kontinuerlig balansegang mellom ivaretakelse av mennesker og krav til ansvar, kvalitet og måloppnåelse. Funnene tyder på at psykologisk trygghet kan ha betydning både for arbeidsmiljøet, medarbeidernes utvikling og organisasjonenes evne til å ivareta sitt samfunnsoppdrag.
+Nøkkelord: Psykologisk trygghet, ledelse, arbeidsinkludering, organisasjonskultur, relasjonell ledelse, tillit og myndiggjøring.
+
+
+## Financial Crises The Role of House Prices, Credit and Monetary Conditions
+Historikk-ID: 9854
+Kategori: C – Studentarbeid
+Nøkkelordscore: 9
+Type: DegreeMaster
+Forfattere: David Marcyo Kyllerud, Maria Dullum Guthus
+
+Metadata: {"source": "NVA", "id": "01a250509706-97b164f8-3e4a-4d5b-af58-ff66ace3eb88", "url": "https://api.nva.unit.no/publication/01a250509706-97b164f8-3e4a-4d5b-af58-ff66ace3eb88", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T11:43:08.550614531Z", "modified": "2026-12-07T11:57:59.390090784Z", "authors": ["David Marcyo Kyllerud", "Maria Dullum Guthus"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+We examine whether monetary conditions improve the early-warning prediction of financial crises
+beyond established credit and housing-market indicators, and whether this predictive association
+differs between fixed- and floating-rate mortgage systems. Building on the logit framework of
+Anundsen et al. (2016), we estimate pre-crisis models on a quarterly panel of 20 OECD countries
+over 1975–2020, covering 32 crisis episodes, and evaluate predictive performance using the area
+under the ROC curve (AUROC). Adding inflation and the real interest rate to a credit-and-housing
+baseline raises in-sample discrimination from an AUROC of 0.890 to 0.907, but the linear
+contribution of monetary conditions is modest, statistically marginal, and does not survive out-ofsample
+evaluation.
+
+The main result is heterogeneous. A three-year increase in the nominal long-term rate is associated
+with higher predicted crisis risk in economies with greater floating-rate exposure, while the same
+association is weak or negative in economies dominated by long fixed-rate mortgages. The
+interaction between the three-year nominal-rate change and the Campbell-based floating-rate
+exposure index is positive and raises in-sample discrimination to an AUROC of 0.917. Because the
+interaction specification is estimated with sixteen country clusters, this result should be interpreted
+as suggestive evidence of heterogeneous in-sample predictive content rather than as a validated
+real-time forecasting improvement. A related pattern appears for inflation. This asymmetry is
+consistent with the Lessard–Modigliani tilt mechanism: where mortgages float, nominal-rate and
+inflation changes are transmitted more quickly to existing borrowers, whereas fixed-rate contracts
+partly insulate the existing borrower stock. Overall, monetary conditions add limited value when
+forced to enter linearly with common coefficients across countries, but their predictive content is
+stronger once mortgage-market structure is considered. The analysis is predictive rather than causal,
+and the estimates should be interpreted as conditional associations rather than structural effects of
+monetary policy.
 
 
 
@@ -205,72 +235,6 @@ Forfattere: Nora Vestgården Berg, Sofie Constance Tunsberg Sandvik
 Metadata: {"source": "NVA", "id": "01a2412f2d63-00e26334-584f-4234-af06-5c15fc432173", "url": "https://api.nva.unit.no/publication/01a2412f2d63-00e26334-584f-4234-af06-5c15fc432173", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-04T13:12:20.579887204Z", "modified": "2026-12-04T13:37:58.068278384Z", "authors": ["Nora Vestgården Berg", "Sofie Constance Tunsberg Sandvik"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 The transition to a low-carbon economy is expected to reduce the importance of petroleum activities in many resource-rich countries. This thesis examines the macroeconomic consequences of declining oil and gas investment in Norway, with a particular focus on mainland economic activity. Using Jordà’s (2005) Local Projection methodology and quarterly Norwegian data, with a baseline estimation sample covering 1991Q1-2019Q4, the study estimates the dynamic effects of a negative oil investment shock on mainland GDP, unemployment, gross fixed capital formation and total industry output. In addition, a stylized scenario analysis is used to illustrate the implications of a gradual 30 percent reduction in petroleum investment. The results suggest that lower oil investment is associated with weaker mainland GDP and higher unemployment, while the responses of gross fixed capital formation and total industry output are more uncertain. Overall, the findings suggest that petroleum investment remains closely linked to economic activity in Norway and that a gradual transition may help limit economic adjustment costs.
-
-## Consumers' Perceived Authenticity of Brand Activism: A Persuasion Knowledge Perspective
-Historikk-ID: 7633
-Kategori: C – Studentarbeid
-Nøkkelordscore: 7
-Type: DegreeMaster
-Forfattere: Chi Khanh Tran, Natalia Arriaga Luviano
-
-Metadata: {"source": "NVA", "id": "01a23c638875-376a2ccc-9437-4ec6-8c34-7f9d6bd85b79", "url": "https://api.nva.unit.no/publication/01a23c638875-376a2ccc-9437-4ec6-8c34-7f9d6bd85b79", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-03T14:51:25.685190730Z", "modified": "2026-12-03T14:55:03.727450355Z", "authors": ["Chi Khanh Tran", "Natalia Arriaga Luviano"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The role of brands in society has undergone a significant transformation through the years, shifting from neutral market players to active participants in social, political, and environmental causes. In response to growing pressures, they have engaged in sociopolitical activism in various forms, from small acts such as social media tweets, to large-scale initiatives such as CEO rebellion against Trump advisory councils and Levi’s Pride Month 2025 campaign. These efforts are examples of brand activism, “business efforts to promote, impede, or direct social, political, economic and/or environmental reform with the desire to improve society” (Sarkar and Kotler, 2018). The defining characteristic of brand activism is its focus on partisan causes (Vredenburg et al., 2020) such as gender equality, abortion, LGBTQIA+. This is because corporate social responsibility (CSR) is no longer enough, businesses are trusted with tackling societal problems and expected to take a stance when faced with a political or controversial issue (Edelman, 2022; Edelman, 2024).
-
-## Arbeidsalliansen i systemperspektiv - Hvordan oppfatter PP-rådgivere det å jobbe systemrettet i samarbeid med skoler og barnehager?
-Historikk-ID: 7564
-Kategori: C – Studentarbeid
-Nøkkelordscore: 6
-Type: DegreeMaster
-Forfattere: Karl Henrik Storhaug Reinås, Ivar Bråten
-
-Metadata: {"source": "NVA", "id": "01a23db05fc6-f863439e-d0b3-428c-9fac-d7d450a95b36", "url": "https://api.nva.unit.no/publication/01a23db05fc6-f863439e-d0b3-428c-9fac-d7d450a95b36", "publication_date": {"month": "8", "year": "2021", "type": "PublicationDate", "day": "1"}, "created": "2026-12-03T20:54:58.754122499Z", "modified": "2026-12-03T21:04:36.317308360Z", "authors": ["Karl Henrik Storhaug Reinås", "Ekaterina Ryabova", "Ivar Bråten"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "019c929405a1-56e3a02a-5574-4bec-aa91-5051e7683004", "url": "https://api.nva.unit.no/publication/019c929405a1-56e3a02a-5574-4bec-aa91-5051e7683004", "publication_date": {"year": "2021", "type": "PublicationDate"}, "created": "2026-02-25T02:15:00.257869756Z", "modified": "2026-12-04T12:30:38.487020680Z", "authors": ["Karl Henrik Storhaug Reinås", "Ivar Bråten"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "modified_since"}
-
-Behovet for og ønsket om systemrettet rådgivning ser ut til å øke, men innenfor PP-tjenesten jobber PP-rådgivere likevel mest individuelt. Vi ville undersøke hvorvidt PP-rådgivere ønsket mer systemrettet arbeid i samarbeid med skoler og barnehager. Vi satte fokus på noen av de spesifikke deltemaene som inngår i PP-rådgiveres opplevelse av å jobbe systemrettet med ansatte i barnehager og skoler. I undersøkelsen var disse deltemaene arbeidsalliansen, PP-rådgivernes opplevde kompetanse og støtte, samt opplevelser av samarbeidet med ansatte i skoler og barnehager. Ved å benyttet et forklarende sekvensielt blandet metodedesign der kvalitative intervjuer brukes til å utdype resultatene fra en kvantitativ spørreskjemaundersøkelse, har vi tatt utgangspunkt i problemstilling: Hvordan oppfatter PP-rådgivere det å jobbe systemrettet i samarbeid med skoler og barnehager? I spørreundersøkelsen deltok 157 PP-rådgivere (21 menn og 136 kvinner) med erfaringen fra 0.5 til 35 år. I den semistrukturerte intervjuundersøkelsen deltok fem kvinnelige PP-rådgivere som hadde erfaring med å jobbe systemrettet fra 8 til 12 år. Resultatene viste at PP-rådgiverne ønsket å jobbe mer systemrettet, men de også uttrykte et ønske om å beholde et visst fokus på individrettet arbeid. Selv om det var ulike måter å forstå systemarbeid på, hadde informantene i intervjuene en felles forståelse av at systemarbeid handlet om et gruppenivå heller enn arbeid med enkeltbarn. I sin forståelse av arbeidsalliansen la PP-rådgiverne vekt på å skape felles mål for å oppnå et godt samarbeid, og tillit ble ansett som viktig i samarbeidet med skoler og barnehage. Til slutt fant vi en sammenheng mellom vektlegging av arbeidsallianse og opplevd kompetanse og opplevd støtte i spørreundersøkelsen. Både opplevd kompetanse og opplevd støtte predikerte hver for seg en sterkere vektlegging av arbeidsalliansen. Intervjuene støttet også oppunder en slik forståelse. Funnene om at økt kompetanse på og støtte for å drive systemrettet arbeid bidro til en økt vektlegging av arbeidsalliansen, noe som kunne tyde på hvor viktig arbeidsalliansen ser ut til å være hvis man skal lykkes med systemarbeid. Resultatene fra dette prosjektet kan danne bakgrunn for videre forskning på følgende områder: 1) relasjonskompetanse i systemrettet arbeid med fokus på arbeidsalliansen mellom PP-tjenesten og skoler og barnehager; 2) hvordan opplevd kompetanse og opplevd støtte fra ledelse og kolleger i PP-tjenesten henger sammen med økt vektlegging av arbeidsalliansen og 3) holdninger til og forståelsen av systemrettet arbeid hos ansatte i barnehager og skoler for å kunne få et mer helhetlig bilde.
-
-## Does Country-by-Country Reporting Reduce Multinational Tax Avoidance? Evidence from Effective Tax Rates Around CbCR Implementation
-Historikk-ID: 7818
-Kategori: C – Studentarbeid
-Nøkkelordscore: 6
-Type: DegreeMaster
-Forfattere: Ananthan Subramaniam
-
-Metadata: {"source": "NVA", "id": "01a23bb253f2-e5b71cbc-d5b6-470b-999d-692e0d95a2ad", "url": "https://api.nva.unit.no/publication/01a23bb253f2-e5b71cbc-d5b6-470b-999d-692e0d95a2ad", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-03T11:37:52.370883041Z", "modified": "2026-12-03T11:54:45.189569502Z", "authors": ["Ananthan Subramaniam"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This thesis examines whether Country-by-Country Reporting (CbCR) is associated with changes in
-multinational firms’ effective tax rates. CbCR was introduced as part of the OECD/G20 Base Erosion
-and Profit Shifting (BEPS) project to increase tax transparency by providing tax authorities with
-jurisdiction-level information about multinational groups’ profits, taxes and economic activity. The
-main mechanism examined in this thesis is that increased transparency may improve tax authority
-monitoring and increase the expected cost of aggressive tax planning.
-
-The empirical analysis uses a difference-in-differences design. Firms that are likely to be subject to
-CbCR are identified using average pre-treatment revenue relative to the EUR 750 million reporting
-threshold and are compared with firms below the threshold before and after implementation. The
-sample consists of publicly listed firms incorporated in EU countries that were OECD members in 2012,
-over the period 2012–2019. The year 2016 is excluded as a transition year. The main sample is
-restricted to firms with average pre-treatment revenue between EUR 500 million and EUR 1 billion to
-improve comparability around the reporting threshold. The primary outcome variable is Cash ETR,
-while GAAP ETR is used as an alternative measure.
-
-The results do not provide statistically significant evidence that firms likely subject to CbCR increased
-their effective tax rates after implementation. The estimated treatment effects are negative and
-statistically insignificant across the main country fixed effects models, the firm fixed effects models
-and the robustness tests. The hypothesis is therefore not confirmed in the final sample. This suggests
-that the intended effect of CbCR on effective tax rates is not clearly detectable using the selected
-sample and research design.
-
-In conclusion, these findings should be interpreted cautiously. The analysis does not directly observe
-actual CbCR filing status or profit shifting. Instead, effective tax rates are used as observable proxies
-for tax avoidance. The thesis therefore contributes evidence on whether CbCR is associated with
-changes in tax avoidance proxies, rather than direct evidence on the geographic allocation of profits.
-
-
-
-
-
-
 
 ## Development and Characterization of a Laboratory Spray-Quench System for Controlled Heat-Treatment Studies of Aluminium Alloys
 Historikk-ID: 8983
@@ -362,28 +326,27 @@ Funnene viser at GDPR påvirker innovasjonsaktiviteten i begge virksomhetene, me
 Studien viser dermed at GDPR verken kan forstås som ikke utelukkende en barriere eller en driver for innovasjon. Reguleringen former først og fremst rammene for hvordan innovasjonsarbeidet gjennomføres, mens virkningen avhenger av virksomhetenes forutsetninger og hvordan kravene håndteres i praksis. Oppgaven bidrar dermed med empirisk kunnskap om forholdet mellom GDPR og innovasjon i en norsk kontekst, et område hvor tidligere forskning fortsatt er begrenset. 
 
 
-## An analysis of the implementation and use of artificial intelligence in the audit process
-Historikk-ID: 7683
+## Family Investment Offices and Firm Performance – Evidence from Controlling Ownership in Norway
+Historikk-ID: 9627
 Kategori: C – Studentarbeid
-Nøkkelordscore: 4
+Nøkkelordscore: 5
 Type: DegreeMaster
-Forfattere: Håkon Arntsen Lervik, Sulim Suleymanovich Akhmadov
+Forfattere: Sondre Falang, Sander Elias Berhus
 
-Metadata: {"source": "NVA", "id": "01a23c1b4d96-546d164b-2942-493f-af6b-65713cd5ce9d", "url": "https://api.nva.unit.no/publication/01a23c1b4d96-546d164b-2942-493f-af6b-65713cd5ce9d", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-03T13:32:32.022865699Z", "modified": "2026-12-03T14:21:21.910548043Z", "authors": ["Håkon Arntsen Lervik", "Sulim Suleymanovich Akhmadov"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a250daefea-d79098f2-de49-4f9c-86b0-e7bb4cb45eca", "url": "https://api.nva.unit.no/publication/01a250daefea-d79098f2-de49-4f9c-86b0-e7bb4cb45eca", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T14:14:15.274091249Z", "modified": "2026-12-07T14:18:55.196745414Z", "authors": ["Sondre Falang", "Sander Elias Berhus"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This thesis analyses the introduction and use of artificial intelligence (AI) in the audit process, with a
-particular focus on the execution phase. Using a qualitative research design based on semistructured
-interviews with professionals from Norwegian audit firms, the study examines how AI
-influences audit work, efficiency, audit evidence, professional judgement, governance and
-competence requirements. Sociotechnical Systems Theory is applied as the theoretical lens, allowing
-AI to be analysed as part of the interaction between technology, auditors, audit methodology and
-organisational controls. The findings show that AI is already being introduced into audit execution,
-but mainly through task-specific tools rather than as a fully autonomous audit solution. AI may
-support transaction analysis, anomaly detection, documentation, summarisation and risk
-identification, and can contribute to efficiency by reallocating work from manual tasks toward
-review, validation and judgement. However, AI-generated outputs do not replace auditor
-responsibility. The thesis concludes that AI can contribute positively to the audit process when
-supported by reliable data, strong governance, audit trail, competence and professional scepticism.
+This master thesis examines how controlling ownership by Norwegian family investment offices (FIOs) is associated with operational development in portfolio companies. Using cross-sectional regressions on a matched sample of 194 FIO-owned companies and 585 comparable non-FIO companies over 2020-2024, we examine growth, profitability and accounting variability. FIO-owned companies show 6.9 percentage points higher revenue growth, but weaker short-term profitability. They exhibit 10.4 percentage points weaker ROA development and 7.3 percentage points lower mean ROA. Within-firm accounting variability is higher, including 5.4 percentage points higher standard deviation of ROA and 12.7 percentage points higher standard deviation of EBIT margin. The findings indicate a growth-profitability-stability trade-off, not a clear performance premium, and should be interpreted as conditional associations rather than causal effects
+
+## Norgespris and Household Electricity Consumption: Evidence on Adoption, Timing, and Price Responsiveness
+Historikk-ID: 9670
+Kategori: C – Studentarbeid
+Nøkkelordscore: 5
+Type: DegreeMaster
+Forfattere: Hedda Oline Baadstø Langmoen, Cecilie Catarina Andersson
+
+Metadata: {"source": "NVA", "id": "01a250b65395-58842819-c9d2-45c2-a86f-9e1fe33e2aac", "url": "https://api.nva.unit.no/publication/01a250b65395-58842819-c9d2-45c2-a86f-9e1fe33e2aac", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T13:34:15.957355556Z", "modified": "2026-12-07T13:40:21.076815626Z", "authors": ["Hedda Oline Baadstø Langmoen", "Cecilie Catarina Andersson"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Norgespris, introduced in October 2025, offers Norwegian households a voluntary fixed-price alternative to the ordinary electricity support scheme. This thesis examines how Norgespris adoption and household electricity consumption patterns are associated with the scheme’s financial attractiveness and reduced exposure to hourly price variation. Using administrative data from Elhub, electricity price data, weather data and futures-based price expectations, the analysis studies three margins: take-up across price areas, intraday consumption patterns among Norgespris and non-Norgespris customers, and aggregate household electricity consumption at the municipality level. We find that a NOK 1,000 increase in historical potential savings is associated with approximately 18.5 percentage points higher Norgespris take-up. In the hourly consumption data, a NOK 0.10/kWh increase in the marginal price difference between the ordinary support scheme and Norgespris is associated with about 1 percent higher relative consumption among Norgespris customers. The ratio between Norgespris and non-Norgespris consumption is also around 3 percent higher during the most expensive hours than during the cheapest hours. By contrast, the municipality-level analysis does not provide clear evidence of changes in total household electricity consumption. Overall, the findings suggest that Norgespris take-up is closely related to financial attractiveness, while reduced exposure to hourly prices is reflected mainly in differences in consumption timing rather than total consumption.
 
 ## Development and Evaluation of an Operator Interface for a Teleoperated Cutting Arm in Ship Recycling
 Historikk-ID: 8431
@@ -462,91 +425,6 @@ Det foreslåtte designet er basert på en 550 km høyde og en bane med 97,28° i
 
 Det foreslåtte konseptet ble videre evaluert gjennom en analyse av nyttelastens strømbudsjett. Sentrale uavklarte punkter som videreføres inkluderer kravet om 1 km lokaliseringsnøyaktighet, som gjenstår å bekrefte, samt gjennomførbarheten av den nødvendige holdningsjusteringsmanøveren mellom passasjene.
 
-## Framveksten av et industriborgerskap i Kristiania 1840-1875
-Historikk-ID: 7870
-Kategori: C – Studentarbeid
-Nøkkelordscore: 3
-Type: DegreeMaster
-Forfattere: Lars Thue
-
-Metadata: {"source": "NVA", "id": "01a23b67f718-3a1c0286-f285-4fc8-bb11-051bcac395b2", "url": "https://api.nva.unit.no/publication/01a23b67f718-3a1c0286-f285-4fc8-bb11-051bcac395b2", "publication_date": {"year": "1977", "type": "PublicationDate"}, "created": "2026-12-03T10:16:38.936311619Z", "modified": "2026-12-03T10:21:39.914325636Z", "authors": ["Lars Thue"], "institutions": [{"nb": "Institutt for arkeologi, konservering og historie", "en": "Department of Archaeology, Conservation and History"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Characteristics of HTL-based biocrude and options for blending for use as a marine fuel.
-Historikk-ID: 7966
-Kategori: C – Studentarbeid
-Nøkkelordscore: 3
-Type: DegreeMaster
-Forfattere: Emberson, David Robert, Sverkeli, Magnus Jansen
-
-Metadata: {"source": "NVA", "id": "01a23ab43e7d-dd443d94-b32c-4866-a907-c77149e3704b", "url": "https://api.nva.unit.no/publication/01a23ab43e7d-dd443d94-b32c-4866-a907-c77149e3704b", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "04"}, "created": "2026-12-03T07:00:20.732532980Z", "modified": "2026-12-03T07:00:23.757057081Z", "authors": ["Emberson, David Robert", "Sverkeli, Magnus Jansen"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Den globale maritime industrien står idag for en signifikant andel av globale drivhusgass-utslipp,
-mens den samtidig st˚ar for omtrent 80% av verdens godstransport, ifølge IMO. I løpet av de siste
-årene, har det vært økt fokus på å gjøre shipping mer bærekraftig, med innføringen av lovverk
-som FuelEU-regulativet, og IMOs net-zero framework. Disse regulativene øker etterspørselen etter
-lavutslippsdrivstoff. Selv om det er økt forskning på hydrogen og annet syntetisk drivstoff, er det
-ingen som kan brukes i stor grad, uten signifikant retrofitting av eksisterende fartøy. Bærekraftig
-produsert biodrivstoff er derfor et ettertraktet alternativ, ettersom det kan fungere som drop-in
-alternativ for konvensjonelt maritimt drivstoff.
-Denne oppgaven undersøker hvordan bior˚aolje produsert via hydrotermisk likvefaksjon (HTL) kan
-håndteres på en trygg måte, prosesseres via blanding og filtrering, og forbrennes in en Combustion
-Research Unit (CRU), og sammenligner resultatene med konvensjonell marint drivstoff.
-Bioråoljen ble blandet med etanol og MGO, via både magnetisk rører og ultrasonisk mikser. Disse
-blandingene nådde viskositetsnivåer p nivå med MGO, og lavt nok til å kunne trygt brukes i
-CRUen. Men, filtreringen som ble gjennomført for  beskytte CRUen om partikler, fjernet en
-substansiell andel av bioråoljen, opp mot 50% av bioroljen ved lavere blandingsprosent. Det ble
-gjennomført forbrenning av blandinger med 5%, 10% og 15% bioråolje, med resterende del MGO.
-Resultatene viser at HTL-produsert bioråolje kan trygt blandes og forbrennes som et delvis substi-
-tutt for MGO, i en forskningsenhet. Alle blandingene viste en økt tenningsforsinkelse sammenlignet
-med MGO, i tillegg til en økning i varmeavgivelse og varmeavgivelseshastighet, som tyder på at
-bioråoljen har signifikant energiinnhold, men lavere cetan-nivå.
-Den største utfordringen for videre implentering er tapet av bioråolje ved blanding, og videre
-forskning innen blandingsmetoder eller filtreringsmetoder trengs.
-
-## Sosial akselerasjon, teknologi og kriminalitet En Kvalitativ studie om teknologi, og kriminalitet i et akselerert samfunn
-Historikk-ID: 7972
-Kategori: C – Studentarbeid
-Nøkkelordscore: 3
-Type: DegreeBachelor
-Forfattere: Dønvold, Kristian
-
-Metadata: {"source": "NVA", "id": "01a23ab41983-10ef5974-1976-4955-9236-c271c222f108", "url": "https://api.nva.unit.no/publication/01a23ab41983-10ef5974-1976-4955-9236-c271c222f108", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-03T07:00:11.257079694Z", "modified": "2026-12-03T07:00:19.990717361Z", "authors": ["Dønvold, Kristian"], "institutions": [{"nb": "Institutt for sosiologi og sosialt arbeid", "en": "Department of Sociology and Social Work"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Design of a GNSS-R Radio Capture Pipeline
-Historikk-ID: 7970
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Birkeland, Roger, Burla, Maurizio, Schröder, Sebastian
-
-Metadata: {"source": "NVA", "id": "01a23ab4353c-cd18484b-6318-4585-84c5-c1414e612a2b", "url": "https://api.nva.unit.no/publication/01a23ab4353c-cd18484b-6318-4585-84c5-c1414e612a2b", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "27"}, "created": "2026-12-03T07:00:18.364622991Z", "modified": "2026-12-03T07:00:21.041245688Z", "authors": ["Birkeland, Roger", "Burla, Maurizio", "Schröder, Sebastian"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne avhandlingen presenterer utformingen av en ﬂerbånds Global Navigation Satellite
-System (GNSS)-mottaker for Cube Satellite (CubeSat)-oppdrag. I stedet for å være opti-
-malisert for et enkelt oppdrag, er mottakeren utformet for å kunne omkonﬁgureres mel-
-lom GNSS Reﬂectometry (GNSS-R)-observasjoner og Radio Frequency Interference (RFI)-
-overvåking ved hjelp av endringer i fastvare og programvare, slik at en felles maskinvare-
-plattform og prosesseringskjede kan gjenbrukes.
-Tilgjengelige Software-Deﬁned Radio (SDR)-plattformer ble sammenlignet med hensyn til
-øyeblikkelig båndbredde, antall kanaler, konverteroppløsning og kostnad; RF System on
-Chip (RFSoC)-enheter ble valgt på dette grunnlaget. På RFSoC 4x2-plattformen ble det spe-
-siﬁsert en signalfangstarkitektur på systemnivå: en enkelt ADC-kanal digitaliserer hele GNSS-
-spekteret ved direkte samplingen, og ﬁre parallelle ﬁeld-programmable gate array (FPGA)-
-kjeder anvender programmerbar frekvensomforming, ﬁltrering og decimering for å redu-
-sere bredbåndsomformerstrømmen til smalbånds I/Q per bånd. Ressursutnyttelse, timing-
-avslutning og strømforbruk gjenstår å måle.
-En arbeidsﬂyt for opptak og analyse ble implementert og testet. GNSSink registrerer IQ-
-data beskrevet av ION SDR Metadata Standard, og IQ Analyzer utleder GNSS-SDR-konﬁgurasjoner
-fra disse metadataene. Kontinuerlig opptak ble veriﬁsert for én og to kanaler; et høyere an-
-tall kanaler førte til overløp på vertsplattformen som ble brukt.
-Arbeidet etablerer RFSoC-plattformen som utgangspunkt for videre utvikling av mottakere
-ved NTNU Small Satellite Lab (SSL) og gir verktøyene som trengs for kommende kampanjer
-for overvåking av interferens.
-
 ## Konstruktive tilbakemeldinger og mestring: 
 «Tett lagfølelse gjør at de ikke er redde for å si fra».
 Historikk-ID: 8429
@@ -596,131 +474,6 @@ Funnene viste at individuelle prestasjoner, utvikling av egne ferdigheter og bek
 
 Studien viser at kostnader kan ha betydning for idrettsgleden. Den sterkeste sammenhengen mellom utstyr og betydningen for idrettsglede var deltakere som hadde behov for bekreftelse av egne ferdigheter ved å gjøre det bra på konkurranser. Samtidig bidrar studien til å vise hvordan kostnader også kan ha betydning for idrettslige prestasjoner og sosial tilhørighet.
 
-
-## Parenthood and Leadership Trajectories: Evidence from Norway
-Historikk-ID: 7749
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Nora Christina Finsveen, Cindy-Ann Nwane Tambi Jakobsen
-
-Metadata: {"source": "NVA", "id": "01a23be6cd19-e2d983e3-ee5d-4955-8852-8f0bd684d743", "url": "https://api.nva.unit.no/publication/01a23be6cd19-e2d983e3-ee5d-4955-8852-8f0bd684d743", "publication_date": {"year": "2027", "type": "PublicationDate"}, "created": "2026-12-03T12:35:11.257150231Z", "modified": "2026-12-03T12:44:20.084791351Z", "authors": ["Nora Christina Finsveen", "Cindy-Ann Nwane Tambi Jakobsen"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-While gender equality has improved over time, substantial gender gaps persist in leadership
-positions. This thesis examines whether first childbirth is associated with different leadership
-trajectories for women and men in Norway. Using Norwegian administrative register data,
-the analysis follows individuals before and after first childbirth and studies leadership
-probability, leadership entry and leadership retention. The findings suggest that parenthood
-may be associated with gendered differences in leadership progression, highlighting that child
-penalties may extend beyond earnings and labor supply to include access to, and continuation
-in, leadership positions.
-
-## A Reconfigurable Dataflow Framework for Onboard GNSS-RFI Processing
-Historikk-ID: 7964
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Birkeland, Roger, Mølbach, Mads
-
-Metadata: {"source": "NVA", "id": "01a23ab43ea7-5d4b5023-ec5a-46c1-911e-38882264b63a", "url": "https://api.nva.unit.no/publication/01a23ab43ea7-5d4b5023-ec5a-46c1-911e-38882264b63a", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "23"}, "created": "2026-12-03T07:00:20.774485776Z", "modified": "2026-12-03T07:00:24.521148509Z", "authors": ["Birkeland, Roger", "Mølbach, Mads"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Global Navigation Satellite System (GNSS)-interferens påvirker tjenester som er avhengige
-av satellittbasert posisjonering og tid, og motiverer rombasert overvåking som kan kart-
-legge interferens over større områder. Deteksjon av Radio Frequency Interference (RFI) i
-GNSS-båndene fra Low Earth Orbit (LEO) produserer samplede datamengder som langt
-overstiger nedlinkkapasiteten til en småsatellitt. Denne masteroppgaven presenterer der-
-for design, implementasjon og evaluering av et rekonfigurerbart programvarerammev-
-erk for GNSS-RFI-prosessering ombord på småsatellitter. Formålet med rammeverket er å
-prosessere data med høy samplingsrate direkte på nyttelastprosessoren, slik at reduserte
-dataprodukter kan nedlinkes i stedet for rå samplede data.
-
-Rammeverket er implementert i C og er basert på aktørbasert dataflytprosessering. Pros-
-esseringstrinn er implementert som aktører som er koblet sammen gjennom begrensede
-kanaler med tilbakepress. Data sendes mellom aktører ved hjelp av DataBlock-deskriptorer
-med fast størrelse, som allokeres fra statiske minnepooler og gir eksplisitt og begrenset
-minnebruk. Rammeverket implementerer også en modusbehandler som rekonfigurerer
-mellom operasjonsmoduser under kjøring, en entrådet scheduler og en flertrådet runtime
-bak det samme aktørgrensesnittet.
-
-Rammeverket ble validert gjennom 167 enhetstestfunksjoner som dekker 760 assertions,
-og gjennom en programvaredemonstrasjon med representative inngangs-, prosesserings-
-og utgangstrinn på målplattformen RFSoC 4x2. Målt transportoverhead per aktør er omtrent
-8.5 μs per DataBlock, tilsvarende 1.4% av total kjøretid i en FFT-basert spektrumpipeline.
-Modusbytte legger til en konstant byttetid på omtrent 7 μs, mens total bytteforsinkelse
-domineres av bevisst tømming av data under prosessering (10 ms til 126 ms under last),
-uten datatap i 30 av 30 repetisjoner. Den flertrådede runtimen oppnår opptil 2.93× produk-
-sjonsrate til den entrådede scheduleren, og spektrumprosesseringen ombord reduserer
-utgående datarate fra 100 MB s−1 til omtrent 668 B s−1. Dette er en reduksjon på omtrent fem
-størrelsesordener. Resultatene viser at et modulært og rekonfigurerbart dataflytrammev-
-erk kan kjøre GNSS-RFI-prosessering innenfor ressursbegrensningene til en småsatellitt,
-og dermed gjøre datareduksjon ombord praktisk gjennomførbart for oppdraget.
-
-## Effects of Seagrass Restoration on an Estuarine Beach: Cobblers Beach Case Study, Sydney Harbour
-Historikk-ID: 7967
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Vila-Concejo, Ana, Da Silva, Ana Paula, Lubbad, Raed Khalil, Besio, Giovanni, Scotto Busato, Anna
-
-Metadata: {"source": "NVA", "id": "01a23ab43e3b-6b2a32ac-ea47-4c81-a6e0-5d925bd52b2e", "url": "https://api.nva.unit.no/publication/01a23ab43e3b-6b2a32ac-ea47-4c81-a6e0-5d925bd52b2e", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-03T07:00:20.667067176Z", "modified": "2026-12-03T07:00:23.484012511Z", "authors": ["Vila-Concejo, Ana", "Da Silva, Ana Paula", "Lubbad, Raed Khalil", "Besio, Giovanni", "Scotto Busato, Anna"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Estuarine strender er i økende grad truet av klimaendringer og urbanisering, mens konvensjonelle harde ingeniørløsninger ofte ikke gir en bærekraftig langsiktig beskyttelse. I denne sammenhengen representerer restaurering av sjøgressenger en lovende naturbasert løsning (Nature-based Solution, NbS), som samtidig kan redusere bølgeenergi og gjenopprette verdifulle kysthabitater. Effektiviteten til restaurerte enger avhenger imidlertid av flere samvirkende faktorer, noe som gjør utformingen av restaureringstiltak spesielt utfordrende. Denne masteroppgaven undersøker den hydrodynamiske ytelsen til restaurering av Posidonia australis ved Cobblers Beach (Sydney Harbour, Australia) ved hjelp av den nyutviklede hybride metamodelen HySwash Veggy, som kombinerer nøyaktigheten til den numeriske SWASH-modellen med beregningseffektiviteten til en surrogatmodell. Studien kvantifiserer bølgereduksjonen som oppnås ved hjelp av sjøgress, evaluerer betydningen av vegetasjonsegenskaper og engkonfigurasjon, og identifiserer det mest egnede restaureringsdesignet for studieområdet. Resultatene viser at P. australis effektivt demper bølger under de milde forholdene som dominerer i skjermede estuarier, med gjennomsnittlige reduksjoner i bølgehøyde og bølgeenergi på henholdsvis omtrent 35 % og 55 %, mens effektiviteten reduseres under stormhendelser. Engbredde og skuddtetthet identifiseres som de viktigste vegetasjonsparametrene, mens sesongvariasjoner i bladlengde kun har en begrenset effekt. Fragmenterte enger gir større lokal reduksjon i bølgehøyde, mens sammenhengende enger oppnår høyere total energidissipasjon og bedre beskyttelse av strandlinjen. Denne studien fremhever potensialet til numerisk modellering for å evaluere alternative scenarier for restaurering av sjøgress og for å støtte utformingen av restaureringstiltak. Det foreslåtte rammeverket gir praktisk veiledning for optimalisering av naturbaserte løsninger i estuarine miljøer, samtidig som det bidrar til forbedret kystbeskyttelse og restaurering av økosystemer.
-
-## State-Dependent Parametrization of Convex Subspace Predictive Control for Nonlinear Systems
-Historikk-ID: 7968
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Gros, Sebastien Nicolas, Anand, Akhil, Sawant, Shambhuraj Vijaysinh , Thorrud, Ole Mandius Harm
-
-Metadata: {"source": "NVA", "id": "01a23ab43590-8b7f57a2-888b-4f78-a7e3-9d1b127a59e6", "url": "https://api.nva.unit.no/publication/01a23ab43590-8b7f57a2-888b-4f78-a7e3-9d1b127a59e6", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "24"}, "created": "2026-12-03T07:00:18.448593685Z", "modified": "2026-12-03T07:00:20.592827850Z", "authors": ["Gros, Sebastien Nicolas", "Anand, Akhil", "Sawant, Shambhuraj Vijaysinh ", "Thorrud, Ole Mandius Harm"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne oppgaven viser at forsterkende læring kan brukes til å justere parameterne
-i en konveks prediktiv regulator med glidende horisont, og dermed forbedre
-lukket-sløyfe-ytelsen for ikke-lineære systemer. Regulatoren vi studerer er laget
-for en situasjon der en eksplisitt tilstandsrommodell ikke er tilgjengelig. I stedet
-bruker den en lineær flerstegsprediktor som tilpasses direkte fra input-output-
-data, slik at optimaliseringsproblemet som løses ved hvert reguleringssteg forblir
-konvekst. Oppgaven kombinerer dermed teori om MPC som en strukturert
-policyklasse i forsterkende læring med en empirisk studie av hvor langt en slik
-konveks regulator kan drives når den anvendes på systemer med ikke-lineær
-dynamikk.
-
-Bidragene er tredelte. For det første undersøker vi grensene for en tilpasset, men
-statisk, parameterisering av den konvekse QP-en i denne settingen, og i hvilken
-grad den kan kompensere for misforholdet som oppstår når en lineær predik-
-tiv modell brukes på et ikke-lineært system. For det andre utvider vi metoden
-ved å la utvalgte parametere være avhengig av tilstanden til systemet som reg-
-uleres. Dette øker uttrykkskraften til den induserte policyen, samtidig som
-det indre optimaliseringsproblemet forblir konvekst. For det tredje studerer vi
-denne tilstandsavhengige parameteriseringen gjennom to ulike eksperimentelle
-perspektiver. Det første forsøker å isolere evnen tilstandsavhengighet har til å
-kompensere for dynamikkmisforholdet, mens det andre tester den samme ideen
-i et system der dette ikke lenger er den eneste begrensningen. Dette lar oss un-
-dersøke hva statisk parameterisering kan oppnå alene, hvilke forbedringer som
-blir tilgjengelige når parameteriseringen gjøres avhengig av gjeldende tilstand,
-og hvor kraftig denne tilnærmingen er både som kompensasjon for modellmis-
-forhold og som en mer generell mekanisme for å forme policyen som induseres
-av den parameteriserte prediktive regulatoren med glidende horisont.
-
-## Fostering Critical Thinking in Upper Secondary Education. A Comparative Study of Curricula and Teacher Perspectives in Norway and Japan
-Historikk-ID: 7973
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Jo Fosby Jaavall, Eri Nakamura
-
-Metadata: {"source": "NVA", "id": "01a23ab41372-71ca565e-e7a2-4374-ad09-e477bafd9d87", "url": "https://api.nva.unit.no/publication/01a23ab41372-71ca565e-e7a2-4374-ad09-e477bafd9d87", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-03T07:00:09.714648546Z", "modified": "2026-12-03T07:00:19.663976168Z", "authors": ["Jo Fosby Jaavall", "Eri Nakamura"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Recent developments in social media and artificial intelligence has made children and young people vulnerable to false information, and their views tend to become narrower, for example, by following information from a particular person or group. Simultaneously, mental health problems and dissatisfaction with democracy have become serious problems among global youth. Critical thinking plays an essential role in the maintenance of young people’s mental health and their participation in democratic society. That is why critical thinking is considered a 21st century skill worth fostering in upper secondary school education. However, the definition of critical thinking is still heavily debated, especially in educational contexts. In addition, the teaching of such skills are affected, not only by global trends, but also by local demands such as school curricula and teaching practices. Therefore, it is important to investigate different contexts to better understand how one can foster critical thinking successfully in upper secondary school education.
-
-The objectives of this research are to examine the description of critical thinking in the curriculum and the role of teachers in fostering critical thinking in upper secondary schools. To investigate this, curriculum analysis and analysis of teacher interviews were conducted in Norway and Japan, which resulted in a comparison between the two contexts. Curriculum analysis was performed in order to show how the curricula deal with critical thinking in the general aims and procedures of upper secondary school education. This was followed by an analysis of teacher interviews, with the aim to find teachers’ recognition of the curriculum and their own roles in fostering critical thinking. 
-
-The findings showed that there were few expressions of critical thinking in the curriculum in both countries, and they mostly referred to them as abilities. The core curriculum in Norway consisted of more concrete and explicit expressions of critical thinking whereas the curriculum in Japan showed other expressions as alternatives for critical thinking skills. In the interview analysis, most participants thought that critical thinking was crucial, and they found critical thinking perspectives in the curriculum. Participants shared the similar problems and beliefs in regard to their own roles such as “facilitator” or “guide” in both countries.
-
-Discussion part explained how critical thinking was described in the curricula and revealed that approaches to teaching critical thinking were also different in the two contexts. Although teacher autonomy and teacher agency had a considerable impact on fostering critical thinking, most participants found it challenging to activate their agency. This was because of numerous factors including current environments, previous experiences, and future prospects. 
-
-Consequently, even though critical thinking is globally recognised as being important in upper secondary school education, there are differences in contexts and difficulties in fostering critical thinking in the classroom. To overcome challenges and foster critical thinking, teacher agency will be a crucial factor. Therefore, it is desirable to focus on activating teacher agency in each context. This small-scale study makes an important contribution to the curriculum development and deeper understanding of fostering critical thinking comprehensively in upper secondary school education.
 
 ## Når fellesskap gjøres: En antropologisk studie av relasjoner, ritualer og tilhørighet i Pinsemenigheten Betel
 Historikk-ID: 8437
@@ -775,134 +528,40 @@ Metadata: {"source": "NVA", "id": "01a23fda7ce6-6f238c73-8656-4439-8c1e-0b9c3f0f
 Denne studien tar for seg hvordan vurdering i kroppsøving er blitt som den er blitt i styringsdokumentene og hvordan feil bruk av vurdering er med å skape usikkerhet for elevene og svekke deres muligheter for læring og utvikling. Studien stiller derfor spørsmålet; Hvilken forståelse har kroppsøvingslærere om bruk av vurdering, og hvordan brukes det i arbeid med ulike elevgrupper? For å svare på dette brukes det formativ vurderings teori gjennom Black og William (2009) og vurdering slik den fremstilles i styringsdokumentene. Det er en kvalitativ studie med casedesign som bruker observasjon og intervju for innsamling av data. Resultatene er skrevet frem gjennom tematisk analyse og diskutert gjennom formativ vurderingsteori, styringsdokumenter og tidligere forskning. Til slutt trekkes det konklusjoner mellom en for bred vurderingsfremstilling, lærernes skjønn, manglende dybdeforståelse og tilretteleggelse for elevene.
 
 
-## An Auditor’s Contribution to Fraud: Biases in Fraud Detection and Reporting, and Their Impact on the Offender´s Crime Convenience
-Historikk-ID: 7640
+## “Fake” Influencers, Real Engagement?   A Study on Virtual Influencer Humanlikeness, Social Presence, AI Literacy, and Engagement Intention
+Historikk-ID: 9649
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Thea Bjørgo Aarstad, Helene Ravninger Jelsa
+Forfattere: Yuan Ren, Thuy Nha Chi Pham
 
-Metadata: {"source": "NVA", "id": "01a23c4f6260-e14e3d6f-c94f-4f4f-bf23-9fd1da722c57", "url": "https://api.nva.unit.no/publication/01a23c4f6260-e14e3d6f-c94f-4f4f-bf23-9fd1da722c57", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-03T14:29:25.212423848Z", "modified": "2026-12-03T14:36:47.041890009Z", "authors": ["Thea Bjørgo Aarstad", "Helene Ravninger Jelsa"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a250c3dcd1-f8bee57b-e833-4ec7-b3eb-0ff5095373a4", "url": "https://api.nva.unit.no/publication/01a250c3dcd1-f8bee57b-e833-4ec7-b3eb-0ff5095373a4", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T13:49:03.057301649Z", "modified": "2026-12-07T13:55:11.587348923Z", "authors": ["Yuan Ren", "Thuy Nha Chi Pham"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This thesis explores how auditor´s inability to detect or reluctance to report potential fraud signals influences an offender´s crime convenience. The study builds on the lawyer-led fraud committed by Per Asle Ousdal. We integrate signal detection theory to determine how identified factors bias auditors’ evaluation of fraud signals, and principal-agent theory to explain the conflict auditors face when deciding whether or not to report. Convenience theory is then used to examine how these mechanisms influence the offender's crime convenience.
+With the rapid development of artificial intelligence and the growing use of AI-supported communication tools, virtual influencers have become increasingly important in organizations’ social media strategies. However, in the existing body of research, the distinction between appearance-based and behavior-based realism when examining how virtual influencers shape audience engagement is very limited, and the role of audiences’ AI literacy remains underexplored. To address these gaps, this study conducted a 2 × 2 between-subjects experiment using an AI-generated virtual fitness influencer in an Instagram-style setting. The study examined whether form realism and behavioral realism influence engagement intention through perceived social presence, and whether this process is moderated by AI literacy. The findings show that higher form realism increased perceived social presence, which in turn predicted stronger engagement intention. In contrast, behavioral realism did not show a significant direct or indirect effect, and AI literacy did not moderate the proposed process. This study contributes to research on virtual influencers and social media engagement by identifying perceived social presence as a key mechanism linking virtual influencer realism to engagement intention, while also showing that form realism and behavioral realism do not operate in the same way. It further extends discussions of AI literacy by testing its role in audience responses to AI-generated social media figures. 
 
-The study adopts a qualitative case research method where Ousdal´s convenience is determined by analysing interviews against case details. The case highlights a need for considering the impact of the auditor-client relationship, client position, standardisation and auditor´s handling and behaviour when considering the auditor´s inability to detect and reluctance to report fraud signals. The convenience analysis is then compared with previous literature and our convenience assumptions prior to the research to assess support for the proposed relationships.
-
-We find that auditor´s inability to detect fraud signals increased offender´s crime convenience by facilitating a greater opportunity to commit crime through status and access, and to conceal crime through decay and chaos. In addition, rationality reinforced fraud a conscious choice and justification could be used to explain away the fraudulent behaviour as innocent. Further, we determined that auditor´s reluctance to report fraud signals increased crime convenience by enhancing an organizational opportunity through status, access, decay and chaos, and a willingness for deviant behaviour through rationalization, justification and normalization.
-
-Overall, this thesis contributes to a better understanding of how the auditor´s enable fraud to continue for years. Our findings show that offenders benefit not only when fraud signals go unnoticed, but also when those signals are not acted upon. To address the auditor´s behavioural challenges, measures that strengthen auditor-client independence, together with dilemma-based training, should be implemented to reduce the influence of status in audit evaluation and decision-making.
-
-
-
-
-
-
-
-## Automated Relationship Discovery in Cyber Threat Intelligence Knowledge Graphs: A Four-Tier Comparative Study of Centralized and Federated Models
-Historikk-ID: 7641
+## The Impact of Derivative Hedging on Accounting Quality and Firm Value
+Historikk-ID: 9806
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Trym Marco C. Træen, Daniel Peter Mohr
+Forfattere: Sindre Ingebrethsen, Håkon Johansen
 
-Metadata: {"source": "NVA", "id": "01a23c45ab5c-894e97cd-d470-4367-98a8-0749c07aea14", "url": "https://api.nva.unit.no/publication/01a23c45ab5c-894e97cd-d470-4367-98a8-0749c07aea14", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-03T14:18:48.540433352Z", "modified": "2026-12-03T14:27:01.727944284Z", "authors": ["Trym Marco C. Træen", "Daniel Peter Mohr"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a250681060-e233e83b-5132-4f8b-aaae-b0d6f4b3045e", "url": "https://api.nva.unit.no/publication/01a250681060-e233e83b-5132-4f8b-aaae-b0d6f4b3045e", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T12:08:46.944518977Z", "modified": "2026-12-07T12:13:13.852781326Z", "authors": ["Sindre Ingebrethsen", "Håkon Johansen"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Cyber Threat Intelligence (CTI) platforms rely on manually curated knowledge graphs to track
-relationships between malware, infrastructure, threat actors, and indicators of compromise. Automating
-this discovery is motivated by the scale of threat data, yet privacy, confidentiality, and regulatory
-constraints (GDPR, NIS2) limit organizations' ability to share raw intelligence. This thesis investigates
-whether federated graph learning can automate link prediction in CTI knowledge graphs without pooling
-data, and how it compares to centralized and non-graph approaches. Following the Design Science
-Research methodology, we constructed a unified CTI knowledge graph from four public sources
-(AlienVault OTX, MalwareBazaar, ThreatFox, URLhaus), producing 2,290,591 canonical nodes and
-6,416,446 edges across 15 node types and 10 relation types. Fifteen models across four tiers (classical
-ML, deep learning, centralized GNN, federated GNN under FedAvg and FedProx) were evaluated on the
-same held-out split of 53,780 positive test edges. Centralized GNNs reach relation-type parity with the
-flat tiers (R-GCN 72.8% versus LSTM 72.6% and XGBoost 72.0%). The distinctive GNN advantage is
-the type-pair head saturating near 100% against 67.6-72.7% for the flat tier, but this margin reflects
-deterministic recovery of node-type structure rather than relational reasoning. Federation under FedProx
-preserves parity within 1.1 points for R-GCN and GraphSAGE, and FedGAT (FedProx) slightly exceeds
-centralized GAT. To our knowledge, the study contributes with the first cross-family triangulation of CTI
-link-prediction models on a shared test set and the first federated GNN evaluation on a multi-source CTI
-knowledge graph.
+This thesis examines the relationship between corporate hedging, accounting quality, and firm value among publicly traded North American non-financial firms. While prior research has extensively studied the valuation effects of corporate hedging and the financial reporting consequences of derivative accounting, limited evidence exists on whether accounting quality helps explain the valuation effects associated with hedging. Using a sample of 28,732 firm-year observations from 2019 to 2024, this study investigates the effects of derivative use and hedge accounting on accrual-based accounting quality and firm value. Accounting quality is measured using absolute discretionary accruals estimated through the Modified Jones Model, while firm value is measured by Tobin’s Q. Panel regression models with firm and year fixed effects are employed to examine the relationships between these variables. The results indicate that firms applying hedge accounting exhibit significantly higher absolute discretionary accruals, suggesting lower accrual-based accounting quality. Derivative use is positively associated with firm value, whereas hedge accounting designation is negatively associated with firm value. However, the interaction analysis provides no evidence that accounting quality explains the observed valuation effects. Overall, the findings suggest that the accounting-quality effects and valuation effects associated with hedging operate independently.
 
-## Bøndene og militæret: reaksjoner og problemer rundt militærutskrivningene i Stavanger len 1640-1660 : en analyse med hovedvekt på krigene i perioden 1657-1660
-Historikk-ID: 7874
+Keywords: Hedging; Derivatives; Earnings management; Discretionary accruals; Accounting quality; Firm valuation
+
+## «Muntlig prøve er litt bingo, og slik skal det jo ikke være.»
+Historikk-ID: 9876
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Runar Mathisen
+Forfattere: Trygve Gunnar Bjelland Henriksen
 
-Metadata: {"source": "NVA", "id": "01a23b62a354-615df544-7e7f-4c11-82ca-1f99db5a3358", "url": "https://api.nva.unit.no/publication/01a23b62a354-615df544-7e7f-4c11-82ca-1f99db5a3358", "publication_date": {"year": "1998", "type": "PublicationDate"}, "created": "2026-12-03T10:10:49.812400447Z", "modified": "2026-12-03T10:13:02.298580470Z", "authors": ["Runar Mathisen"], "institutions": [{"nb": "Institutt for arkeologi, konservering og historie", "en": "Department of Archaeology, Conservation and History"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2503a0b93-064fc55f-4ec7-4744-b25d-0aa4f61ed2d5", "url": "https://api.nva.unit.no/publication/01a2503a0b93-064fc55f-4ec7-4744-b25d-0aa4f61ed2d5", "publication_date": {"month": "05", "year": "2022", "type": "PublicationDate", "day": "20"}, "created": "2026-12-07T11:18:31.059831478Z", "modified": "2026-12-07T11:18:44.774593261Z", "authors": ["Trygve Gunnar Bjelland Henriksen"], "institutions": [{"nb": "Institutt for lingvistiske, litterære og estetiske studier", "en": "Department of Linguistic, Literary and Aesthetic studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
-
-## WHEN THE SPOKESPERSON BECOMES THE CRISIS: CRISIS COMMUNICATION, AUDIENCE REACTIONS, AND INSTITUTIONAL LEGITIMACY IN NORWEGIAN DIGITAL MEDIA
-Historikk-ID: 7900
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Solvår Anine Nilssen Rusånes, Julie Elise Olson
-
-Metadata: {"source": "NVA", "id": "01a23b2b81f6-3bb87166-a910-4ced-9872-911fed944442", "url": "https://api.nva.unit.no/publication/01a23b2b81f6-3bb87166-a910-4ced-9872-911fed944442", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-03T09:10:36.790008932Z", "modified": "2026-12-03T09:18:49.260799041Z", "authors": ["Solvår Anine Nilssen Rusånes", "Julie Elise Olson"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This thesis examines how Norwegian media organizations communicate crisis responses when public-facing spokespersons become the source of controversy, and how online audiences interpret and evaluate these responses. Drawing on three comparative cases, Sophie Elise Isachsen and NRK, Atle Antonsen and Warner Bros. Discovery Norway, and Bernt Hulsker and VGTV, as well as Danby Choi and TV2 as a boundary case, the study investigates how institutional context, spokesperson relationships, and audience dynamics shape crisis trajectories.
-
-The study adopts a qualitatively driven mixed-methods design combining non-participatory retrospective digital ethnography, thematic analysis, and a quantifying component. Audience discourse from Reddit and Kvinneguiden is coded thematically and then analyzed through correspondence analysis and chi-square tests to examine how interpretive patterns varied across cases.
-
-The findings show that audience discourse was structured primarily around a divide between individual-directed and institution-directed evaluation. Institutional critique is most strongly concentrated in the Isachsen case, where audiences interpret the controversy through NRK’s public service mandate, role-model framing, and repeated public communication. By contrast, the Antonsen and Hulsker cases remain more focused on the individual spokespersons, with debates centering on attribution, apology, rehabilitation, free speech, and cancellation. The study further finds that audience reactions do not follow the objective severity of the transgression. Instead, leniency, condemnation, and rehabilitation are shaped by prior relational standing, perceived institutional responsibility, and the type of transgression. Speech-act cases activates free-speech and anti-cancellation defences, while the non-speech Isachsen case does not.
-
-The thesis argues that spokesperson-driven controversies are best understood as negotiated processes in which crisis responses become new objects of audience evaluation. The study contributes to crisis communication research by showing how institutional legitimacy, relational loyalty, transgression type, and audience sensemaking interact in shaping whether controversies escalate, fragment, stabilize, or fade.
-
-
-
-
-
-
-
-## Wave modeling at Fairy Bower seawall for improved coastal overtopping prediction
-Historikk-ID: 7965
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Khalil Lubbad,Raed , Splinter,Kristen D., Coghlan,Ian , Besio,Giovanni , Prado Torrens, Anna
-
-Metadata: {"source": "NVA", "id": "01a23ab43e88-f547ec52-e396-4882-9b30-8be3b27029f5", "url": "https://api.nva.unit.no/publication/01a23ab43e88-f547ec52-e396-4882-9b30-8be3b27029f5", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-03T07:00:20.744062077Z", "modified": "2026-12-03T07:00:24.824202964Z", "authors": ["Khalil Lubbad,Raed ", "Splinter,Kristen D.", "Coghlan,Ian ", "Besio,Giovanni ", "Prado Torrens, Anna"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Bølgeoverskylling ved Fairy Bower-sjømuren i Manly, Sydney, utgjør en fare for den offentlige sikkerheten. Det eksisterende tidlige varslingssystemet (EWS), basert på SWAN-bølgetransformasjon og EurOTops empiriske formuleringer, har vist seg systematisk å overvurdere overskyllingsratene. Denne masteroppgaven utvikler og validerer et simuleringsbasert rammeverk for å forbedre prediksjonsnøyaktigheten, ved hjelp av 1 200 faseoppløsende XBeach-NH-simuleringer kombinert med en K-nærmeste nabo (KNN)-oppslagstabell med interpolasjon, og evaluerer dette mot 20 346 timevise observasjoner fra desember 2021 til juli 2024.
-
-De kontrollerte simuleringene viser at stille vannstand er den dominerende terskelparameteren for overskylling på dette stedet: ingen betydelig overskylling oppstår under WL ≈ 0,0 m AHD, uavhengig av bølgeforholdene, mens vannføringen øker ikke-lineært over denne terskelen. Bølgeretning identifiseres som den viktigste variabelen for bølgetransformasjon nær kysten, i samsvar med det optimaliserte KNN-vektingshierarkiet (wdir = 3,0, wSWL = 2,0). Den optimaliserte KNN-modellen for hele dataintervallet oppnår en korrelasjon i logaritmisk rom på R = 0,71 for Kt. Anvendelse av EurOTop gir en systematisk underestimering av overskyllingsvannføringen (global bias på −62 % til −69 %), mens forekomsten av overskylling identifiseres med høy nøyaktighet (78,2 % mot 78,4 % observert).
-
-Direkte sammenligning med det SWAN-baserte tidlige varslingssystemet viser en betydelig ytelsesfordel for det foreslåtte rammeverket. SWAN-oppslagstabellen, kalibrert ved ett enkelt referansenivå for vannstand og derfor ufølsom for tidevannsvariasjoner, overvurderer bølgehøyden nær kysten med +73,7 % og overskyllingsvannføringen med +548,7 % (Factor-2 = 6,7 %). XBeach-NH + KNN-rammeverket reduserer skjevheten i bølgehøyde til −8,0 % og oppnår Factor-2 = 42,6 %, hvor forbedringen tilskrives den eksplisitte representasjonen av vannstand som en styrende variabel i simuleringsensemblet.
-
-Nøkkelord: bølgeoverskylling; XBeach-NH; KNN-interpolasjon; tidlig varslingssystem; Fairy Bower; EurOTop.
-
-## Modelling Human Pose Sequences as a Time Series for Cross-Country Skiing Technique Anomaly Detection
-Historikk-ID: 7969
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Zelek, John, Haddow, Pauline, Johansen, Vegard
-
-Metadata: {"source": "NVA", "id": "01a23ab4355f-4366e895-976d-44c2-9d50-1a93a220a7d5", "url": "https://api.nva.unit.no/publication/01a23ab4355f-4366e895-976d-44c2-9d50-1a93a220a7d5", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "29"}, "created": "2026-12-03T07:00:18.399201926Z", "modified": "2026-12-03T07:00:20.270823264Z", "authors": ["Zelek, John", "Haddow, Pauline", "Johansen, Vegard"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Langrenn kjennetegnes ofte av gjentatte og koordinerte bevegelser, der selv små  endringer i teknikk kan påvirke hastighet, effektivitet og prestasjon i skigåing. Oppdaging av slike endringer hos utøvere er i dag i stor grad avhengig av tidkrevende, manuell videoanalyse. Denne masteroppgaven undersøker om estimerte meneskelike positurer i stedet kan representeres som multivariate tidsseriedata og analyseres automatisk ved hjelp av bioinspirerte, kunstige immunsystemer.
-
-En prosesseringspipeline utvikles der SAM3D-Body brukes til å estimere menneskelige positurer, mens ByteTrack brukes til å vedvare identiteter for utøverne over videosekvenser. Sekvenser av estimerte menneskepositurer kombineres til posisjonssekvenser og transformeres til to kompakte representasjoner: reellverdige vektorer lært av autoenkodere, eller binære frekvensrepresentasjoner generert ved hjelp av prinsipalkomponentanalyse og Fourier-transformasjon. Representasjonene analyseres deretter av en negativ seleksjonsalgoritme eller en deterministisk dendrittisk cellealgoritme.
-
-Den foreslåtte arkitekturen evalueres på "Nordic Skiing Dataset" for å undersøke om gjentakende bevegelsesmønstre kan læres, og om avvik knyttet til teknikk kan identifiseres. Selv om metodene basert på kunstige immunsystemer ikke oppnådde pålitelig anomalideteksjon, demonstrerer masteroppgaven en ny måte å kombinere analyse av menneskelige positurer, tidsseriemodellering og bioinspirert databehandling på. Resultatene avdekker viktige utfordringer knyttet til utforming av representasjoner, parameterkalibrering, overføring mellom datasett og nødvendigheten av annoterte datasett for avvik i teknikk i langrenn.
-
-
-## Fullføringsreformen i videregående opplæring for voksne
-Historikk-ID: 7971
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Kirsten Sivesind, Julie Alstadnes Malme, Kent Alexander Johannessen
-
-Metadata: {"source": "NVA", "id": "01a23ab41bf5-3b63ac56-07e1-4ec9-b434-9386250ee3b8", "url": "https://api.nva.unit.no/publication/01a23ab41bf5-3b63ac56-07e1-4ec9-b434-9386250ee3b8", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-03T07:00:11.892460690Z", "modified": "2026-12-03T07:00:21.582203493Z", "authors": ["Kirsten Sivesind", "Julie Alstadnes Malme", "Kent Alexander Johannessen"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
---- Sammendrag og filene vil publiseres: 2028-10-01
+Samandrag Temaet i denne masteroppgåva er sensorvariasjon og det problematiske med vurdering av munnlege ferdigheiter på norskprøven. Grunnen til at dette er eit problemfylt område er at munnlege ferdigheiter blir retta etter kriterium, og desse kriteria inneheld knappe formular som kan tolkast. Spesielt vanskeleg er det å vurdere kandidatar som ligg i grenseland mellom ulike språknivå. Desse ser ein ofte får ulik vurdering av sensorane (McNamara 2000), noko dette forskingsprosjektet viser. Derfor er tittelen på denne oppgåva: «Muntlig prøve er litt bingo, og slik skal det jo ikke være.» Denne formuleringa kom frå ein lærar som følgde ein undervegspresentasjon av oppgåva. Det er mange grunner til at eg ville studere dette temaet. En viktig grunn er tilknytinga mi til undervisning av vaksne minoritetsspråklege, og eg er med på vurderingsarbeidet knytt til den munnlege norskprøven. Dessutan set stadig nye språkkrav frå politikarane si side oss lærarar opp i eit dilemma fordi me blir «portvakter» til viktige samfunnsgode for innvandrarar, gode som til dømes permanent opphald eller statsborgarskap. Korleis kan me møte dette dilemmaet og andre krevjande forhold ved vurderingsprosessen? Og korleis opplever lærarar med sensorerfaring sjølve vurderingsprosessen og kva med forbetringspotensialet av testen? For å innhente empiri som kunne gi svar på dette vart både kvantitativ og kvalitativ metode nytta. Den kvantitative delen var knytt til eit norskprøveeksperiment kor seks kandidatar i tre par tok ein arrangert norskprøve på tre ulike nivå. Tolv sensorar med brei erfaring frå den munnlege norskprøven vurderte desse para. Dessutan vart empirigrunnlaget utvida noko i samband med to undervegspresentasjonar av prosjektet. Fem av seks kandidatar fekk ulik vurdering av sensorane. For tre av dei var skilnaden to språklege nivå, mens to av dei vart innplassert på tre ulike språknivå. Berre éin kandidat fekk lik vurdering av alle dei involverte sensorane. I den kvalitative delen av prosjektet vart det nytta intervju. Ni av dei tolv sensorane vart spurde om korleis dei opplevde å vere med i vurderingsarbeidet knytt til norskprøveeksperimentet kor det vart prøvd ut ei ordning med meir enn éin sensor. Dessutan vart dei spurde om korleis dei generelt oppfattar arbeidet som sensor på norskprøven og om prøven har forbetringspotensiale. På det siste spørsmålet var det eit unisont ja. Av forbetringstiltak peikte dei blant anna på at det måtte bli opptak av performansen, og testkandidatane måtte få mogelegheit til å klage på resultatet. Meir enn éin sensor ville også kvalitetssikre vurderingsarbeidet betre, meinte dei.
 
 ## Hovedtittel: Individsentrert kollektivisme?
 Undertittel: Det Norske skolesystemets pedagogiske og politisk-kulturelle utgangspunkt for videre utvikling i lys av to demokratiske statsforvaltningsmodeller: Republikansk og Statsliberalt.
@@ -931,7 +590,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Vikash KATTA, Christian SCHUCAN, Nasser, Shvan
 
-Metadata: {"source": "NVA", "id": "01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "url": "https://api.nva.unit.no/publication/01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-05T07:00:10.764227166Z", "modified": "2026-12-06T07:00:17.276458737Z", "authors": ["Vikash KATTA", "Christian SCHUCAN", "Nasser, Shvan"], "institutions": [{"nb": "Institutt for informasjonsteknologi og kommunikasjon", "en": "Department of Computer Science and Communication"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "url": "https://api.nva.unit.no/publication/01a24500cf8c-949e165c-d214-4bf7-8426-47d54724240b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-05T07:00:10.764227166Z", "modified": "2026-12-07T07:00:12.199576846Z", "authors": ["Vikash KATTA", "Christian SCHUCAN", "Nasser, Shvan"], "institutions": [{"nb": "Institutt for informasjonsteknologi og kommunikasjon", "en": "Department of Computer Science and Communication"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2028-11-09
 
@@ -1123,3 +782,58 @@ Forfattere: Mari Lillejord Wulfsberg, Alen Colic, Charlotte Skolbekken, Emilie M
 Metadata: {"source": "NVA", "id": "01a23fda1b9f-98fda8e9-7421-4146-805d-4735e3aac945", "url": "https://api.nva.unit.no/publication/01a23fda1b9f-98fda8e9-7421-4146-805d-4735e3aac945", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-04T06:59:48.255523928Z", "modified": "2026-12-04T07:03:04.752354879Z", "authors": ["Mari Lillejord Wulfsberg", "Alen Colic", "Charlotte Skolbekken", "Emilie Mo", "Helene Stuve Buraas", "Silje Ripel", "Krystian Andrzej Dziedzic", "Vennila Chelliah", "Yuichi Mori"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## Stamming og symptomer på angst blant barnehagebarn – en assosiasjonsstudie
+Historikk-ID: 9623
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Lotte Dorien Benschop, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
+
+Metadata: {"source": "NVA", "id": "01a250e28a13-0301d223-9025-49d8-8908-1afbd9f5efab", "url": "https://api.nva.unit.no/publication/01a250e28a13-0301d223-9025-49d8-8908-1afbd9f5efab", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T14:22:33.491129145Z", "modified": "2026-12-07T14:25:56.159861036Z", "authors": ["Lotte Dorien Benschop", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Har barnehagebarn som stammer flere symptomer på angst enn barnehagebarn som ikke stammer? En kvantitativ tverrsnittstudie
+Historikk-ID: 9791
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Astrid Synnøve Nordheim - Høiby, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
+
+Metadata: {"source": "NVA", "id": "01a2506dec0d-b76bf663-89dc-4d41-bfaa-cb12de441883", "url": "https://api.nva.unit.no/publication/01a2506dec0d-b76bf663-89dc-4d41-bfaa-cb12de441883", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T12:15:10.861917156Z", "modified": "2026-12-07T14:21:33.370634200Z", "authors": ["Astrid Synnøve Nordheim - Høiby", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Taleflytbrudd har vel alle? En sammenligning av taleflytbrudd blant norske 4-åringer som stammer, og ikke stammer– En studie med kombinert metodetilnærming.
+Historikk-ID: 9881
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Sarah Berndt, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
+
+Metadata: {"source": "NVA", "id": "01a250343b14-f064c2f8-9c90-4bb2-ab32-bcf7b20cd1d1", "url": "https://api.nva.unit.no/publication/01a250343b14-f064c2f8-9c90-4bb2-ab32-bcf7b20cd1d1", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-07T11:12:10.004177996Z", "modified": "2026-12-07T11:23:55.874871116Z", "authors": ["Sarah Berndt", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Linguistic Identities and the Use of English by EFL Learners in Norway and France - A Comparative Study
+Historikk-ID: 10103
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Anna Helene Sundt, Stephanie Hazel Grønstad Wold
+
+Metadata: {"source": "NVA", "id": "01a24d395bef-7bd5d04c-d251-4977-ace5-b4d6a942d711", "url": "https://api.nva.unit.no/publication/01a24d395bef-7bd5d04c-d251-4977-ace5-b4d6a942d711", "publication_date": {"month": "5", "year": "2025", "type": "PublicationDate", "day": "30"}, "created": "2026-12-06T21:18:54.447892758Z", "modified": "2026-12-06T21:29:06.523798563Z", "authors": ["Anna Helene Sundt", "Stephanie Hazel Grønstad Wold"], "institutions": [{"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}, {"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}, {"nb": "Institutt for lærerutdanning og skoleforskning", "en": "Department of Teacher Education and School Research"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne masteroppgaven undersøker forholdet mellom flerspråklige identiteter og hvordan dette henger sammen med engelskbruk i ulike kontekster, selvoppfattede engelskferdigheter og affektive forhold blant innlærere av engelsk som fremmedspråk (English as a Foreign Language, EFL) i Norge og Frankrike. Med utviklingen av flerspråklighet som en ressurs i den nye norske lærerplanen (LK20), blir forskning på dette temaet stadig mer relevant (UDIR, 2024). Den overordnede problemstillingen i denne studien er:
+Hvordan korrelerer elevers flerspråklige identiteter med kontekstuell engelskbruk, selvopplevde ferdighet og affektive faktorer i Norge og Frankrike?
+
+For å svare på problemstillingen gjenbrukes anonyme data fra en spørreundersøkelse som er tilgjengeliggjort gjennom forskningsprosjektet Language Use and Instruction Across Contexts (LANGUAGES). Datautvalget i studien er fra LANGUAGES Ungspråk-elevspørreskjemaet som er gjennomført i Norge og Frankrike (Brevik et al., 2025) (N=521).
+
+Denne masteroppgaven avdekker flere sentrale funn. For det første er det forskjeller mellom norske og franske EFL-elever når det gjelder flerspråklig selvidentifikasjon, hvor norske elever er noe mer tilbøyelige til å anse seg selv som flerspråklige. For det andre rapporterte norske elever høyere selvoppfattede engelskferdigheter, til tross for at de rapporterte lavere ferdigheter sammenlignet med sine medelever. De franske elevene rapporterte lavere "generell selvoppfattet kompetanse" sammenlignet med de norske elevene, men høyere
+"sammenlignende kompetanse" i engelsk. For det tredje rapporterte de norske elevene mer variert engelskbruk på tvers av kontekster sammenlignet med de franske elevene, spesielt
+knyttet til internett og bruk av ulike type medium.
+
+Regresjonsanalysen viser at flerspråklig identitet korrelerer sterkest med generell selvoppfattet kompetanse (β = 0,213), engelskbruk i familiekontekster (β = 0,157), antall år med
+engelskkunnskaper (β = 0,087), og kjønn (med høyere forekomst blant gutter). Etter å ha kontrollert for andre variabler, var ikke nasjonal kontekst en signifikant forklaringsfaktor, noe
+som tyder på at individuelle faktorer overgår forskjeller i utdanningssystem. Denne studien bidrar til å forstå språklige identiteter i ulike utdanningskontekster hvorstatusen til det engelske språket varierer, og gir innsikt i forholdet mellom flerspråklig selvidentifikasjon og språkpraksis. 
