@@ -1,136 +1,135 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-09T18:57:27.280429+00:00
+Innhentet: 2026-12-10T20:52:44.634398+00:00
 
 ```json
 {
-  "collected_at": "2026-12-09T18:57:27.280429+00:00",
-  "period_start": "2026-12-06",
-  "period_end": "2026-12-09",
+  "collected_at": "2026-12-10T20:52:44.634398+00:00",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-10",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1882,
-      "unique_downloaded": 1882,
+      "reported": 2111,
+      "unique_downloaded": 2111,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 3365,
-      "unique_downloaded": 3365,
+      "reported": 3676,
+      "unique_downloaded": 3676,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 2038,
-      "unique_downloaded": 2038,
+      "reported": 2208,
+      "unique_downloaded": 2208,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 243,
-      "unique_downloaded": 243,
+      "reported": 323,
+      "unique_downloaded": 323,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 7528,
-  "matched_existing_or_duplicate": 6626,
+  "source_records": 8318,
+  "matched_existing_or_duplicate": 7477,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 3458,
-  "new_history_ids": 901,
+  "unique_in_batch": 3857,
+  "new_history_ids": 841,
   "categories": {
-    "A_new_research": 256,
-    "B_newly_registered": 791,
-    "C_student_works": 95,
-    "D_archive": 2316
+    "A_new_research": 349,
+    "B_newly_registered": 938,
+    "C_student_works": 99,
+    "D_archive": 2471
   },
   "archive_reasons": {
-    "Ikke prioritert publikasjonstype": 1294,
-    "Eldre arbeid eller metadataoppdatering": 866,
-    "Eldre studentarbeid": 156
+    "Ikke prioritert publikasjonstype": 1219,
+    "Eldre arbeid eller metadataoppdatering": 1079,
+    "Eldre studentarbeid": 173
   },
   "publication_types": {
-    "ReportResearch": 69,
-    "article": 227,
-    "AcademicArticle": 1087,
-    "DegreePhd": 50,
-    "dataset": 11,
-    "AcademicChapter": 154,
+    "ReportResearch": 132,
+    "article": 268,
+    "AcademicArticle": 1327,
+    "DegreePhd": 66,
+    "dataset": 15,
+    "AcademicChapter": 170,
     "conference-paper": 6,
+    "preprint": 36,
+    "review": 7,
     "BookAnthology": 68,
+    "book-chapter": 5,
     "report": 3,
-    "review": 5,
-    "software": 6,
-    "preprint": 21,
-    "ProfessionalArticle": 58,
-    "study-registration": 1,
+    "software": 11,
     "letter": 3,
-    "book-chapter": 3,
-    "reference-entry": 1,
+    "reference-entry": 2,
     "book": 1,
-    "other": 1,
-    "ReportWorkingPaper": 17,
-    "NonFictionMonograph": 9,
-    "ReportBasic": 27,
-    "DataSet": 24,
-    "NonFictionChapter": 22,
-    "ConferenceLecture": 330,
-    "AcademicLiteratureReview": 12,
-    "AcademicMonograph": 11,
-    "ReportPolicy": 2,
+    "other": 2,
+    "ProfessionalArticle": 75,
+    "ReportWorkingPaper": 21,
+    "NonFictionMonograph": 10,
+    "ReportBasic": 24,
+    "DataSet": 12,
+    "NonFictionChapter": 20,
+    "ConferenceLecture": 314,
+    "AcademicLiteratureReview": 56,
+    "AcademicMonograph": 15,
+    "ReportPolicy": 4,
     "ChapterConferenceAbstract": 1,
-    "SoftwareSourceCode": 5,
     "CaseReport": 1,
-    "DegreeMaster": 190,
+    "DegreeMaster": 211,
     "DegreeBachelor": 61,
-    "MediaFeatureArticle": 57,
-    "OtherPresentation": 114,
-    "PopularScienceArticle": 49,
-    "ConferenceAbstract": 7,
-    "MediaInterview": 121,
-    "Lecture": 291,
-    "MediaParticipationInRadioOrTv": 20,
-    "Architecture": 24,
-    "ConferenceReport": 5,
+    "MediaFeatureArticle": 61,
+    "Lecture": 229,
+    "ConferencePoster": 52,
+    "OtherPresentation": 111,
+    "PopularScienceArticle": 55,
+    "ConferenceAbstract": 8,
+    "MediaInterview": 139,
+    "MediaParticipationInRadioOrTv": 17,
+    "OtherArtisticOutput": 2,
     "MediaPodcast": 28,
-    "ConferencePoster": 55,
-    "JournalLetter": 18,
-    "MediaBlogPost": 12,
-    "JournalLeader": 11,
+    "ConferenceReport": 5,
+    "MediaBlogPost": 27,
+    "JournalLeader": 13,
     "PopularScienceMonograph": 12,
-    "MovingPicture": 8,
-    "MediaReaderOpinion": 13,
+    "JournalLetter": 18,
+    "MediaReaderOpinion": 15,
+    "MovingPicture": 6,
     "ReportBookOfAbstract": 3,
     "EncyclopediaChapter": 2,
-    "MusicPerformance": 59,
-    "StudyProtocol": 2,
-    "ExhibitionCatalogChapter": 2,
+    "Encyclopedia": 4,
+    "MusicPerformance": 44,
+    "StudyProtocol": 3,
     "Textbook": 5,
-    "ExhibitionCatalog": 1,
-    "ArtisticDesign": 3,
-    "JournalReview": 5,
-    "ExhibitionProduction": 8,
+    "ExhibitionProduction": 9,
     "TextbookChapter": 2,
     "VisualArts": 6,
     "JournalIssue": 3,
     "Introduction": 1,
-    "PopularScienceChapter": 9,
-    "erratum": 2,
+    "PopularScienceChapter": 10,
+    "JournalReview": 2,
     "LiteraryArts": 6,
     "Map": 1,
-    "OtherArtisticOutput": 1,
     "peer-review": 2,
-    "editorial": 3
+    "editorial": 3,
+    "erratum": 1,
+    "ExhibitionCatalogChapter": 2,
+    "ExhibitionCatalog": 1,
+    "ChapterInReport": 1,
+    "conference-abstract": 1
   },
-  "research_candidates": 1047,
-  "student_candidates": 95,
-  "research_candidates_without_abstract": 366,
+  "research_candidates": 1287,
+  "student_candidates": 99,
+  "research_candidates_without_abstract": 480,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -354,7 +353,7 @@ Nøkkelordscore: 6
 Type: DegreeMaster
 Forfattere: Omid Razbani, Gerrit Muller, Torsvik, Torstein
 
-Metadata: {"source": "NVA", "id": "01a25473d523-4d9c5987-cf21-4672-bcbd-7d8efd4a453b", "url": "https://api.nva.unit.no/publication/01a25473d523-4d9c5987-cf21-4672-bcbd-7d8efd4a453b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-08T07:00:07.074972678Z", "modified": "2026-12-09T07:00:14.687587607Z", "authors": ["Omid Razbani", "Gerrit Muller", "Torsvik, Torstein"], "institutions": [{"nb": "Institutt for realfag og industrisystemer", "en": "Department of Science and Industry systems"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a25473d523-4d9c5987-cf21-4672-bcbd-7d8efd4a453b", "url": "https://api.nva.unit.no/publication/01a25473d523-4d9c5987-cf21-4672-bcbd-7d8efd4a453b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-08T07:00:07.074972678Z", "modified": "2026-12-10T07:00:10.600906056Z", "authors": ["Omid Razbani", "Gerrit Muller", "Torsvik, Torstein"], "institutions": [{"nb": "Institutt for realfag og industrisystemer", "en": "Department of Science and Industry systems"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2036-11-02
 
@@ -503,6 +502,26 @@ Studien bygger på en kvantitativ tverrsnittsundersøkelse blant ansatte ved vid
 Ansatte som oppfattet lederen som mer orientert mot et lærende tankesett, rapporterte høyere psykologisk trygghet. Opplevd lærende tankesett var også forbundet med høyere motivasjon og lavere turnoverintensjon, mens sammenhengen med trivsel ikke var statistisk signifikant. Det ble funnet signifikante indirekte sammenhenger med alle tre utfallene gjennom psykologisk trygghet. For turnoverintensjon bestod også en direkte sammenheng etter at psykologisk trygghet var inkludert i analysen.
 
 Studien bidrar med kunnskap om sammenhenger mellom opplevd lærende tankesett hos lederen og ansattes arbeidsmiljø i videregående skole. Funnene peker på psykologisk trygghet som et mulig bindeledd til trivsel, motivasjon og lavere turnoverintensjon, og gir et kunnskapsgrunnlag for skolelederes arbeid med arbeidsmiljø og det å beholde kvalifiserte ansatte. Resultatene må derfor tolkes som uttrykk for statistiske sammenhenger, og ikke som dokumentasjon på årsaksforhold.
+
+
+## Dynamic Modelling of Trip Transients in Parallel Compressors
+Historikk-ID: 12812
+Kategori: C – Studentarbeid
+Nøkkelordscore: 3
+Type: DegreeMaster
+Forfattere: Bakken, Lars Eirik, Pronk, Ola Ilseth, Emaus, Tom
+
+Metadata: {"source": "NVA", "id": "01a25ec0ad16-2428ccbc-c94f-46a2-9b96-ac04cdfa4567", "url": "https://api.nva.unit.no/publication/01a25ec0ad16-2428ccbc-c94f-46a2-9b96-ac04cdfa4567", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-10T07:00:15.253276505Z", "modified": "2026-12-10T07:00:29.576409242Z", "authors": ["Bakken, Lars Eirik", "Pronk, Ola Ilseth", "Emaus, Tom"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Transient kompressoroppførsel under driver trip-hendelser representerer en kritisk operasjonell utfordring i industrielle gasskompressorsystemer. Under en trip-hendelse kan rask nedbremsing av kompressoren føre operasjonspunktet mot surge, noe som kan gi ustabil drift og mekanisk belastning. Problemet blir ytterligere komplisert i parallelle kompressorsystemer, hvor kompressorene samhandler dynamisk gjennom et felles prosessystem. Redusert kompressorytelse som følge av degradering kompliserer disse transientene ytterligere ved å redusere kompressorens stabilitetsmarginer. På grunn av kostnader og operasjonelle begrensninger knyttet til industrielle trip-forsøk, representerer dynamisk digital modellering et attraktivt alternativ for å undersøke slik oppførsel.
+
+Denne oppgaven undersøker hvordan redusert kompressorytelse og parallelloperasjon påvirker transient stabilitet under driver trip-hendelser, samt hvordan ulike risikoreduserende tiltak kan påvirke resultatene. Det ble utviklet en dynamisk digital kompressormodell i Aspen HYSYS som representerer et industrielt kompressorsystem. Kompressordegradering ble representert gjennom modifiserte kompressorkarakteristikker med redusert evne til å produsere polytropisk løftehøyde, mens parallelloperasjon ble etablert ved å koble to kompressorsystemer til felles suksjons- og discharge-headere. Modellen ble validert mot tilgjengelige referansedata for både steady-state og transient drift.
+
+Det ble gjennomført en strukturert simuleringskampanje for friske og degraderte kompressorer i både singel- og parallellkonfigurasjoner. Time-to-surge (TTS) ble benyttet som hovedparameter for stabilitet. Resultatene viser at kompressordegradering reduserer transient stabilitet betydelig ved å flytte operasjonspunktet nærmere surge. Parallelldrift med én degradert og én frisk kompressor reduserte stabiliteten ytterligere som følge av økt systemmotstand og ulike kompressorkarakteristikker.
+
+Tre risikoreduserende tiltak ble undersøkt. Modifikasjoner av hot gas bypass-systemet hadde liten påvirkning på TTS, ettersom transienten utviklet seg raskere enn ventilresponsen. Lastfordeling gjennom differensiell hastighetskontroll økte TTS betydelig for den degraderte kompressoren, men reduserte samtidig stabiliteten til den friske kompressoren. Preventiv anti-surge-resirkulasjon forbedret stabiliteten for begge kompressorene, men på bekostning av redusert prosesseffektivitet og mindre kontroll over total flow gjennom anlegget.
+
+Resultatene demonstrerer hvordan dynamiske digitale kompressormodeller kan brukes til å undersøke transient kompressorstabilitet under driftsforhold som er vanskelige å gjenskape eksperimentelt. Arbeidet fremhever videre betydningen av kompressortilstand og driftsstrategi for transient stabilitet i parallelle kompressorsystemer.
 
 
 ## Hvordan påvirker bruken av styrings­system læring, kontinuerlig forbedring og kompetanse­utvikling i en akkreditert organisasjon?
@@ -813,6 +832,42 @@ Konklusjon: Studien inngår i en tidlig utprøving av BIS. Resultatene tyder på
  
 
 
+## Compressor System Transients
+Historikk-ID: 12811
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Bakken, Lars Erik, Pronk, Ola Ilseth, Birkeland, Kristian Norum, Svalgaard, Peter Bech
+
+Metadata: {"source": "NVA", "id": "01a25ec0af74-ff3adb04-f0e7-4b99-95d6-ec55f0a1ffeb", "url": "https://api.nva.unit.no/publication/01a25ec0af74-ff3adb04-f0e7-4b99-95d6-ec55f0a1ffeb", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-10T07:00:15.860323623Z", "modified": "2026-12-10T07:00:27.131087055Z", "authors": ["Bakken, Lars Erik", "Pronk, Ola Ilseth", "Birkeland, Kristian Norum", "Svalgaard, Peter Bech"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+I transportsystemer for naturgass benyttes ofte sentrifugalkompressorer koblet i serie. Forebygging av surge er nødvendig for å unngå skader på materiell og sikre pålitelig drift under transiente forløp.
+Mens den dynamiske oppførselen til enkeltkompressorer under en nødnedkjøring (ESD) er grundig studert i litteraturen finnes det begrenset dokumentasjon om interaksjonen mellom kompressorer i serie, spesielt når kompressorens ytelse er degradert.
+
+Denne oppgaven utvikler en dynamisk modell av sentrifugalkompressorer i serie ved bruk av Aspen HYSYS Dynamics. Basert på offentlig tilgjengelig data av eksportanlegget på Kollsnes er en representativ modell av en enkeltkompressor opprettet. Videre ble modellen validert mot referanse ESD-studier på anlegget. Deretter ble den validerte modellen utvidet til et oppsett med to kompressorer i serie, inkludert separate hot gas bypass og anti-surge systemer. Modellen ble brukt til å undersøke interaksjonen ved trip av begge kompressorene samtidig, samt ved trip av én av kompressorene. I tillegg ble det undersøkt hvordan volumet imellom kompressorene påvirker den transiente oppførselen.
+
+Resultatene viser begrenset interaksjon mellom enhetene når man tripper begge kompressorene samtidig, ettersom HGBV systemene raskt isolerer kompressorene og etablerer drift i full resirkulasjon. I motsetning vil trip av kun én kompressor tvinge den gjenværende kompressoren i surge dersom dens sikkerhetssystemer ikke blir aktivert. De underliggende mekanismene er ulike om man tripper kompressoren oppstrøms eller nedstrøms, men i begge tilfeller skyldes den ustabile driften trykkendring i mellomvolumet. Trykkendringen resulterer i et økt trykkforhold over kompressoren som ikke trippes. En lineær sammenheng ble identifisert mellom tiden til surge (TTS) og størrelsen på volumet imellom kompressorene. Videre, medførte en forverring i kompressorytelse til redusert stabilitet av den individuelle enheten. 
+
+Basert på resultatene fra simuleringen er det gitt forslag til design av kompressorer i serie. Funnene viser at beskyttelsessystemene bør aktiveres samtidig for begge enhetene etter en trip. Dette gjelder uansett hvilken kompressor som trippes for å unngå surge.
+
+## Compressor System Transients
+Historikk-ID: 12813
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Lars Eirik Bakken, Ola Ilseth Pronk, Svalgaard, Peter Bech, Birkeland, Kristian Norum
+
+Metadata: {"source": "NVA", "id": "01a25ec0aba7-21d73a67-8806-4bb9-90c0-c41e4608428b", "url": "https://api.nva.unit.no/publication/01a25ec0aba7-21d73a67-8806-4bb9-90c0-c41e4608428b", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-10T07:00:14.886467782Z", "modified": "2026-12-10T07:00:26.861423914Z", "authors": ["Lars Eirik Bakken", "Ola Ilseth Pronk", "Svalgaard, Peter Bech", "Birkeland, Kristian Norum"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+I transportsystemer for naturgass benyttes ofte sentrifugalkompressorer koblet i serie. Forebygging av surge er nødvendig for å unngå skader på materiell og sikre pålitelig drift under transiente forløp.
+Mens den dynamiske oppførselen til enkeltkompressorer under en nødnedkjøring (ESD) er grundig studert i litteraturen finnes det begrenset dokumentasjon om interaksjonen mellom kompressorer i serie, spesielt når kompressorens ytelse er degradert.
+
+Denne oppgaven utvikler en dynamisk modell av sentrifugalkompressorer i serie ved bruk av Aspen HYSYS Dynamics. Basert på offentlig tilgjengelig data av eksportanlegget på Kollsnes er en representativ modell av en enkeltkompressor opprettet. Videre ble modellen validert mot referanse ESD-studier på anlegget. Deretter ble den validerte modellen utvidet til et oppsett med to kompressorer i serie, inkludert separate hot gas bypass og anti-surge systemer. Modellen ble brukt til å undersøke interaksjonen ved trip av begge kompressorene samtidig, samt ved trip av én av kompressorene. I tillegg ble det undersøkt hvordan volumet imellom kompressorene påvirker den transiente oppførselen.
+
+Resultatene viser begrenset interaksjon mellom enhetene når man tripper begge kompressorene samtidig, ettersom HGBV systemene raskt isolerer kompressorene og etablerer drift i full resirkulasjon. I motsetning vil trip av kun én kompressor tvinge den gjenværende kompressoren i surge dersom dens sikkerhetssystemer ikke blir aktivert. De underliggende mekanismene er ulike om man tripper kompressoren oppstrøms eller nedstrøms, men i begge tilfeller skyldes den ustabile driften trykkendring i mellomvolumet. Trykkendringen resulterer i et økt trykkforhold over kompressoren som ikke trippes. En lineær sammenheng ble identifisert mellom tiden til surge (TTS) og størrelsen på volumet imellom kompressorene. Videre, medførte en forverring i kompressorytelse til redusert stabilitet av den individuelle enheten. 
+
+Basert på resultatene fra simuleringen er det gitt forslag til design av kompressorer i serie. Funnene viser at beskyttelsessystemene bør aktiveres samtidig for begge enhetene etter en trip. Dette gjelder uansett hvilken kompressor som trippes for å unngå surge.
+
 ## Stamming og symptomer på angst blant barnehagebarn – en assosiasjonsstudie
 Historikk-ID: 9623
 Kategori: C – Studentarbeid
@@ -845,28 +900,6 @@ Forfattere: Sarah Berndt, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
 Metadata: {"source": "NVA", "id": "01a250343b14-f064c2f8-9c90-4bb2-ab32-bcf7b20cd1d1", "url": "https://api.nva.unit.no/publication/01a250343b14-f064c2f8-9c90-4bb2-ab32-bcf7b20cd1d1", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-07T11:12:10.004177996Z", "modified": "2026-12-07T11:23:55.874871116Z", "authors": ["Sarah Berndt", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
-
-## Linguistic Identities and the Use of English by EFL Learners in Norway and France - A Comparative Study
-Historikk-ID: 10103
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Anna Helene Sundt, Stephanie Hazel Grønstad Wold
-
-Metadata: {"source": "NVA", "id": "01a24d395bef-7bd5d04c-d251-4977-ace5-b4d6a942d711", "url": "https://api.nva.unit.no/publication/01a24d395bef-7bd5d04c-d251-4977-ace5-b4d6a942d711", "publication_date": {"month": "5", "year": "2025", "type": "PublicationDate", "day": "30"}, "created": "2026-12-06T21:18:54.447892758Z", "modified": "2026-12-06T21:29:06.523798563Z", "authors": ["Anna Helene Sundt", "Stephanie Hazel Grønstad Wold"], "institutions": [{"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}, {"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}, {"nb": "Institutt for lærerutdanning og skoleforskning", "en": "Department of Teacher Education and School Research"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne masteroppgaven undersøker forholdet mellom flerspråklige identiteter og hvordan dette henger sammen med engelskbruk i ulike kontekster, selvoppfattede engelskferdigheter og affektive forhold blant innlærere av engelsk som fremmedspråk (English as a Foreign Language, EFL) i Norge og Frankrike. Med utviklingen av flerspråklighet som en ressurs i den nye norske lærerplanen (LK20), blir forskning på dette temaet stadig mer relevant (UDIR, 2024). Den overordnede problemstillingen i denne studien er:
-Hvordan korrelerer elevers flerspråklige identiteter med kontekstuell engelskbruk, selvopplevde ferdighet og affektive faktorer i Norge og Frankrike?
-
-For å svare på problemstillingen gjenbrukes anonyme data fra en spørreundersøkelse som er tilgjengeliggjort gjennom forskningsprosjektet Language Use and Instruction Across Contexts (LANGUAGES). Datautvalget i studien er fra LANGUAGES Ungspråk-elevspørreskjemaet som er gjennomført i Norge og Frankrike (Brevik et al., 2025) (N=521).
-
-Denne masteroppgaven avdekker flere sentrale funn. For det første er det forskjeller mellom norske og franske EFL-elever når det gjelder flerspråklig selvidentifikasjon, hvor norske elever er noe mer tilbøyelige til å anse seg selv som flerspråklige. For det andre rapporterte norske elever høyere selvoppfattede engelskferdigheter, til tross for at de rapporterte lavere ferdigheter sammenlignet med sine medelever. De franske elevene rapporterte lavere "generell selvoppfattet kompetanse" sammenlignet med de norske elevene, men høyere
-"sammenlignende kompetanse" i engelsk. For det tredje rapporterte de norske elevene mer variert engelskbruk på tvers av kontekster sammenlignet med de franske elevene, spesielt
-knyttet til internett og bruk av ulike type medium.
-
-Regresjonsanalysen viser at flerspråklig identitet korrelerer sterkest med generell selvoppfattet kompetanse (β = 0,213), engelskbruk i familiekontekster (β = 0,157), antall år med
-engelskkunnskaper (β = 0,087), og kjønn (med høyere forekomst blant gutter). Etter å ha kontrollert for andre variabler, var ikke nasjonal kontekst en signifikant forklaringsfaktor, noe
-som tyder på at individuelle faktorer overgår forskjeller i utdanningssystem. Denne studien bidrar til å forstå språklige identiteter i ulike utdanningskontekster hvorstatusen til det engelske språket varierer, og gir innsikt i forholdet mellom flerspråklig selvidentifikasjon og språkpraksis. 
 
 ## Å tolke det utydelige  En kvalitativ studie om helsepersonells erfaringer med tidlig identifisering av psykoseutvikling i kommunale lavterskeltilbud, innen psykisk helse
 Historikk-ID: 10712
@@ -1110,7 +1143,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Attila Nemes, Ahmed, Bilal
 
-Metadata: {"source": "NVA", "id": "01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "url": "https://api.nva.unit.no/publication/01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:49.121769420Z", "modified": "2026-12-09T07:00:49.730015798Z", "authors": ["Attila Nemes", "Ahmed, Bilal"], "institutions": [{"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "url": "https://api.nva.unit.no/publication/01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:49.121769420Z", "modified": "2026-12-10T07:00:13.633540539Z", "authors": ["Attila Nemes", "Ahmed, Bilal"], "institutions": [{"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-08-17
 
@@ -1134,7 +1167,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Vestad, Håvard, Johannessen, Marius Parcon
 
-Metadata: {"source": "NVA", "id": "01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "url": "https://api.nva.unit.no/publication/01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:48.698836297Z", "modified": "2026-12-09T07:00:49.512316568Z", "authors": ["Vestad, Håvard", "Johannessen, Marius Parcon"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "url": "https://api.nva.unit.no/publication/01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:48.698836297Z", "modified": "2026-12-10T07:00:12.774775291Z", "authors": ["Vestad, Håvard", "Johannessen, Marius Parcon"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2029-08-18
 
@@ -1379,8 +1412,8 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Tonje Holt, Kristin Gustavson, Vera Håkonsen Milovanovic, Kristin Louise van der Starre
 
-Metadata: {"source": "NVA", "id": "01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "url": "https://api.nva.unit.no/publication/01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:40.538458930Z", "modified": "2026-12-09T07:00:42.114801627Z", "authors": ["Tonje Holt", "Kristin Gustavson", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "url": "https://api.nva.unit.no/publication/01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:16.160785952Z", "modified": "2026-12-09T07:00:16.160785952Z", "authors": ["Tonje Holt ", "Kristin Gustavson ", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "url": "https://api.nva.unit.no/publication/01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:40.538458930Z", "modified": "2026-12-10T07:00:13.338006006Z", "authors": ["Tonje Holt", "Kristin Gustavson", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "url": "https://api.nva.unit.no/publication/01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:16.160785952Z", "modified": "2026-12-10T07:00:10.936299303Z", "authors": ["Tonje Holt ", "Kristin Gustavson ", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2028-10-20
 
@@ -1508,8 +1541,8 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Samantha Marie Harris , Akiah Ottesen Berg, Fasiha Ashraf, Sanarya Firya Peryadi
 
-Metadata: {"source": "NVA", "id": "01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "url": "https://api.nva.unit.no/publication/01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:17.707320782Z", "modified": "2026-12-09T07:18:56.906923581Z", "authors": ["Samantha Marie Harris ", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "url": "https://api.nva.unit.no/publication/01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:12.641495138Z", "modified": "2026-12-09T07:00:19.308536488Z", "authors": ["Samantha Marie Harris", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "url": "https://api.nva.unit.no/publication/01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:17.707320782Z", "modified": "2026-12-10T07:00:10.771017256Z", "authors": ["Samantha Marie Harris ", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "url": "https://api.nva.unit.no/publication/01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:12.641495138Z", "modified": "2026-12-10T07:00:10.924982255Z", "authors": ["Samantha Marie Harris", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-10-20
 
@@ -1663,8 +1696,8 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Jan Egil Stubberud, Hanna Lovise Sargénius, Sunniva Haustveit Schumacher, Silje Borgersen Leithe
 
-Metadata: {"source": "NVA", "id": "01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "url": "https://api.nva.unit.no/publication/01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.734393773Z", "modified": "2026-12-09T07:00:23.301656860Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Sunniva Haustveit Schumacher", "Silje Borgersen Leithe"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "url": "https://api.nva.unit.no/publication/01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.570725580Z", "modified": "2026-12-09T07:00:15.570725580Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Silje Borgersen Leithe", "Sunniva Haustveit Schumacher"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "url": "https://api.nva.unit.no/publication/01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.734393773Z", "modified": "2026-12-10T07:00:14.210399276Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Sunniva Haustveit Schumacher", "Silje Borgersen Leithe"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "url": "https://api.nva.unit.no/publication/01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.570725580Z", "modified": "2026-12-10T07:00:10.726885309Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Silje Borgersen Leithe", "Sunniva Haustveit Schumacher"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-10-20
 
@@ -1796,3 +1829,25 @@ Et systematisk litteratursøk ble gjennomført i henhold til PRISMA-retningslinj
 Funnene indikerer at AI-chatboter på kort sikt kan redusere symptomer på angst og depresjon med små til moderate effektstørrelser i RCT-studier. Metasyntesen fremhever at deltakerne har svært varierende opplevelser av å bruke AI-basert terapi spesielt når det gjelder chatbotens evne til å forstå og gi emosjonell støtte, chatbotens evne til å kommunisere, samt opplevelse av trygghet og på samme tid bekymringer for personvern og påliteligheten av informasjonen chatboten gir. Likevel er det mange som fremhever at chatboten bidrar til endring og bedring, og noen opplever en form for «relasjon» med chatboten. 
 Til tross for at funnene i stor grad peker i samme retning er det ikke mulig å trekke presise konklusjoner basert på litteraturgjennomgangen. Dette skyldes generell lav kvalitet på studiene, stor heterogenitet i utfallsmål og intervensjon, manglende rapportering av effektstørrelser og langtidsmålinger av effekt. Funnene indikerer at AI-intervensjoner for behandling av angst og depresjon ikke har tilstrekkelig evidens til forsvarlig implementering i klinisk praksis på nåværende tidspunkt. 
 
+
+## Etablering av en in-vitro smittemodell for lakseluslarver (Lepeophtheirus salmonis)
+Historikk-ID: 12666
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Lars Martin Breivik
+
+Metadata: {"source": "NVA", "id": "01a25faeaae1-036e1264-9c4a-494d-a7f2-e81f2c288cb6", "url": "https://api.nva.unit.no/publication/01a25faeaae1-036e1264-9c4a-494d-a7f2-e81f2c288cb6", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-10T11:20:12.257352001Z", "modified": "2026-12-10T11:20:24.755523396Z", "authors": ["Lars Martin Breivik"], "institutions": [{"nb": "Institutt for biovitenskap (BIO)", "en": "Department of Biological Sciences (BIO)"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Pneumosepsis - Raskere overgang fra intravenøs til peroral antibiotika
+Historikk-ID: 12669
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Marit Berntzen, Zena Kazmouz, Khadija Batool Mukhtar, Jon Sletteberg, Róża Richter, Luke Devon Kershaw, Selina Raveendran, Isabella Nauni, Anja Fog Heen
+
+Metadata: {"source": "NVA", "id": "01a25fa7cdcf-d4e5d5f2-438a-4584-89ac-e7d28fe6af07", "url": "https://api.nva.unit.no/publication/01a25fa7cdcf-d4e5d5f2-438a-4584-89ac-e7d28fe6af07", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-10T11:12:42.447442482Z", "modified": "2026-12-10T11:17:37.469057290Z", "authors": ["Marit Berntzen", "Zena Kazmouz", "Khadija Batool Mukhtar", "Jon Sletteberg", "Róża Richter", "Luke Devon Kershaw", "Selina Raveendran", "Isabella Nauni", "Anja Fog Heen"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
