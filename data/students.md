@@ -1,135 +1,135 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-10T20:52:44.634398+00:00
+Innhentet: 2026-12-11T21:57:42.811285+00:00
 
 ```json
 {
-  "collected_at": "2026-12-10T20:52:44.634398+00:00",
-  "period_start": "2026-12-07",
-  "period_end": "2026-12-10",
+  "collected_at": "2026-12-11T21:57:42.811285+00:00",
+  "period_start": "2026-12-08",
+  "period_end": "2026-12-11",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 2111,
-      "unique_downloaded": 2111,
+      "reported": 1898,
+      "unique_downloaded": 1898,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 3676,
-      "unique_downloaded": 3676,
+      "reported": 3507,
+      "unique_downloaded": 3507,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 2208,
-      "unique_downloaded": 2208,
+      "reported": 1976,
+      "unique_downloaded": 1976,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 323,
-      "unique_downloaded": 323,
+      "reported": 295,
+      "unique_downloaded": 295,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 8318,
-  "matched_existing_or_duplicate": 7477,
+  "source_records": 7676,
+  "matched_existing_or_duplicate": 6797,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 3857,
-  "new_history_ids": 841,
+  "unique_in_batch": 3676,
+  "new_history_ids": 879,
   "categories": {
-    "A_new_research": 349,
-    "B_newly_registered": 938,
-    "C_student_works": 99,
-    "D_archive": 2471
+    "A_new_research": 340,
+    "B_newly_registered": 864,
+    "C_student_works": 91,
+    "D_archive": 2381
   },
   "archive_reasons": {
-    "Ikke prioritert publikasjonstype": 1219,
-    "Eldre arbeid eller metadataoppdatering": 1079,
-    "Eldre studentarbeid": 173
+    "Eldre arbeid eller metadataoppdatering": 1150,
+    "Ikke prioritert publikasjonstype": 1169,
+    "Eldre studentarbeid": 62
   },
   "publication_types": {
-    "ReportResearch": 132,
-    "article": 268,
-    "AcademicArticle": 1327,
-    "DegreePhd": 66,
-    "dataset": 15,
-    "AcademicChapter": 170,
-    "conference-paper": 6,
-    "preprint": 36,
-    "review": 7,
-    "BookAnthology": 68,
-    "book-chapter": 5,
-    "report": 3,
-    "software": 11,
-    "letter": 3,
+    "ReportResearch": 163,
+    "article": 221,
+    "AcademicArticle": 1320,
+    "DegreePhd": 63,
+    "preprint": 51,
+    "AcademicChapter": 173,
+    "conference-paper": 7,
+    "review": 8,
+    "data-paper": 2,
+    "dataset": 9,
+    "book-chapter": 6,
+    "ProfessionalArticle": 69,
+    "ReportBasic": 30,
+    "software": 7,
+    "dissertation": 1,
+    "report": 4,
     "reference-entry": 2,
-    "book": 1,
+    "letter": 2,
+    "ReportWorkingPaper": 20,
     "other": 2,
-    "ProfessionalArticle": 75,
-    "ReportWorkingPaper": 21,
-    "NonFictionMonograph": 10,
-    "ReportBasic": 24,
-    "DataSet": 12,
-    "NonFictionChapter": 20,
-    "ConferenceLecture": 314,
-    "AcademicLiteratureReview": 56,
+    "ChapterInReport": 2,
     "AcademicMonograph": 15,
-    "ReportPolicy": 4,
-    "ChapterConferenceAbstract": 1,
+    "book": 1,
+    "ReportPolicy": 10,
+    "NonFictionMonograph": 10,
+    "NonFictionChapter": 21,
+    "ConferenceLecture": 306,
+    "BookAnthology": 62,
+    "AcademicLiteratureReview": 54,
     "CaseReport": 1,
-    "DegreeMaster": 211,
-    "DegreeBachelor": 61,
-    "MediaFeatureArticle": 61,
-    "Lecture": 229,
-    "ConferencePoster": 52,
-    "OtherPresentation": 111,
-    "PopularScienceArticle": 55,
-    "ConferenceAbstract": 8,
-    "MediaInterview": 139,
+    "DataSet": 6,
+    "ChapterConferenceAbstract": 6,
+    "DegreeMaster": 145,
+    "DegreeBachelor": 8,
+    "Lecture": 214,
+    "MediaFeatureArticle": 67,
+    "ConferencePoster": 49,
+    "MediaInterview": 130,
     "MediaParticipationInRadioOrTv": 17,
     "OtherArtisticOutput": 2,
+    "OtherPresentation": 96,
     "MediaPodcast": 28,
-    "ConferenceReport": 5,
-    "MediaBlogPost": 27,
-    "JournalLeader": 13,
-    "PopularScienceMonograph": 12,
-    "JournalLetter": 18,
+    "ConferenceReport": 6,
+    "MediaBlogPost": 35,
+    "JournalLeader": 16,
+    "PopularScienceMonograph": 10,
+    "JournalLetter": 25,
+    "ConferenceAbstract": 8,
+    "PopularScienceArticle": 40,
     "MediaReaderOpinion": 15,
-    "MovingPicture": 6,
-    "ReportBookOfAbstract": 3,
-    "EncyclopediaChapter": 2,
+    "MovingPicture": 7,
+    "ReportBookOfAbstract": 4,
+    "EncyclopediaChapter": 1,
     "Encyclopedia": 4,
-    "MusicPerformance": 44,
-    "StudyProtocol": 3,
-    "Textbook": 5,
-    "ExhibitionProduction": 9,
-    "TextbookChapter": 2,
-    "VisualArts": 6,
-    "JournalIssue": 3,
-    "Introduction": 1,
-    "PopularScienceChapter": 10,
+    "MusicPerformance": 49,
+    "ExhibitionProduction": 6,
+    "StudyProtocol": 2,
+    "JournalIssue": 2,
     "JournalReview": 2,
     "LiteraryArts": 6,
+    "PopularScienceChapter": 9,
     "Map": 1,
-    "peer-review": 2,
-    "editorial": 3,
-    "erratum": 1,
+    "VisualArts": 5,
+    "TextbookChapter": 4,
+    "Textbook": 2,
+    "erratum": 2,
     "ExhibitionCatalogChapter": 2,
     "ExhibitionCatalog": 1,
-    "ChapterInReport": 1,
-    "conference-abstract": 1
+    "conference-abstract": 1,
+    "peer-review": 1
   },
-  "research_candidates": 1287,
-  "student_candidates": 99,
-  "research_candidates_without_abstract": 480,
+  "research_candidates": 1204,
+  "student_candidates": 91,
+  "research_candidates_without_abstract": 457,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -164,37 +164,6 @@ Funnene viser at økonomisk verdi, særlig muligheten til å gjøre et godt kjø
 
 
 Studien konkluderer med at TGTGs appell ikke kan forklares gjennom én enkelt motivasjon. Økonomisk verdi motiverer vanligvis førstegangsbruk, miljøetisk verdi styrker kjøpets attraktivitet, opplevelsesbasert verdi former den følelsesmessige vurderingen, og pragmatisk verdi avgjør om forbruksmuligheten er praktisk gjennomførbar. Forbrukerverdi skapes dermed gjennom samspillet mellom individuelle motivasjoner, plattformens funksjoner, deltakende virksomheter og forbrukernes betingelsesbaserte hverdagssituasjon.
-
-
-## Bad News in Bad Times: State-Dependent and Sector-Heterogeneous Stock-Market Responses to Norwegian Unemployment Surprises
-Historikk-ID: 9631
-Kategori: C – Studentarbeid
-Nøkkelordscore: 10
-Type: DegreeMaster
-Forfattere: Tor Eivind Høyne, Anders Sletner
-
-Metadata: {"source": "NVA", "id": "01a250d8750f-e399a2ee-0c9f-4840-8096-98fed62e6608", "url": "https://api.nva.unit.no/publication/01a250d8750f-e399a2ee-0c9f-4840-8096-98fed62e6608", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T14:11:32.751578595Z", "modified": "2026-12-07T14:14:41.132545047Z", "authors": ["Tor Eivind Høyne", "Anders Sletner"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-We examine how the Oslo Stock Exchange responds to Norwegian unemployment news. In the United States, Boyd et al. (2005) show that the response depends on the business cycle: a higher-than-expected figure raises share prices in expansions, when it signals looser monetary policy, but lowers them in contractions, when weaker cash flows dominate. We ask two questions: (i) Do these results replicate in a small and open economy like Norway? (ii) Going beyond Boyd et al., is the reaction stronger for non-essential than for essential firms? This follows from Engel's law: because discretionary spending is more income-elastic, the cash flows, and hence the share prices, of non-essential firms should respond more strongly to unemployment news (Andreolli et al., 2024). We adapt the announcement-effect design of Boyd et al. (2005) to Norwegian conditions, measuring the surprise as a real-time forecast error, dating the cycle by the sign of a real-time output gap, and controlling for oil. We also construct a Norwegian registered unemployment release-date series and two value-weighted sector indices, essential and non-essential. The broad market does not move on the announcement day. On the next trading day, a one-standard-deviation upward surprise is associated with a fall of roughly 0.3 per cent in low-cycle months. The high-cycle response is positive but insignificant; even so, a Wald test rejects equality of the two states. The evidence refines rather than contradicts Boyd et al. (2005). Both sector indices also display this two-sided pattern on the next trading day, yet the cross-sector difference that Engel's law would predict is small and statistically insignificant. 
-
-## Psykologisk trygghet i arbeidsinkluderingsbransjen: En kvalitativ studie av lederes erfaringer
-Historikk-ID: 10085
-Kategori: C – Studentarbeid
-Nøkkelordscore: 10
-Type: DegreeMaster
-Forfattere: Fikse, Camilla, Draveng Dretvik, Morten
-
-Metadata: {"source": "NVA", "id": "01a24f4d893e-358f24ae-bae0-498f-a548-a9300f073fb4", "url": "https://api.nva.unit.no/publication/01a24f4d893e-358f24ae-bae0-498f-a548-a9300f073fb4", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "03"}, "created": "2026-12-07T07:00:11.197874094Z", "modified": "2026-12-07T07:00:22.766128604Z", "authors": ["Fikse, Camilla", "Draveng Dretvik, Morten"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag
-Psykologisk trygghet løftes i forskning frem som en viktig forutsetning for læring, samarbeid, innovasjon og prestasjon. Samtidig finnes det begrenset forskning om hvordan ledere i arbeidsinkluderingsbransjen konkret arbeider med å skape slike arbeidsmiljøer. Denne masteroppgaven søker derfor å bidra med økt innsikt i lederes erfaringer og praksiser innenfor en sektor med et viktig samfunnsoppdrag knyttet til arbeid, inkludering og deltakelse.
-På denne bakgrunnen undersøker masteroppgaven hvordan ledere i arbeidsinkluderingsbransjen opplever at de bygger psykologisk trygghet blant sine medarbeidere. Studien tar utgangspunkt i følgende problemstilling:
-Hvordan opplever ledere i arbeidsinkluderingsbransjen at de bygger psykologisk trygghet?
-Studien er gjennomført med et kvalitativt forskningsdesign og bygger på semistrukturerte dybdeintervjuer med ledere i arbeidsinkluderingsbransjen. Datamaterialet er analysert ved hjelp av Tjoras stegvis-deduktive-induktive analysemodell (SDI).
-Funnene viser at lederne i liten grad opplever psykologisk trygghet som et resultat av enkeltstående tiltak. De beskriver trygghet som et relasjonelt fenomen som utvikles og vedlikeholdes gjennom daglig samhandling over tid. Lederne fremhever særlig tilgjengelighet, tillit, respekt og små handlinger i hverdagen som sentrale i arbeidet med å bygge relasjoner hvor medarbeidere opplever at de kan uttrykke synspunkter, stille spørsmål og vise usikkerhet.
-Videre viser studien at lederne fremhever aktiv kulturbygging, opplevelse av tilhørighet og en kultur preget av respekt og likeverd som sentrale elementer i arbeidet med å bygge psykologisk trygghet. De legger også vekt på å involvere medarbeiderne, gi dem reelle påvirkningsmuligheter og skape handlingsrom for ansvar og utvikling. Funnene tyder på at psykologisk trygghet kan skape et rom hvor medarbeidere tør å uttrykke seg, mens involvering og myndiggjøring bidrar til at de faktisk tar dette rommet i bruk gjennom aktiv deltakelse, ansvarstaking og initiativ.
-Lederne fremhever også betydningen av å møte feil og usikkerhet med nysgjerrighet, refleksjon og læring fremfor skyld og sanksjoner. En slik læringsorientert håndtering ser ut til å redusere terskelen for å innrømme feil, be om hjelp og dele utfordringer. Samtidig opplever lederne i liten grad psykologisk trygghet og prestasjon som motsetninger. De beskriver i stedet arbeidet med psykologisk trygghet som en kontinuerlig balansegang mellom ivaretakelse av mennesker og krav til ansvar, kvalitet og måloppnåelse. Funnene tyder på at psykologisk trygghet kan ha betydning både for arbeidsmiljøet, medarbeidernes utvikling og organisasjonenes evne til å ivareta sitt samfunnsoppdrag.
-Nøkkelord: Psykologisk trygghet, ledelse, arbeidsinkludering, organisasjonskultur, relasjonell ledelse, tillit og myndiggjøring.
 
 
 ## Wearable sensor-based industrial movement classification across controlled and real-world conditions: A cross-dataset investigation using inertial measurement units and pressure sensing insoles
@@ -234,43 +203,6 @@ Samtidig understreker arbeidet viktigheten av videre datainnsamling i reelle arb
 samt videreutvikling av bevegelsestaksonomier, egenskapsrepresentasjoner og sensoroppsett
 for å muliggjøre praktiske systemer for overvåkning av arbeidsrelaterte bevegelseseksponer-
 inger
-
-## Financial Crises The Role of House Prices, Credit and Monetary Conditions
-Historikk-ID: 9854
-Kategori: C – Studentarbeid
-Nøkkelordscore: 9
-Type: DegreeMaster
-Forfattere: David Marcyo Kyllerud, Maria Dullum Guthus
-
-Metadata: {"source": "NVA", "id": "01a250509706-97b164f8-3e4a-4d5b-af58-ff66ace3eb88", "url": "https://api.nva.unit.no/publication/01a250509706-97b164f8-3e4a-4d5b-af58-ff66ace3eb88", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T11:43:08.550614531Z", "modified": "2026-12-07T11:57:59.390090784Z", "authors": ["David Marcyo Kyllerud", "Maria Dullum Guthus"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-We examine whether monetary conditions improve the early-warning prediction of financial crises
-beyond established credit and housing-market indicators, and whether this predictive association
-differs between fixed- and floating-rate mortgage systems. Building on the logit framework of
-Anundsen et al. (2016), we estimate pre-crisis models on a quarterly panel of 20 OECD countries
-over 1975–2020, covering 32 crisis episodes, and evaluate predictive performance using the area
-under the ROC curve (AUROC). Adding inflation and the real interest rate to a credit-and-housing
-baseline raises in-sample discrimination from an AUROC of 0.890 to 0.907, but the linear
-contribution of monetary conditions is modest, statistically marginal, and does not survive out-ofsample
-evaluation.
-
-The main result is heterogeneous. A three-year increase in the nominal long-term rate is associated
-with higher predicted crisis risk in economies with greater floating-rate exposure, while the same
-association is weak or negative in economies dominated by long fixed-rate mortgages. The
-interaction between the three-year nominal-rate change and the Campbell-based floating-rate
-exposure index is positive and raises in-sample discrimination to an AUROC of 0.917. Because the
-interaction specification is estimated with sixteen country clusters, this result should be interpreted
-as suggestive evidence of heterogeneous in-sample predictive content rather than as a validated
-real-time forecasting improvement. A related pattern appears for inflation. This asymmetry is
-consistent with the Lessard–Modigliani tilt mechanism: where mortgages float, nominal-rate and
-inflation changes are transmitted more quickly to existing borrowers, whereas fixed-rate contracts
-partly insulate the existing borrower stock. Overall, monetary conditions add limited value when
-forced to enter linearly with common coefficients across countries, but their predictive content is
-stronger once mortgage-market structure is considered. The analysis is predictive rather than causal,
-and the estimates should be interpreted as conditional associations rather than structural effects of
-monetary policy.
-
-
 
 ## How Do Financing Conditions Shape Strategic M&A Activity, Acquirer Announcement Returns, and Acquisition Pricing in the U.S. Market?
 Historikk-ID: 11040
@@ -403,28 +335,6 @@ Metode: Data og lydopptak er hentet fra implementeringsperiode 2 (2018–2022) a
 Resultater: Analysen identifiserte fire temaer som beskriver terapeutenes arbeid: 1) Identifisere, 2) Utforske, 3) Forsøke å endre og 4) Allianse. Gruppene brukte manualbeskrevne teknikker. To mønstre forekom hyppigere i minst-bedring-gruppen. Dette var manglende identifisering og lav terapeutisk responsivitet. 
 Konklusjon: Alliansen fremsto som en viktig forutsetning for kvaliteten på det terapeutiske arbeidet. I sakene med minst bedring fortolket vi mønstre i gjennomføringen av arbeidet og aspekter ved alliansen. Mønstrene kan bidra til å forstå forskjellene mellom gruppene. Det er viktig å merke seg at terapeutene var under TF-CBT-opplæring, noe som kan ha påvirket funnene. Ettersom utvalget er begrenset, er det behov for fremtidig forskning på større utvalg. Studien peker særlig på behovet for mer kunnskap om virksomme teknikker for å redusere maladaptive kognisjoner, identifisering av disse og terapeutens responsivitet. 
 
-
-## Family Investment Offices and Firm Performance – Evidence from Controlling Ownership in Norway
-Historikk-ID: 9627
-Kategori: C – Studentarbeid
-Nøkkelordscore: 5
-Type: DegreeMaster
-Forfattere: Sondre Falang, Sander Elias Berhus
-
-Metadata: {"source": "NVA", "id": "01a250daefea-d79098f2-de49-4f9c-86b0-e7bb4cb45eca", "url": "https://api.nva.unit.no/publication/01a250daefea-d79098f2-de49-4f9c-86b0-e7bb4cb45eca", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T14:14:15.274091249Z", "modified": "2026-12-07T14:18:55.196745414Z", "authors": ["Sondre Falang", "Sander Elias Berhus"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This master thesis examines how controlling ownership by Norwegian family investment offices (FIOs) is associated with operational development in portfolio companies. Using cross-sectional regressions on a matched sample of 194 FIO-owned companies and 585 comparable non-FIO companies over 2020-2024, we examine growth, profitability and accounting variability. FIO-owned companies show 6.9 percentage points higher revenue growth, but weaker short-term profitability. They exhibit 10.4 percentage points weaker ROA development and 7.3 percentage points lower mean ROA. Within-firm accounting variability is higher, including 5.4 percentage points higher standard deviation of ROA and 12.7 percentage points higher standard deviation of EBIT margin. The findings indicate a growth-profitability-stability trade-off, not a clear performance premium, and should be interpreted as conditional associations rather than causal effects
-
-## Norgespris and Household Electricity Consumption: Evidence on Adoption, Timing, and Price Responsiveness
-Historikk-ID: 9670
-Kategori: C – Studentarbeid
-Nøkkelordscore: 5
-Type: DegreeMaster
-Forfattere: Hedda Oline Baadstø Langmoen, Cecilie Catarina Andersson
-
-Metadata: {"source": "NVA", "id": "01a250b65395-58842819-c9d2-45c2-a86f-9e1fe33e2aac", "url": "https://api.nva.unit.no/publication/01a250b65395-58842819-c9d2-45c2-a86f-9e1fe33e2aac", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T13:34:15.957355556Z", "modified": "2026-12-07T13:40:21.076815626Z", "authors": ["Hedda Oline Baadstø Langmoen", "Cecilie Catarina Andersson"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Norgespris, introduced in October 2025, offers Norwegian households a voluntary fixed-price alternative to the ordinary electricity support scheme. This thesis examines how Norgespris adoption and household electricity consumption patterns are associated with the scheme’s financial attractiveness and reduced exposure to hourly price variation. Using administrative data from Elhub, electricity price data, weather data and futures-based price expectations, the analysis studies three margins: take-up across price areas, intraday consumption patterns among Norgespris and non-Norgespris customers, and aggregate household electricity consumption at the municipality level. We find that a NOK 1,000 increase in historical potential savings is associated with approximately 18.5 percentage points higher Norgespris take-up. In the hourly consumption data, a NOK 0.10/kWh increase in the marginal price difference between the ordinary support scheme and Norgespris is associated with about 1 percent higher relative consumption among Norgespris customers. The ratio between Norgespris and non-Norgespris consumption is also around 3 percent higher during the most expensive hours than during the cheapest hours. By contrast, the municipality-level analysis does not provide clear evidence of changes in total household electricity consumption. Overall, the findings suggest that Norgespris take-up is closely related to financial attractiveness, while reduced exposure to hourly prices is reflected mainly in differences in consumption timing rather than total consumption.
 
 ## Terapeutens sårbarhet. En kvalitativ undersøkelse av hvordan terapeuter erfarer sine egne sårbarheter i arbeidet med pasienter
 Historikk-ID: 11994
@@ -601,41 +511,6 @@ Raman-analysen viste at gløding førte til forbedret krystallinsk kvalitet, spe
 
 Samlet sett viser resultatene at verken de uglødede eller glødede filmene oppfylte kravene til et mellombåndsmateriale, selv om gløding forbedret den krystallinske kvaliteten. Fremstillingsprosedyren som ble undersøkt i dette arbeidet ser derfor ikke ut til å være en egnet metode for å lage filmer med egenskapene som kreves for anvendelser i mellombåndssolceller. 
 
-## “Fake” Influencers, Real Engagement?   A Study on Virtual Influencer Humanlikeness, Social Presence, AI Literacy, and Engagement Intention
-Historikk-ID: 9649
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Yuan Ren, Thuy Nha Chi Pham
-
-Metadata: {"source": "NVA", "id": "01a250c3dcd1-f8bee57b-e833-4ec7-b3eb-0ff5095373a4", "url": "https://api.nva.unit.no/publication/01a250c3dcd1-f8bee57b-e833-4ec7-b3eb-0ff5095373a4", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T13:49:03.057301649Z", "modified": "2026-12-07T13:55:11.587348923Z", "authors": ["Yuan Ren", "Thuy Nha Chi Pham"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-With the rapid development of artificial intelligence and the growing use of AI-supported communication tools, virtual influencers have become increasingly important in organizations’ social media strategies. However, in the existing body of research, the distinction between appearance-based and behavior-based realism when examining how virtual influencers shape audience engagement is very limited, and the role of audiences’ AI literacy remains underexplored. To address these gaps, this study conducted a 2 × 2 between-subjects experiment using an AI-generated virtual fitness influencer in an Instagram-style setting. The study examined whether form realism and behavioral realism influence engagement intention through perceived social presence, and whether this process is moderated by AI literacy. The findings show that higher form realism increased perceived social presence, which in turn predicted stronger engagement intention. In contrast, behavioral realism did not show a significant direct or indirect effect, and AI literacy did not moderate the proposed process. This study contributes to research on virtual influencers and social media engagement by identifying perceived social presence as a key mechanism linking virtual influencer realism to engagement intention, while also showing that form realism and behavioral realism do not operate in the same way. It further extends discussions of AI literacy by testing its role in audience responses to AI-generated social media figures. 
-
-## The Impact of Derivative Hedging on Accounting Quality and Firm Value
-Historikk-ID: 9806
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Sindre Ingebrethsen, Håkon Johansen
-
-Metadata: {"source": "NVA", "id": "01a250681060-e233e83b-5132-4f8b-aaae-b0d6f4b3045e", "url": "https://api.nva.unit.no/publication/01a250681060-e233e83b-5132-4f8b-aaae-b0d6f4b3045e", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T12:08:46.944518977Z", "modified": "2026-12-07T12:13:13.852781326Z", "authors": ["Sindre Ingebrethsen", "Håkon Johansen"], "institutions": [{"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}, {"nb": "Handelshøyskolen BI", "en": "BI Norwegian Business School"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This thesis examines the relationship between corporate hedging, accounting quality, and firm value among publicly traded North American non-financial firms. While prior research has extensively studied the valuation effects of corporate hedging and the financial reporting consequences of derivative accounting, limited evidence exists on whether accounting quality helps explain the valuation effects associated with hedging. Using a sample of 28,732 firm-year observations from 2019 to 2024, this study investigates the effects of derivative use and hedge accounting on accrual-based accounting quality and firm value. Accounting quality is measured using absolute discretionary accruals estimated through the Modified Jones Model, while firm value is measured by Tobin’s Q. Panel regression models with firm and year fixed effects are employed to examine the relationships between these variables. The results indicate that firms applying hedge accounting exhibit significantly higher absolute discretionary accruals, suggesting lower accrual-based accounting quality. Derivative use is positively associated with firm value, whereas hedge accounting designation is negatively associated with firm value. However, the interaction analysis provides no evidence that accounting quality explains the observed valuation effects. Overall, the findings suggest that the accounting-quality effects and valuation effects associated with hedging operate independently.
-
-Keywords: Hedging; Derivatives; Earnings management; Discretionary accruals; Accounting quality; Firm valuation
-
-## «Muntlig prøve er litt bingo, og slik skal det jo ikke være.»
-Historikk-ID: 9876
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Trygve Gunnar Bjelland Henriksen
-
-Metadata: {"source": "NVA", "id": "01a2503a0b93-064fc55f-4ec7-4744-b25d-0aa4f61ed2d5", "url": "https://api.nva.unit.no/publication/01a2503a0b93-064fc55f-4ec7-4744-b25d-0aa4f61ed2d5", "publication_date": {"month": "05", "year": "2022", "type": "PublicationDate", "day": "20"}, "created": "2026-12-07T11:18:31.059831478Z", "modified": "2026-12-07T11:18:44.774593261Z", "authors": ["Trygve Gunnar Bjelland Henriksen"], "institutions": [{"nb": "Institutt for lingvistiske, litterære og estetiske studier", "en": "Department of Linguistic, Literary and Aesthetic studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Samandrag Temaet i denne masteroppgåva er sensorvariasjon og det problematiske med vurdering av munnlege ferdigheiter på norskprøven. Grunnen til at dette er eit problemfylt område er at munnlege ferdigheiter blir retta etter kriterium, og desse kriteria inneheld knappe formular som kan tolkast. Spesielt vanskeleg er det å vurdere kandidatar som ligg i grenseland mellom ulike språknivå. Desse ser ein ofte får ulik vurdering av sensorane (McNamara 2000), noko dette forskingsprosjektet viser. Derfor er tittelen på denne oppgåva: «Muntlig prøve er litt bingo, og slik skal det jo ikke være.» Denne formuleringa kom frå ein lærar som følgde ein undervegspresentasjon av oppgåva. Det er mange grunner til at eg ville studere dette temaet. En viktig grunn er tilknytinga mi til undervisning av vaksne minoritetsspråklege, og eg er med på vurderingsarbeidet knytt til den munnlege norskprøven. Dessutan set stadig nye språkkrav frå politikarane si side oss lærarar opp i eit dilemma fordi me blir «portvakter» til viktige samfunnsgode for innvandrarar, gode som til dømes permanent opphald eller statsborgarskap. Korleis kan me møte dette dilemmaet og andre krevjande forhold ved vurderingsprosessen? Og korleis opplever lærarar med sensorerfaring sjølve vurderingsprosessen og kva med forbetringspotensialet av testen? For å innhente empiri som kunne gi svar på dette vart både kvantitativ og kvalitativ metode nytta. Den kvantitative delen var knytt til eit norskprøveeksperiment kor seks kandidatar i tre par tok ein arrangert norskprøve på tre ulike nivå. Tolv sensorar med brei erfaring frå den munnlege norskprøven vurderte desse para. Dessutan vart empirigrunnlaget utvida noko i samband med to undervegspresentasjonar av prosjektet. Fem av seks kandidatar fekk ulik vurdering av sensorane. For tre av dei var skilnaden to språklege nivå, mens to av dei vart innplassert på tre ulike språknivå. Berre éin kandidat fekk lik vurdering av alle dei involverte sensorane. I den kvalitative delen av prosjektet vart det nytta intervju. Ni av dei tolv sensorane vart spurde om korleis dei opplevde å vere med i vurderingsarbeidet knytt til norskprøveeksperimentet kor det vart prøvd ut ei ordning med meir enn éin sensor. Dessutan vart dei spurde om korleis dei generelt oppfattar arbeidet som sensor på norskprøven og om prøven har forbetringspotensiale. På det siste spørsmålet var det eit unisont ja. Av forbetringstiltak peikte dei blant anna på at det måtte bli opptak av performansen, og testkandidatane måtte få mogelegheit til å klage på resultatet. Meir enn éin sensor ville også kvalitetssikre vurderingsarbeidet betre, meinte dei.
-
 ## Seasonal dynamics and interannual variability of meroplankton in a sub-Arctic fjord between 2014 and 2018
 Historikk-ID: 10720
 Kategori: C – Studentarbeid
@@ -742,19 +617,6 @@ Metadata: {"source": "NVA", "id": "01a25473df5c-f8c23cf7-8431-4908-93bd-3a364555
 
 Klinger Westad (KW) is implementing MONITOR as its new Enterprise Resource Planning (ERP) system, while simultaneously redesigning business processes and developing new systems. This study examines the System of Interest (SoI): Order Handling and Technical Order Configuration within the broader implementation, focusing on stakeholder needs, implementation challenges, and the use of workflow diagrams. The researcher conducted the empirical investigation as a single-case study using internal company documentation, semi-structured interviews, and participant observations. The findings show that stakeholders primarily need better reuse of information across systems, support for product configuration, reliable data, and less administrative workload; and that legacy systems contain knowledge that is valuable for the company. In contrast to the previous time KW changed the ERP system, the company has broadly involved the organization and adapted existing processes. However, several known risks have materialized. Workflow diagrams supported communication between stakeholders and the researcher. The study recommends dedicated weekly time for key personnel and process owners, analyzing why known risks materialized, and continuing to document and periodically review internal processes.
 
-
-## Modulære perspektiver. Om modularitet i komposisjon av musikkverk
-Historikk-ID: 11220
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Victoria Nunes Finstad
-
-Metadata: {"source": "NVA", "id": "01a2508afed2-d6200f94-4ddf-4cfb-82ff-251b03ed6f49", "url": "https://api.nva.unit.no/publication/01a2508afed2-d6200f94-4ddf-4cfb-82ff-251b03ed6f49", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T12:46:56.210506107Z", "modified": "2026-12-08T09:42:30.189536452Z", "authors": ["Victoria Nunes Finstad"], "institutions": [{"nb": "Norges musikkhøgskole", "en": "Norwegian Academy of Music"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag - 
-Denne masteroppgaven tar for seg modularitet som perspektiv i komposisjonen av musikkverk. Dette betyr i forfatterens arbeid å betrakte deler av et verk som både selvstendige og integrerte i sin helhet, og som omskiftelige elementer i komposisjoner. I denne teksten ønsker forfatteren å gi et innblikk i modularitet som inspirasjon og perspektiv, og presentere hvordan modulære former konstrueres i hennes kompositoriske praksis. Som konseptuelt grunnlag fremvises ulike forståelser av begrepet modularitet, både i musikk og i andre disipliner. Forfatteren presenterer begrepene transkriptiv modularitet og intramodularitet, og viser hvordan disse kan anvendes som modeller i et komposisjonsarbeid. Samlet tilnærmes det overnevnte for å undersøke hva det kan innebære å benytte modulære modeller i komposisjonen av musikkverk ved å reflektere over følgende spørsmål:
-På hvilke måter har et modulært blikk blitt anvendt i komposisjonen av musikkverkene Fleurir (2025-) og Duo for Deconstructed Flutes (2026)?
 
 ## Direct Data Driven Control of a Submerged Arc Furnace and a Magnetic Levitation Platform
 Historikk-ID: 11951
@@ -868,38 +730,43 @@ Resultatene viser begrenset interaksjon mellom enhetene når man tripper begge k
 
 Basert på resultatene fra simuleringen er det gitt forslag til design av kompressorer i serie. Funnene viser at beskyttelsessystemene bør aktiveres samtidig for begge enhetene etter en trip. Dette gjelder uansett hvilken kompressor som trippes for å unngå surge.
 
-## Stamming og symptomer på angst blant barnehagebarn – en assosiasjonsstudie
-Historikk-ID: 9623
+## Hvordan kombinere fleksibilitet, skalering og lokal verdiskaping i datasenterprosjekter – en kontraktsstrategisk tilnærming for Green Horizon AS
+Historikk-ID: 13726
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Lotte Dorien Benschop, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
+Forfattere: Thomas Laudal, Hidle, Steffen
 
-Metadata: {"source": "NVA", "id": "01a250e28a13-0301d223-9025-49d8-8908-1afbd9f5efab", "url": "https://api.nva.unit.no/publication/01a250e28a13-0301d223-9025-49d8-8908-1afbd9f5efab", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T14:22:33.491129145Z", "modified": "2026-12-07T14:25:56.159861036Z", "authors": ["Lotte Dorien Benschop", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a263e71adc-ebd3d51e-2cb6-47c3-a9b8-f9c4f4f24cdb", "url": "https://api.nva.unit.no/publication/01a263e71adc-ebd3d51e-2cb6-47c3-a9b8-f9c4f4f24cdb", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-11T07:00:19.803894081Z", "modified": "2026-12-11T07:00:27.385231389Z", "authors": ["Thomas Laudal", "Hidle, Steffen"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
 
-## Har barnehagebarn som stammer flere symptomer på angst enn barnehagebarn som ikke stammer? En kvantitativ tverrsnittstudie
-Historikk-ID: 9791
+Denne masteroppgaven undersøker hvordan Green Horizon kan utvikle en kontraktsstrategi for fleksibel og skalerbar utbygging og drift av datasentre for AI-kunder, samtidig som bærekraft, gjenbruk av overskuddsvarme og lokal verdiskaping ivaretas. Studien er gjennomført som en kvalitativ casestudie. Det empiriske grunnlaget er to semistrukturerte intervjuer: ett med Green Horizon og ett med en informant med erfaring fra leverandør- og entreprenørsiden i datasenterbransjen. Materialet er analysert tematisk med utgangspunkt i forskningsspørsmålene og oppgavens konseptuelle rammeverk.
+
+Analysen viser at modularitet og skalerbarhet i dette caset først og fremst handler om å standardisere hovedsystemer og grensesnitt slik at kapasiteten kan bygges ut trinnvis. Kundespesifikke løsninger bør derimot holdes åpne så lenge usikkerheten er høy. Totalentreprise er aktuell i Green Horizons pilotprosjekt fordi selskapet har begrenset intern prosjektkapasitet. Usikkerhet om sluttkunde, teknologi, nettkapasitet og tekniske grensesnitt gjør likevel en tidlig og fullt fastlåst totalentreprise mindre egnet. Oppgaven argumenterer derfor for en trinnvis kontraktsstrategi der entreprenør- og leverandørkompetanse trekkes inn før endelig pris- og risikooverføring.
+
+Bærekraftskrav kan delvis fastsettes før sluttkunden er kjent. Overordnede mål, minimumskrav, dokumentasjonskrav og nødvendige grensesnitt kan etableres tidlig, mens kundespesifikke løsninger utvikles senere. For overskuddsvarme betyr dette at prosjektet bør tilrettelegges tidlig for mulig varmeutnyttelse, uten at endelig løsning låses før mottaker, temperaturbehov og kommersielle rammer er avklart. Samhandlingen bør ha korte beslutningsveier og involvere aktører som påvirker kritiske eksterne grensesnitt på et tidlig tidspunkt.
+
+Hovedkonklusjonen er at Green Horizon bør være bevisst på når ulike beslutninger bindes. Premisser som skaper handlingsrom for senere byggetrinn bør avklares tidlig, mens forhold som avhenger av informasjon fra en fremtidig sluttkunde bør holdes åpne lenger. På grunn av det begrensede empiriske utvalget må konklusjonene forstås som casebaserte vurderinger, ikke som generelle anbefalinger for datasenterbransjen.
+
+
+## Urban Sjøfront - Fysik miljø og hverdagsliv
+Historikk-ID: 13728
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Astrid Synnøve Nordheim - Høiby, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
+Nøkkelordscore: 1
+Type: DegreeBachelor
+Forfattere: Fabio Alberto Hernandez Palacio, Massoudy, Imen
 
-Metadata: {"source": "NVA", "id": "01a2506dec0d-b76bf663-89dc-4d41-bfaa-cb12de441883", "url": "https://api.nva.unit.no/publication/01a2506dec0d-b76bf663-89dc-4d41-bfaa-cb12de441883", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-07T12:15:10.861917156Z", "modified": "2026-12-07T14:21:33.370634200Z", "authors": ["Astrid Synnøve Nordheim - Høiby", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a263e710a7-3b22c695-4fb2-4a37-98df-c07b18654a44", "url": "https://api.nva.unit.no/publication/01a263e710a7-3b22c695-4fb2-4a37-98df-c07b18654a44", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-11T07:00:17.190583533Z", "modified": "2026-12-11T07:00:24.906736960Z", "authors": ["Fabio Alberto Hernandez Palacio", "Massoudy, Imen"], "institutions": [{"nb": "Institutt for sikkerhet, økonomi og planlegging", "en": "Department of Safety, Economics and Planning"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
 
-## Taleflytbrudd har vel alle? En sammenligning av taleflytbrudd blant norske 4-åringer som stammer, og ikke stammer– En studie med kombinert metodetilnærming.
-Historikk-ID: 9881
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Sarah Berndt, Kari-Anne Bottegård Næss, Linn Stokke Guttormsen
+I byutvikling står utformingen av det fysiske miljøet og menneskers bruk av byen sentralt. Urban Sjøfront i bydel Storhaug med sin beliggenhet i Stavanger, har de siste tiårene gjennomgått en omfattende transformasjon fra havne- og industriområde til å bli en integrert del av Stavanger sentrum. Den pågående transformasjonen har tilført området nyere bebyggelse og nye funksjoner, samtidig som historiske spor fortsatt er synlig gjennom bevarte kulturminner og historisk bebyggelsesstruktur.
 
-Metadata: {"source": "NVA", "id": "01a250343b14-f064c2f8-9c90-4bb2-ab32-bcf7b20cd1d1", "url": "https://api.nva.unit.no/publication/01a250343b14-f064c2f8-9c90-4bb2-ab32-bcf7b20cd1d1", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-07T11:12:10.004177996Z", "modified": "2026-12-07T11:23:55.874871116Z", "authors": ["Sarah Berndt", "Kari-Anne Bottegård Næss", "Linn Stokke Guttormsen"], "institutions": [{"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}, {"nb": "Nasjonalt senter for leseopplæring og leseforsking", "en": "National Centre for Reading Education and Research"}, {"nb": "Institutt for spesialpedagogikk", "en": "Department of Special Needs Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Denne bacheloroppgaven undersøker hvordan det fysiske miljøet i Urban Sjøfront legger til rette for et attraktivt lokalsamfunn, sett i lys av relevante mål og føringer. Dette undersøkes med utgangspunkt i planområdets historiske utvikling, samt gjennom en stedsanalyse av det fysiske miljøet, som suppleres med intervjuer. Det fysiske miljøet undersøkes gjennom fire indikatorer, valgt med utgangspunkt i det teoretiske rammeverket: offentlige rom, funksjoner, tilgjengelighet og sentralitet, samt bebyggelse og arkitektoniske kvaliteter. Stedsanalysen kartlegger hvordan dagens fysiske miljø legger til rette for aktivitet, opphold, bruk og tilgjengelighet. Funnene systematiseres avslutningsvis i en SWOT-analyse, som danner grunnlag for videre diskusjon.
 
-Sammendrag mangler.
+Analysen bygger på en kvalitativ tilnærming, med dokument- og kartanalyse, stedsanalyse og befaring, Swot-analyse og intervjuer som sentrale metoder. Det teoretiske rammeverket tar utgangspunkt i relevant faglitteratur fra Ghel (2007; 2010) og Sim (2019). Kvantitative sekundærdata fra Innbyggerundersøkelsen 2024 (Skaaren & Håskjold, 2024) for Storhaug suppleres med intervjuer gjennomført i Sjøparken, et av de offentlige rommene i planområdet, i forbindelse med en tidligere sosiokulturell analyse for Stavanger kommune. Intervjuene tilfører et brukerperspektiv ved å belyse hvordan området brukes og oppleves.
+
+Målet med oppgaven er å vise hvordan utformingen av det fysiske miljøet kan bidra til et attraktivt lokalsamfunn, sett i lys av relevante mål og føringer. Funnene synliggjør områdets kvaliteter og utfordringer ved det fysiske miljøet, noe som kan bidra til å belyse hvordan Urban Sjøfront kan videreutvikles i tråd med mål og føringer for attraktive lokalsamfunn. 
+
 
 ## Å tolke det utydelige  En kvalitativ studie om helsepersonells erfaringer med tidlig identifisering av psykoseutvikling i kommunale lavterskeltilbud, innen psykisk helse
 Historikk-ID: 10712
@@ -1143,7 +1010,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Attila Nemes, Ahmed, Bilal
 
-Metadata: {"source": "NVA", "id": "01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "url": "https://api.nva.unit.no/publication/01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:49.121769420Z", "modified": "2026-12-10T07:00:13.633540539Z", "authors": ["Attila Nemes", "Ahmed, Bilal"], "institutions": [{"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "url": "https://api.nva.unit.no/publication/01a2599ad561-9f4d994d-9006-4cb0-9f63-1939df283ba3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:49.121769420Z", "modified": "2026-12-11T07:00:17.871027360Z", "authors": ["Attila Nemes", "Ahmed, Bilal"], "institutions": [{"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-08-17
 
@@ -1167,7 +1034,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Vestad, Håvard, Johannessen, Marius Parcon
 
-Metadata: {"source": "NVA", "id": "01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "url": "https://api.nva.unit.no/publication/01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:48.698836297Z", "modified": "2026-12-10T07:00:12.774775291Z", "authors": ["Vestad, Håvard", "Johannessen, Marius Parcon"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "url": "https://api.nva.unit.no/publication/01a2599ad3ba-f862483f-14fc-46d1-a959-9ea742d4eaf0", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-09T07:00:48.698836297Z", "modified": "2026-12-11T07:00:15.525010254Z", "authors": ["Vestad, Håvard", "Johannessen, Marius Parcon"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2029-08-18
 
@@ -1412,8 +1279,8 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Tonje Holt, Kristin Gustavson, Vera Håkonsen Milovanovic, Kristin Louise van der Starre
 
-Metadata: {"source": "NVA", "id": "01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "url": "https://api.nva.unit.no/publication/01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:40.538458930Z", "modified": "2026-12-10T07:00:13.338006006Z", "authors": ["Tonje Holt", "Kristin Gustavson", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "url": "https://api.nva.unit.no/publication/01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:16.160785952Z", "modified": "2026-12-10T07:00:10.936299303Z", "authors": ["Tonje Holt ", "Kristin Gustavson ", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "url": "https://api.nva.unit.no/publication/01a2599ab3da-3befc7b3-8038-45f5-abb3-ac6c90b4299d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:40.538458930Z", "modified": "2026-12-11T07:00:13.280261017Z", "authors": ["Tonje Holt", "Kristin Gustavson", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "url": "https://api.nva.unit.no/publication/01a2599a54a0-5de9c57c-617a-48d7-a320-f6ba64b027ac", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:16.160785952Z", "modified": "2026-12-11T07:00:17.488105434Z", "authors": ["Tonje Holt ", "Kristin Gustavson ", "Vera Håkonsen Milovanovic", "Kristin Louise van der Starre "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2028-10-20
 
@@ -1541,8 +1408,8 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Samantha Marie Harris , Akiah Ottesen Berg, Fasiha Ashraf, Sanarya Firya Peryadi
 
-Metadata: {"source": "NVA", "id": "01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "url": "https://api.nva.unit.no/publication/01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:17.707320782Z", "modified": "2026-12-10T07:00:10.771017256Z", "authors": ["Samantha Marie Harris ", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "url": "https://api.nva.unit.no/publication/01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:12.641495138Z", "modified": "2026-12-10T07:00:10.924982255Z", "authors": ["Samantha Marie Harris", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "url": "https://api.nva.unit.no/publication/01a2599a5aac-0441821e-5840-48ea-928d-8f83baf4cd6b", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:17.707320782Z", "modified": "2026-12-11T07:00:10.577791803Z", "authors": ["Samantha Marie Harris ", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "url": "https://api.nva.unit.no/publication/01a2599a46e2-e6544e8f-d065-4eef-834f-61178dff3c5e", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:12.641495138Z", "modified": "2026-12-11T07:00:16.994574715Z", "authors": ["Samantha Marie Harris", "Akiah Ottesen Berg", "Fasiha Ashraf", "Sanarya Firya Peryadi "], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-10-20
 
@@ -1696,8 +1563,8 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Jan Egil Stubberud, Hanna Lovise Sargénius, Sunniva Haustveit Schumacher, Silje Borgersen Leithe
 
-Metadata: {"source": "NVA", "id": "01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "url": "https://api.nva.unit.no/publication/01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.734393773Z", "modified": "2026-12-10T07:00:14.210399276Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Sunniva Haustveit Schumacher", "Silje Borgersen Leithe"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "url": "https://api.nva.unit.no/publication/01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.570725580Z", "modified": "2026-12-10T07:00:10.726885309Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Silje Borgersen Leithe", "Sunniva Haustveit Schumacher"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "url": "https://api.nva.unit.no/publication/01a2599a52f6-a331c3cf-8e05-4325-bab1-85f9b3b005a7", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.734393773Z", "modified": "2026-12-11T07:00:17.464739253Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Sunniva Haustveit Schumacher", "Silje Borgersen Leithe"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "url": "https://api.nva.unit.no/publication/01a2599a5252-0c9d9ee1-8b15-48b2-846b-d76449155a90", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-09T07:00:15.570725580Z", "modified": "2026-12-11T07:00:15.013706855Z", "authors": ["Jan Egil Stubberud", "Hanna Lovise Sargénius", "Silje Borgersen Leithe", "Sunniva Haustveit Schumacher"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-10-20
 
@@ -1851,3 +1718,35 @@ Forfattere: Marit Berntzen, Zena Kazmouz, Khadija Batool Mukhtar, Jon Sletteberg
 Metadata: {"source": "NVA", "id": "01a25fa7cdcf-d4e5d5f2-438a-4584-89ac-e7d28fe6af07", "url": "https://api.nva.unit.no/publication/01a25fa7cdcf-d4e5d5f2-438a-4584-89ac-e7d28fe6af07", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-10T11:12:42.447442482Z", "modified": "2026-12-10T11:17:37.469057290Z", "authors": ["Marit Berntzen", "Zena Kazmouz", "Khadija Batool Mukhtar", "Jon Sletteberg", "Róża Richter", "Luke Devon Kershaw", "Selina Raveendran", "Isabella Nauni", "Anja Fog Heen"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## Lakselus (Lepeophtheirus salmonis) sin evne til osmoregulering og lokalisering av ioneregulerende organ
+Historikk-ID: 13530
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Thea Hagen Lervik
+
+Metadata: {"source": "NVA", "id": "01a264d55fd0-0c8c2893-81dc-4141-97b2-2fa1bc135c5f", "url": "https://api.nva.unit.no/publication/01a264d55fd0-0c8c2893-81dc-4141-97b2-2fa1bc135c5f", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-11T11:20:35.024877504Z", "modified": "2026-12-11T11:20:50.664785481Z", "authors": ["Thea Hagen Lervik"], "institutions": [{"nb": "Institutt for biovitenskap (BIO)", "en": "Department of Biological Sciences (BIO)"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Elevers opplevd motivasjon og mestring i toppidrett og breddeidrett i videregående skole
+Historikk-ID: 13727
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Klevengen, Stine Lyse
+
+Metadata: {"source": "NVA", "id": "01a263e71844-bd26511c-7d16-4ecf-a821-2accd3e940a5", "url": "https://api.nva.unit.no/publication/01a263e71844-bd26511c-7d16-4ecf-a821-2accd3e940a5", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-11T07:00:19.139775091Z", "modified": "2026-12-11T07:00:27.529917586Z", "authors": ["Klevengen, Stine Lyse"], "institutions": [{"nb": "Institutt for folkehelse- og idrettsvitenskap", "en": "Department of Public Health and Sport Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Sammendrag
+
+Hensikten med denne kvalitative studien er å belyse opplevelsen av motivasjon og mestring i toppidrett og breddeidrett, og hvilke forhold elevene beskriver som betydningsfulle.
+
+Datainnsamlingen er gjennomført ved semistrukturerte intervjuer av 9 elever fra en videregående skole, hvor 6 av elevene hadde breddeidrett og 3 av elevene hadde toppidrett. Dataene er analysert ved hjelp av tematisk analyse og resultatene har blitt diskutert i lys av det teoretiske rammeverket for studien, som innebærer motivasjon og mestring. Selvbestemmelsesteorien og teorien om mestringsforventning står for det teoretiske rammeverket.
+
+Mine funn viser at mestring er betydningsfullt for flere av elevene når det kommer til hvordan det påvirker motivasjonen. Elevenes egne ferdigheter kan påvirke hvordan de sammenligner seg med andre, og det kan oppleves både positivt og negativt. Det sosiale miljøet og relasjoner beskrives som betydningsfulle. Relasjoner til lærer og medelever kan påvirke trivsel og trygghet. Innholdet i undervisningen og organiseringen kan ha betydning for elevene. Variasjon og medbestemmelse er forhold som påvirker motivasjonen, hvor elevene har ulike ønsker og behov.
+
+Samlet sett viser funnene at elevene opplever motivasjon og mestring på ulike måter, og at det er flere forhold i undervisningen som kan påvirke disse opplevelsene. Dette viser at lærerens rolle er betydningsfull når det kommer til å ta hensyn til elevenes ulike behov og forutsetninger.
+
