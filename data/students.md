@@ -1,131 +1,131 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-13T19:55:34.881741+00:00
+Innhentet: 2026-12-14T22:37:48.354380+00:00
 
 ```json
 {
-  "collected_at": "2026-12-13T19:55:34.881741+00:00",
-  "period_start": "2026-12-10",
-  "period_end": "2026-12-13",
+  "collected_at": "2026-12-14T22:37:48.354380+00:00",
+  "period_start": "2026-12-11",
+  "period_end": "2026-12-14",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1024,
-      "unique_downloaded": 1024,
+      "reported": 1259,
+      "unique_downloaded": 1259,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1954,
-      "unique_downloaded": 1954,
+      "reported": 2103,
+      "unique_downloaded": 2103,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 1064,
-      "unique_downloaded": 1064,
+      "reported": 1306,
+      "unique_downloaded": 1306,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 262,
-      "unique_downloaded": 262,
+      "reported": 184,
+      "unique_downloaded": 184,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 4304,
-  "matched_existing_or_duplicate": 4173,
+  "source_records": 4852,
+  "matched_existing_or_duplicate": 4032,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2153,
-  "new_history_ids": 131,
+  "unique_in_batch": 2214,
+  "new_history_ids": 819,
   "categories": {
-    "A_new_research": 279,
-    "B_newly_registered": 477,
-    "C_student_works": 15,
-    "D_archive": 1382
+    "A_new_research": 216,
+    "B_newly_registered": 549,
+    "C_student_works": 12,
+    "D_archive": 1437
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 638,
-    "Ikke prioritert publikasjonstype": 711,
-    "Eldre studentarbeid": 33
+    "Eldre arbeid eller metadataoppdatering": 599,
+    "Ikke prioritert publikasjonstype": 813,
+    "Eldre studentarbeid": 25
   },
   "publication_types": {
-    "article": 197,
-    "dataset": 10,
-    "ReportResearch": 117,
-    "data-paper": 1,
-    "AcademicArticle": 706,
-    "book-chapter": 3,
-    "ProfessionalArticle": 40,
-    "ReportBasic": 21,
-    "preprint": 27,
-    "report": 5,
-    "review": 6,
+    "article": 154,
+    "DegreePhd": 44,
+    "dataset": 11,
+    "preprint": 13,
+    "ReportResearch": 108,
+    "AcademicArticle": 751,
+    "ProfessionalArticle": 26,
+    "ReportBasic": 25,
+    "AcademicLiteratureReview": 16,
+    "AcademicMonograph": 21,
+    "report": 3,
     "dissertation": 1,
     "software": 3,
+    "review": 4,
     "other": 3,
-    "DegreePhd": 39,
+    "conference-paper": 3,
+    "reference-entry": 3,
     "ReportWorkingPaper": 6,
-    "reference-entry": 4,
-    "ChapterInReport": 1,
-    "AcademicMonograph": 9,
-    "conference-paper": 5,
-    "ReportPolicy": 9,
+    "AcademicChapter": 89,
+    "BookAnthology": 40,
+    "ReportPolicy": 8,
     "NonFictionMonograph": 1,
-    "BookAnthology": 26,
-    "AcademicChapter": 84,
-    "NonFictionChapter": 7,
-    "AcademicLiteratureReview": 51,
-    "DataSet": 3,
-    "ConferenceLecture": 204,
+    "NonFictionChapter": 8,
+    "book-chapter": 2,
+    "ChapterInReport": 1,
     "ChapterConferenceAbstract": 6,
+    "ConferenceLecture": 233,
     "ArtisticDegreePhd": 1,
-    "DegreeMaster": 46,
+    "DataSet": 9,
+    "CaseReport": 1,
+    "DegreeMaster": 35,
     "DegreeBachelor": 2,
-    "Lecture": 134,
-    "ConferencePoster": 29,
-    "MediaInterview": 68,
-    "OtherArtisticOutput": 1,
-    "MediaFeatureArticle": 45,
-    "OtherPresentation": 67,
-    "ConferenceReport": 5,
-    "MediaBlogPost": 32,
-    "ConferenceAbstract": 3,
-    "MediaPodcast": 17,
-    "PopularScienceArticle": 18,
-    "MediaReaderOpinion": 9,
-    "MovingPicture": 6,
-    "conference-abstract": 2,
-    "editorial": 2,
-    "Encyclopedia": 4,
-    "MusicPerformance": 14,
-    "JournalLetter": 15,
-    "supplementary-materials": 1,
+    "OtherPresentation": 82,
+    "MediaInterview": 74,
+    "MediaFeatureArticle": 43,
+    "PopularScienceArticle": 27,
+    "MediaBlogPost": 25,
+    "Lecture": 177,
+    "ConferencePoster": 33,
+    "ExhibitionCatalog": 4,
+    "MediaPodcast": 16,
     "Textbook": 2,
-    "ExhibitionProduction": 3,
-    "JournalLeader": 8,
-    "JournalReview": 1,
-    "TextbookChapter": 4,
-    "ExhibitionCatalogChapter": 2,
-    "ExhibitionCatalog": 1,
-    "StudyProtocol": 1,
-    "PopularScienceChapter": 1,
-    "MediaParticipationInRadioOrTv": 7,
+    "MovingPicture": 5,
+    "conference-abstract": 2,
+    "editorial": 1,
+    "MediaReaderOpinion": 9,
+    "ConferenceReport": 5,
+    "ExhibitionProduction": 5,
+    "AcademicCommentary": 2,
+    "JournalReview": 9,
+    "ConferenceAbstract": 3,
+    "MusicPerformance": 10,
+    "JournalIssue": 1,
+    "JournalLetter": 10,
+    "MediaParticipationInRadioOrTv": 17,
+    "TextbookChapter": 3,
     "ReportBookOfAbstract": 1,
-    "VisualArts": 2,
-    "erratum": 2,
-    "peer-review": 1,
-    "PerformingArts": 1
+    "VisualArts": 3,
+    "JournalLeader": 6,
+    "erratum": 1,
+    "PerformingArts": 2,
+    "Introduction": 1,
+    "Encyclopedia": 1,
+    "StudyProtocol": 1,
+    "EncyclopediaChapter": 1,
+    "PopularScienceMonograph": 1
   },
-  "research_candidates": 756,
-  "student_candidates": 15,
-  "research_candidates_without_abstract": 270,
+  "research_candidates": 765,
+  "student_candidates": 12,
+  "research_candidates_without_abstract": 295,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -157,62 +157,6 @@ en LSMO/LN-dobbeltlagsstruktur, og til slutt, ved tilføyelse av et silisiumsubs
  
 
 Til slutt demonstrerer en magnetfeltsveiping fra 20 mT til 1 T den kontinuerlige feltinnstill- barheten til koblingen, der det øvre og nedre gapet vokser til henholdsvis ~1 GHz og ~ 0, 3 GHz. De resulterende gapstørrelsene er sammenlignbare med dem som er rapportert eksperi- mentelt for LSMO-baserte systemer ved tilsvarende felt, og etablerer et prediktivt rammeverk for magnetoelastisk kobling i LSMO og et grunnlag for videre utvikling av magnetoelastiske magnoniske enheter. 
-
-## Dynamic Modelling of Trip Transients in Parallel Compressors
-Historikk-ID: 12812
-Kategori: C – Studentarbeid
-Nøkkelordscore: 3
-Type: DegreeMaster
-Forfattere: Bakken, Lars Eirik, Pronk, Ola Ilseth, Emaus, Tom
-
-Metadata: {"source": "NVA", "id": "01a25ec0ad16-2428ccbc-c94f-46a2-9b96-ac04cdfa4567", "url": "https://api.nva.unit.no/publication/01a25ec0ad16-2428ccbc-c94f-46a2-9b96-ac04cdfa4567", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-10T07:00:15.253276505Z", "modified": "2026-12-10T07:00:29.576409242Z", "authors": ["Bakken, Lars Eirik", "Pronk, Ola Ilseth", "Emaus, Tom"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Transient kompressoroppførsel under driver trip-hendelser representerer en kritisk operasjonell utfordring i industrielle gasskompressorsystemer. Under en trip-hendelse kan rask nedbremsing av kompressoren føre operasjonspunktet mot surge, noe som kan gi ustabil drift og mekanisk belastning. Problemet blir ytterligere komplisert i parallelle kompressorsystemer, hvor kompressorene samhandler dynamisk gjennom et felles prosessystem. Redusert kompressorytelse som følge av degradering kompliserer disse transientene ytterligere ved å redusere kompressorens stabilitetsmarginer. På grunn av kostnader og operasjonelle begrensninger knyttet til industrielle trip-forsøk, representerer dynamisk digital modellering et attraktivt alternativ for å undersøke slik oppførsel.
-
-Denne oppgaven undersøker hvordan redusert kompressorytelse og parallelloperasjon påvirker transient stabilitet under driver trip-hendelser, samt hvordan ulike risikoreduserende tiltak kan påvirke resultatene. Det ble utviklet en dynamisk digital kompressormodell i Aspen HYSYS som representerer et industrielt kompressorsystem. Kompressordegradering ble representert gjennom modifiserte kompressorkarakteristikker med redusert evne til å produsere polytropisk løftehøyde, mens parallelloperasjon ble etablert ved å koble to kompressorsystemer til felles suksjons- og discharge-headere. Modellen ble validert mot tilgjengelige referansedata for både steady-state og transient drift.
-
-Det ble gjennomført en strukturert simuleringskampanje for friske og degraderte kompressorer i både singel- og parallellkonfigurasjoner. Time-to-surge (TTS) ble benyttet som hovedparameter for stabilitet. Resultatene viser at kompressordegradering reduserer transient stabilitet betydelig ved å flytte operasjonspunktet nærmere surge. Parallelldrift med én degradert og én frisk kompressor reduserte stabiliteten ytterligere som følge av økt systemmotstand og ulike kompressorkarakteristikker.
-
-Tre risikoreduserende tiltak ble undersøkt. Modifikasjoner av hot gas bypass-systemet hadde liten påvirkning på TTS, ettersom transienten utviklet seg raskere enn ventilresponsen. Lastfordeling gjennom differensiell hastighetskontroll økte TTS betydelig for den degraderte kompressoren, men reduserte samtidig stabiliteten til den friske kompressoren. Preventiv anti-surge-resirkulasjon forbedret stabiliteten for begge kompressorene, men på bekostning av redusert prosesseffektivitet og mindre kontroll over total flow gjennom anlegget.
-
-Resultatene demonstrerer hvordan dynamiske digitale kompressormodeller kan brukes til å undersøke transient kompressorstabilitet under driftsforhold som er vanskelige å gjenskape eksperimentelt. Arbeidet fremhever videre betydningen av kompressortilstand og driftsstrategi for transient stabilitet i parallelle kompressorsystemer.
-
-
-## Compressor System Transients
-Historikk-ID: 12811
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Bakken, Lars Erik, Pronk, Ola Ilseth, Birkeland, Kristian Norum, Svalgaard, Peter Bech
-
-Metadata: {"source": "NVA", "id": "01a25ec0af74-ff3adb04-f0e7-4b99-95d6-ec55f0a1ffeb", "url": "https://api.nva.unit.no/publication/01a25ec0af74-ff3adb04-f0e7-4b99-95d6-ec55f0a1ffeb", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-10T07:00:15.860323623Z", "modified": "2026-12-10T07:00:27.131087055Z", "authors": ["Bakken, Lars Erik", "Pronk, Ola Ilseth", "Birkeland, Kristian Norum", "Svalgaard, Peter Bech"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-I transportsystemer for naturgass benyttes ofte sentrifugalkompressorer koblet i serie. Forebygging av surge er nødvendig for å unngå skader på materiell og sikre pålitelig drift under transiente forløp.
-Mens den dynamiske oppførselen til enkeltkompressorer under en nødnedkjøring (ESD) er grundig studert i litteraturen finnes det begrenset dokumentasjon om interaksjonen mellom kompressorer i serie, spesielt når kompressorens ytelse er degradert.
-
-Denne oppgaven utvikler en dynamisk modell av sentrifugalkompressorer i serie ved bruk av Aspen HYSYS Dynamics. Basert på offentlig tilgjengelig data av eksportanlegget på Kollsnes er en representativ modell av en enkeltkompressor opprettet. Videre ble modellen validert mot referanse ESD-studier på anlegget. Deretter ble den validerte modellen utvidet til et oppsett med to kompressorer i serie, inkludert separate hot gas bypass og anti-surge systemer. Modellen ble brukt til å undersøke interaksjonen ved trip av begge kompressorene samtidig, samt ved trip av én av kompressorene. I tillegg ble det undersøkt hvordan volumet imellom kompressorene påvirker den transiente oppførselen.
-
-Resultatene viser begrenset interaksjon mellom enhetene når man tripper begge kompressorene samtidig, ettersom HGBV systemene raskt isolerer kompressorene og etablerer drift i full resirkulasjon. I motsetning vil trip av kun én kompressor tvinge den gjenværende kompressoren i surge dersom dens sikkerhetssystemer ikke blir aktivert. De underliggende mekanismene er ulike om man tripper kompressoren oppstrøms eller nedstrøms, men i begge tilfeller skyldes den ustabile driften trykkendring i mellomvolumet. Trykkendringen resulterer i et økt trykkforhold over kompressoren som ikke trippes. En lineær sammenheng ble identifisert mellom tiden til surge (TTS) og størrelsen på volumet imellom kompressorene. Videre, medførte en forverring i kompressorytelse til redusert stabilitet av den individuelle enheten. 
-
-Basert på resultatene fra simuleringen er det gitt forslag til design av kompressorer i serie. Funnene viser at beskyttelsessystemene bør aktiveres samtidig for begge enhetene etter en trip. Dette gjelder uansett hvilken kompressor som trippes for å unngå surge.
-
-## Compressor System Transients
-Historikk-ID: 12813
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Lars Eirik Bakken, Ola Ilseth Pronk, Svalgaard, Peter Bech, Birkeland, Kristian Norum
-
-Metadata: {"source": "NVA", "id": "01a25ec0aba7-21d73a67-8806-4bb9-90c0-c41e4608428b", "url": "https://api.nva.unit.no/publication/01a25ec0aba7-21d73a67-8806-4bb9-90c0-c41e4608428b", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-10T07:00:14.886467782Z", "modified": "2026-12-10T07:00:26.861423914Z", "authors": ["Lars Eirik Bakken", "Ola Ilseth Pronk", "Svalgaard, Peter Bech", "Birkeland, Kristian Norum"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-I transportsystemer for naturgass benyttes ofte sentrifugalkompressorer koblet i serie. Forebygging av surge er nødvendig for å unngå skader på materiell og sikre pålitelig drift under transiente forløp.
-Mens den dynamiske oppførselen til enkeltkompressorer under en nødnedkjøring (ESD) er grundig studert i litteraturen finnes det begrenset dokumentasjon om interaksjonen mellom kompressorer i serie, spesielt når kompressorens ytelse er degradert.
-
-Denne oppgaven utvikler en dynamisk modell av sentrifugalkompressorer i serie ved bruk av Aspen HYSYS Dynamics. Basert på offentlig tilgjengelig data av eksportanlegget på Kollsnes er en representativ modell av en enkeltkompressor opprettet. Videre ble modellen validert mot referanse ESD-studier på anlegget. Deretter ble den validerte modellen utvidet til et oppsett med to kompressorer i serie, inkludert separate hot gas bypass og anti-surge systemer. Modellen ble brukt til å undersøke interaksjonen ved trip av begge kompressorene samtidig, samt ved trip av én av kompressorene. I tillegg ble det undersøkt hvordan volumet imellom kompressorene påvirker den transiente oppførselen.
-
-Resultatene viser begrenset interaksjon mellom enhetene når man tripper begge kompressorene samtidig, ettersom HGBV systemene raskt isolerer kompressorene og etablerer drift i full resirkulasjon. I motsetning vil trip av kun én kompressor tvinge den gjenværende kompressoren i surge dersom dens sikkerhetssystemer ikke blir aktivert. De underliggende mekanismene er ulike om man tripper kompressoren oppstrøms eller nedstrøms, men i begge tilfeller skyldes den ustabile driften trykkendring i mellomvolumet. Trykkendringen resulterer i et økt trykkforhold over kompressoren som ikke trippes. En lineær sammenheng ble identifisert mellom tiden til surge (TTS) og størrelsen på volumet imellom kompressorene. Videre, medførte en forverring i kompressorytelse til redusert stabilitet av den individuelle enheten. 
-
-Basert på resultatene fra simuleringen er det gitt forslag til design av kompressorer i serie. Funnene viser at beskyttelsessystemene bør aktiveres samtidig for begge enhetene etter en trip. Dette gjelder uansett hvilken kompressor som trippes for å unngå surge.
 
 ## Hvordan kombinere fleksibilitet, skalering og lokal verdiskaping i datasenterprosjekter – en kontraktsstrategisk tilnærming for Green Horizon AS
 Historikk-ID: 13726
@@ -285,27 +229,22 @@ Konklusjon: GA-gruppen hadde et høyere observert opioidforbruk og høyere smert
 Nøkkelord: total kneprotese, postoperativ smerte, opioider, orale morfinekvivalenter, spinalanestesi, generell anestesi, registerstudie
 
 
-## Etablering av en in-vitro smittemodell for lakseluslarver (Lepeophtheirus salmonis)
-Historikk-ID: 12666
+## Frå frustrasjon til forståing - Barneboka Sitronlimonaden som inngang til litterære samtalar i eit fleirkulturelt klasserom
+Historikk-ID: 15070
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Lars Martin Breivik
+Forfattere: Hennig, Åsmund., Olsen, Åse.
 
-Metadata: {"source": "NVA", "id": "01a25faeaae1-036e1264-9c4a-494d-a7f2-e81f2c288cb6", "url": "https://api.nva.unit.no/publication/01a25faeaae1-036e1264-9c4a-494d-a7f2-e81f2c288cb6", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-10T11:20:12.257352001Z", "modified": "2026-12-10T11:20:24.755523396Z", "authors": ["Lars Martin Breivik"], "institutions": [{"nb": "Institutt for biovitenskap (BIO)", "en": "Department of Biological Sciences (BIO)"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2735a0bfe-1ada4c80-ec65-4ed4-8788-af792f4b4619", "url": "https://api.nva.unit.no/publication/01a2735a0bfe-1ada4c80-ec65-4ed4-8788-af792f4b4619", "publication_date": {"month": "06", "year": "2025", "type": "PublicationDate", "day": "02"}, "created": "2026-12-14T07:00:10.878367638Z", "modified": "2026-12-14T07:00:16.994048465Z", "authors": ["Hennig, Åsmund.", "Olsen, Åse."], "institutions": [{"nb": "Inst. for grunnskolelærerutdanning, idrett og spesialpedagogikk", "en": "Department of Education and Sports Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
+Oppgåva vil i all hovudsak vektlegga utfordringar knytt til elevar som lever i krysskulturelle miljø i Noreg, der skulen og heimen kan ha ulike verdiar, språk og normer. Tematikken tek utgangspunkt i eigne erfaringar frå skulekvardagen og problemstillingar som blir tematiserte i barneboka Sitronlimonaden (2010) skriven av Hilde Henriksen & Helena Ohlsson. Boka skildrar korleis det kan vere for barn å vekse opp mellom to kulturar, der dei verken kjenner seg heilt heime i den eine eller den andre kulturen. Problemstillinga for oppgåva vil undersøkja korleis litterære samtalar med barneboka kan bidra til danning hjå elevar på fjerde trinn.
 
-## Pneumosepsis - Raskere overgang fra intravenøs til peroral antibiotika
-Historikk-ID: 12669
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Marit Berntzen, Zena Kazmouz, Khadija Batool Mukhtar, Jon Sletteberg, Róża Richter, Luke Devon Kershaw, Selina Raveendran, Isabella Nauni, Anja Fog Heen
+Målet er å undersøkje korleis slike samtalar kan bidra til å fremje forståing, aksept og danning blant både barn og vaksne. Samstundes å utforske korleis litteraturen kan opna opp handtering av det kulturelle krysspresset ein står ovanfor, i tillegg skape eit meir inkluderande klasse og  skulemiljø.
 
-Metadata: {"source": "NVA", "id": "01a25fa7cdcf-d4e5d5f2-438a-4584-89ac-e7d28fe6af07", "url": "https://api.nva.unit.no/publication/01a25fa7cdcf-d4e5d5f2-438a-4584-89ac-e7d28fe6af07", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-10T11:12:42.447442482Z", "modified": "2026-12-10T11:17:37.469057290Z", "authors": ["Marit Berntzen", "Zena Kazmouz", "Khadija Batool Mukhtar", "Jon Sletteberg", "Róża Richter", "Luke Devon Kershaw", "Selina Raveendran", "Isabella Nauni", "Anja Fog Heen"], "institutions": [{"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Det medisinske fakultet", "en": "Faculty of Medicine"}, {"nb": "Avdeling for helseledelse og helseøkonomi", "en": "Department of Health Management and Health Economics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+For å svara på problemstillinga vil eg ta utgangspunkt i relevante teoretiske perspektiv. Sentralt i dette arbeidet står Gert Biestas teoriar om danning, fleirkulturellitet av Helle Rørbech, Åsmund Henning & Kristin Eriksen om litterære samtalar, samt prinsippa frå læreplanverket frå 2020 knytt til læring, utvikling og danning. Vidare, vil oppgåva også undersøkje metodar for gjennomføring av litterære samtalar i eit fleirkulturelt klasserom, med fokus på både moglegheiter og utfordringar.
 
-Sammendrag mangler.
+
 
 ## Lakselus (Lepeophtheirus salmonis) sin evne til osmoregulering og lokalisering av ioneregulerende organ
 Historikk-ID: 13530
@@ -357,7 +296,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Føyen, Sjur, Hågensen, Espen Solberg, Jenssen, Christoffer Strugstad
 
-Metadata: {"source": "NVA", "id": "01a26e33cfa2-f1f79d14-d249-44ab-849b-99a620c552f9", "url": "https://api.nva.unit.no/publication/01a26e33cfa2-f1f79d14-d249-44ab-849b-99a620c552f9", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-13T07:00:18.968030439Z", "modified": "2026-12-13T07:00:25.202022685Z", "authors": ["Føyen, Sjur", "Hågensen, Espen Solberg", "Jenssen, Christoffer Strugstad"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a26e33cfa2-f1f79d14-d249-44ab-849b-99a620c552f9", "url": "https://api.nva.unit.no/publication/01a26e33cfa2-f1f79d14-d249-44ab-849b-99a620c552f9", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-13T07:00:18.968030439Z", "modified": "2026-12-14T07:00:09.889279909Z", "authors": ["Føyen, Sjur", "Hågensen, Espen Solberg", "Jenssen, Christoffer Strugstad"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2029-06-15
 
@@ -369,5 +308,16 @@ Type: DegreeBachelor
 Forfattere: Lewandowska, Daria
 
 Metadata: {"source": "NVA", "id": "01a26e33c845-c946535c-f252-4e35-9522-b6b4684914aa", "url": "https://api.nva.unit.no/publication/01a26e33c845-c946535c-f252-4e35-9522-b6b4684914aa", "publication_date": {"month": "04", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-13T07:00:17.092965334Z", "modified": "2026-12-13T07:00:23.725648767Z", "authors": ["Lewandowska, Daria"], "institutions": [{"nb": "Institutt for statsvitenskap og ledelsesfag", "en": "Department of Political Science and Management"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Advances in biomaterials employing nano-hydroxyapatite for bone regeneration: A literature study
+Historikk-ID: 14536
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Samuele Narcisi, Ben Jeffrey Benert, Mihaela Roxana Cimpan
+
+Metadata: {"source": "NVA", "id": "01a27571ce1e-a44871ac-24b2-4ce5-8c9e-f4dfaef38e61", "url": "https://api.nva.unit.no/publication/01a27571ce1e-a44871ac-24b2-4ce5-8c9e-f4dfaef38e61", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-14T16:45:22.320553629Z", "modified": "2026-12-14T16:49:58.313255147Z", "authors": ["Samuele Narcisi", "Ben Jeffrey Benert", "Mihaela Roxana Cimpan"], "institutions": [{"nb": "Forskning IKO"}, {"nb": "Institutt for klinisk odontologi", "en": "Department of Clinical Dentistry"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
