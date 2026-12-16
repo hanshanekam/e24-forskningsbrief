@@ -1,139 +1,168 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-16T01:10:22.913908+00:00
+Innhentet: 2026-12-16T15:57:59.975662+00:00
 
 ```json
 {
-  "collected_at": "2026-12-16T01:10:22.913908+00:00",
+  "collected_at": "2026-12-16T15:57:59.975662+00:00",
   "period_start": "2026-12-13",
   "period_end": "2026-12-16",
-  "complete_collection": true,
+  "complete_collection": false,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1305,
-      "unique_downloaded": 1305,
-      "missing_vs_reported": 0,
-      "complete": true,
+      "reported": 1866,
+      "unique_downloaded": 1865,
+      "missing_vs_reported": 1,
+      "complete": false,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1993,
-      "unique_downloaded": 1993,
+      "reported": 2828,
+      "unique_downloaded": 2828,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 1357,
-      "unique_downloaded": 1357,
+      "reported": 1928,
+      "unique_downloaded": 1928,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 122,
-      "unique_downloaded": 122,
+      "reported": 281,
+      "unique_downloaded": 281,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 4777,
-  "matched_existing_or_duplicate": 3941,
+  "source_records": 6902,
+  "matched_existing_or_duplicate": 6062,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2053,
-  "new_history_ids": 836,
+  "unique_in_batch": 2987,
+  "new_history_ids": 840,
   "categories": {
-    "A_new_research": 144,
-    "B_newly_registered": 570,
-    "C_student_works": 21,
-    "D_archive": 1318
+    "A_new_research": 325,
+    "B_newly_registered": 832,
+    "C_student_works": 35,
+    "D_archive": 1795
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 521,
-    "Ikke prioritert publikasjonstype": 764,
-    "Eldre studentarbeid": 33
+    "Eldre arbeid eller metadataoppdatering": 694,
+    "Ikke prioritert publikasjonstype": 1063,
+    "Eldre studentarbeid": 38
   },
   "publication_types": {
-    "AcademicArticle": 727,
-    "DegreePhd": 42,
-    "book": 2,
-    "article": 102,
-    "dataset": 10,
-    "preprint": 15,
-    "ReportResearch": 81,
-    "book-chapter": 7,
-    "report": 1,
-    "AcademicChapter": 93,
-    "software": 2,
+    "article": 208,
+    "AcademicArticle": 1006,
+    "ReportWorkingPaper": 9,
+    "DegreePhd": 50,
+    "ReportResearch": 147,
+    "book": 5,
+    "preprint": 36,
+    "dataset": 22,
+    "book-chapter": 8,
+    "report": 3,
+    "AcademicChapter": 112,
+    "software": 11,
+    "ProfessionalArticle": 39,
     "conference-paper": 2,
-    "BookAnthology": 33,
+    "BookAnthology": 42,
     "NonFictionMonograph": 4,
-    "other": 7,
-    "ReportWorkingPaper": 5,
-    "ReportBasic": 14,
-    "ProfessionalArticle": 24,
-    "AcademicLiteratureReview": 18,
-    "AcademicMonograph": 18,
-    "NonFictionChapter": 9,
+    "editorial": 2,
+    "other": 10,
+    "review": 1,
+    "AcademicMonograph": 19,
+    "ReportBasic": 15,
+    "AcademicLiteratureReview": 59,
+    "NonFictionChapter": 16,
+    "ConferenceLecture": 254,
     "ArtisticDegreePhd": 1,
     "DataSet": 8,
     "CaseReport": 1,
-    "SoftwareSourceCode": 5,
-    "DegreeMaster": 53,
+    "SoftwareSourceCode": 7,
+    "ArtisticDesign": 2,
+    "ReportPolicy": 3,
+    "DegreeMaster": 72,
     "DegreeBachelor": 1,
-    "OtherPresentation": 75,
-    "ConferencePoster": 28,
-    "ConferenceLecture": 180,
-    "Lecture": 177,
-    "PopularScienceArticle": 29,
-    "ReportPolicy": 1,
-    "MediaInterview": 82,
+    "OtherPresentation": 102,
+    "Lecture": 256,
+    "ConferencePoster": 43,
+    "MediaPodcast": 12,
+    "PopularScienceArticle": 34,
+    "MediaInterview": 114,
     "ExhibitionCatalog": 6,
     "Introduction": 3,
-    "Textbook": 3,
-    "MediaBlogPost": 14,
+    "MediaBlogPost": 17,
+    "Textbook": 8,
     "PopularScienceMonograph": 4,
-    "MediaFeatureArticle": 42,
-    "MediaParticipationInRadioOrTv": 42,
-    "supplementary-materials": 1,
-    "editorial": 1,
-    "MediaReaderOpinion": 6,
-    "VisualArts": 5,
-    "MediaPodcast": 7,
+    "MediaFeatureArticle": 51,
+    "MediaParticipationInRadioOrTv": 48,
+    "supplementary-materials": 2,
+    "MusicPerformance": 15,
+    "JournalReview": 23,
+    "MediaReaderOpinion": 11,
+    "VisualArts": 6,
     "ConferenceReport": 3,
-    "ExhibitionProduction": 5,
-    "AcademicCommentary": 2,
-    "JournalReview": 13,
-    "ConferenceAbstract": 4,
-    "MusicPerformance": 7,
+    "ExhibitionProduction": 6,
+    "AcademicCommentary": 3,
+    "ConferenceAbstract": 7,
+    "JournalLeader": 3,
+    "TextbookChapter": 3,
+    "erratum": 2,
     "StudyProtocol": 2,
     "JournalIssue": 2,
     "PopularScienceChapter": 2,
-    "JournalLetter": 4,
-    "MovingPicture": 4,
+    "JournalLetter": 7,
+    "MovingPicture": 5,
     "PerformingArts": 3,
     "Encyclopedia": 1,
-    "JournalLeader": 3,
     "EncyclopediaChapter": 4,
     "ReportBookOfAbstract": 1,
-    "TextbookChapter": 1,
-    "book-review": 1
+    "book-review": 2,
+    "conference-abstract": 1
   },
-  "research_candidates": 714,
-  "student_candidates": 21,
-  "research_candidates_without_abstract": 328,
+  "research_candidates": 1157,
+  "student_candidates": 35,
+  "research_candidates_without_abstract": 495,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
 ```
+
+ADVARSEL: Innhentingen er ikke bekreftet komplett.
 
 Nøkkelordscore er ikke en journalistisk vurdering.
 Ingen kandidater er fjernet på grunn av lav score.
 Tidligere innhentet betyr ikke journalistisk vurdert.
 
 # Kategori C
+
+## Arbeidsmiljø, sykefravær og lederens rolle
+Historikk-ID: 16646
+Kategori: C – Studentarbeid
+Nøkkelordscore: 17
+Type: DegreeMaster
+Forfattere: Ann-Torill Tørrisplass, Knezevic, Marena
+
+Metadata: {"source": "NVA", "id": "01a27dd7c4c8-e7a2d237-4428-461c-8d07-5fe162358c7b", "url": "https://api.nva.unit.no/publication/01a27dd7c4c8-e7a2d237-4428-461c-8d07-5fe162358c7b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-16T07:53:42.344142202Z", "modified": "2026-12-16T07:53:48.486369725Z", "authors": ["Ann-Torill Tørrisplass", "Knezevic, Marena"], "institutions": [{"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Temaet for denne masteroppgaven er lederes rolle i oppfølging av langtidssykefravær og deres erfaringer med arbeidsmiljø og sykefravær. Dette er svært relevant sett i lys av «Arbeidslinja» (Sosialdepartementet, 1992) som et sentralt prinsipp i norsk arbeids- og velferdspolitikk om at flest mulig skal være i arbeid for å forsørge seg selv. Samtidig innebærer prinsippet tilrettelegging ved redusert arbeidsevne som har betydning for inkludering, tilknytting og for å hindre frafall fra arbeidslivet. Faglig interesse om å forebygge utstøting fra arbeidslivet har vært utgangspunkt for valg av tema hvor jeg har forsket på sammenhengen mellom arbeidsmiljø, sykefravær og lederens rolle.
+
+Gjennom denne empiriske studien søker forfatteren å skape kunnskap om lederens rolle knyttet til langtidsfravær. Ved analyse av intervjuer med seks ledere i ulik alder fra en organisasjon i Oslo kommune søker forfatteren å undersøke hvordan informantene ser på arbeidsmiljø og sykefravær, samt hvordan de følger opp ansatte som er langtidssykemeldte.
+
+Analyse av intervjuer ga dybdekunnskap om opplevde sammenhenger mellom arbeidsmiljø, sykefravær og ledelse. Hovedfunn i studien viser at lederne har en avgjørende rolle i arbeidet med å legge til rette for at ansatte kommer tilbake til jobb etter lengre sykefravær. Dette stiller krav til ledere om ny kunnskap og kompetanse for å få til gode handlingsplaner og vellykkede oppfølginger. Funnene mine analyseres i lys av relevant ledelsesteori som blant annet positivt lederskap (Johannessen & Olsen, 2008) og relasjonsledelse (Spurkeland, 2017).
+
+Sentrale elementer fra teoriene om arbeidsmiljø fra Hammer, Nytrø og Saksvik (1998) og Einarsen og Skogstad (2011) og forskning fra Statens arbeidsmiljøinstitutt (STAMI, u.å.), og sykefravær fra Ose (2016), Knardahl et al. (2016) og Nasjonal overvåking av arbeidsmiljø og -helse (NOA, u. å.) oppleves å ha stor verdi både for organisasjonens arbeid med arbeidsmiljø, sykefravær og ledelse. Råd og anbefalinger til ledere er å jobbe aktivt med faktorene som påvirker arbeidsmiljøet, samt bruke nærværsarbeid og relasjonsledelse i tilbakeføring til arbeid etter langtidsfravær.
+
+
+
+Nøkkelord: sykefravær, arbeid, arbeidsmiljø, organisatoriske og psykososiale faktorer, arbeidstilknytning, IA-avtale, partssamarbeid, langtidsfravær, utenforskap, frafall, utstøting, ledelse, lederens rolle, nærværsarbeid, relasjonsledelse og arbeidslinja.
+
 
 ## Fravær i fokus – nærvær i praksis En kvalitativ studie om førstelinjelederes arbeid med psykososialt arbeidsmiljø i hjemmetjenesten.
 Historikk-ID: 15693
@@ -166,6 +195,42 @@ redusere sykefraværet, men man ser at dersom leder har tid og kapasitet virker 
 inn på et sykefravær. Systematisk sykefraværsarbeid forutsetter derfor organisatoriske
 rammer som gir førstelinjelederne tid, ressurser og mulighet til å følge opp ansatte.
 
+## Å finne sin plass
+En studie av onboarding og det første året i arbeidslivet for de nyutdannede
+Historikk-ID: 16640
+Kategori: C – Studentarbeid
+Nøkkelordscore: 9
+Type: DegreeMaster
+Forfattere: Johansen, Agnar, Hammerseth, Elisabeth Berg Mehus
+
+Metadata: {"source": "NVA", "id": "01a27dd7d29c-de57439b-c625-4f7b-bad9-95f078deedc3", "url": "https://api.nva.unit.no/publication/01a27dd7d29c-de57439b-c625-4f7b-bad9-95f078deedc3", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-16T07:53:45.884786711Z", "modified": "2026-12-16T07:53:47.099608798Z", "authors": ["Johansen, Agnar", "Hammerseth, Elisabeth Berg Mehus"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Overgangen fra utdanning til arbeidsliv er en periode hvor den nyutdannede skal tilegne seg nye arbeidsoppgaver, forstå organisatoriske forventninger, etablere relasjoner og utvikle tilhørighet til arbeidsplassen. Forskning på onboarding og organisasjonssosialisering viser at nyansatte ofte har behov for tydelige forventninger, rolleklarhet og sosial og faglig støtte i oppstartsfasen. Erfaringene fra det første arbeidsåret kan samtidig få betydning for trivsel, mestring, organisasjonstilknytning og videre karriereutvikling.
+Formålet med studien er å undersøke hvilke prosesser og tiltak som er viktige for at nyutdannede skal lykkes i sin første jobb. Studien belyser problemstillingen gjennom tre forskningsspørsmål knyttet til onboarding og rolleklarhet, sosial støtte og psykologisk trygghet, samt betydningen av HR, leder, fadder, mentor og kollegaer i oppstartsfasen.
+Studien har et kvalitativt forskningsdesign og bygger på semistrukturerte intervjuer med elleve nyutdannede nyansatte og fire personer med HR-relaterte roller fra privat og statlig sektor. I tillegg er det gjennomført et litteratursøk som danner grunnlaget for studiens teoretiske rammeverk.
+Funnene viser at onboarding har stor betydning for nyutdannedes opplevelse av inkludering og mestring, men at effekten avhenger av hvordan prosessen gjennomføres i praksis. Tydelige forventninger, rolleklarhet, gradvis ansvar og tilgjengelig støtte bidrar til å redusere usikkerhet og styrke tryggheten i rollen. Samtidig viser studien at sosial støtte fra kollegaer, faddere og andre nyutdannede ofte har stor betydning i arbeidshverdagen. Psykologisk trygghet, muligheten til å stille spørsmål og tilgang på tilbakemeldinger fremstår som sentrale forutsetninger for læring, mestring og utvikling av mestringstro. Vellykket onboarding handler om samspillet mellom struktur, relasjoner og støtte over tid. Studien bidrar med kunnskap om hvordan virksomheter kan legge bedre til rette for nyutdannedes overgang til arbeidslivet, og peker på behovet for helhetlige onboardingprosesser som kombinerer formelle strukturer med sosial og faglig oppfølging over tid.
+
+
+
+## Mellom omsorg og belastning Ansattes opplevelser av emosjonelle krav i barnehagen
+Historikk-ID: 16647
+Kategori: C – Studentarbeid
+Nøkkelordscore: 6
+Type: DegreeMaster
+Forfattere: Anne Kamilla Lund, Fergestad, Trine
+
+Metadata: {"source": "NVA", "id": "01a27dd7bc62-f1b9aac5-6b46-417e-81ef-87f6c932c757", "url": "https://api.nva.unit.no/publication/01a27dd7bc62-f1b9aac5-6b46-417e-81ef-87f6c932c757", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-16T07:53:40.194381363Z", "modified": "2026-12-16T07:53:45.761718405Z", "authors": ["Anne Kamilla Lund", "Fergestad, Trine"], "institutions": [{"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Barnehageansatte møter daglig emosjonelle krav gjennom arbeid med barn, foreldre og kollegaer. Formålet med denne studien var å undersøke hvordan ansatte i barnehager opplever emosjonelle krav og belastninger i arbeidshverdagen, samt hvordan disse håndteres. Problemstillingen for studien var: Hvordan opplever ansatte i barnehage emosjonelle krav og belastninger i arbeidshverdagen, og hvilke ressurser og tiltak kan bidra til å håndtere disse?
+
+Studien er gjennomført som en kvalitativ undersøkelse basert på semistrukturerte intervjuer med ansatte i barnehagesektoren. Datamaterialet ble analysert ved hjelp av tematisk analyse. For å forstå og belyse funnene benyttes teori om emosjonelt arbeid og emosjonell dissonans (Hochschild), emosjonelle krav og belastninger i arbeidslivet og Job Demands-Resources-modellen (JD-R).
+
+Resultatene viser at emosjonelle krav og belastninger oppleves som en naturlig og viktig del av arbeidet i barnehage. Samtidig beskriver informantene situasjoner knyttet til barns behov, foreldresamarbeid og relasjoner med kollegaer som emosjonelt krevende. Funnene viser også at de ansatte ofte regulerer egne følelser for å fremstå profesjonelle, noe som kan føre til emosjonell dissonans. Støtte fra kollegaer og ledelse, samt et godt arbeidsmiljø, fremheves som viktige ressurser i møte med slike krav. Studien viser at emosjonelle krav og belastninger er en sentral del av barnehageansattes arbeidshverdag. Funnene tyder på at kravene ikke nødvendigvis oppleves som belastende i seg selv, men at de kan føre til emosjonell belastning når ansatte mangler tilstrekkelige ressurser, støtte eller handlingsrom til å håndtere dem.
+
+Nøkkelord: emosjonelle krav, emosjonelle belastninger, emosjonelt arbeid, emosjonell dissonans, barnehageansatte, JD-R-modellen, arbeidsmiljø.
+
+
 ## Playing to Win: Multiplayer Video Games, Competition and Toxicity
 Historikk-ID: 15877
 Kategori: C – Studentarbeid
@@ -197,6 +262,17 @@ Arbeidet bygger på litteratur om klimatjenester, geovisualisering og koordinert
 Den ferdige løsningen har to analysemoduser og fem koordinerte visninger: en trestruktur for valg av determinanter og indikatorer, et kart, et fordelingsdiagram, en datatabell og et rangeringspanel. Valg og markeringer følger brukeren på tvers av visningene, slik at kommune, risikomål, tidsperiode og indikatorutvalg holdes samlet gjennom analysen. Brukeren kan undersøke hva den samlede risikoskåren består av, beregne nye skårer basert på et valgt sett med indikatorer og sammenligne kommuner gjennom kartmønstre, eksakte verdier, fordelinger, rangeringer og referanseverdier på fylkes- og landsnivå. Et oppdatert demonstrasjonsdatasett med endrede tidsperioder og en ny indikatorstruktur kunne tas i bruk uten at dashbordets sentrale komponenter eller oppsett måtte endres.
 
 Resultatet er et teknisk fungerende og litteraturforankret dashbord som gjør hierarkiske klimarisikodata mer tilgjengelige for utforskning. Oppgavens viktigste bidrag er kombinasjonen av etablerte visualiseringsprinsipper, en domenetilpasset datamodell og en vedlikeholdbar prosess for oppdatering av datagrunnlaget. Det er likevel ikke undersøkt om målgruppen oppfatter og bruker løsningen som forutsatt. Videre arbeid bør derfor evaluere brukervennligheten, om informasjonen blir tolket riktig, og hvilken praktisk nytte dashbordet kan ha i kommunenes klimatilpasningsarbeid.
+
+## Hvordan resonnerer videregåendeelever i et matematikkproblem?
+Historikk-ID: 16388
+Kategori: C – Studentarbeid
+Nøkkelordscore: 3
+Type: DegreeMaster
+Forfattere: Ingeborg Marie Lende
+
+Metadata: {"source": "NVA", "id": "01a27e9695ba-5686493f-9711-4122-95d6-4910b61f52b9", "url": "https://api.nva.unit.no/publication/01a27e9695ba-5686493f-9711-4122-95d6-4910b61f52b9", "publication_date": {"month": "06", "year": "2022", "type": "PublicationDate", "day": "01"}, "created": "2026-12-16T11:22:07.674928191Z", "modified": "2026-12-16T11:29:39.195715254Z", "authors": ["Ingeborg Marie Lende"], "institutions": [{"nb": "Matematisk institutt", "en": "Department of Mathematics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Formålet med denne masteroppgaven er å undersøke hvordan elever arbeider og resonnerer i et mattematikkproblem. Undersøkelsen er gjort gjennom kvalitative analyser av arbeidet til 6 grupper fra 3 ulike videregående skoler. I studien nyttes de fire problemløsningsfasene fra Pólya (2009) sammen med Lithner (2008) sitt rammeverk for resonneringstyper, for å kategorisere elevers ideer, løsninger og begrunnelser. I masteroppgaven knyttes disse sammen for å undersøke sammenhengen mellom problemløsningsfase og elevers resonneringstype. Dette brukes videre til å si noe om kvaliteten på resonnement i matematikk. Sentrale funn i denne oppgaven er hvilken resonneringstype som dominerer i de ulike fasene i arbeid med et problem og i hvilken fase elevene resonnerer mest og minst. Videre medførte forskningen en oppdagelse av et gjentagende mønster i hvordan elevene i dette problemet skiftet mellom planlegging og utføringsfasen og vurdering. Elevene vurderte løsningene sine, men de forsøkte i liten grad å utvide dem. Min forskning tilsier at arbeid med problem og resonnering i matematikk er nyttig for å oppdage sammenhenger, skape forståelse i matematikk og bli fleksible tenkere. For å skape fleksibel tenkning kan veiledning, tilgang til hjelpemidler og elevenes forventninger om en løsning eller løsningsmetode være til hinder.
 
 ## Negotiating Masculinity: How masculinity and men’s position in contemporary society are being presented and
 constructed within manosphere-related discourse on Norwegian TikTok.
@@ -245,6 +321,26 @@ young men engaging with manosphere-related content and the constructions they mi
 presented with. Beyond its analytical contributions, this study aims to encourage curiosity,
 openness, and critical engagement surrounding discourse around masculinity and men, both in
 societal and clinical practices.
+
+## Beyond the “Tourist Perspective”? An Action Research Study on Facilitating Intercultural Competence and Mentalisation Through Young Adult Literature.
+Historikk-ID: 16641
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Anna Lindhé, Stornes, Øystein
+
+Metadata: {"source": "NVA", "id": "01a27dd7cedf-3db011ec-4873-4eb0-b9dd-20e5701febe4", "url": "https://api.nva.unit.no/publication/01a27dd7cedf-3db011ec-4873-4eb0-b9dd-20e5701febe4", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-16T07:53:44.926947488Z", "modified": "2026-12-16T07:53:48.833317236Z", "authors": ["Anna Lindhé", "Stornes, Øystein"], "institutions": [{"nb": "Institutt for språk, litteratur og kultur", "en": "Department of Languages, Literature and Culture"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Sammendrag
+Denne masteroppgaven undersøker hvordan skjønnlitteratur for ungdom kan fremme interkulturell kompetanse og empati i norsk 8.-klasse i engelsk som fremmedspråk (EFL). Læreplanverket LK20 (ENG01-06) fremhever interkulturalitet som et sentralt mål i en kompleks og mangfoldig verden. Disse sammensatte læreplanmålene er krevende å undervise i, ettersom lærere mangler pedagogisk veiledning i hvordan interkulturalitet kan integreres i lys av den voksende «lesekrisen», observert gjennom synkende leseutholdenhet. Studien er forankret i Byrams modell for interkulturell kommunikativ kompetanse (2020), Deardorffs prosessorienterte rammeverk (2006) og Theory of Mind (ToM), og adresserer dette gapet gjennom en seks ukers aksjonsforskning. Studien benytter Sherman Alexies The Absolutely True Diary of a Part-Time Indian og oppgavebasert læringsdesign (Task-Based Learning – TBL) for å bygge stillas for dybdelesing i en 8.-klasse med 25 elever. For å sikre soliditet og transparens ble datatriangulering gjennomført på følgende vis: gjennom spørreundersøkelser før og etter intervensjonen, arbeidsbøker med sammenhengende tekst (leserrespons) samt skisser og tegninger med kommentarer, og et lydopptak av gruppediskusjoner. 
+
+De kvalitative funnene viste at de kreative oppgavene gjorde det mulig for enkelte av elevene å bevege seg forbi overflatiske responser (og forlate «turistperspektivet»). Disse elevene viste endringer i referanseramme, mentalisering av komplekse karakterer og kritisk kulturell bevissthet om systemiske problemer som fattigdom, ulikhet og rasisme. Samtidig belyste de kvantitative resultatene at enkelte elever opplevde oppgavene som for vanskelige, og at nesten halvparten av gruppen rapporterte om minimale endringer i kulturelle holdninger. 
+
+Studien viser derfor at selv om multimodal TBL-stillasbygging er en praktisk måte å implementere abstrakte læreplanmål til meningsfulle klasseromsaktiviteter, er ikke pedagogikken en løsning for alle. Stillasbyggingen fungerer, men ikke som et universelt pedagogisk verktøy. Dette understreker behovet for en tilpasset og differensiert pedagogisk tilnærming i litteraturundervisningen i engelsk – kreative metoder er bare én av flere mulige veier til å oppnå interkulturalitet gjennom litteratur.
+
+Nøkkelord: Interkulturell kommunikativ kompetanse, skjønnlitteratur for ungdom, empati, Theory of Mind, oppgavebasert læring (TBL), aksjonsforskning, norsk EFL-undervisning.
+
 
 ## Frå frustrasjon til forståing - Barneboka Sitronlimonaden som inngang til litterære samtalar i eit fleirkulturelt klasserom
 Historikk-ID: 15070
@@ -346,6 +442,29 @@ Avslutningsvis gjennomføres et eksperiment med generering av lange sekvenser. R
 
 Samlet sett demonstrerer denne oppgaven potensialet i wavelet-basert dekomponering for å gjøre generering av lange syntetiske tidsserier mer håndterbar for enkle og effektive arkitekturer basert på Flow Matching.
 
+
+## Naturopplevelser og psykisk helse
+Historikk-ID: 16639
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Skarstein, Frode, Soland, Lena
+
+Metadata: {"source": "NVA", "id": "01a27dd7da72-1c609f14-67a5-4452-a13b-1de555dd2c0f", "url": "https://api.nva.unit.no/publication/01a27dd7da72-1c609f14-67a5-4452-a13b-1de555dd2c0f", "publication_date": {"month": "05", "year": "2026", "type": "PublicationDate", "day": "26"}, "created": "2026-12-16T07:53:47.890535200Z", "modified": "2026-12-16T07:53:49.151499946Z", "authors": ["Skarstein, Frode", "Soland, Lena"], "institutions": [{"nb": "Inst. for grunnskolelærerutdanning, idrett og spesialpedagogikk", "en": "Department of Education and Sports Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne masteroppgaven undersøker hva forskning viser om sammenhengen mellom naturopplevelser og psykisk helse, samt hvordan slik kunnskap kan anvendes i naturfagundervisningen i grunnskolen. Bakgrunnen for studien er en økende bekymring knyttet til barn og unges psykiske helse, samtidig som forskning peker på at barn tilbringer mindre tid i naturen enn tidligere. Oppgaven har som mål å belyse hvordan naturen kan fungere som en 
+helsefremmende ressurs, og hvilken rolle naturfaget kan spille i dette arbeidet. Studien er gjennomført som en kvalitativ litteraturstudie, der relevant nasjonal og internasjonal forskning er analysert ved hjelp av tematisk innholdsanalyse. Funnene viser at naturopplevelser kan ha en positiv innvirkning på psykisk helse, blant annet gjennom reduksjon av stress, forbedret konsentrasjon og økt opplevelse av trivsel og tilhørighet. Videre peker forskningen på at direkte erfaringer i naturen kan bidra til kognitiv og emosjonell utvikling hos barn og unge. Oppgaven drøfter hvordan naturfagundervisningen kan legge til rette for slike erfaringer gjennom utforsking, uteskole og praktiske aktiviteter. Det kan se ut til at naturfaget har et særlig potensial til å bidra til elevenes livsmestring og psykiske helse, dersom undervisningen i større grad inkluderer naturnære læringsformer. Studien peker dermed på viktigheten av å integrere naturopplevelser som en del av en helhetlig og helsefremmende skolepraksis.
+
+## Arthroscopic surgery in adolsecent athletes with Femoroacetaular impingement syndrome (FAIS) - What are their characteristics?
+Historikk-ID: 16644
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Askjer, Mathias
+
+Metadata: {"source": "NVA", "id": "01a27dd7c648-05cc7c65-0352-4308-a4d7-de2b4e0714c7", "url": "https://api.nva.unit.no/publication/01a27dd7c648-05cc7c65-0352-4308-a4d7-de2b4e0714c7", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "26"}, "created": "2026-12-16T07:53:42.728480067Z", "modified": "2026-12-16T07:53:46.039353654Z", "authors": ["Askjer, Mathias"], "institutions": [{"nb": "Institutt for idrettsmedisinske fag", "en": "Department of Sport Medicine"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Introduction: Research on adolescents undergoing arthroscopic surgery for FAIS remains limited. Further knowledge of their characteristics, anthropometrics, preoperative findings and surgical procedures may contribute to a better understanding of this patient population. Objective: To investigate the characteristics and anthropometrics of male and female adolescents aged 15 to 20 years, who underwent surgery for FAIS. Method: This retrospective cohort study included adolescents between 15 and 20 years who underwent arthroscopic hip surgery for FAIS. Data from the National pediatric hip registry in Norway from 2019 to 2024 were used in the study. for FAIS. Patient demographics, imaging and surgical characteristics were obtained through the registry and presented with means, standard deviations (SD), range and percentages. Result: A total of 66 patients (44 males and 22 females) aged 15 to 20 years (mean 18.2 years) underwent hip arthroscopy for FAIS. Cam resection was performed in 40 patients (60.6%), pincer resection in 10 (15.2%), and combined cam and pincer resection in 16 (24.2%). Labral suturing was performed in 30 patients (45.5%), while 14 patients (21.2%) underwent cartilage debridement. The mean duration of surgery was 117 minutes, with a mean traction time of 55 minutes. Preoperative imaging showed a mean alpha angle of 74.9% (SD 16.1), a mean LCEA of 32.0 degrees (SD 6.9), and a mean HTE angle of 4 degrees (SD 4.9). Labral tears or cartilage damage were identified on preoperative imaging in 61 patients (92.4%). No perioperative complications were documented. Conclusion: Adolescents undergoing surgical treatment for FAIS in Norway demonstrated considerable variation in hip morphology, with cam morphology being the most common finding. Labral and cartilage pathology were also frequently observed. These findings provide insight into the characteristics and surgical management of this patient population. However, the retrospective study design, small sample size and missing data warrant cautious interpretation of the results.
 
 ## Impedance-Based Stability and Shaping of a Power-from-Shore System: Influence of STATCOM and TCSC Compensation on Source–Load Interaction in a Long HVAC Connection
 Historikk-ID: 14432
@@ -501,6 +620,7 @@ Type: DegreeMaster
 Forfattere: Massaro, Francesco Mirko, Waagsbø, Ole-Henrik Fosse, Ruud, Morten Roligheten, Vågenes, Sander
 
 Metadata: {"source": "NVA", "id": "01a27880659c-0972b72c-5254-4bda-b82e-fd4ff05c7b6f", "url": "https://api.nva.unit.no/publication/01a27880659c-0972b72c-5254-4bda-b82e-fd4ff05c7b6f", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "19"}, "created": "2026-12-15T07:00:10.267674707Z", "modified": "2026-12-15T07:00:16.409874949Z", "authors": ["Massaro, Francesco Mirko", "Waagsbø, Ole-Henrik Fosse", "Ruud, Morten Roligheten", "Vågenes, Sander"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a27dd7da83-eb908ea5-ad0f-40e9-96b6-d4cbaaba64ad", "url": "https://api.nva.unit.no/publication/01a27dd7da83-eb908ea5-ad0f-40e9-96b6-d4cbaaba64ad", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "19"}, "created": "2026-12-16T07:53:47.907407149Z", "modified": "2026-12-16T07:53:50.624007112Z", "authors": ["Massaro, Francesco Mirko", "Waagsbø, Ole-Henrik Fosse", "Vågenes, Sander", "Ruud Morten Roligheten"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}, {"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Denne masteroppgaven undersøker hvordan en Kerto-Ripa-yttervegg kan forstås som et bærende ytterveggsystem, og hvordan sentrale geometriske parametre påvirker kapasitet, horisontal stivhet, egenfrekvens, veggtykkelse og globalt oppvarmingspotensial (GWP). Bakgrunnen er behovet for trebaserte konstruksjonsløsninger som kombinerer lav materialbruk og reduserte klimagassutslipp med tilstrekkelig bæreevne og stivhet. En innledende spørreundersøkelse blant norske kommuner viste at både miljøhensyn, kostnader og tekniske egenskaper vektlegges ved materialvalg i nye kommunale bygg.
 
@@ -511,4 +631,112 @@ Litteraturen beskriver Kerto-Ripa som et lett og materialeffektivt ribbe- og pla
 Abaqus-analysene viser at de viktigste responsstørrelsene er relativt robuste mot usikkerheten i stivhetsmatrisene. Kritisk knekklast, egenfrekvens og det dominerende bøyemomentet ut av planet endres lite, mens skjærkraft og sekundære moment er mer følsomme. Sammenligningen mot analytiske beregninger viser god overensstemmelse for kritisk knekklast, mens egenfrekvens og horisontal stivhet påvirkes tydeligere av modellforutsetninger og idealiseringer.
 
 Parameterstudien viser at ribbehøyde gir størst økning i vertikal kapasitet og egenfrekvens, men øker veggtykkelsen. Platetykkelse er viktigst for kapasitet i plan og horisontal stivhet, ribbetykkelse for kapasitet ut av plan, og senteravstand påvirker både kapasitet og GWP. Kapasitet, veggtykkelse og GWP kan ikke forbedres samtidig innenfor de undersøkte parameterkombinasjonene, og ingen variant kombinerer lavere GWP enn referanseveggen med styrende kapasitet på referansenivå. 
+
+
+## Wakeutfyllingsmodellar i svakt ionisert plasma transverselt på sterkt magnetfelt: modell 1 ambipolar diffusjon : modell 2 kollisjons- og gyrasjonsdiffusjon
+Historikk-ID: 16282
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Beate Lode
+
+Metadata: {"source": "NVA", "id": "01a27ee75955-91318e13-e671-47a1-979e-e0c111793d42", "doi": "https://bibsys-d.primo.exlibrisgroup.com/permalink/47bibsys_ubb/r1dl2p/alma999720583624702207", "url": "https://api.nva.unit.no/publication/01a27ee75955-91318e13-e671-47a1-979e-e0c111793d42", "publication_date": {"year": "1997", "type": "PublicationDate"}, "created": "2026-12-16T12:50:20.629896555Z", "modified": "2026-12-16T13:00:13.293402964Z", "authors": ["Beate Lode"], "institutions": [{"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Wakeutfyllingsmodellar i svakt ionisert plasma transverselt på sterkt magnetfelt: modell 1 ambipolar diffusjon : modell 2 kollisjons- og gyrasjonsdiffusjon
+
+## Automating enablement of graphical user interface widgets
+Historikk-ID: 16385
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Brian Jensvoll-Jørgensen
+
+Metadata: {"source": "NVA", "id": "01a27e96dd42-18ad7ebc-bb1c-4413-9b8c-3802e0ac4586", "url": "https://api.nva.unit.no/publication/01a27e96dd42-18ad7ebc-bb1c-4413-9b8c-3802e0ac4586", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-16T11:22:25.986451358Z", "modified": "2026-12-16T11:22:33.935646067Z", "authors": ["Brian Jensvoll-Jørgensen"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Informatics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Programming graphical user interfaces requires developers to manage relationships between application state and the widgets that represent the state. One of these relationships is enablement: whether a widget should be available for interaction in the current state of an application. Enablement may, for example, depend on the validity of certain values or on whether those values remain relevant to the function of the interface. As dependencies between application state and widgets become more complex, coordinating these conditions becomes increasingly difficult, leading to a higher risk of widgets being unintentionally enabled or disabled, and consequently a higher risk of errors and increased frustration in using computer systems.
+
+This thesis investigates how aspects of enablement can be automated through a multi-way dataflow constraint system. The prototype developed in this project extends HotDrink, an asynchronous JavaScript library for declaring multi-way dataflow constraint systems. The prototype was based on the mechanisms proposed by Järvi et al. in Algorithms for User Interfaces: command activations and widget enablement. These are implemented in HotDrink as invariants and dataflow-aware enablement, respectively.
+
+Järvi et al. presented their enablement mechanism in the context of synchronous resposes to user events. This thesis demonstrates how explicit validity conditions and observed runtime dataflow can be used to automate aspects of enablement in an asynchronous multi-way dataflow constraint system.
+
+## Natural Gas Utilisation and Heavy-Fuel-Oil Import Displacement in Tanzania: Evidence from the GASCO Transmission System, 2015-2025
+Historikk-ID: 16458
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Judith Protas Ndemasi 
+
+Metadata: {"source": "NVA", "id": "01a27e5ac432-0f004beb-81bf-4bea-afde-d3b20788159b", "url": "https://api.nva.unit.no/publication/01a27e5ac432-0f004beb-81bf-4bea-afde-d3b20788159b", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-16T10:16:47.410108656Z", "modified": "2026-12-16T10:20:37.351300601Z", "authors": ["Judith Protas Ndemasi "], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Experiences of Maternal Birth Injuries: How Gender and Sexuality Norms Affect Diagnostics, Everyday Life and Healthcare in Sweden
+Historikk-ID: 16580
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Sara Katarina Persson
+
+Metadata: {"source": "NVA", "id": "01a27e16843e-9ee7f170-c765-4e99-be4b-ad545da49649", "doi": "https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-376733", "url": "https://api.nva.unit.no/publication/01a27e16843e-9ee7f170-c765-4e99-be4b-ad545da49649", "publication_date": {"month": "2", "year": "2019", "type": "PublicationDate", "day": "8"}, "created": "2026-12-16T09:02:14.586867160Z", "modified": "2026-12-16T09:08:41.698292483Z", "authors": ["Sara Katarina Persson"], "institutions": [{"nb": "Institutt for tverrfaglige kulturstudier", "en": "Department of Interdisciplinary Studies of Culture"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+This thesis explores women’s experiences of maternal birth injuries, focusing on how gender and sexuality norms affect diagnostics, everyday life and healthcare in Sweden. The empirical material consists of 383 answers to an online questionnaire. The theoretical approaches are centred on how bodies are viewed and valued in a Western society, especially in connection to the social construction of health and illness in relation to gender and reproduction. Existing medical descriptions of maternal birth injuries are explored in comparison to the participants’ own definitions. No clear definition is found and the analysis demonstrates that maternal birth injuries can cause both mental and physical injuries/consequences, arising from both vaginal and caesarean births, and a shift away from mainly focusing on physical damage caused by vaginal delivery is suggested. Everyday life is affected in several ways by the complications that the birth injuries lead to, and many participants suffer severely, both physically and mentally. A majority of the participants seek care for these complications, and their experiences of Swedish healthcare reveal an attitude wherein maternal birth injuries are seen as something normal. Many do not receive sufficient care, if treated at all, and gender and sexuality norms affect how medical personnel act and speak. This demonstrates patriarchal structures, medical hierarchies and heterosexual norms within Swedish healthcare, which devalue female-coded bodies as well as their pain and pleasures. Hence, this thesis addresses the importance of researching the effect of underlying structures on care of women in general, and of maternal birth injuries in particular.
+
+## Sex Differences in Injury Incidence, Prevalence and Severity Among Adolescent Football Players Aged 12-17 in Norway
+Historikk-ID: 16642
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Nesheim, Siri
+
+Metadata: {"source": "NVA", "id": "01a27dd7cb57-66597b70-603f-45b5-be4d-a4111efd85bf", "url": "https://api.nva.unit.no/publication/01a27dd7cb57-66597b70-603f-45b5-be4d-a4111efd85bf", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-16T07:53:44.022841525Z", "modified": "2026-12-16T07:53:47.858453952Z", "authors": ["Nesheim, Siri"], "institutions": [{"nb": "Institutt for idrettsmedisinske fag", "en": "Department of Sport Medicine"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Abstract
+
+Introduction: Injuries are common in adolescent football, and previous research has identified differences in injury occurrence between girls and boys, particularly regarding traumatic knee injuries. However, less is known about overuse problems and growth-related pain, especially among girls. The primary aim was to investigate differences in injury incidence between girls and boys in adolescent football. Secondary aims were to examine differences in injury prevalence, severity and injury type, with particular attention to knee injuries. 
+
+
+
+Methods: A prospective cohort study was conducted over one football season in Norway (28 weeks). Injuries and football exposure were recorded through the Athlete Monitoring system. Players completed the Oslo Sports Trauma Research Center Questionnaire on Health Problems (OSTRC-H) every second week. The primary outcome was injury incidence, defined as new injuries per 1,000 hours of football exposure. Secondary outcome included injury prevalence, severity and injury type. 
+
+
+
+Results: A total of 878 players were included, comprising 410 girls and 468 boys. Overall, 790 injuries were reported, 408 among girls and 382 among boys. Girls had a 28% higher injury incidence than boys (35.35 vs 27.70 injuries per 1,000 hours; IRR 1.28). Weekly injury prevalence was also higher among girls (13.4% vs 8.7%), with 60% higher odds of reporting an injury (OR 1.6). The largest relative difference in injury incidence was observed for knee injuries, with a 60% higher incidence among girls. The difference was particularly evident for gradual-onset knee injuries, with a 66% higher incidence among girls. No statistically significant differences in injury severity were found.
+
+
+
+Conclusion: Girls had higher injury incidence and prevalence than boys, particularly for gradual-onset knee injuries. These findings highlight the importance of including both sudden- and gradual-onset injuries when monitoring and preventing injuries in adolescent football.
+
+
+## Developing Critical Thinking through Young Adult Literature in the Norwegian EFL Classroom
+Historikk-ID: 16643
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Anna Linde, Frostad, Mille
+
+Metadata: {"source": "NVA", "id": "01a27dd7c99c-83f81742-2932-408f-b908-8f5bf460b256", "url": "https://api.nva.unit.no/publication/01a27dd7c99c-83f81742-2932-408f-b908-8f5bf460b256", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-16T07:53:43.580895253Z", "modified": "2026-12-16T07:53:46.526988588Z", "authors": ["Anna Linde", "Frostad, Mille"], "institutions": [{"nb": "Institutt for språk, litteratur og kultur", "en": "Department of Languages, Literature and Culture"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Abstract
+This master’s thesis explores how young adult (YA) literature can support the development of critical thinking in a Norwegian upper secondary vocational English as a Foreign Language (EFL) classroom. Situated within the educational aims of LK20, the study focuses on students’ responses to literary reading, critical reflection, perspective-taking, and teacher mediation.
+The theoretical framework draws on Facione’s understanding of critical thinking, Appleman’s approach to literary theory as a pedagogical tool, Rosenblatt’s transactional perspective on literary reading, Nussbaum’s concept of narrative imagination, and Vygotsky’s understanding of socially mediated learning.
+The study employed a qualitative classroom-based research design and involved 13 students in a Year 1 Health and Social Care class. A six-lesson teaching intervention centered on Alice Kuipers’ novel Life on the Refrigerator Door (2007). Data were generated through classroom observations and field notes, students’ oral responses and discussions, pair interviews, and a final questionnaire used as supplementary material.
+The findings suggest that students engaged with themes such as communication, relationships, illness, responsibility, and the characters’ choices. The book’s fragmented, note-based form provided opportunities to make inferences, interpret implicit meanings, and consider different perspectives. Critical reflection and perspective-taking were evident when students questioned characters’ decisions, considered alternative interpretations, and discussed relational and ethical issues. Teacher questions, follow-up prompts, classroom dialogue, and structured activities appeared to support the development and elaboration of these reflections.
+Overall, the study shows that YA literature can provide opportunities for critical engagement in a vocational EFL classroom when literary reading is combined with purposeful activities, dialogue, and teacher mediation. The findings indicate that critical thinking emerged through the interaction between the literary text, students’ responses, and pedagogical support.
+
+
+## A Body of Evidence: Illness Understandings in ME/CFS. A Meta-Ethnography
+Historikk-ID: 16645
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Silje Endresen Reme, Benjamin Løfsgaard Åkerlund
+
+Metadata: {"source": "NVA", "id": "01a27dd7c4e2-dcf1c79c-458b-4f43-98ec-2497dc7ea577", "url": "https://api.nva.unit.no/publication/01a27dd7c4e2-dcf1c79c-458b-4f43-98ec-2497dc7ea577", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "03"}, "created": "2026-12-16T07:53:42.370726730Z", "modified": "2026-12-16T07:53:45.907220422Z", "authors": ["Silje Endresen Reme", "Benjamin Løfsgaard Åkerlund"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+ME/CFS is an illness with substantial functional limitations, uncertain aetiology and contested explanations. This thesis addresses the following research question: How do individuals with ME/CFS develop, adopt, maintain and revise illness understandings, and how do these processes relate to perceived improvement, deterioration or stagnation? The thesis employs meta-ethnography, following Noblit and Hare’s method, to synthesise the findings from 18 qualitative primary studies. Concepts and interpretations were compared and translated across the studies to develop a synthesis. The resulting synthesis suggests that illness understandings can be understood as fameworks for understanding the illness, comprising three central functions: making illness experiences intelligible, legitimising those experiences and orienting action. interplay between these three functions is suggested to be central to why and how illness understandings may be negotiated and constructed, as well as revised. The synthesis is discussed through several theoretical perspectives. Mind-body dualism provides a starting point for discussing perceptions about illness understandings regarding its implications for legitimacy, and percieved blame and agency. Predictive processing theory is discussed as an example of an illness explanation can be either accepted or rejected in an interplay between the functions of an illness understanding  and the pre-existing mind-body dualism present in western medicine. By employing Fircker’s concept of epistemic injustice, patient’s experience of invalidation and credibility are discussed as potentially increasing the burdens of unintelligibility posed by ME/CFS, while also distinguishing percieved injustice from genuine clinical uncertainty or disagreement. Phenomenological accounts of embodiment and bodily doubt help explore the implications of the epistemic paradox of a body which is both rendered unintelligible and central in understanding the illnnes through bodily experience.
+
+Adoption and revisions of illness understandings may therefore involve more than assessing explanatory adequacy. Recognition from professionals and social communities may support confidence in personal experience, whereas repeated scepticism may foster self-doubt. Revising an understanding may also jeopardise recognition within previously supportive communities, revealing the conditional nature of the legitimacy. The body occupies a paradoxical position throughout these processes: it becomes unpredictable and difficult to understand while remaining a central source of knowledge about the illness and its limitations.
+The thesis concludes that illness understandings develop through reciprocal relationships between bodily experiences, available explanations and social encounters. Changes in understanding may alter perceived agency without corresponding changes in symptoms or functioning. It may also emcompass changes in how bodily experience is interptreted, and what actions may seem available. Some accounts describe changes in understanding alongside perceived improvements in symptoms and functioning. These accounts do not, however, sufficiently establish the direction or causality of such correlations. The model offers a framework for clinical conversations that attend to explanation, legitimacy and action, and for longitudinal research examining how changes in understanding relate to illness trajectories. 
 
