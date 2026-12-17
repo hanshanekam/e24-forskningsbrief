@@ -1,133 +1,134 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-16T15:57:59.975662+00:00
+Innhentet: 2026-12-17T11:40:14.071681+00:00
 
 ```json
 {
-  "collected_at": "2026-12-16T15:57:59.975662+00:00",
-  "period_start": "2026-12-13",
-  "period_end": "2026-12-16",
+  "collected_at": "2026-12-17T11:40:14.071681+00:00",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-17",
   "complete_collection": false,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1866,
-      "unique_downloaded": 1865,
+      "reported": 2089,
+      "unique_downloaded": 2089,
+      "missing_vs_reported": 0,
+      "complete": true,
+      "failed_ranges": []
+    },
+    "modified_since": {
+      "reported": 3282,
+      "unique_downloaded": 3277,
+      "missing_vs_reported": 5,
+      "complete": false,
+      "failed_ranges": []
+    },
+    "published_since": {
+      "reported": 2168,
+      "unique_downloaded": 2167,
       "missing_vs_reported": 1,
       "complete": false,
       "failed_ranges": []
     },
-    "modified_since": {
-      "reported": 2828,
-      "unique_downloaded": 2828,
-      "missing_vs_reported": 0,
-      "complete": true,
-      "failed_ranges": []
-    },
-    "published_since": {
-      "reported": 1928,
-      "unique_downloaded": 1928,
-      "missing_vs_reported": 0,
-      "complete": true,
-      "failed_ranges": []
-    },
     "OpenAlex": {
-      "reported": 281,
-      "unique_downloaded": 281,
+      "reported": 425,
+      "unique_downloaded": 425,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 6902,
-  "matched_existing_or_duplicate": 6062,
+  "source_records": 7958,
+  "matched_existing_or_duplicate": 7328,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2987,
-  "new_history_ids": 840,
+  "unique_in_batch": 3548,
+  "new_history_ids": 630,
   "categories": {
-    "A_new_research": 325,
-    "B_newly_registered": 832,
-    "C_student_works": 35,
-    "D_archive": 1795
+    "A_new_research": 475,
+    "B_newly_registered": 903,
+    "C_student_works": 44,
+    "D_archive": 2126
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 694,
-    "Ikke prioritert publikasjonstype": 1063,
-    "Eldre studentarbeid": 38
+    "Eldre arbeid eller metadataoppdatering": 820,
+    "Ikke prioritert publikasjonstype": 1269,
+    "Eldre studentarbeid": 37
   },
   "publication_types": {
-    "article": 208,
-    "AcademicArticle": 1006,
+    "ReportResearch": 168,
+    "article": 291,
+    "AcademicArticle": 1132,
     "ReportWorkingPaper": 9,
-    "DegreePhd": 50,
-    "ReportResearch": 147,
+    "DegreePhd": 71,
     "book": 5,
-    "preprint": 36,
-    "dataset": 22,
-    "book-chapter": 8,
-    "report": 3,
-    "AcademicChapter": 112,
-    "software": 11,
+    "preprint": 49,
+    "dataset": 28,
+    "conference-paper": 7,
+    "book-chapter": 13,
+    "report": 4,
+    "AcademicChapter": 138,
+    "software": 16,
     "ProfessionalArticle": 39,
-    "conference-paper": 2,
-    "BookAnthology": 42,
-    "NonFictionMonograph": 4,
-    "editorial": 2,
-    "other": 10,
-    "review": 1,
-    "AcademicMonograph": 19,
+    "BookAnthology": 60,
+    "review": 6,
+    "other": 11,
+    "NonFictionMonograph": 6,
+    "editorial": 5,
+    "AcademicMonograph": 20,
+    "dissertation": 1,
     "ReportBasic": 15,
-    "AcademicLiteratureReview": 59,
-    "NonFictionChapter": 16,
-    "ConferenceLecture": 254,
-    "ArtisticDegreePhd": 1,
+    "AcademicLiteratureReview": 64,
+    "NonFictionChapter": 19,
+    "ConferenceLecture": 308,
     "DataSet": 8,
     "CaseReport": 1,
-    "SoftwareSourceCode": 7,
+    "SoftwareSourceCode": 5,
     "ArtisticDesign": 2,
-    "ReportPolicy": 3,
-    "DegreeMaster": 72,
+    "ReportPolicy": 4,
+    "StudyProtocol": 4,
+    "DegreeMaster": 80,
     "DegreeBachelor": 1,
-    "OtherPresentation": 102,
-    "Lecture": 256,
-    "ConferencePoster": 43,
-    "MediaPodcast": 12,
-    "PopularScienceArticle": 34,
-    "MediaInterview": 114,
+    "Lecture": 291,
+    "OtherPresentation": 115,
+    "ConferencePoster": 56,
+    "PopularScienceArticle": 37,
+    "MediaPodcast": 14,
+    "ConferenceAbstract": 13,
+    "MediaFeatureArticle": 88,
+    "MediaInterview": 130,
     "ExhibitionCatalog": 6,
     "Introduction": 3,
-    "MediaBlogPost": 17,
-    "Textbook": 8,
+    "MediaBlogPost": 16,
+    "Textbook": 7,
     "PopularScienceMonograph": 4,
-    "MediaFeatureArticle": 51,
-    "MediaParticipationInRadioOrTv": 48,
-    "supplementary-materials": 2,
-    "MusicPerformance": 15,
-    "JournalReview": 23,
-    "MediaReaderOpinion": 11,
-    "VisualArts": 6,
-    "ConferenceReport": 3,
-    "ExhibitionProduction": 6,
+    "MediaParticipationInRadioOrTv": 51,
+    "supplementary-materials": 3,
+    "MusicPerformance": 17,
+    "JournalReview": 25,
+    "JournalIssue": 4,
+    "MediaReaderOpinion": 12,
+    "ExhibitionProduction": 11,
+    "JournalLeader": 7,
+    "erratum": 5,
+    "VisualArts": 7,
+    "ConferenceReport": 2,
     "AcademicCommentary": 3,
-    "ConferenceAbstract": 7,
-    "JournalLeader": 3,
     "TextbookChapter": 3,
-    "erratum": 2,
-    "StudyProtocol": 2,
-    "JournalIssue": 2,
+    "Encyclopedia": 5,
     "PopularScienceChapter": 2,
-    "JournalLetter": 7,
-    "MovingPicture": 5,
-    "PerformingArts": 3,
-    "Encyclopedia": 1,
-    "EncyclopediaChapter": 4,
+    "JournalLetter": 6,
+    "EncyclopediaChapter": 6,
+    "PerformingArts": 1,
     "ReportBookOfAbstract": 1,
+    "MovingPicture": 3,
     "book-review": 2,
-    "conference-abstract": 1
+    "conference-abstract": 1,
+    "ChapterConferenceAbstract": 1
   },
-  "research_candidates": 1157,
-  "student_candidates": 35,
-  "research_candidates_without_abstract": 495,
+  "research_candidates": 1378,
+  "student_candidates": 44,
+  "research_candidates_without_abstract": 537,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -246,6 +247,26 @@ Ved å bruke teorier om symbols, symbolic interacations, passiare felleskap og r
 Etter observasjon og analyse, fant jeg at selv om forventningen om ha det morsomt er en viktig del av dataspill, tar forventningen om å vinne prioritet når de blir satt opp mot hverandre. Hvordan det digitale rommet som dataspill skaper gir rom for formingen av forventningen til å vinne. Som gir rom for negative sosiale konsekvenser når denne forventningen brytes.
 
 
+## Undersøkelse av isdannelse i svingetårnet ved Hensfoss kraftverk – oppvarming av betongvegg som tiltak mot isheft
+Historikk-ID: 17228
+Kategori: C – Studentarbeid
+Nøkkelordscore: 4
+Type: DegreeMaster
+Forfattere: Lia, Leif, Rath, Carl Fredrik Haug
+
+Metadata: {"source": "NVA", "id": "01a282cd315b-a668122b-2421-4153-8435-ea8167376641", "url": "https://api.nva.unit.no/publication/01a282cd315b-a668122b-2421-4153-8435-ea8167376641", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-17T07:00:15.323707419Z", "modified": "2026-12-17T07:00:21.290265206Z", "authors": ["Lia, Leif", "Rath, Carl Fredrik Haug"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Isdannelse ved betongkonstruksjoner i vannkraftanlegg kan medføre driftsmessige utfordringer og økt behov for vedlikehold. Ved Hensfoss kraftverk er det observert isdannelse på betongkonstruksjoner i tilknytning til svingetårnet. Formålet med denne oppgaven har vært å undersøke hvordan innstøpte varmekabler påvirker temperaturforholdene i en betongvegg eksponert mot kaldt vann og kald luft, og dermed vurdere potensialet for å redusere isdannelse ved slike konstruksjoner.
+
+Det ble utviklet og bygget en forsøksrigg bestående av et isolert vannvolum og en støpt betongvegg med innstøpte varmekabler. Temperaturmålinger ble utført ved hjelp av PT100-sensorer og en høypresisjonssensor (SBE~56). Forsøkene ble gjennomført med ulike settpunkter og effektnivåer for varmekablene. Vannet ble kontinuerlig omrørt for å representere sentrale strømningsforhold ved svingetårnet på Hensfoss kraftverk.
+
+Temperaturmålingene viste et karakteristisk forløp for dynamisk underkjøling, med temperaturfall under frysepunktet etterfulgt av temperaturøkning som følge av frigjøring av latent varme ved isdannelse. Forsøkene uten aktiv oppvarming oppnådde størst grad av underkjøling og viste samtidig størst omfang av sarr og is ved vannspeilet. Økende varmeeffekt fra betongveggen reduserte graden av underkjøling og sammenfalt med redusert isdannelse.
+
+Den høyeste undersøkte varmeflateeffekten (\SI{720}{\watt\per\square\metre}) ga den laveste graden av underkjøling og de tydeligste indikasjonene på redusert kontakt mellom is og betongoverflaten. Resultatene tyder på at oppvarming av betongveggen kan redusere både graden av underkjøling og potensialet for lokal isdannelse og isheft. Observasjonene indikerte samtidig at isdannelse kunne initieres i den uoppvarmede delen av veggen over vannlinjen, noe som kan innebære at et større område enn sonen nær vannlinjen må varmes opp ved en eventuell fullskalaløsning.
+
+
+Studien bidrar til økt forståelse av samspillet mellom varmeoverføring, underkjøling og isdannelse ved betongkonstruksjoner i kaldt vann. Resultatene gir et eksperimentelt grunnlag for videre vurdering av innstøpte varmekabler som tiltak mot isproblemer ved vannkraftanlegg.
+
 ## Climate Risk for Norwegian Municipalities Visualized in a Dashboard Application
 Historikk-ID: 15869
 Kategori: C – Studentarbeid
@@ -340,6 +361,53 @@ De kvalitative funnene viste at de kreative oppgavene gjorde det mulig for enkel
 Studien viser derfor at selv om multimodal TBL-stillasbygging er en praktisk måte å implementere abstrakte læreplanmål til meningsfulle klasseromsaktiviteter, er ikke pedagogikken en løsning for alle. Stillasbyggingen fungerer, men ikke som et universelt pedagogisk verktøy. Dette understreker behovet for en tilpasset og differensiert pedagogisk tilnærming i litteraturundervisningen i engelsk – kreative metoder er bare én av flere mulige veier til å oppnå interkulturalitet gjennom litteratur.
 
 Nøkkelord: Interkulturell kommunikativ kompetanse, skjønnlitteratur for ungdom, empati, Theory of Mind, oppgavebasert læring (TBL), aksjonsforskning, norsk EFL-undervisning.
+
+
+## Etnisitet og konflikt i Nepal: Fra enhetsstat til føderalstat - En studie av politiske holdninger i tre marginaliserte etniske grupper etter innføringen av føderalisme i Nepal for 2017 - 2020
+Historikk-ID: 17213
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Hassel, Benjamin, Karin Dyrstad
+
+Metadata: {"source": "NVA", "id": "01a282fa3f7e-bbbfdeb0-80cc-4f24-b39b-50ac59c2eb5e", "url": "https://api.nva.unit.no/publication/01a282fa3f7e-bbbfdeb0-80cc-4f24-b39b-50ac59c2eb5e", "publication_date": {"year": "2022", "type": "PublicationDate"}, "created": "2026-12-17T07:49:28.062002051Z", "modified": "2026-12-17T07:53:01.327015618Z", "authors": ["Hassel, Benjamin", "Karin Dyrstad"], "institutions": [{"nb": "Institutt for sosiologi og statsvitenskap", "en": "Department of Sociology and Political Science"}, {"nb": "Institutt for sosiologi og statsvitenskap", "en": "Department of Sociology and Political Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Maktdeling er ofte foreslått for fredsbygging og demokratisering i heterogene postkonflikt-samfunn, men i
+litteraturen er det uenighet om dens effekter. Arend Lijphart har i sin om teori om konsosierte demokratier
+argumentert for at desentralisering gjennom føderalisme i multietniske samfunn kan være et effektivt
+maktdelingstiltak for å imøtekomme etniske gruppers selvstyringsbehov. I 2006, etter en tiårig lang borgerkrig i
+Nepal ble en omstrukturering fra enhetsstat til føderalstat argumentert for å være essensielt for å sikre landets
+mange marginaliserte grupper politisk inkludering og sosial utvikling. Overgangen til føderalisme har imidlertid
+vært problematisk, med politisk stillstand og protester fra etniske-aktivister. Jeg tar utgangspunkt i maktdelings-
+og konfliktlitteraturen og forsøker å trekke paralleller fra litteraturen til føderaliseringsprosessen i Nepal. I
+analysen undersøkes holdningsforskjeller mellom individer i tre marginaliserte etniske grupper i Nepal: magarer,
+tharuer og madhesier, hvor disse sammenlignes med befolkningen ellers. Hovedargumentet for å bruke disse
+etniske gruppene som forklaringsvariabel bygger på teori om horisontal ulikhet og etniske maktrelasjoner. I 2015
+ble de største politiske partiene omsider enige om en provinsmodell og vedtok, til tross for demonstrasjoner blant
+etniske-aktivister, en ny grunnlov. A Survey of the Nepali People har med data fra spørreundersøkelser i 2017,
+2018 og 2020 gitt meg anledning til å undersøke holdninger til føderalisme, provinsenes politiske handlekraft,
+etnisk spenning og bruk av politisk vold. Dataene analyseres ved bruk av tre logistiske regresjonsanalyser, en
+krysstabellanalyse og en lineær regresjonsanalyse. Hovedfunnet i oppgaven er at en inndeling i de etniske gruppene
+gir lite substansiell forklaring for holdningsforskjeller på individnivå, mens en inndeling etter provinser derimot
+virker å kunne forklare dette bedre.
+
+## Smart logistics planning using hybrid, traditional and ML/RL methods
+Historikk-ID: 17229
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Ole Magnus Brastein , Nils-Olav Skeie, Hakestad, Atle
+
+Metadata: {"source": "NVA", "id": "01a282cd314a-614ae2fb-d333-429f-84d1-4e10d0e67e70", "url": "https://api.nva.unit.no/publication/01a282cd314a-614ae2fb-d333-429f-84d1-4e10d0e67e70", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-17T07:00:15.306786143Z", "modified": "2026-12-17T07:00:24.744278328Z", "authors": ["Ole Magnus Brastein ", "Nils-Olav Skeie", "Hakestad, Atle"], "institutions": [{"nb": "Institutt for prosess-, energi- og miljøteknologi", "en": "Department of Process, Energy and Environmental Technology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Efficient logistics planning is important for reducing transport time, costs and environmental impact. The transport of goods from suppliers to consumers is an important part of modern society and there is an increasing need for logistics solutions that can make better use of available transport resources. Traditional shortest-path algorithms use predefined costs to identify suitable routes, but these costs may not fully reflect variations in actual transport conditions. Machine learning (ML) offers the possibility of using historical transport data to develop more adaptive routing solutions. This thesis investigates whether traditional shortest-path algorithms can be improved by combining them with ML.
+
+A multimodal logistics network with road and rail connections was modelled as a graph, and Dijkstra’s algorithm and A* were used for route calculation. Historical shipment data were used to train Random Forest (RF) and HistGradientBoosting (HGB) models to predict transport time and provide adaptive routing costs. The ML models were evaluated using MAE, RMSE and R² and different hyperparameter settings were tested to identify the best-performing model. The traditional static routing approach was then compared with ML-supported routing to evaluate both prediction accuracy and route selection.
+
+The results show that the ML models were able to explain part of the variation in historical transport times. RF and HGB achieved similar overall prediction performance, despite evaluating different hyperparameter configurations. The use of ML-derived adaptive costs resulted in only limited changes in route selection compared with the traditional static routing method.
+
+The study shows that combining ML with classical routing algorithms is technically feasible, but improved prediction accuracy does not automatically lead to better route choices. The results also show that data quality, cost representation and network structure are important factors when ML is used in practical logistics planning.
 
 
 ## Frå frustrasjon til forståing - Barneboka Sitronlimonaden som inngang til litterære samtalar i eit fleirkulturelt klasserom
@@ -466,27 +534,29 @@ Metadata: {"source": "NVA", "id": "01a27dd7c648-05cc7c65-0352-4308-a4d7-de2b4e07
 
 Introduction: Research on adolescents undergoing arthroscopic surgery for FAIS remains limited. Further knowledge of their characteristics, anthropometrics, preoperative findings and surgical procedures may contribute to a better understanding of this patient population. Objective: To investigate the characteristics and anthropometrics of male and female adolescents aged 15 to 20 years, who underwent surgery for FAIS. Method: This retrospective cohort study included adolescents between 15 and 20 years who underwent arthroscopic hip surgery for FAIS. Data from the National pediatric hip registry in Norway from 2019 to 2024 were used in the study. for FAIS. Patient demographics, imaging and surgical characteristics were obtained through the registry and presented with means, standard deviations (SD), range and percentages. Result: A total of 66 patients (44 males and 22 females) aged 15 to 20 years (mean 18.2 years) underwent hip arthroscopy for FAIS. Cam resection was performed in 40 patients (60.6%), pincer resection in 10 (15.2%), and combined cam and pincer resection in 16 (24.2%). Labral suturing was performed in 30 patients (45.5%), while 14 patients (21.2%) underwent cartilage debridement. The mean duration of surgery was 117 minutes, with a mean traction time of 55 minutes. Preoperative imaging showed a mean alpha angle of 74.9% (SD 16.1), a mean LCEA of 32.0 degrees (SD 6.9), and a mean HTE angle of 4 degrees (SD 4.9). Labral tears or cartilage damage were identified on preoperative imaging in 61 patients (92.4%). No perioperative complications were documented. Conclusion: Adolescents undergoing surgical treatment for FAIS in Norway demonstrated considerable variation in hip morphology, with cam morphology being the most common finding. Labral and cartilage pathology were also frequently observed. These findings provide insight into the characteristics and surgical management of this patient population. However, the retrospective study design, small sample size and missing data warrant cautious interpretation of the results.
 
-## Impedance-Based Stability and Shaping of a Power-from-Shore System: Influence of STATCOM and TCSC Compensation on Source–Load Interaction in a Long HVAC Connection
-Historikk-ID: 14432
+## Varetekt med elektronisk kontroll overfor mindreårige – særlig om egnethetsvurderingen etter straffeprosessloven § 184 b
+Historikk-ID: 17232
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Føyen, Sjur, Hågensen, Espen Solberg, Jenssen, Christoffer Strugstad
+Forfattere: Asbjørn Strandbakken, Fallan, Alice Marie
 
-Metadata: {"source": "NVA", "id": "01a26e33cfa2-f1f79d14-d249-44ab-849b-99a620c552f9", "url": "https://api.nva.unit.no/publication/01a26e33cfa2-f1f79d14-d249-44ab-849b-99a620c552f9", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-13T07:00:18.968030439Z", "modified": "2026-12-15T07:00:09.926274784Z", "authors": ["Føyen, Sjur", "Hågensen, Espen Solberg", "Jenssen, Christoffer Strugstad"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}, {"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a282cd2aee-36ab5dc6-99f8-4ee9-837b-7009332620cf", "url": "https://api.nva.unit.no/publication/01a282cd2aee-36ab5dc6-99f8-4ee9-837b-7009332620cf", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-17T07:00:13.677865047Z", "modified": "2026-12-17T07:00:24.325498358Z", "authors": ["Asbjørn Strandbakken", "Fallan, Alice Marie"], "institutions": [{"nb": "Institutt for rettsvitenskap", "en": "Department of Law"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
---- Abstract and files will be published: 2029-06-15
 
-## FrP og Høyrepopulisme
-Historikk-ID: 14433
+Denne masteroppgaven undersøker hvilken betydning mindreåriges særskilte vern ved frihetsberøvelse har for rettens vurdering av om varetekt med elektronisk kontroll (VTEK) «anses egnet» etter straffeprosessloven § 184 b. Bestemmelsen trådte i kraft 15. august 2025 og åpner for at varetekt kan gjennomføres som opphold på bestemte steder med elektronisk kontroll utenfor fengsel. Ved hjelp av rettsdogmatisk metode analyseres samspillet mellom de skjønnsmessige vilkårene i § 184 b og barns særskilte rettsvern etter Grunnloven § 104, EMK artikkel 5 og FNs barnekonvensjon artikkel 37. Oppgaven drøfter hvordan vernet påvirker vurderingen av fengslingsformålene (unndragelsesfare, bevisforspillelsesfare og gjentakelsesfare), siktedes personlige egnethet og gjennomføringsforholdene, samt om hensynet til barnets beste kan begrunne at en høyere restrisiko aksepteres for mindreårige enn for voksne. Videre analyseres hvilke skjerpede krav vernet stiller til rettens utredningsplikt og begrunnelse.
+
+
+## Gir Kina korrupte og autoritære stater bistand i større grad enn Norge?
+Historikk-ID: 17233
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeBachelor
-Forfattere: Lewandowska, Daria
+Forfattere: de Soysa, Indra, Hassel, Benjamin
 
-Metadata: {"source": "NVA", "id": "01a26e33c845-c946535c-f252-4e35-9522-b6b4684914aa", "url": "https://api.nva.unit.no/publication/01a26e33c845-c946535c-f252-4e35-9522-b6b4684914aa", "publication_date": {"month": "04", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-13T07:00:17.092965334Z", "modified": "2026-12-13T07:00:23.725648767Z", "authors": ["Lewandowska, Daria"], "institutions": [{"nb": "Institutt for statsvitenskap og ledelsesfag", "en": "Department of Political Science and Management"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a282cd2704-3a4fe33d-c5c4-4882-a1d4-caca52e64d5a", "url": "https://api.nva.unit.no/publication/01a282cd2704-3a4fe33d-c5c4-4882-a1d4-caca52e64d5a", "publication_date": {"month": "05", "year": "2020", "type": "PublicationDate", "day": "22"}, "created": "2026-12-17T07:00:12.675625787Z", "modified": "2026-12-17T07:00:23.520808097Z", "authors": ["de Soysa, Indra", "Hassel, Benjamin"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
+Denne oppgaven har som hensikt å utforske forskjeller mellom Kina og Norge som bilaterale bistandsdonorer. Fokuset ligger spesielt på om landene har ulik terskel for å akseptere korrupsjon og autoritære styrer hos mottakerlandene. Kina har som en voksende økonomisk makt også blitt en viktigere aktør på bistandsfeltet siden begynnelsen på 2000-tallet. Norge har en ambisiøs  bistandspolitikk og har flere ganger uttalt et mål om å være en humanitær stormakt. Kina anser seg selv fortsatt som et utviklingsland og ønsker gjensidig utvikling i sin bistandspolitikk. Samtidig har mange fryktet at kinesisk bistand vil gå på akkord med mange av de målene DAC-landene har med sin bistand. Mangelfull data for kinesisk bistand har tidligere gjort det vanskelig å sammenlikne Kina som bistandsdonorer med andre donorstater, men AidData kan nå tilby et stort og detaljert datasett for kinesisk bistand som muliggjør dette. En TSCS-regresjonsanalyse viser at norsk bistand har en statistisk signifikant negativ korrelasjon med både korrupte og autoritære stater, mens kinesisk bistand ikke oppnår statistisk signifikante verdier for noen av delene.
 
 ## Advances in biomaterials employing nano-hydroxyapatite for bone regeneration: A literature study
 Historikk-ID: 14536
@@ -740,3 +810,121 @@ ME/CFS is an illness with substantial functional limitations, uncertain aetiolog
 Adoption and revisions of illness understandings may therefore involve more than assessing explanatory adequacy. Recognition from professionals and social communities may support confidence in personal experience, whereas repeated scepticism may foster self-doubt. Revising an understanding may also jeopardise recognition within previously supportive communities, revealing the conditional nature of the legitimacy. The body occupies a paradoxical position throughout these processes: it becomes unpredictable and difficult to understand while remaining a central source of knowledge about the illness and its limitations.
 The thesis concludes that illness understandings develop through reciprocal relationships between bodily experiences, available explanations and social encounters. Changes in understanding may alter perceived agency without corresponding changes in symptoms or functioning. It may also emcompass changes in how bodily experience is interptreted, and what actions may seem available. Some accounts describe changes in understanding alongside perceived improvements in symptoms and functioning. These accounts do not, however, sufficiently establish the direction or causality of such correlations. The model offers a framework for clinical conversations that attend to explanation, legitimacy and action, and for longitudinal research examining how changes in understanding relate to illness trajectories. 
 
+
+## Development and Functional Characterization of Lactiplantibacillus plantarum as a Biocatalyst for Plastic Degradation
+Historikk-ID: 17129
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Geir Mathiesen, Nora Lerdalen Bonsak, Kamilla Wiull
+
+Metadata: {"source": "NVA", "id": "01a2835268c7-d770eaf0-ccad-408d-b071-c177515666d3", "url": "https://api.nva.unit.no/publication/01a2835268c7-d770eaf0-ccad-408d-b071-c177515666d3", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-17T09:25:45.799217923Z", "modified": "2026-12-17T09:34:38.530024476Z", "authors": ["Geir Mathiesen", "Nora Lerdalen Bonsak", "Kamilla Wiull"], "institutions": [{"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}, {"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}, {"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Når følelsene blir fysiske. En kvalitativ studie av hvordan barnehageansatte forstår sammenhengen mellom emosjonell språkutvikling og fysisk utagering hos gutter i alderen 3–6 år
+Historikk-ID: 17230
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Anneli Mellblom., Siri Saugestad Helland. , Sol Gabrielsen.
+
+Metadata: {"source": "NVA", "id": "01a282cd312f-ffb0cd81-bb51-4016-8ef1-ce9623360b06", "url": "https://api.nva.unit.no/publication/01a282cd312f-ffb0cd81-bb51-4016-8ef1-ce9623360b06", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-17T07:00:15.279159413Z", "modified": "2026-12-17T07:00:23.874938659Z", "authors": ["Anneli Mellblom.", "Siri Saugestad Helland. ", "Sol Gabrielsen."], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Fracture at the Two Ends of the Fimbul Ice Shelf: Wave-Driven Calving at the Front and Tide-Driven Icequakes at the Grounding Line.
+Historikk-ID: 17231
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Lu, Wenjun, Lubbad, Raed Khalil, Xu, Jingrui
+
+Metadata: {"source": "NVA", "id": "01a282cd2fbe-78c3a0d7-4b16-46c7-926c-ffc006d69d05", "url": "https://api.nva.unit.no/publication/01a282cd2fbe-78c3a0d7-4b16-46c7-926c-ffc006d69d05", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-17T07:00:14.910231038Z", "modified": "2026-12-17T07:00:22.109534426Z", "authors": ["Lu, Wenjun", "Lubbad, Raed Khalil", "Xu, Jingrui"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Denne avhandlingen studerer brudd i isbremmer fra to uavhengige, men komplementære perspektiver, i hver sin ende av Fimbulisen i Dronning Maud Land, Øst-Antarktis, der den flytende isbremmen gjennomgående behandles som en utkrager fastspent ved grunnstøtingslinjen og fri ved kalvingsfronten.
+
+Første del tar for seg bølgedrevet kalving ved isfronten. Havbølger skjærer ut et hakk ved vannlinjen som etterlater isen over som en overhengende plate, som til slutt svikter under sin egen vekt. En ny utledning av den klassiske tynnplateløsningen for bøying av dette overhenget avdekker en fortegnsfeil i koeffisienten til White et al. (1980) som gjør at den opprinnelige formelen i betydelig grad overpredikerer den maksimale strekkspenningen. Korrigering av denne koeffisienten, sammen med en skjærkorreksjon for tykke plater, bringer den analytiske prediksjonen i samsvar med elementmetodemodeller i ABAQUS gjennom hele regimet med tykke overheng. Rammeverket utvides deretter til isbremgeometrien, der en responsfunksjon tilpasset elementmetodespenningene gir en kompakt prediktor på lukket form for den kritiske overhengslengden der bølgedrevet kalving begynner.
+
+Andre del tar for seg tidevannsbøying ved grunnstøtingslinjen og de isskjelvene som er registrert der av et seismisk array fra NORSAR. Isbremmen simuleres som en transient Stokes–Glen-strømning på sin observerte geometri, drevet av det virkelige CATS2008-tidevannet. For å kunne kjøre isbremmen i full lengde måtte oppdriften fra havet og islasten behandles implisitt, gjennom en sjøfjær (sea spring) og en Free-Surface Stabilisation Algorithm, for å undertrykke en frioverflate-instabilitet som ingen reduksjon av tidsskrittet kunne kurere. Det resulterende spenningsfeltet, verifisert mot en analytisk utkragerbenchmark, reproduserer de registrerte isskjelvene i tid, rate og størrelse, og peker mot dem i retning. I modellen faller hendelsene på fallende tidevann, når roten ved grunnstøtingslinjen er i strekk; raten deres øker med spenningen på samme måte som en lov for subkritisk sprekkvekst; den akkumulerte skaden konsentreres ved grunnstøtingslinjen; og den dominerende registrerte retningen peker mot grunnstøtingslinjen, der den modellerte spenningen er størst. En rent viskøs modell på den observerte geometrien reproduserer altså når og hvor sterkt isskjelvene inntreffer, og plasserer kilden deres ved grunnstøtingslinjen. Fordi dette samsvaret er oppnådd mot virkelige feltobservasjoner fra en antarktisk isbrem heller enn mot et syntetisk mål, gir det feltbasert støtte for tidevannsbøying ved grunnstøtingslinjen som en aktiv kilde til brudd i isbremmer.
+
+## PP-rådgiveres utredningspraksiser av DLD hos minoritetsspråklige elever. En kvalitativ studie om hvordan PP-rådgivere utreder DLD hos minoritetsspråklige elever.
+Historikk-ID: 17234
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Siri Steffensen Bratlie, Areej Abdullah
+
+Metadata: {"source": "NVA", "id": "01a282cd1fc5-94d1200d-7c77-45e7-960a-224afd5c1676", "url": "https://api.nva.unit.no/publication/01a282cd1fc5-94d1200d-7c77-45e7-960a-224afd5c1676", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-17T07:00:10.820945609Z", "modified": "2026-12-17T07:00:21.040003699Z", "authors": ["Siri Steffensen Bratlie", "Areej Abdullah"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag vil publiseres: 2027-10-01
+
+## Constructing Meanings of Palestinians: An Interpretive Analysis of TikTok Videos Produced by IDF Soldiers Through Representation and Dehumanization, Settler Colonialism
+Historikk-ID: 17235
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ole Jacob Løland , Tran, Cammie
+
+Metadata: {"source": "NVA", "id": "01a282cd1ec9-40365686-9f7f-4ec2-95e5-9c3ed9fe6bf1", "url": "https://api.nva.unit.no/publication/01a282cd1ec9-40365686-9f7f-4ec2-95e5-9c3ed9fe6bf1", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-17T07:00:10.568647328Z", "modified": "2026-12-17T07:00:18.866809857Z", "authors": ["Ole Jacob Løland ", "Tran, Cammie"], "institutions": [{"nb": "Institutt for kultur, religion og samfunnsfag", "en": "Department of Culture, Religion and Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Since the outbreak of the war in Gaza in 2023, dehumanizing representations of Palestinians
+
+have received considerable attention. Such representations are not new, but they have
+
+increasingly circulated on social media, where dehumanizing statements and content can reach
+
+wide audiences. At the same time, platforms such as TikTok have become important sites for
+
+communicating and documenting war- and conflict-related content. However, TikTok is
+
+primarily an entertainment-oriented platform; this raises the question of what meanings about
+
+Palestinians are constructed when militarized violence is presented in a platform environment
+
+shaped by entertainment.
+
+This thesis examines how TikTok videos originally produced by IDF soldiers during the Gaza
+
+war construct particular meanings about Palestinians and how these representations might be
+
+understood in relation to dehumanization within a broader settler-colonial context. This study
+
+uses thematic analysis of seven purposively selected videos and draws on Hall's concept of
+
+dehumanization, Opotow's concept of moral exclusion, Butler's concept of grievability, and
+
+Wolfe's understanding of settler colonialism. The analysis identifies four themes: Playful
+
+Performances of Militarized Violence, Militarization of Civilian Spaces, Normalizing
+
+Destruction, and Constructing Absence. Rather than portraying Palestinians as less than human,
+
+the videos demonstrate destruction and violence as entertainment, playful and ordinary, while
+
+Palestinians remain unrecognized. The thesis argues that this constructed absence, together with
+
+the normalization of violence, can be understood as a form of implicit dehumanization, in which
+
+Palestinian lives and suffering remain unrecognized. This pattern can be situated within a
+
+broader settler-colonial context, in which Palestinian presence is understood as being erased.
+
+Thus, by showing how dehumanizing meanings can occur implicitly through everyday digital
+
+entertainment, this thesis contributes to research on social media, representation, and
+
+dehumanization.
+
+
+## Privacy-Preserving Federated Learning with Multi-Key Homomorphic Encryption on Clinical EEG Data
+Historikk-ID: 17251
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ole Kristoffer Gløersen, Mohsen Toorani
+
+Metadata: {"source": "NVA", "id": "01a280d54645-96fd2413-46df-4178-accf-5a7a8b87144d", "url": "https://api.nva.unit.no/publication/01a280d54645-96fd2413-46df-4178-accf-5a7a8b87144d", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "5"}, "created": "2026-12-16T21:49:50.530651118Z", "modified": "2026-12-16T21:52:57.749469948Z", "authors": ["Ole Kristoffer Gløersen", "Mohsen Toorani"], "institutions": [{"nb": "Institutt for realfag og industrisystemer", "en": "Department of Science and Industry systems"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
