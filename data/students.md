@@ -1,134 +1,134 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-17T11:40:14.071681+00:00
+Innhentet: 2026-12-18T11:18:08.652333+00:00
 
 ```json
 {
-  "collected_at": "2026-12-17T11:40:14.071681+00:00",
-  "period_start": "2026-12-14",
-  "period_end": "2026-12-17",
+  "collected_at": "2026-12-18T11:18:08.652333+00:00",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-18",
   "complete_collection": false,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 2089,
-      "unique_downloaded": 2089,
+      "reported": 2063,
+      "unique_downloaded": 2063,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 3282,
-      "unique_downloaded": 3277,
-      "missing_vs_reported": 5,
+      "reported": 3449,
+      "unique_downloaded": 3448,
+      "missing_vs_reported": 1,
       "complete": false,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 2168,
-      "unique_downloaded": 2167,
+      "reported": 2144,
+      "unique_downloaded": 2143,
       "missing_vs_reported": 1,
       "complete": false,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 425,
-      "unique_downloaded": 425,
+      "reported": 402,
+      "unique_downloaded": 402,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 7958,
-  "matched_existing_or_duplicate": 7328,
+  "source_records": 8056,
+  "matched_existing_or_duplicate": 6939,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 3548,
-  "new_history_ids": 630,
+  "unique_in_batch": 3689,
+  "new_history_ids": 1117,
   "categories": {
-    "A_new_research": 475,
-    "B_newly_registered": 903,
-    "C_student_works": 44,
-    "D_archive": 2126
+    "A_new_research": 463,
+    "B_newly_registered": 828,
+    "C_student_works": 64,
+    "D_archive": 2334
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 820,
-    "Ikke prioritert publikasjonstype": 1269,
-    "Eldre studentarbeid": 37
+    "Eldre arbeid eller metadataoppdatering": 936,
+    "Ikke prioritert publikasjonstype": 1370,
+    "Eldre studentarbeid": 28
   },
   "publication_types": {
-    "ReportResearch": 168,
-    "article": 291,
-    "AcademicArticle": 1132,
-    "ReportWorkingPaper": 9,
-    "DegreePhd": 71,
-    "book": 5,
-    "preprint": 49,
-    "dataset": 28,
-    "conference-paper": 7,
-    "book-chapter": 13,
-    "report": 4,
-    "AcademicChapter": 138,
-    "software": 16,
+    "ReportResearch": 174,
+    "AcademicArticle": 1126,
+    "article": 276,
+    "ReportWorkingPaper": 7,
+    "dissertation": 2,
+    "report": 3,
+    "preprint": 38,
+    "DegreePhd": 148,
+    "dataset": 26,
+    "BookAnthology": 49,
     "ProfessionalArticle": 39,
-    "BookAnthology": 60,
+    "AcademicChapter": 150,
     "review": 6,
-    "other": 11,
-    "NonFictionMonograph": 6,
+    "other": 4,
+    "reference-entry": 2,
+    "ConferenceLecture": 310,
+    "NonFictionMonograph": 8,
+    "book": 1,
+    "software": 17,
+    "AcademicMonograph": 13,
+    "conference-paper": 4,
+    "book-chapter": 7,
+    "AcademicLiteratureReview": 66,
+    "ReportBasic": 18,
+    "NonFictionChapter": 23,
     "editorial": 5,
-    "AcademicMonograph": 20,
-    "dissertation": 1,
-    "ReportBasic": 15,
-    "AcademicLiteratureReview": 64,
-    "NonFictionChapter": 19,
-    "ConferenceLecture": 308,
-    "DataSet": 8,
-    "CaseReport": 1,
     "SoftwareSourceCode": 5,
     "ArtisticDesign": 2,
-    "ReportPolicy": 4,
-    "StudyProtocol": 4,
-    "DegreeMaster": 80,
-    "DegreeBachelor": 1,
-    "Lecture": 291,
-    "OtherPresentation": 115,
-    "ConferencePoster": 56,
-    "PopularScienceArticle": 37,
-    "MediaPodcast": 14,
-    "ConferenceAbstract": 13,
-    "MediaFeatureArticle": 88,
-    "MediaInterview": 130,
-    "ExhibitionCatalog": 6,
-    "Introduction": 3,
-    "MediaBlogPost": 16,
-    "Textbook": 7,
-    "PopularScienceMonograph": 4,
-    "MediaParticipationInRadioOrTv": 51,
-    "supplementary-materials": 3,
-    "MusicPerformance": 17,
-    "JournalReview": 25,
-    "JournalIssue": 4,
-    "MediaReaderOpinion": 12,
-    "ExhibitionProduction": 11,
+    "ReportPolicy": 6,
+    "StudyProtocol": 6,
+    "DegreeMaster": 89,
+    "DegreeBachelor": 3,
+    "Lecture": 305,
+    "ConferenceAbstract": 14,
+    "ConferencePoster": 55,
+    "PopularScienceArticle": 24,
+    "MediaPodcast": 22,
+    "MediaInterview": 150,
+    "MediaFeatureArticle": 127,
+    "MediaParticipationInRadioOrTv": 56,
+    "Introduction": 2,
+    "MediaBlogPost": 6,
+    "OtherPresentation": 116,
+    "PopularScienceMonograph": 3,
+    "MusicPerformance": 43,
+    "JournalReview": 19,
+    "JournalIssue": 3,
+    "MediaReaderOpinion": 11,
+    "ExhibitionProduction": 7,
     "JournalLeader": 7,
     "erratum": 5,
-    "VisualArts": 7,
-    "ConferenceReport": 2,
-    "AcademicCommentary": 3,
-    "TextbookChapter": 3,
-    "Encyclopedia": 5,
-    "PopularScienceChapter": 2,
-    "JournalLetter": 6,
-    "EncyclopediaChapter": 6,
+    "EncyclopediaChapter": 26,
+    "Textbook": 6,
+    "VisualArts": 6,
+    "AcademicCommentary": 2,
+    "TextbookChapter": 4,
+    "Encyclopedia": 4,
+    "PopularScienceChapter": 4,
+    "JournalLetter": 8,
     "PerformingArts": 1,
     "ReportBookOfAbstract": 1,
-    "MovingPicture": 3,
+    "MovingPicture": 4,
+    "ExhibitionCatalog": 2,
+    "conference-abstract": 4,
+    "ChapterConferenceAbstract": 1,
+    "supplementary-materials": 1,
     "book-review": 2,
-    "conference-abstract": 1,
-    "ChapterConferenceAbstract": 1
+    "ConferenceReport": 4,
+    "LiteraryArts": 1
   },
-  "research_candidates": 1378,
-  "student_candidates": 44,
-  "research_candidates_without_abstract": 537,
+  "research_candidates": 1291,
+  "student_candidates": 64,
+  "research_candidates_without_abstract": 505,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -163,6 +163,37 @@ Sentrale elementer fra teoriene om arbeidsmiljø fra Hammer, Nytrø og Saksvik (
 
 
 Nøkkelord: sykefravær, arbeid, arbeidsmiljø, organisatoriske og psykososiale faktorer, arbeidstilknytning, IA-avtale, partssamarbeid, langtidsfravær, utenforskap, frafall, utstøting, ledelse, lederens rolle, nærværsarbeid, relasjonsledelse og arbeidslinja.
+
+
+## Dokumentenes kraft i møte med wicked problems. Bærekraftig bruk av helsepersonell.
+Historikk-ID: 17852
+Kategori: C – Studentarbeid
+Nøkkelordscore: 14
+Type: DegreeMaster
+Forfattere: Robert Bye, Kvål, Eva, Kiønig, Annelise, Dahl, Tina
+
+Metadata: {"source": "NVA", "id": "01a287f37293-efbb0a0d-6a35-4d99-aa73-8eb1e7553098", "url": "https://api.nva.unit.no/publication/01a287f37293-efbb0a0d-6a35-4d99-aa73-8eb1e7553098", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "04"}, "created": "2026-12-18T07:00:08.466457766Z", "modified": "2026-12-18T07:00:16.034193308Z", "authors": ["Robert Bye", "Kvål, Eva", "Kiønig, Annelise", "Dahl, Tina"], "institutions": [{"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}, {"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}, {"nb": "Fakultet for samfunnsvitenskap", "en": "Faculty of Social Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne masteroppgaven tar utgangspunkt i at Norge står overfor store samfunnsmessige utfordringer knyttet til fremtidig befolkningsstruktur. Regjeringen ønsket å utvikle et kunnskapsgrunnlag om situasjonen og nedsatte derfor Helsepersonellkommisjonen, som 02.02.23 leverte NOU 2023:4 Tid for handling. Personellet i en bærekraftig helse- og omsorgstjeneste. Utredningen viser til en forventet økning av eldre, samtidig som at antall arbeidstakere stagnerer. Dette betyr at en stadig større andel nordmenn må jobbe innen helse- og omsorgstjenestene, for å opprettholde dagens velferdsnivå. Dette er ingen bærekraftig utvikling, da det også er store personellbehov i andre sektorer. NOU 2023:4 Tid for handling viser at det er behov for å jobbe helhetlig og strukturert med en rekke tiltak, for å løse denne store samfunnsutfordringen.
+
+Vår mastergruppe fattet interesse for temaet tidlig i studieløpet, da vi valgte å skrive en prosjektoppgave knyttet til NOU 2023:4 Tid for handling. Gjennom eget arbeid så vi stadig nye styringsdokumenter med referanse til NOU 2023:4 Tid for handling, og undret oss over hvordan dokumentene påvirket hverandre, og hvordan de bidro til å utløse handlinger i helseforetakene. Medieoppmerksomhet ved åpningen av Nye Drammen sykehus utvidet vår undring til å omfatte medias mulige påvirkning på offentlige styringsdokumenter.
+
+Formålet med masteroppgaven har vært å undersøke hvordan anbefalinger i NOU 2023:4 Tid for handling har blitt fulgt opp, gjennom andre offentlige styringsdokumenter på ulike forvaltningsnivåer i helse- og omsorgstjenesten.
+
+Den fremtidige mangelen på helsepersonell i helse- og omsorgstjenesten forstås som en kompleks samfunnsutfordring som krever samordnede tiltak på tvers av aktører og forvaltningsnivåer. Vår masteroppgave er derfor designet for å svare på følgende problemstilling:
+
+"Hvordan påvirker offentlige styringsdokumenter sykehusenes evne til å opprettholde dagens nivå på helse- og omsorgstjenester, gjennom bærekraftig bruk av helsepersonell"
+
+Forskningsspørsmålene retter seg mot hvilke faktorer som kan bidra til å øke tilbudet av, og hvilke faktorer som kan bidra til å redusere etterspørselen etter arbeidskraft.
+
+Masteroppgaven har et sosialkonstruktivistisk vitenskapsteoretisk ståsted, og er gjennomført som en dokumentstudie. Datagrunnlaget består av åtte offentlige styringsdokumenter fra nasjonalt, regionalt og lokalt nivå, samt syv medieartikler knyttet til åpningen av nye Drammen sykehus. Materialet er analysert ved hjelp av dokumentanalyse og tematisk analyse. Dokumentanalysen undersøker hvordan dokumentene påvirker hverandre og beveger seg gjennom forvaltningsnivåene, mens den tematiske analysen undersøker hvilke faktorer som kan bidra til bærekraftig bruk av helsepersonell. Det teoretiske rammeverket i studien bygger på wicked problems, dokumentanalyse, ledelse, meningsskaping, teknologi, materialitet og makt.
+
+Analysen viser en gjennomgående omforent forståelse av utfordringsbildet i styringsdokumentene. Føringene blir samtidig mer konkrete på veien gjennom forvaltningsnivåene, fra overordnede kunnskapsgrunnlag og politiske prioriteringer til oppdrag, regionale planer og føringer for sykehusbygg. Analysen identifiserer at dokumentene beskriver arbeidsmiljø, oppgavedeling og kompetanseutvikling, teknologi og digitalisering, bygningsdesign, ledelse og innovasjon som områder som kan bidra til å løse utfordringsbildet.
+
+Analysen og drøftingen viser at dokumentene særlig fremhever betydningen av å rekruttere, utvikle og beholde personell for å øke tilbudet av arbeidskraft. Sentrale faktorer er gode arbeidsvilkår, heltidskultur, redusert sykefravær, kompetanseutvikling og et godt arbeidsmiljø. Faktorer som fremheves for å redusere etterspørselen etter arbeidskraft er hensiktsmessig oppgavedeling, teknologi, nye arbeidsformer, effektiv organisering og sykehusbygg som understøtter gode arbeidsprosesser. Analysen viser samtidig at teknologi og bygningsdesign ikke alene gir personellbesparende gevinster. Gevinstene avhenger av samspillet mellom mennesker, kompetanse, organisering, arbeidsprosesser, teknologi og fysiske omgivelser. Masteroppgaven belyser også at samfunnsdiskursen, blant annet gjennom media, kan bidra til å rette politisk oppmerksomhet mot bestemte problemstillinger.
+
+Studien konkluderer med at offentlige styringsdokumenter kan være med på å påvirke sykehusenes evne til bærekraftig bruk av helsepersonell ved å bidra til å etablere et felles narrativ om utfordringsbildet og gi retning for prioriteringer og handling gjennom forvaltningsnivåene. Dokumentene ser ut til å være nødvendige, men ikke tilstrekkelige for å skape endring. De beskriver tiltak, men føringene må omsettes til praksis gjennom ledelse, medvirkning, kompetanseutvikling og endring av arbeidsprosesser. Studien indikerer også at teoriene rundt wicked problems har vært et nyttig perspektiv for å synliggjøre at det er behov for kraftfulle tiltak fra et bredt spekter av aktører, for at man skal kunne opprettholde en bærekraftig helse- og omsorgstjeneste på lang sikt.
 
 
 ## Fravær i fokus – nærvær i praksis En kvalitativ studie om førstelinjelederes arbeid med psykososialt arbeidsmiljø i hjemmetjenesten.
@@ -213,6 +244,26 @@ Funnene viser at onboarding har stor betydning for nyutdannedes opplevelse av in
 
 
 
+## Brukersentrert utvikling av en visuell prototype for et informasjonsdashbord ved et bakteriologisk laboratorium
+Historikk-ID: 17838
+Kategori: C – Studentarbeid
+Nøkkelordscore: 9
+Type: DegreeMaster
+Forfattere: Subramanian, Sattanathan, Berntsen, Kirsti Elisabeth, Drageset, Zoey
+
+Metadata: {"source": "NVA", "id": "01a287f38174-ec24ca74-2d53-42d5-87e6-ae6d3513e678", "url": "https://api.nva.unit.no/publication/01a287f38174-ec24ca74-2d53-42d5-87e6-ae6d3513e678", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-18T07:00:12.275707007Z", "modified": "2026-12-18T07:00:12.275707007Z", "authors": ["Subramanian, Sattanathan", "Berntsen, Kirsti Elisabeth", "Drageset, Zoey"], "institutions": [{"nb": "Seksjon for etter- og videreutdanning", "en": "Centre for Continuing Education and Professional Development"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Å holde oversikt over alt som skjer på et laboratorium er ikke alltid lett, spesielt hvis man ikke er på laboratoriet hele tiden. Laboratoriet dette prosjektet er utført på, er et mindre mikrobiologisk referanse-, forsknings- og beredskapslaboratorium uten tilknytning til et sykehus. Bakgrunnen for dette prosjektet var et ønske fra ledelsen ved bakteriologisk avdeling om et digitalt verktøy, et dashbord, for å gjøre det enklere for dem å holde oversikt over hva som skjer på laboratoriet. 
+
+Problemstillingen min ble da: Hvilke informasjonsbehov har ansatte ved bakteriologisk avdeling, og hvordan kan et informasjonsdashbord utformes for å bidra til bedre oversikt over hva som skjer på laboratoriet?
+
+Dette prosjektet har blitt utført som et brukersentrert utviklingsprosjekt. Jeg intervjuet alle ledere ved bakteriologisk avdeling, samt koordinatorer for alle faggruppene ved laboratoriet. Intervjuene ble analysert ved systematisk tekstkondensering. Resultatene ble benyttet til å utforme en spørreundersøkelse som ble sendt ut til resterende relevante brukere ved laboratoriet. Resultatene fra intervjuene og spørreundersøkelsen ble lagt til grunn for utviklingen av personaer, scenarioer og deretter en visuell prototype. Det ble avholdt tre arbeidsgruppemøter for å innhente tilbakemeldinger på prototypen, og det ble laget en oppdatert versjon av prototypen mellom arbeidsgruppemøtene. 
+
+Funnene fra mitt prosjekt er at ledere, koordinatorer og andre ansatte ved laboratoriet opplevde problemer med tilgang til informasjon om hva som skjer på laboratoriet og hvor mye det er å gjøre. De ønsket å samle og synliggjøre informasjon som i dag ligger spredt eller vanskelig tilgjengelig. De ønsket å benytte denne informasjonen til å bedre koordinere arbeidet på laboratoriet, organisere egen arbeidsdag og lettere fange opp økninger i for eksempel antibiotikaresistens.
+
+Konklusjonen min er at de ansatte etterspurte informasjon som for eksempel antall nye prøver inn og antall prøver som venter på hver av analysene, i tillegg til en enklere måte å hente ut statistikk på. Et dashbord som lett og brukervennlig tilgjengeliggjør denne informasjonen på en oversiktlig og lett forståelig måte, kan hjelpe til med å gi dem bedre oversikt over hva som foregår på laboratoriet.
+
+
 ## Mellom omsorg og belastning Ansattes opplevelser av emosjonelle krav i barnehagen
 Historikk-ID: 16647
 Kategori: C – Studentarbeid
@@ -230,6 +281,52 @@ Studien er gjennomført som en kvalitativ undersøkelse basert på semistrukture
 Resultatene viser at emosjonelle krav og belastninger oppleves som en naturlig og viktig del av arbeidet i barnehage. Samtidig beskriver informantene situasjoner knyttet til barns behov, foreldresamarbeid og relasjoner med kollegaer som emosjonelt krevende. Funnene viser også at de ansatte ofte regulerer egne følelser for å fremstå profesjonelle, noe som kan føre til emosjonell dissonans. Støtte fra kollegaer og ledelse, samt et godt arbeidsmiljø, fremheves som viktige ressurser i møte med slike krav. Studien viser at emosjonelle krav og belastninger er en sentral del av barnehageansattes arbeidshverdag. Funnene tyder på at kravene ikke nødvendigvis oppleves som belastende i seg selv, men at de kan føre til emosjonell belastning når ansatte mangler tilstrekkelige ressurser, støtte eller handlingsrom til å håndtere dem.
 
 Nøkkelord: emosjonelle krav, emosjonelle belastninger, emosjonelt arbeid, emosjonell dissonans, barnehageansatte, JD-R-modellen, arbeidsmiljø.
+
+
+## Samskaping for bedre arbeidsflyt - Aksjonsforskning med designmetodikk ved en føde- og barselavdeling
+Historikk-ID: 17832
+Kategori: C – Studentarbeid
+Nøkkelordscore: 6
+Type: DegreeMaster
+Forfattere: INGJERD JEVNAKER STRAAND, Lode, Marte
+
+Metadata: {"source": "NVA", "id": "01a287f38444-9bc6c38a-be07-432a-8d81-61325eaf853a", "url": "https://api.nva.unit.no/publication/01a287f38444-9bc6c38a-be07-432a-8d81-61325eaf853a", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-18T07:00:12.995811554Z", "modified": "2026-12-18T07:00:23.185121928Z", "authors": ["INGJERD JEVNAKER STRAAND", "Lode, Marte"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Sammendrag
+
+Denne masteroppgaven undersøker hvordan designmetodikk og samskaping kan styrke tverrfaglig samarbeid og utjevne arbeidsbelastning ved en føde- og barselavdeling. Studien er gjennomført med aksjonsforskning som metode, der forskeren har hatt en dobbeltrolle som både forsker og fasilitator for et tverrfaglig team av jordmødre, barnepleiere, helsesekretærer og ledere. Studien har tre målsettinger: å identifisere flaskehalser i arbeidsflyten og informasjonsflyten i avdelingen, å utvikle og teste samarbeidsformer som kan redusere disse flaskehalsene, og å ta i bruk visuelle verktøy som strukturerer og motiverer til dialog og samarbeid.
+
+
+
+Studien fulgte den doble diamantens fire faser: oppdage, definere, utvikle og levere. Observasjon og en innsiktsworkshop viste at belastningen var ujevnt fordelt, og at jordmødre og barnepleiere brukte mye tid på støtteoppgaver som ikke krever spesialkompetanse. Etter en samskapingsworkshop ble pulsmøtet, et kort felles møte avdelingen allerede hadde, videreutviklet og testet i én uke. Møtene ble holdt mer systematisk enn før, to ganger daglig etter en fast sjekkliste. De ansatte markerte sin belastning med rødt, gult eller grønt, og sekretæren deltok for å kunne ta over oppgaver. Strukturen var lett å ta i bruk, men det var vanskelig å si høyt hvor belastet man var, og de fleste valgte gult. Sekretæren fikk få oppgaver, fordi det ikke var avklart hvilke oppgaver andre kan ta. Studien tyder på at samskaping og visuelle verktøy kan flytte samtalen fra bemanning til hvordan arbeidet er organisert. For at belastningen faktisk skal bli jevnere fordelt, trengs det i tillegg tydelige roller, en oversikt over oppgaver som kan deles, og aktiv støtte fra ledelsen. Av de fem bærekraftskompetansene var systemtenkning og mellommenneskelig kompetanse særlig viktige.
+
+
+## Fremtidskompetanse i norsk næringsliv
+Historikk-ID: 17841
+Kategori: C – Studentarbeid
+Nøkkelordscore: 6
+Type: DegreeMaster
+Forfattere: Lukasz A. Derdowski, Velde, Birgitte, Goldhahn, Martin
+
+Metadata: {"source": "NVA", "id": "01a287f37ef2-f3a4bec8-b4b1-40cc-ba26-d71d517452ba", "url": "https://api.nva.unit.no/publication/01a287f37ef2-f3a4bec8-b4b1-40cc-ba26-d71d517452ba", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-18T07:00:11.633790003Z", "modified": "2026-12-18T07:00:20.699214311Z", "authors": ["Lukasz A. Derdowski", "Velde, Birgitte", "Goldhahn, Martin"], "institutions": [{"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}, {"nb": "UiS etter- og videreutdanning", "en": "UiS Lifelong Learning"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Fremtidskompetanse – Futures Literacy – er benevnelsen av en kompleks ferdighet, som er definert av UNESCO, og hevdes å være mangelvare hos de aller fleste mennesker (Miller et al., 2018). Fremtidskompetanse som ferdighet defineres innenfor fagfeltet fremtidsstudier (Schwarz, 2024). Som andre ferdigheter, f.eks. lesing og skriving, kan også fremtidskompetanse trenes. Denne oppgaven presenterer teorien om fremtidskompetanse for så å utforske i hvilken grad fremtidskompetanse er til stede hos ansatte i privat næringsliv i Norge.
+
+I 2018 ble boken «Transforming the Future» publisert der fremtidskompetanse kommuniseres som en nøkkelferdighet for å få til bærekraftig utvikling (Miller et al., 2018). 
+«....Developing this capacity to imagine can be a powerful tool for catalysing change today.» Audrey Azoulay, Generalsekretær UNESCO, 2017 (Forord, Miller et al., 2018)
+Behovet for å håndtere en usikker verden, samt behovet for bærekraftig utvikling i verden, er UNESCOs motivasjon for å definere fremtidskompetanse, og utvikle treningsmuligheter for denne ferdigheten (UNESCO, 2017; Wiek et al., 2011).
+Hensikten med å undersøke fremtidskompetanse i denne oppgaven, er grunnet i et ønske om å bidra til bærekraftig utvikling i samfunnet. Fremtidskompetanse er for det meste undersøkt utenfor Norge, innenfor offentlig sektor og akademia (Karlsen, 2016). Dette belyser behovet for å undersøke fremtidskompetanse i privat næringsliv.
+
+For å forstå hvorfor det er nødvendig å utvikle fremtidskompetanse hos mennesker, har denne oppgaven undersøkt i hvilken grad det allerede eksisterer fremtidskompetanse hos personer i privat næringsliv, og hvordan denne ferdigheten kan synliggjøres og trenes i praksis. Studiet er et samarbeidsprosjekt mellom to studenter, der oppgaven er utviklet som en design prosess, med modellen Double Diamond som ramme (Penin, 2018), og har en «mixed methods» tilnærming.
+
+Datainnsamlingen i forskningen ble innledet med skrivebordsundersøkelse, etterfulgt av en kvantitativ undersøkelse basert på Futures Consciousness Scale (FCS) (Ahvenharju et al., 2018) og avrundet med dybdeintervju av ni informanter fra privat næringsliv i Norge. Alle data ble analysert og strukturert, for å studere funn som kunne gi grunnlag for praktiske anbefalinger.
+
+Funn fra skrivebordsundersøkelsen synliggjorde et kaos av definisjoner innenfor fremtidsstudier, blant annet av ferdigheter lignende fremtidskompetanse. Det ble tydelig at dette er et internasjonalt begrep og svært lite uttalt på norsk. Av det lille som eksisterer av norsk litteratur innen fremtidskompetanse, belyses behovet for å skape mer klarhet i begrepene og konseptene innen fremtidsforskning. Oppgaven har valgt å følge opphavet – UNESCOs – oversettelse av «futures literacy», som er «fremtidskompetanse» (UNESCO, u.å.). 
+Den kvantitative undersøkelsen bidro til retning for dybdeintervjuene, som igjen gav innsikt fra informanter på tvers av bransjer og bedriftsstørrelser i privat næringsliv. Analyse av dybdeintervjuene støttet eksisterende forskning om manglende fremtidskompetanse hos mennesker. Funnene bekreftet behovet for å trene fremtidskompetanse hos mennesker i privat næringsliv, dersom man skal ta på alvor det uttalte ønsket fra mange virksomheter (personlig kommunikasjon, 2026) om å bidra til bærekraftig utvikling.
+
+For å utvikle fremtidskompetanse for mennesker i norsk næringsliv, er det nødvendig å gjøre fremtidskompetanse synlig og kjent, for så å kunne sørge for faktisk trening av fremtidskompetanse. Oppgaven anbefaler utnevnt Unesco Chair (UNESCO Chair on Leadership, Innovation and Anticipation, u.å.), Universitetet i Stavanger, å ta ansvar for å synliggjøre fremtidskompetanse med kurs, og samarbeid med bedrifter som åpner for at ansatte kan anvende fremtidskompetanse i arbeidshverdagen. Dersom fremtidskompetanse skal hjelpe mennesker å bidra til bærekraftig utvikling (UNESCO, 2017; Wiek et al., 2011), er det nødvendig at ferdigheten får oppmerksomhet og anvendes i praksis.
 
 
 ## Playing to Win: Multiplayer Video Games, Competition and Toxicity
@@ -410,22 +507,81 @@ The results show that the ML models were able to explain part of the variation i
 The study shows that combining ML with classical routing algorithms is technically feasible, but improved prediction accuracy does not automatically lead to better route choices. The results also show that data quality, cost representation and network structure are important factors when ML is used in practical logistics planning.
 
 
-## Frå frustrasjon til forståing - Barneboka Sitronlimonaden som inngang til litterære samtalar i eit fleirkulturelt klasserom
-Historikk-ID: 15070
+## Politisk Retorikk over Grønlandssaken - En analyse av utviklingen til argumentasjonen og innflytelsen til de forskjellige politiske pressgruppene
+Historikk-ID: 17834
 Kategori: C – Studentarbeid
-Nøkkelordscore: 1
+Nøkkelordscore: 2
+Type: DegreeBachelor
+Forfattere: Frøland, Hans Otto, Liaklev, Simen
+
+Metadata: {"source": "NVA", "id": "01a287f3827f-a57dc777-159d-463b-993f-6c71d4f4bf98", "url": "https://api.nva.unit.no/publication/01a287f3827f-a57dc777-159d-463b-993f-6c71d4f4bf98", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-18T07:00:12.543161331Z", "modified": "2026-12-18T07:00:12.543161331Z", "authors": ["Frøland, Hans Otto", "Liaklev, Simen"], "institutions": [{"nb": "Institutt for historiske fag", "en": "Department of Historical Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Hensikten med denne Bacheloroppgaven var å undersøke utviklingen til de forskjellige pressgruppene rundt Grønlandssaken gjennom konflikten. Den generelle kunnskapen på dette feltet er at venstrenasjonalistiske organisasjoner i starten var ledende. Etter hvert endret dette seg, og man gikk over til at den høyrenasjonalistiske pressgruppen tok over. I tillegg hadde man den økonomiske pressgruppen, som hadde sine egne separate mål, men som ofte samarbeidet med den nasjonalistiske bevegelsen.
+
+For å undersøke dette har det blitt analysert forskjellige aviser og Stortingsmøtereferater fra tidsperioden. Avisene hjelper med å gi innsikt i de forskjellige pressgruppene sine meninger, særlig den økonomiske pressgruppen som flittig har brukt Sunnmørsposten for å gi uttrykk for sine meninger. I tillegg drar man med henhold til den høyrenasjonalistiske pressgruppen fordel av at dens leder, Gustav Smedal, har skrevet flere bøker om saken, hvilket gir et godt innblikk i hans tanker.
+
+Til tross for dette stagnerte den venstrenasjonalistiske bevegelsen, og en høyrenasjonalistisk pressgruppe vokste seg fram og ble den dominerende pressgruppen. Denne bevegelsen var mer aktiv og presset fram valg fra regjeringen, som det er usikkert om de egentlig ønsket å ta. Dette presset kommer godt til uttrykk i Stortingsmøtereferatene, der Venstre-politiker og tidligere statsminister Mowinckel kommer med skarp kritikk av deres innflytelse og deres evne til å presse Bondepartiregjeringen til å ta kontroversielle valg.
+
+Dermed passer dette prosjektet sine resultater godt overens med funnene fra tidligere forskningsprosjekter rundt Grønlandssaken. Nemlig at venstrenasjonalistiske grupper i starten var ledende, mens høyrenasjonalistiske grupper i andre halvdel av 20-tallet tok over. Samtidig var det en økonomisk pressgruppe som samarbeidet med de nasjonalistiske pressgruppene, men som endte opp med en innflytelse som var sekundær til de dem ettersom Grønlandssaken utviklet seg, som er tydelig gjennom prioriteringene av de nasjonalistiske interesser gjort av politikerne.
+
+
+## Reducing Specific Absorption Rate in 7 T Brain MRS: A Comparison of GOIA HS8R70 and HS1R40 Outer Volume Suppression Pulses
+Historikk-ID: 17843
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
 Type: DegreeMaster
-Forfattere: Hennig, Åsmund., Olsen, Åse.
+Forfattere: Genovese, Guglielmo, Jalving, Helene
 
-Metadata: {"source": "NVA", "id": "01a2735a0bfe-1ada4c80-ec65-4ed4-8788-af792f4b4619", "url": "https://api.nva.unit.no/publication/01a2735a0bfe-1ada4c80-ec65-4ed4-8788-af792f4b4619", "publication_date": {"month": "06", "year": "2025", "type": "PublicationDate", "day": "02"}, "created": "2026-12-14T07:00:10.878367638Z", "modified": "2026-12-14T07:00:16.994048465Z", "authors": ["Hennig, Åsmund.", "Olsen, Åse."], "institutions": [{"nb": "Inst. for grunnskolelærerutdanning, idrett og spesialpedagogikk", "en": "Department of Education and Sports Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a287f37d06-b5cd3ee6-0eb7-4358-8003-6a3cf8ab3646", "url": "https://api.nva.unit.no/publication/01a287f37d06-b5cd3ee6-0eb7-4358-8003-6a3cf8ab3646", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-18T07:00:11.141881287Z", "modified": "2026-12-18T07:00:19.786744497Z", "authors": ["Genovese, Guglielmo", "Jalving, Helene"], "institutions": [{"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Oppgåva vil i all hovudsak vektlegga utfordringar knytt til elevar som lever i krysskulturelle miljø i Noreg, der skulen og heimen kan ha ulike verdiar, språk og normer. Tematikken tek utgangspunkt i eigne erfaringar frå skulekvardagen og problemstillingar som blir tematiserte i barneboka Sitronlimonaden (2010) skriven av Hilde Henriksen & Helena Ohlsson. Boka skildrar korleis det kan vere for barn å vekse opp mellom to kulturar, der dei verken kjenner seg heilt heime i den eine eller den andre kulturen. Problemstillinga for oppgåva vil undersøkja korleis litterære samtalar med barneboka kan bidra til danning hjå elevar på fjerde trinn.
+Magnetisk resonansspektroskopi (MRS) ved ultrahøyt felt (7 T) gir betydelige gevinster i signal-til-støy-forhold og spektral oppløsning sammenlignet med kliniske feltstyrker. Dette gjør det mulig å kvantifisere metabolitter som glutamat og glutamin separat, noe som ikke er mulig ved lavere feltstyrker. Disse fordelene kommer imidlertid på bekostning av økt avsetning av radiofrekvent energi, kvantifisert som spesifikk absorpsjonsrate (SAR), som er underlagt strenge regulatoriske grenser og kan begrense sekvensdesignet ved 7 T. Gradient Offset Independent Adiabaticity (GOIA)-pulser er foreslått som et alternativ med lavere SAR enn konvensjonelle adiabatiske pulser for undertrykking av signal fra ytre volum (OVS), men hvorvidt de bevarer spektral kvalitet og metabolittkvantifisering under realistiske in vivo-forhold, har ikke blitt systematisk undersøkt.
 
-Målet er å undersøkje korleis slike samtalar kan bidra til å fremje forståing, aksept og danning blant både barn og vaksne. Samstundes å utforske korleis litteraturen kan opna opp handtering av det kulturelle krysspresset ein står ovanfor, i tillegg skape eit meir inkluderande klasse og  skulemiljø.
+Denne oppgaven sammenligner en standard STEAM-sekvens med HS1R40 OVS-pulser med en STEAM-sekvens som benytter GOIA HS8R70-pulser, i et innen-person-design med fem friske frivillige som ble undersøkt ved 7 T (Siemens MAGNETOM Terra, 32-kanals mottakerspole) i tre hjerneområder: motorisk korteks, prefrontal korteks og posterior cingulate cortex. SAR, signal-til-støy-forhold (SNR), spektral linjebredde og metabolitt-til-kreatin-forhold (kvantifisert med LCModel) ble sammenlignet mellom metodene ved hjelp av parede t-tester.
 
-For å svara på problemstillinga vil eg ta utgangspunkt i relevante teoretiske perspektiv. Sentralt i dette arbeidet står Gert Biestas teoriar om danning, fleirkulturellitet av Helle Rørbech, Åsmund Henning & Kristin Eriksen om litterære samtalar, samt prinsippa frå læreplanverket frå 2020 knytt til læring, utvikling og danning. Vidare, vil oppgåva også undersøkje metodar for gjennomføring av litterære samtalar i eit fleirkulturelt klasserom, med fokus på både moglegheiter og utfordringar.
+GOIA HS8R70 reduserte SAR med omtrent 25 % sammenlignet med HS1R40 i alle tre hjerneområdene og for både metabolitt- og vannreferanseopptak (alle p ≤ 0,002). Det ble ikke funnet statistisk signifikante forskjeller mellom metodene når det gjaldt SNR eller spektral linjebredde i noen av områdene (alle p > 0,05), og metabolitt-til-kreatin-forholdene var innenfor 7 % av hverandre for de fleste metabolittene. Glutamin viste en ikke-signifikant tendens til lavere estimater med GOIA, noe som mest sannsynlig kan tilskrives at LCModel-basissettet ikke tar høyde for effekten av OVS-pulser på denne sterkt J-koblede metabolitten, snarere enn en reell biologisk forskjell. Disse funnene indikerer at GOIA HS8R70 er et betydelig mer energieffektivt alternativ til HS1R40 for single-voxel MRS ved 7 T, uten at dette går på bekostning av spektral kvalitet eller metabolittkvantifisering.
 
 
+## “A platform opposite the cold and peripheral management”. A mixed-methods study of union mobilisation in Norway from 1965 to 2025
+Historikk-ID: 17845
+Kategori: C – Studentarbeid
+Nøkkelordscore: 2
+Type: DegreeMaster
+Forfattere: Johannes Bergh, Therese Lunde
+
+Metadata: {"source": "NVA", "id": "01a287f3760e-61a74673-38a1-4a0d-901a-6b457990cd1a", "url": "https://api.nva.unit.no/publication/01a287f3760e-61a74673-38a1-4a0d-901a-6b457990cd1a", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-18T07:00:09.357674118Z", "modified": "2026-12-18T07:00:21.797502172Z", "authors": ["Johannes Bergh", "Therese Lunde"], "institutions": [{"nb": "Institutt for statsvitenskap", "en": "Department of Political Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Unions are considered important mobilisers. Previous literature has evidenced that trade 
+union members in a range of countries have higher turnout, more often vote for Social 
+Democratic parties and hold relatively left-oriented opinions towards political questions such 
+as redistribution. Less research, however, documents that this can be tied to a socialising 
+effect of membership and furthermore how such a potential effect is produced. Additionally, 
+with increasing union fragmentation, less is known about how such union influence may vary 
+across types of unions.  
+
+This thesis seeks to add to the literature on trade union mobilisation by investigating the 
+Norwegian context and asking: Does trade union membership affect political behaviour? and 
+through what mechanisms should we understand the relationship? A special focus is given to 
+how the answers may vary depending on what type of union one is unionised in. These two 
+questions are approached with a mixed-method design, namely by triangulating quantitative 
+analysis of survey data with qualitative interviews with union members.   
+
+NNES’ survey data from 1965 to 2025 is modelled both as cross-sectional and panel data to 
+capture overall trends and potential effects, respectively, on voting and attitudes. Effects are 
+estimated using first-difference models and indicate that – although controlling for several 
+observable demographic characteristics still leaves large overall differences between non
+union members and union members – these differences are more likely a product of self
+selection – not membership itself.  
+
+These null findings are contextualised and nuanced when analysing qualitative interviews 
+with nine union members in the public sector. Although there are few short-term effects, 
+membership should not be considered apolitical. Rather, membership embeds members in 
+political and social contexts that offer grounds for mobilisation and distinguish members of 
+different unions from one another. However, the strong local character of membership 
+indicates that mobilisation would occur bottom-up, rather than top-down, meaning potential 
+effects would be slower to manifest than what this thesis’ data is able to capture. Thus, 
+further research should remain sensitive to how a) types of unions and b) differences between 
+local and central tiers shape the experience of membership and concomitantly its potential 
+influence on members. 
 
 ## Investigation of low-grade cytokine responses during weight reduction by low-calorie diets with different carbohydrates and probiotics
 Historikk-ID: 15870
@@ -558,16 +714,103 @@ Metadata: {"source": "NVA", "id": "01a282cd2704-3a4fe33d-c5c4-4882-a1d4-caca52e6
 
 Denne oppgaven har som hensikt å utforske forskjeller mellom Kina og Norge som bilaterale bistandsdonorer. Fokuset ligger spesielt på om landene har ulik terskel for å akseptere korrupsjon og autoritære styrer hos mottakerlandene. Kina har som en voksende økonomisk makt også blitt en viktigere aktør på bistandsfeltet siden begynnelsen på 2000-tallet. Norge har en ambisiøs  bistandspolitikk og har flere ganger uttalt et mål om å være en humanitær stormakt. Kina anser seg selv fortsatt som et utviklingsland og ønsker gjensidig utvikling i sin bistandspolitikk. Samtidig har mange fryktet at kinesisk bistand vil gå på akkord med mange av de målene DAC-landene har med sin bistand. Mangelfull data for kinesisk bistand har tidligere gjort det vanskelig å sammenlikne Kina som bistandsdonorer med andre donorstater, men AidData kan nå tilby et stort og detaljert datasett for kinesisk bistand som muliggjør dette. En TSCS-regresjonsanalyse viser at norsk bistand har en statistisk signifikant negativ korrelasjon med både korrupte og autoritære stater, mens kinesisk bistand ikke oppnår statistisk signifikante verdier for noen av delene.
 
-## Advances in biomaterials employing nano-hydroxyapatite for bone regeneration: A literature study
-Historikk-ID: 14536
+## Overbehandling i intensivavdelinger - En scoping review om intensivsykepleieres opplevelser
+Historikk-ID: 17836
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Samuele Narcisi, Ben Jeffrey Benert, Mihaela Roxana Cimpan
+Forfattere: Hadders, Hans, Tevik, Kjerstin Elisabeth, Kristoffersen, Nora, Holen, Elisabeth
 
-Metadata: {"source": "NVA", "id": "01a27571ce1e-a44871ac-24b2-4ce5-8c9e-f4dfaef38e61", "url": "https://api.nva.unit.no/publication/01a27571ce1e-a44871ac-24b2-4ce5-8c9e-f4dfaef38e61", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-14T16:45:22.320553629Z", "modified": "2026-12-14T16:49:58.313255147Z", "authors": ["Samuele Narcisi", "Ben Jeffrey Benert", "Mihaela Roxana Cimpan"], "institutions": [{"nb": "Forskning IKO"}, {"nb": "Institutt for klinisk odontologi", "en": "Department of Clinical Dentistry"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a287f381e3-102ed3a3-bf44-4878-9b59-091e69bf054b", "url": "https://api.nva.unit.no/publication/01a287f381e3-102ed3a3-bf44-4878-9b59-091e69bf054b", "publication_date": {"month": "05", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-18T07:00:12.386651015Z", "modified": "2026-12-18T07:00:23.434675756Z", "authors": ["Hadders, Hans", "Tevik, Kjerstin Elisabeth", "Kristoffersen, Nora", "Holen, Elisabeth"], "institutions": [{"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}, {"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
+Sammendrag
+
+Bakgrunn: Overbehandling i helsetjenesten er et økende problem, særlig på intensivavdelinger hvor avansert medisinsk teknologi kan opprettholde liv selv ved kritisk sykdom og dårlig prognose. Slike behandlingssituasjoner kan medføre etisk og emosjonell belastning hos intensivsykepleiere, som observerer pasienten kontinuerlig og er ansvarlige for å gjennomføre den medisinske behandlingen forordnet av lege. Samtidig er deres erfaringer med overbehandling lite belyst, spesielt i skandinavisk kontekst.
+Hensikt: Studien ønsker å kartlegge eksisterende forskning som beskriver intensivsykepleieres opplevelse av overbehandling på intensivavdelinger. 
+
+Metode: Studien er en scoping review basert på Arksey og O'Malleys metodiske rammeverk og rapportert i samsvar med PRISMA- ScR- retningslinjene. Litteratursøk ble gjennomført i databasene PubMed, CINAHL, MEDLINE og Embase. Data ble analysert gjennom en deskriptiv analysemetode.
+
+Resultat: Totalt ni studier med kvalitativ og kvantitativ metode ble inkludert (sju kvalitative og to kvantitative). Analysen identifiserte tre hovedtemaer: moralsk stress og negative følelser hos intensivsykepleiere, kommunikasjon og samarbeid i tverrfaglige team, og pårørendesamarbeid. Intensivsykepleierne beskrev betydelig moralsk stress når de deltok i behandling som ble oppfattet som nytteløs eller i strid med pasientens beste. Mangelfull kommunikasjon, uklare behandlingsmål og begrenset medvirkning i beslutningsprosesser forsterket belastningen. Samtidig ble samarbeidet med pårørende fremhevet som utfordrende, spesielt når pårørendes ønske om videre behandling sto i konflikt med intensivsykepleiernes faglige og etiske vurderinger.
+ 
+Konklusjon: Studien viser at overbehandling på intensivavdelinger er forbundet med moralsk og emosjonell belastning for intensivsykepleiere. Opplevelsene påvirkes av individuelle, kulturelle og organisatoriske faktorer. Funnene understreker behovet for tydeligere behandlingsavklaringer, styrke tverrfaglig samarbeid og strukturer for å støtte intensivsykepleierne.
+
+Nøkkelord: Intensivsykepleier, overbehandling, moralsk stress, tverrfaglig samarbeid, pårørendesamarbeid
+ 
+
+## "It's not my place, or it is my place": A Critical Analysis of Minority Representation and Teacher Mediation in Engelsk 10
+Historikk-ID: 17837
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Anna Lindhé, Karlsson, Donnalyn Maigue
+
+Metadata: {"source": "NVA", "id": "01a287f38191-47a55957-b9f6-4d62-9d22-bd4c766f297d", "url": "https://api.nva.unit.no/publication/01a287f38191-47a55957-b9f6-4d62-9d22-bd4c766f297d", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-18T07:00:12.304975421Z", "modified": "2026-12-18T07:00:16.938998696Z", "authors": ["Anna Lindhé", "Karlsson, Donnalyn Maigue"], "institutions": [{"nb": "Institutt for språk, litteratur og kultur", "en": "Department of Languages, Literature and Culture"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne masteroppgaven undersøker hvordan den norske læreboka i engelsk for 10. trinn, Engelsk 10, posisjonerer minoritetsgrupper gjennom tekster, bilder og oppgaver, og hvordan to lærere tolker og formidler disse representasjonene. Studien kombinerer to kvalitative tilnærminger. En kvalitativ innholdsanalyse omfatter 40 tekstenheter med tilhørende 221 oppgaver og alle de 118 bildene i læreboka, kodet for hvilken gruppe som representeres, hvilken stemme teksten er fortalt i, visuell posisjonering, oppgavenes retning og en samlet representasjonstendens. En refleksiv tematisk analyse omfatter semistrukturerte intervjuer med to engelsklærere på 10. trinn, gjennomført med læreboka åpen. Det teoretiske rammeverket bygger på Halls konstruksjonistiske forståelse av representasjon, Janks' kritiske literacy, Kress og van Leeuwens visuelle grammatikk, Weningers argument om at representasjon, interaktiv mening og den didaktiske rammen må analyseres sammen, og Byrams modell for interkulturell kompetanse.
+
+Av de 40 tekstenhetene representerer 17 en minoritetsgruppe, og 13 av disse utfordrer en stereotypi eller posisjonerer gruppa i flere retninger samtidig. Bildene holder ikke minoritetsdeltakerne på avstand; de er vist på kortere avstand og oftere framstilt frontalt enn majoritetsdeltakerne. Det er i oppgavene materialet kommer til kort. Av de 104 oppgavene som hører til de 17 enhetene, handler 68 om språk eller et generelt tema, mens 24 tar opp representasjonen. Disse 24 er ujevnt fordelt: i 8 av de 17 enhetene er det ingen oppgave som tar opp representasjonen i det hele tatt. Fire temaer ble utviklet fra intervjuene. Begge lærerne tolket minoritetsrepresentasjon som et vindu for elever som ikke selv tilhører den gruppa som representeres, vurderte representasjoner ut fra riktighet framfor hvordan de er rammet inn, valgte materiale ut fra forventet engasjement, og beskrev det kritiske arbeidet som noe de selv må improvisere, uten planlegging og uten støtte.
+
+Samlet sett gjør tekstene og bildene minoritetsrepresentasjoner tilgjengelige. Likevel støtter den pedagogiske rammen opp om de bekreftende representasjonene og trekker seg unna de mer problematiske. Dermed er det de tekstenhetene som trenger kritisk oppmerksomhet mest, som i minst grad får den. Lærerne supplerer gjerne læreboka, men stiller sjelden spørsmål ved den. Læreplanen i engelsk krever interkulturell kompetanse, men den komponenten som får minst støtte, er kritisk kulturell bevissthet, som ber elevene analysere et annet samfunn kritisk og rette kritikken tilbake mot sitt eget.
+
+
+## Overbehandling i intensivavdelinger - En scoping review om intensivsykepleieres opplevelse
+Historikk-ID: 17839
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Hadders, Hans , Tevik, Kjerstin Elisabeth, Kristoffersen, Nora , Holen, Elisabeth 
+
+Metadata: {"source": "NVA", "id": "01a287f38163-8a3aac37-fa48-47e2-abf6-485f65394948", "url": "https://api.nva.unit.no/publication/01a287f38163-8a3aac37-fa48-47e2-abf6-485f65394948", "publication_date": {"month": "05", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-18T07:00:12.259215982Z", "modified": "2026-12-18T07:00:21.358723206Z", "authors": ["Hadders, Hans ", "Tevik, Kjerstin Elisabeth", "Kristoffersen, Nora ", "Holen, Elisabeth "], "institutions": [{"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}, {"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Bakgrunn: Overbehandling i helsetjenesten er et økende problem, særlig på intensivavdelinger hvor avansert medisinsk teknologi kan opprettholde liv selv ved kritisk sykdom og dårlig prognose. Slike behandlingssituasjoner kan medføre etisk og emosjonell belastning hos intensivsykepleiere, som observerer pasienten kontinuerlig og er ansvarlige for å gjennomføre den medisinske behandlingen forordnet av lege. Samtidig er deres erfaringer med overbehandling lite belyst, spesielt i skandinavisk kontekst. 
+
+Hensikt: Studien ønsker å kartlegge eksisterende forskning som beskriver intensivsykepleieres opplevelse av overbehandling på intensivavdelinger.  
+
+Metode: Studien er en scoping review basert på Arksey og O'Malleys metodiske rammeverk og rapportert i samsvar med PRISMA- ScR- retningslinjene. Litteratursøk ble gjennomført i databasene PubMed, CINAHL, MEDLINE og Embase. Data ble analysert gjennom en deskriptiv analysemetode. 
+
+Resultat: Totalt ni studier med kvalitativ og kvantitativ metode ble inkludert (sju kvalitative og to kvantitative). Analysen identifiserte tre hovedtemaer: moralsk stress og negative følelser hos intensivsykepleiere, kommunikasjon og samarbeid i tverrfaglige team, og pårørendesamarbeid. Intensivsykepleierne beskrev betydelig moralsk stress når de deltok i behandling som ble oppfattet som nytteløs eller i strid med pasientens beste. Mangelfull kommunikasjon, uklare behandlingsmål og begrenset medvirkning i beslutningsprosesser forsterket belastningen. Samtidig ble samarbeidet med pårørende fremhevet som utfordrende, spesielt når pårørendes ønske om videre behandling sto i konflikt med intensivsykepleiernes faglige og etiske vurderinger.
+  
+Konklusjon: Studien viser at overbehandling på intensivavdelinger er forbundet med moralsk og emosjonell belastning for intensivsykepleiere. Opplevelsene påvirkes av individuelle, kulturelle og organisatoriske faktorer. Funnene understreker behovet for tydeligere behandlingsavklaringer, styrke tverrfaglig samarbeid og strukturer for å støtte intensivsykepleierne. 
+
+Nøkkelord: Intensivsykepleier, overbehandling, moralsk stress, tverrfaglig samarbeid, pårørendesamarbeid
+
+
+## Political Participation under Pressure :The Discursive Construction of Transnational Repression in Selected Submissions to a Norwegian Parliamentary Hearing
+Historikk-ID: 17849
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Christian Stokke, Amirthalingham, Thareni
+
+Metadata: {"source": "NVA", "id": "01a287f37543-0d74fad0-f076-4227-aaea-514947e8df7f", "url": "https://api.nva.unit.no/publication/01a287f37543-0d74fad0-f076-4227-aaea-514947e8df7f", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-18T07:00:09.154513053Z", "modified": "2026-12-18T07:00:09.154513053Z", "authors": ["Christian Stokke", "Amirthalingham, Thareni"], "institutions": [{"nb": "Institutt for kultur, religion og samfunnsfag", "en": "Department of Culture, Religion and Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+This thesis examines how selected public submissions from people with Eritrean backgrounds to a Norwegian parliamentary hearing construct transnational repression as a problem of protection and political participation in Norway. The submissions were sent in connection with Document 8:30 S (2023–2024), a proposal concerning measures against transnational repression affecting Eritreans in Norway. Eight information-rich texts were selected from 335 publicly available submissions. The submissions were analysed using Foucauldian discourse analysis and the six-stage analytical framework developed by Carla Willig (2013), which examines discursive constructions, action orientation, subject positions, practices and subjectivity. The research question asks how transnational repression is constructed in the selected submissions and what claims about protection and Norwegian responsibility these constructions produce. The analysis shows that repression is constructed through threats, surveillance and financial or consular demands attributed to Eritrean government agencies or actors described as connected to them. It is also constructed through family vulnerability, social exclusion and anticipated consequences that shape whether people speak, travel, worship or participate in social and political life. The writers are not positioned only as victims. They refuse demands, adapt their conduct and use the hearing to make political claims. Norway is addressed as a place of refuge, a democratic audience, a regulator and an expected protector. The thesis argues that the submissions are political interventions as well as accounts of experience: they seek to help Norwegian institutions recognise constraints that are difficult to document. The findings support a relational but carefully limited understanding of transnational repression, while maintaining caution about evidence, attribution and political disagreement within diaspora settings.
+
+Keywords: Transnational repression; Eritrean diaspora; Norway; Parliamentary submissions; protection; Foucauldian discourse analysis
+
+
+## Caesium-137 (137Cs) in sediment cores  from the Norwegian Sea - Including lead-210 ( 210Pb) dating and comparison with organic contamination levels.
+Historikk-ID: 18154
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Ida Bendixen Leinebø
+
+Metadata: {"source": "NVA", "id": "01a283779376-3f1694ae-a65f-4f48-b51e-76a5fa77666c", "url": "https://api.nva.unit.no/publication/01a283779376-3f1694ae-a65f-4f48-b51e-76a5fa77666c", "publication_date": {"year": "2011", "type": "PublicationDate"}, "created": "2026-12-17T10:06:21.558467589Z", "modified": "2026-12-17T13:03:00.064385204Z", "authors": ["Ida Bendixen Leinebø"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Caesium-137 (137Cs) is a radioactive isotope with a half-life of 30.1 years. The nuclide has been introduced to the environment from sources like nuclear weapons testing, releases 
+from power plants (at e.g. Sellafield in UK and La Hague in France) and through the accidental explosion in Chernobyl 1986. The radionuclide is transported to Norwegian 
+marine areas by sea currents, and low concentrations of 137Cs have been measured in marine sediments from e.g. the Norwegian and Barents Seas during previous investigation.
+In the present work, carried out at the Institute of Marine Research (IMR), 8 sediment cores from the Norwegian Sea have been analyzed for 137Cs as part of the MAREANO (Marine 
+AREA database for NOrwegian waters) program. The highest concentrations in most cores were found in the surface samples, and ranged from 3.9 to 31.7Bq/kg dry weight 
+sediment. In some of the cores higher concentrations were found in deeper layers. The 137Cs concentrations have been compared with MAREANO data on sediment grain size and 
+organic contamination from polycyclic aromatic hydrocarbons (PAHs), represented by the PAH-16 parameter. There seems to be a consistency between the levels of these two 
+contaminants. A reason for this might be that both 137Cs and PAH-16 compounds tend to adsorb to fine-grained sediments. 
+The different layers of each sediment core have also been dated by using the lead-210 (210Pb) dating method. The results have been compared with dating results obtained at The 
+Danish Hydraulic Institute (DHI), in order to make a quality assurance of the dating method used at IMR. The results from DHI were within the estimated uncertainty for most of the 
+samples analyzed at IMR, which indicates that the 210Pb-dating method implemented at IMR is of proper quality
 
 ## Balancing Life and Expectations - Burnout Prevention in early-career Music Therapists
 Historikk-ID: 15632
@@ -928,3 +1171,162 @@ Forfattere: Ole Kristoffer Gløersen, Mohsen Toorani
 Metadata: {"source": "NVA", "id": "01a280d54645-96fd2413-46df-4178-accf-5a7a8b87144d", "url": "https://api.nva.unit.no/publication/01a280d54645-96fd2413-46df-4178-accf-5a7a8b87144d", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "5"}, "created": "2026-12-16T21:49:50.530651118Z", "modified": "2026-12-16T21:52:57.749469948Z", "authors": ["Ole Kristoffer Gløersen", "Mohsen Toorani"], "institutions": [{"nb": "Institutt for realfag og industrisystemer", "en": "Department of Science and Industry systems"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## Ice Ridge Analysis and Identification from Upward-Looking Sonars in the Bothnian Sea: The case of Korsnäs Wind Farm Licence Area
+Historikk-ID: 17833
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Høyland, Knut Vilhelm, Sarris, Zisis
+
+Metadata: {"source": "NVA", "id": "01a287f383d4-6e5575bb-ba90-4fc7-b4bb-92444cddc75c", "url": "https://api.nva.unit.no/publication/01a287f383d4-6e5575bb-ba90-4fc7-b4bb-92444cddc75c", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-18T07:00:12.883720361Z", "modified": "2026-12-18T07:00:22.669666101Z", "authors": ["Høyland, Knut Vilhelm", "Sarris, Zisis"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract will be published: 2028-09-01
+
+## Samarbeid mellom helsestasjon og barnevern
+Historikk-ID: 17835
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Mikhail Gradovski, Myklebust, Lisbeth Agathe
+
+Metadata: {"source": "NVA", "id": "01a287f38268-439bb192-0879-482e-b043-b34c5f0e11c0", "url": "https://api.nva.unit.no/publication/01a287f38268-439bb192-0879-482e-b043-b34c5f0e11c0", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-18T07:00:12.520198640Z", "modified": "2026-12-18T07:00:22.282296017Z", "authors": ["Mikhail Gradovski", "Myklebust, Lisbeth Agathe"], "institutions": [{"nb": "Institutt for sosialfag", "en": "Department of Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne masteroppgaven undersøker hvordan helsestasjonen og barneverntjenesten samarbeider for å avdekke omsorgssvikt hos de minste barna. Formålet med studien er å få økt kunnskap om hvordan samarbeidet er organisert, hvordan tjenestene forstår hverandres roller og ansvar, og hvilke faktorer som fremmer eller hemmer samarbeidet når det oppstår bekymring for barns omsorgssituasjon. Studien retter særlig oppmerksomhet mot barn i alderen 0–5 år, som er avhengige av at voksne rundt dem oppdager og handler på bekymringsfulle forhold.
+
+Studien har en kvalitativ tilnærming og bygger på semistrukturerte intervjuer med fire ledere, to fra helsestasjonen og to fra barneverntjenesten. Intervjumaterialet er analysert tematisk, og funnene presenteres gjennom tre hovedtemaer: ledelse og organisering, kompetanse og individuelle forhold.
+
+Funnene viser at samarbeidet påvirkes av både organisatoriske strukturer, faglig kompetanse og relasjonene mellom fagpersonene. Ledelsesforankring, faste samarbeidsarenaer og tydelige rutiner fremheves som viktige forutsetninger for et mer systematisk samarbeid. Videre viser studien at kunnskap om de minste barna og forståelse for den andre tjenestens mandat kan bidra til å styrke samarbeidet. Tidligere erfaringer, tillit og kjennskap til hverandre kan senke terskelen for å drøfte bekymringer, mens usikkerhet, ulike faglige vurderinger og bekymring for relasjonen til foreldrene kan gjøre samarbeidet mer krevende.
+
+Studien peker på betydningen av å utvikle et felles blikk på barnets omsorgssituasjon gjennom dialog, kunnskapsdeling og bruk av tjenestenes ulike faglige perspektiver. Samlet tyder funnene på at et godt samarbeid forutsetter både tydelig organisering, kontinuerlig kompetanseutvikling og gode relasjoner mellom tjenestene.
+
+
+## Veien fra plan til praksis
+Historikk-ID: 17840
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Olsson, Einar Brandser, Salaj, Alenka Temeljotov, Khalili, Maria Dyrstad
+
+Metadata: {"source": "NVA", "id": "01a287f3802c-0b39a896-b9f5-4b28-84b9-515de020c0f0", "url": "https://api.nva.unit.no/publication/01a287f3802c-0b39a896-b9f5-4b28-84b9-515de020c0f0", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-18T07:00:11.945960788Z", "modified": "2026-12-18T07:00:18.187756155Z", "authors": ["Olsson, Einar Brandser", "Salaj, Alenka Temeljotov", "Khalili, Maria Dyrstad"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag
+
+Grunnskolen er preget av endringsprosesser knyttet til blant annet fagfornyelse, digitalisering og økte krav til dokumentasjon og kvalitetsutvikling. Slike endringer stiller krav til både skoleledelsen og lærerne og aktualiserer spørsmål om hvordan endringsprosesser ledes og hvordan lærerne involveres. Lærernes opplevelser er særlig relevante fordi det er lærerne som skal omsette endringer til praksis i skolehverdagen. Tillit mellom lærere og skoleledelse er sentralt å undersøke fordi endringsprosesser innebærer både styring, profesjonelt handlingsrom og behov for samarbeid mellom ledelse og ansatte. 
+
+Denne studien undersøker problemstillingen: Hvordan opplever lærere skoleledelsens rolle i implementeringen av endringer i grunnskolen, og hvilken betydning har tillit mellom lærere og skoleledelse i endringsprosesser? Studien har et kvalitativt forskningsdesign og bygger på fokusgruppeintervju med lærere og dybdeintervjuer med skoleledere. En anonym spørreundersøkelse blant lærere er brukt som supplement til intervjuene. Analysen er inspirert av stegvis-deduktiv induktiv metode (SDI), og funnene drøftes i lys av teori og tidligere forskning om endringsledelse, meningsskaping, tillit, lærende ledelse og selvbestemmelsesteori.
+
+Funnene viser at lærerne ikke framstår som prinsipielle motstandere av endring, men at deres erfaringer henger sammen med hvordan endringsprosessene gjennomføres lokalt. Lærerne legger vekt på tydelig retning og prioritering, samtidig som de etterspør involvering, støtte og tid til refleksjon og faglig bearbeiding. Endringsprosesser som oppleves som brå, lite begrunnet eller preget av begrenset involvering, kan skape usikkerhet og redusere opplevelsen av eierskap. Når det legges til rette for opplæring, refleksjon og medvirkning, beskrives endringene som mer meningsfulle og håndterbare.
+
+Tillit kommer til uttrykk som et gjensidig forhold mellom lærere og skoleledelse og utvikles gjennom blant annet tilgjengelighet, åpen kommunikasjon, involvering og oppfølging. Funnene viser også at tillit, støtte og involvering er tett sammenvevd i lærernes erfaringer med endringsprosesser. Lærerne etterspør ikke størst mulig autonomi, men en balanse mellom profesjonelt handlingsrom og tydelig ledelse.
+
+Studien viser samlet at skoleledelsen ikke kan styre alle rammebetingelsene for endringer, men har et lokalt handlingsrom knyttet til hvordan endringsprosesser organiseres, kommuniseres og følges opp. Lærernes opplevelse av skoleledelsens rolle er dermed knyttet til hvordan ledelsen balanserer tydelig retning med tillit, involvering og støtte innenfor dette handlingsrommet.
+
+
+## Lærernes kompetanse, trygghet og handlingsrom i undervisningen om kjønn og seksualitet: En kvalitativ studie av læreres erfaringer og opplevelser med undervisning om kjønn og seksualitet
+Historikk-ID: 17842
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Moen, Elin, Aarstad, Emilie Øverås 
+
+Metadata: {"source": "NVA", "id": "01a287f37d44-3fda58b0-af95-4179-9778-62351f1d62e3", "url": "https://api.nva.unit.no/publication/01a287f37d44-3fda58b0-af95-4179-9778-62351f1d62e3", "publication_date": {"month": "08", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-18T07:00:11.203966389Z", "modified": "2026-12-18T07:00:17.558022935Z", "authors": ["Moen, Elin", "Aarstad, Emilie Øverås "], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Undervisning om kjønn og seksualitet inngår i skolens samfunnsmandat og læreplanverk, og kan samtidig ha betydning for elevenes opplevelse av inkludering og identitetsutvikling. Likevel antyder tidligere forskning at undervisningen kan være mangelfull og preget av varierende praksis og manglende kompetanse.
+I denne masteroppgaven undersøkes læreres opplevelser og erfaringer med undervisning om kjønn og seksualitet. Formålet med studien er å få økt innsikt i hvordan lærerne selv opplever sin kompetanse og trygghet i undervisningen, og hvilke forhold de opplever som betydningsfulle for deres handlingsrom. Studiens problemstilling er: 
+«Hvordan opplever lærere i grunnskolen sin kompetanse og trygghet i undervisningen om kjønn og seksualitet, og hvilke faktorer har betydning for lærernes handlingsrom?» 
+Studien har en kvalitativ tilnærming og bygger på semistrukturerte intervjuer med tre lærere i grunnskolen. Datamaterialet er analysert ved hjelp av tematisk analyse. Funnene diskuteres blant annet i lys av teori om læreplanen, handlingsrom, profesjonelt skjønn, profesjonsfellesskap og skolekultur. I tillegg benyttes perspektiver på kontroversielle temaer, normer og marginalisering. 
+Funnene i studien viser at lærerne opplever et stort handlingsrom i undervisningen om kjønn og seksualitet, men at handlingsrommet også er preget av usikkerhet og uklare rammer. De uklare rammene skaper behov for selvstendige vurderinger og stiller krav til lærernes profesjonelle skjønn. Lærerne beskriver også varierende kompetanse, og kompetanseutvikling oppleves i stor grad som et individuelt prosjekt, avhengig av den enkeltes initiativ og engasjement. Videre beskriver lærerne begrenset samarbeid, manglende felles praksis og lite støtte. De blir derfor i stor grad stående alene med undervisningen, noe som kan ha betydning for både deres opplevelse av trygghet og undervisningspraksis. Lærerne etterspør tydeligere rammer og mer samarbeid om undervisningen om kjønn og seksualitet. Samtidig oppleves kjønn og seksualitet som en tematikk som kan være krevende å navigere på grunn av ulike synspunkter, forventninger og mulige reaksjoner. Lærerne må balansere en rekke ulike hensyn, noe som kan gjøre vurderingene mer krevende og bidra til usikkerhet. 
+Samlet indikerer funnene at undervisningen i stor grad blir avhengig av den enkelte lærers kompetanse, prioriteringer og vurderinger. Denne læreravhengigheten i kombinasjon med utfordringene lærerne møter, kan bidra til at tematikken nedprioriteres, avgrenses eller faller bort. Dette kan igjen få implikasjoner for elevene. 
+
+
+## Terapeutens emosjonelle reaksjoner. En litteraturstudie av sammenhenger med prosess og utfall i psykoterapi
+Historikk-ID: 17844
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ole André Solbakken., Herman Granberg Stenslet.
+
+Metadata: {"source": "NVA", "id": "01a287f376ad-e5efb73c-b8ee-4581-996f-d138a94fcbe3", "url": "https://api.nva.unit.no/publication/01a287f376ad-e5efb73c-b8ee-4581-996f-d138a94fcbe3", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "03"}, "created": "2026-12-18T07:00:09.516595078Z", "modified": "2026-12-18T07:00:20.373831961Z", "authors": ["Ole André Solbakken.", "Herman Granberg Stenslet."], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Terapeuter kan oppleve en rekke emosjonelle responser i møte med pasienter. Disse kan ha betydning for hvordan terapeuten forstår pasienten og det som skjer i behandlingen. Slike responser har blant annet blitt undersøkt innenfor forskning på motoverføring, men begrepsbruken og forståelsen av fenomenet varierer. Formålet med denne oppgaven var å undersøke hva forskning viser om hvordan terapeutens emosjonelle responser i møte med pasienten henger sammen med terapeutisk prosess og behandlingsutfall.
+
+Oppgaven ble gjennomført som en integrativ litteraturstudie. Det ble gjennomført et strukturert litteratursøk i Web of Science Core Collection, som ga et endelig søkegrunnlag på 193 publikasjoner. Etter screening og fulltekstvurdering ble 14 empiriske originalpublikasjoner inkludert. Utvalget bestod av kvantitative, kvalitative og kasusbaserte studier fra ulike behandlingskontekster. Funnene ble sammenstilt gjennom en narrativ syntese og organisert etter terapeutisk prosess og behandlingsutfall.
+
+Forskningen viste at terapeutens emosjonelle responser hang sammen med flere sider ved det som skjedde i terapien. Varme, positive og engasjerte responser var ofte knyttet til sterkere allianse og andre positive sider ved terapiprosessen. Sinne, tilbaketrekning, håpløshet og utilstrekkelighet opptrådte oftere sammen med vansker i prosessen. De kvalitative og kasusbaserte studiene viste mer konkret hvordan reaksjonene kunne inngå i terapeutens forståelse av pasienten, terapeutens handlinger og samspillet mellom terapeut og pasient.
+
+Sammenhengene med behandlingsutfall var mindre tydelige. Det mest gjennomgående funnet var knyttet til terapeutens opplevelse av hjelpeløshet eller utilstrekkelighet. I to ulike behandlingsmaterialer hang en økning i slike reaksjoner sammen med manglende bedring hos pasienten. For andre emosjonelle responser var funnene mer varierende, og noen analyser fant ingen sammenheng med behandlingsutfall. Det var også vanskelig å vite hvilken vei flere av sammenhengene gikk. En reaksjon hos terapeuten kan påvirke det som skjer videre i behandlingen, men kan samtidig være en reaksjon på pasienten eller på hvordan behandlingen utvikler seg.
+
+Funnene gir derfor ikke et enkelt bilde av at noen reaksjoner hos terapeuten er positive og andre negative. Den samme typen reaksjon kan få ulik betydning avhengig av pasienten, situasjonen den oppstår i og hvordan terapeuten forstår og forholder seg til den. Samlet viser litteraturen at terapeutens emosjonelle responser er en relevant del av det terapeutiske samspillet. De kan ikke alene fortelle oss hva som skjer i behandlingen eller hvordan den vil gå, men kan gi terapeuten informasjon om relasjonen og det som skjer i møtet med pasienten. 
+
+
+## NATOs avskrekkingsinnretning i Baltikum. Endring og kontinuitet i allierte vedtak og dokumentert gjennomføring, 2014–2025
+Historikk-ID: 17846
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Njord Wegge ble oppnevnt som veileder i det opprinnelige semesteret. Etter at jeg utsatte innleveringen, har jeg ikke benyttet meg av veiledning., Marcus Borgersen Bringaker
+
+Metadata: {"source": "NVA", "id": "01a287f375f4-9f21380f-9561-4d47-8aa9-03e7c39179c4", "url": "https://api.nva.unit.no/publication/01a287f375f4-9f21380f-9561-4d47-8aa9-03e7c39179c4", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-18T07:00:09.331885909Z", "modified": "2026-12-18T07:00:18.550738157Z", "authors": ["Njord Wegge ble oppnevnt som veileder i det opprinnelige semesteret. Etter at jeg utsatte innleveringen, har jeg ikke benyttet meg av veiledning.", "Marcus Borgersen Bringaker"], "institutions": [{"nb": "Institutt for statsvitenskap", "en": "Department of Political Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag
+
+Denne oppgaven undersøker hvordan NATOs avskrekkingsinnretning i Estland, Latvia og Litauen endret seg fra 2014 til 2025. Gjennom en kvalitativ dokumentanalyse sammenlignes perioden før og etter Russlands fullskalainvasjon av Ukraina 24. februar 2022. Analysen skiller mellom allierte vedtak, dokumentert gjennomføring og tiltakenes mulige avskrekkingsfunksjoner.
+Funnene viser en tydeligere ambisjon om avskrekking gjennom nektelse etter fullskalainvasjonen, støttet av konkrete tiltak i de baltiske landene. Gjennomføringen fulgte ulike modeller og tidshorisonter. Den flernasjonale tilstedeværelsens tripwire funksjon og behovet for alliert forsterkning bestod. Utviklingen innebar dermed både endring og kontinuitet. Materialet gir ikke grunnlag for å fastslå om den samlede forsvarsevnen var tilstrekkelig til å stanse et større angrep.
+Russiske offentlige trussel beskrivelser og militære tilpasninger brukes til å drøfte sikkerhetsdilemmaets relevans. Begge parter beskrev motpartens tiltak som sikkerhetsutfordringer. Dette viser trekk som er forenlige med et sikkerhetsdilemma, men dokumenterer ikke at NATOs endrede innretning førte til en sterkere opprustningsspiral. Krigen i Ukraina og tidligere militære moderniseringsløp begrenser en slik forklaring.
+
+
+## Can Good Political Judgement be learned? Results From an Experimental Forecasting Tournament
+Historikk-ID: 17847
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Jonas R. Kunst, Jon A. Rosén
+
+Metadata: {"source": "NVA", "id": "01a287f375e8-c0834b77-fcc8-49b7-89a9-40eaae232a35", "url": "https://api.nva.unit.no/publication/01a287f375e8-c0834b77-fcc8-49b7-89a9-40eaae232a35", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "03"}, "created": "2026-12-18T07:00:09.320277832Z", "modified": "2026-12-18T07:00:09.320277832Z", "authors": ["Jonas R. Kunst", "Jon A. Rosén"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract will be published: 2031-11-03
+
+## Low-Volume Sprint Cycling in Adults With Low Exercise Participation: Changes in Well-Being, Exercise Motivation and Physical Capacity
+Historikk-ID: 17848
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Nordström, Hans Viktor Berge
+
+Metadata: {"source": "NVA", "id": "01a287f375ca-c0916b9d-791f-4a01-9c27-9d52d5abfc8d", "url": "https://api.nva.unit.no/publication/01a287f375ca-c0916b9d-791f-4a01-9c27-9d52d5abfc8d", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-18T07:00:09.289647355Z", "modified": "2026-12-18T07:00:21.086459841Z", "authors": ["Nordström, Hans Viktor Berge"], "institutions": [{"nb": "Institutt for idrettsmedisinske fag", "en": "Department of Sport Medicine"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract and files will be published: 2028-10-30
+
+## "Det er mer enn bare hjertet" Sykepleiere i spesialisthelsetjenesten sine erfaringer med digital hjemmeoppfølging av pasienter med hjertesvikt
+Historikk-ID: 17850
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Vivi Lycke Christensen (hovedveileder). , Karoline Svensen Braanaas (biveileder). , Holsen Jahre, Hannah Mathilde
+
+Metadata: {"source": "NVA", "id": "01a287f3745f-2b576332-3a73-417f-9d46-839837df922f", "url": "https://api.nva.unit.no/publication/01a287f3745f-2b576332-3a73-417f-9d46-839837df922f", "publication_date": {"month": "05", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-18T07:00:08.926700560Z", "modified": "2026-12-18T07:00:22.952151138Z", "authors": ["Vivi Lycke Christensen (hovedveileder). ", "Karoline Svensen Braanaas (biveileder). ", "Holsen Jahre, Hannah Mathilde"], "institutions": [{"nb": "Institutt for sykepleie- og helsevitenskap", "en": "Department of Nursing and Health Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag og filene vil publiseres: 2036-05-18
+
+## Privacy-Preserving Federated Learning with Multi-Key Homomorphic Encryption on Clinical EEG Data
+Historikk-ID: 17851
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Mohsen Toorani, Gløersen, Ole Kristoffer
+
+Metadata: {"source": "NVA", "id": "01a287f37384-1bde4946-62f2-45c6-b6b6-aa695972df0f", "url": "https://api.nva.unit.no/publication/01a287f37384-1bde4946-62f2-45c6-b6b6-aa695972df0f", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "05"}, "created": "2026-12-18T07:00:08.708333025Z", "modified": "2026-12-18T07:00:16.367818079Z", "authors": ["Mohsen Toorani", "Gløersen, Ole Kristoffer"], "institutions": [{"nb": "Institutt for realfag og industrisystemer", "en": "Department of Science and Industry systems"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Federated learning enabled collaborative machine learning without requiring participants' local datasets to be centralized, making it relevant to sensitive healthcare applications. However, information could still be exposed through exchanged model parameters. This thesis investigated Multi-Key Homomorphic Encryption (MKHE) as a privacy-preserving mechanism for federated learning, using electroencephalography (EEG) classification as the application domain.
+
+Based on an evaluation of existing MKHE approaches, xMK-CKKS was selected and extended into xMK-CKKS-Extended, a prototype that integrated multi-key encrypted aggregation with Flower-based federated learning. The framework supported packed and chunked model-state encryption, encrypted weighted aggregation, collaborative decryption, and authenticated communication. EEGNet and the TUH Abnormal EEG Corpus (TUAB) were used for the final classification experiments.
+
+The framework was evaluated through cryptographic benchmarks, EEG classification experiments, scalability measurements, and matched plaintext and encrypted federated-learning experiments. In the final 40-client experiment, plaintext and MKHE-protected federated learning exhibited closely aligned learning behavior. The maximum absolute difference in classification accuracy across the reported rounds was 0.18 percentage points, while both configurations achieved 74.96% accuracy in the final round.
+
+The principal practical limitation was computational cost. The 40-client MKHE experiment required approximately 46.35 hours for 15 federated-learning rounds, of which approximately 26.70 hours were spent in server-side aggregation. Homomorphic multiplication and the increasing cryptographic cost associated with additional participating clients were identified as important performance limitations.
+
+Overall, the results showed that multi-key encrypted aggregation could be integrated with federated EEG classification while closely preserving the learning behavior of plaintext aggregation under the evaluated conditions. However, the substantial computational overhead indicated that further optimization would be required to improve the scalability and practicality of the approach.
+
