@@ -1,130 +1,128 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-20T10:50:06.043720+00:00
+Innhentet: 2026-12-21T12:58:09.425509+00:00
 
 ```json
 {
-  "collected_at": "2026-12-20T10:50:06.043720+00:00",
-  "period_start": "2026-12-17",
-  "period_end": "2026-12-20",
+  "collected_at": "2026-12-21T12:58:09.425509+00:00",
+  "period_start": "2026-12-18",
+  "period_end": "2026-12-21",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 1172,
-      "unique_downloaded": 1172,
+      "reported": 839,
+      "unique_downloaded": 839,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 2340,
-      "unique_downloaded": 2340,
+      "reported": 1757,
+      "unique_downloaded": 1757,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 1297,
-      "unique_downloaded": 1297,
+      "reported": 946,
+      "unique_downloaded": 946,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 309,
-      "unique_downloaded": 309,
+      "reported": 223,
+      "unique_downloaded": 223,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 5118,
-  "matched_existing_or_duplicate": 4985,
+  "source_records": 3765,
+  "matched_existing_or_duplicate": 3345,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2561,
-  "new_history_ids": 133,
+  "unique_in_batch": 1927,
+  "new_history_ids": 420,
   "categories": {
-    "A_new_research": 338,
-    "B_newly_registered": 448,
-    "C_student_works": 57,
-    "D_archive": 1718
+    "A_new_research": 240,
+    "B_newly_registered": 356,
+    "C_student_works": 49,
+    "D_archive": 1282
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 798,
-    "Ikke prioritert publikasjonstype": 906,
-    "Eldre studentarbeid": 14
+    "Eldre arbeid eller metadataoppdatering": 675,
+    "Ikke prioritert publikasjonstype": 594,
+    "Eldre studentarbeid": 13
   },
   "publication_types": {
-    "ReportResearch": 109,
-    "dataset": 14,
-    "article": 182,
-    "ReportWorkingPaper": 6,
-    "review": 6,
-    "dissertation": 2,
-    "report": 8,
-    "preprint": 44,
-    "AcademicArticle": 713,
-    "DegreePhd": 175,
-    "ProfessionalArticle": 40,
-    "book-chapter": 27,
-    "reference-entry": 2,
-    "book": 1,
-    "software": 12,
-    "ConferenceLecture": 226,
+    "article": 143,
+    "preprint": 25,
+    "ReportResearch": 74,
+    "review": 7,
+    "report": 7,
+    "AcademicArticle": 549,
+    "dataset": 9,
+    "book-chapter": 31,
+    "ProfessionalArticle": 29,
+    "book": 2,
+    "conference-paper": 8,
     "DataSet": 2,
-    "AcademicLiteratureReview": 19,
-    "BookAnthology": 54,
-    "AcademicChapter": 121,
-    "AcademicMonograph": 10,
-    "NonFictionChapter": 11,
-    "conference-paper": 1,
-    "ReportPolicy": 5,
-    "StudyProtocol": 5,
-    "ReportBasic": 10,
-    "NonFictionMonograph": 5,
-    "DegreeMaster": 68,
-    "DegreeBachelor": 3,
-    "Lecture": 183,
-    "ConferenceAbstract": 9,
+    "AcademicLiteratureReview": 12,
+    "reference-entry": 1,
+    "AcademicChapter": 110,
+    "BookAnthology": 62,
+    "software": 7,
+    "other": 1,
+    "DegreePhd": 154,
+    "ReportBasic": 12,
+    "NonFictionChapter": 8,
+    "AcademicMonograph": 8,
+    "ReportWorkingPaper": 5,
+    "ConferenceLecture": 133,
+    "dissertation": 1,
+    "NonFictionMonograph": 4,
+    "DegreeMaster": 61,
+    "DegreeBachelor": 1,
+    "ConferenceAbstract": 7,
     "PopularScienceArticle": 15,
-    "ConferencePoster": 37,
-    "MediaInterview": 90,
-    "MediaFeatureArticle": 90,
-    "MediaParticipationInRadioOrTv": 22,
-    "ExhibitionProduction": 7,
-    "OtherPresentation": 79,
+    "ConferencePoster": 19,
+    "Lecture": 101,
+    "MediaInterview": 66,
+    "MediaFeatureArticle": 46,
+    "JournalLetter": 10,
+    "ExhibitionProduction": 3,
     "MediaReaderOpinion": 6,
-    "JournalIssue": 1,
-    "JournalLeader": 10,
-    "MediaPodcast": 16,
-    "EncyclopediaChapter": 22,
-    "MusicPerformance": 32,
+    "Introduction": 6,
+    "OtherPresentation": 63,
+    "EncyclopediaChapter": 21,
+    "JournalLeader": 6,
     "editorial": 4,
+    "MusicPerformance": 30,
+    "MediaPodcast": 7,
     "ArtisticDegreePhd": 1,
     "book-review": 1,
-    "JournalLetter": 6,
-    "MovingPicture": 2,
-    "VisualArts": 2,
-    "MediaBlogPost": 6,
-    "ChapterConferenceAbstract": 1,
-    "JournalReview": 9,
+    "ReportBookOfAbstract": 2,
+    "MediaBlogPost": 7,
     "Textbook": 3,
+    "MediaParticipationInRadioOrTv": 8,
     "PopularScienceChapter": 2,
-    "ConferenceReport": 4,
+    "ConferenceReport": 1,
     "TextbookChapter": 2,
-    "LiteraryArts": 1,
+    "MovingPicture": 2,
+    "ReportPolicy": 1,
     "Architecture": 1,
-    "Introduction": 4,
+    "VisualArts": 1,
+    "JournalReview": 7,
     "ExhibitionCatalogChapter": 3,
     "ExhibitionCatalog": 3,
     "OtherArtisticOutput": 1,
     "peer-review": 4,
     "supplementary-materials": 1
   },
-  "research_candidates": 786,
-  "student_candidates": 57,
-  "research_candidates_without_abstract": 258,
+  "research_candidates": 596,
+  "student_candidates": 49,
+  "research_candidates_without_abstract": 176,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -165,6 +163,24 @@ Analysen viser en gjennomgående omforent forståelse av utfordringsbildet i sty
 Analysen og drøftingen viser at dokumentene særlig fremhever betydningen av å rekruttere, utvikle og beholde personell for å øke tilbudet av arbeidskraft. Sentrale faktorer er gode arbeidsvilkår, heltidskultur, redusert sykefravær, kompetanseutvikling og et godt arbeidsmiljø. Faktorer som fremheves for å redusere etterspørselen etter arbeidskraft er hensiktsmessig oppgavedeling, teknologi, nye arbeidsformer, effektiv organisering og sykehusbygg som understøtter gode arbeidsprosesser. Analysen viser samtidig at teknologi og bygningsdesign ikke alene gir personellbesparende gevinster. Gevinstene avhenger av samspillet mellom mennesker, kompetanse, organisering, arbeidsprosesser, teknologi og fysiske omgivelser. Masteroppgaven belyser også at samfunnsdiskursen, blant annet gjennom media, kan bidra til å rette politisk oppmerksomhet mot bestemte problemstillinger.
 
 Studien konkluderer med at offentlige styringsdokumenter kan være med på å påvirke sykehusenes evne til bærekraftig bruk av helsepersonell ved å bidra til å etablere et felles narrativ om utfordringsbildet og gi retning for prioriteringer og handling gjennom forvaltningsnivåene. Dokumentene ser ut til å være nødvendige, men ikke tilstrekkelige for å skape endring. De beskriver tiltak, men føringene må omsettes til praksis gjennom ledelse, medvirkning, kompetanseutvikling og endring av arbeidsprosesser. Studien indikerer også at teoriene rundt wicked problems har vært et nyttig perspektiv for å synliggjøre at det er behov for kraftfulle tiltak fra et bredt spekter av aktører, for at man skal kunne opprettholde en bærekraftig helse- og omsorgstjeneste på lang sikt.
+
+
+## The Cost of mFRR Capacity Market Reserves for Wind and Hydropower
+Historikk-ID: 19668
+Kategori: C – Studentarbeid
+Nøkkelordscore: 13
+Type: DegreeMaster
+Forfattere: Klæboe, Gro, Hofmann, Matthias, Engberg, Birk Lamøy
+
+Metadata: {"source": "NVA", "id": "01a297669b74-ca0d8763-5ea7-40b0-ac8e-3fbfbf48cb02", "url": "https://api.nva.unit.no/publication/01a297669b74-ca0d8763-5ea7-40b0-ac8e-3fbfbf48cb02", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T07:00:13.812881086Z", "modified": "2026-12-21T07:00:17.157767156Z", "authors": ["Klæboe, Gro", "Hofmann, Matthias", "Engberg, Birk Lamøy"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Den økende integrasjonen av fornybare energikilder og nylige endringer i utformingen av det nordiske kraftmarkedet har økt behovet for balansetjenester i kraftsystemet. Samtidig har kostnadene knyttet til anskaffelse av balansetjenester økt betydelig, noe som har skapt et behov for bedre forståelse av mekanismene som bestemmer reserveprisene. Denne masteroppgaven er gjennomført i samarbeid med Statnett og undersøker prismekanismene bak det nordiske markedet for manuelle frekvensgjenopprettingsreserver (mFRR CM). Målet er spesielt å forbedre forståelsen av hvordan kostnaden ved å reservere kapasitet oppstår, og hvilke operasjonelle, markedsmessige og teknologispesifikke faktorer som påvirker denne kostnaden.
+
+Studien kombinerer både kvalitative og kvantitative metoder. Først gjennomføres en kvalitativ analyse for å undersøke hvordan teknologispesifikke fleksibilitetsbegrensninger og usikkerhet påvirker kostnadene ved å reservere kapasitet for vannkraft og vindkraft. Analysen er basert på litteraturstudier og intervjuer med representanter fra kraftbransjen. Deretter gjennomføres en kvantitativ casestudie av Mandalsvassdraget ved hjelp av optimeringsverktøyet Short-term Hybrid Optimization Program (SHOP). Casestudien undersøker under hvilke operasjonelle og markedsmessige forhold alternativkostnaden ved å reservere mFRR-kapasitet kan anses som neglisjerbar, samt hvordan økende reservekrav påvirker marginal- og gjennomsnittskostnaden ved kapasitetsreservasjon.
+
+Resultatene viser at kostnaden ved å reservere mFRR-kapasitet i stor grad avhenger av produksjonsforhold, markedsforhold, vannverdier og usikkerhet. Reservekapasitet kan ofte tilbys til lav eller neglisjerbar kostnad når det finnes tilgjengelig kapasitet til å øke eller redusere produksjonen uten vesentlige endringer i driften. Når reservekravene begynner å begrense den optimale produksjonsplanen, kan marginalkostnadene øke raskt som følge av operasjonelle terskeleffekter og endringer i den optimale driftsstrategien.  Analysen viser videre at større porteføljer av produksjonsenheter gir økt fleksibilitet og generelt reduserer både marginal- og gjennomsnittskostnadene ved reservasjon av kapasitet. Resultatene viser også at selv om vannkraft og vindkraft deltar i de samme reservemarkedene, drives reservekostnadene av ulike underliggende mekanismer. For vannkraft er reservekostnadene primært knyttet til vannverdier, hydrauliske begrensninger og operasjonell fleksibilitet, mens reservekostnadene for vindkraft i større grad er knyttet til produksjonsusikkerhet, behov for nedregulering og risiko for manglende levering av reserver.
+
+Samlet bidrar oppgaven til en bedre forståelse av de økonomiske mekanismene som ligger bak prisingen av mFRR-kapasitet, og viser at reservekostnader i stor grad påvirkes av operasjonelle begrensninger, markedsforhold og mengden tilgjengelig fleksibilitet. Funnene gir innsikt i faktorene som påvirker reservebud i markedet, og kan bidra til økt forståelse av kostnadene knyttet til anskaffelse av balansetjenester både for markedsaktører og systemoperatører.
 
 
 ## Brukersentrert utvikling av en visuell prototype for et informasjonsdashbord ved et bakteriologisk laboratorium
@@ -332,6 +348,17 @@ insights into the dynamics of long-term volatility of smaller, less diversified 
 for practical investment decision-making
 
 
+## Utilizing Digital Tools for Developing a Method to Improve Project Strategies - case study based on a Norwegian university building
+Historikk-ID: 19669
+Kategori: C – Studentarbeid
+Nøkkelordscore: 6
+Type: DegreeMaster
+Forfattere: Hrynyszyn, Bozena Dorota, Molin, Erik Alexander
+
+Metadata: {"source": "NVA", "id": "01a297668792-d609cd50-19f8-4234-b3df-40b50e2782a3", "url": "https://api.nva.unit.no/publication/01a297668792-d609cd50-19f8-4234-b3df-40b50e2782a3", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-21T07:00:08.722702031Z", "modified": "2026-12-21T07:00:11.399634948Z", "authors": ["Hrynyszyn, Bozena Dorota", "Molin, Erik Alexander"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Ettersom Norges energipolitikk i økende grad tilpasses EUs krav til bærekraftig omstilling innen byggebransjen, har renovering blitt et mer attraktivt alternativ enn oppføring av nybygg. Derfor vurderte denne studien et eksisterende norsk universitet som case for å evaluere anvendbarhet av potensielle renoveringsstrategier. Dette ble gjort gjennom å utvikle en universell metode som kan benyttes både i nybygg- og renoveringsprosjekter. Casestudiebygget ble analysert gjennom en kombinasjon av vurdering av tilgjengelig prosjektdokumentasjon, manuelle inspeksjoner, uformelle samtaler med drifts- og vedlikeholdspersonell, litteraturstudier og bruk av digitale verktøy. Bygningsinformasjonsmodellering (BIM), bygningsenergimodellering (BEM) og livsløpsvurdering (LCA) ble brukt for å vurdere gjennomførbarheten av renoveringsstrategier og for å utvikle en forståelse av moderne digitale verktøy når energieffektivitet og karbonreduksjon benyttes som sentrale ytelsesindikatorer. De valgte digitale verktøyene var Revit, Simien PRO og Reduzer. Revits integrerte funksjoner for energisimulering og karbonvurdering ble benyttet for å sammenligne deres nøyaktighet og metodikk med de nevnte dedikerte simuleringsverktøyene. Resultatene indikerte at Revit var en effektiv plattform for å lage en nøyaktig BIM-modell av casebygningen, selv om brukervennligheten kunne forbedres. Revits integrerte energi- og karbonvurderingsverktøy viste seg å være rask å starte for å få simuleringsresultater, men nøyaktigheten og transparensen ble vurdert som begrenset. Simien PRO viste seg å gi nøyaktige og detaljerte energisimuleringsresultater, men krevde at brukeren hadde forståelse for bygningsfysikk og tekniske bygningssystemer. Reduzer fungerte som en omfattende database for verdier knyttet til globalt oppvarmingspotensial for byggematerialer, men krevde supplerende arbeidsprosesser for å beregne endelige resultater for karbonutslipp. Til slutt gjorde den kombinerte bruken av BIM-, BEM- og LCA-metodikk det mulig å identifisere flere potensielle renoveringsstrategier for casebygningen.
+
 ## A Case Study of Digital Transformation in Skatteetaten’s Fremtidens innkreving
 Historikk-ID: 18769
 Kategori: C – Studentarbeid
@@ -390,26 +417,6 @@ Lærerne opplever fagets innhold som endret, fra en «innholdsorientert» lærep
 Samtidig understrekes betydningen av mengdetrening, repetisjon og skriftlig arbeid. Studien
 har et begrenset utvalg og kan ikke generaliseres, men gir et innblikk i hvordan disse
 endringene oppleves fra lærernes perspektiv.
-
-## Undersøkelse av isdannelse i svingetårnet ved Hensfoss kraftverk – oppvarming av betongvegg som tiltak mot isheft
-Historikk-ID: 17228
-Kategori: C – Studentarbeid
-Nøkkelordscore: 4
-Type: DegreeMaster
-Forfattere: Lia, Leif, Rath, Carl Fredrik Haug
-
-Metadata: {"source": "NVA", "id": "01a282cd315b-a668122b-2421-4153-8435-ea8167376641", "url": "https://api.nva.unit.no/publication/01a282cd315b-a668122b-2421-4153-8435-ea8167376641", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-17T07:00:15.323707419Z", "modified": "2026-12-17T07:00:21.290265206Z", "authors": ["Lia, Leif", "Rath, Carl Fredrik Haug"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Isdannelse ved betongkonstruksjoner i vannkraftanlegg kan medføre driftsmessige utfordringer og økt behov for vedlikehold. Ved Hensfoss kraftverk er det observert isdannelse på betongkonstruksjoner i tilknytning til svingetårnet. Formålet med denne oppgaven har vært å undersøke hvordan innstøpte varmekabler påvirker temperaturforholdene i en betongvegg eksponert mot kaldt vann og kald luft, og dermed vurdere potensialet for å redusere isdannelse ved slike konstruksjoner.
-
-Det ble utviklet og bygget en forsøksrigg bestående av et isolert vannvolum og en støpt betongvegg med innstøpte varmekabler. Temperaturmålinger ble utført ved hjelp av PT100-sensorer og en høypresisjonssensor (SBE~56). Forsøkene ble gjennomført med ulike settpunkter og effektnivåer for varmekablene. Vannet ble kontinuerlig omrørt for å representere sentrale strømningsforhold ved svingetårnet på Hensfoss kraftverk.
-
-Temperaturmålingene viste et karakteristisk forløp for dynamisk underkjøling, med temperaturfall under frysepunktet etterfulgt av temperaturøkning som følge av frigjøring av latent varme ved isdannelse. Forsøkene uten aktiv oppvarming oppnådde størst grad av underkjøling og viste samtidig størst omfang av sarr og is ved vannspeilet. Økende varmeeffekt fra betongveggen reduserte graden av underkjøling og sammenfalt med redusert isdannelse.
-
-Den høyeste undersøkte varmeflateeffekten (\SI{720}{\watt\per\square\metre}) ga den laveste graden av underkjøling og de tydeligste indikasjonene på redusert kontakt mellom is og betongoverflaten. Resultatene tyder på at oppvarming av betongveggen kan redusere både graden av underkjøling og potensialet for lokal isdannelse og isheft. Observasjonene indikerte samtidig at isdannelse kunne initieres i den uoppvarmede delen av veggen over vannlinjen, noe som kan innebære at et større område enn sonen nær vannlinjen må varmes opp ved en eventuell fullskalaløsning.
-
-
-Studien bidrar til økt forståelse av samspillet mellom varmeoverføring, underkjøling og isdannelse ved betongkonstruksjoner i kaldt vann. Resultatene gir et eksperimentelt grunnlag for videre vurdering av innstøpte varmekabler som tiltak mot isproblemer ved vannkraftanlegg.
 
 ## Lærerutdanninger i endring - en prosess-studie av fleksibiliseringen ved lærerutdanninger i Norge, med særlig blikk på barnehagelærerutdanningen
 Historikk-ID: 18768
@@ -553,53 +560,6 @@ Forfattere: 	Tina Karin	Knutsvik
 Metadata: {"source": "NVA", "id": "01a2891241a5-67962adf-8187-426a-929a-1e109603635d", "url": "https://api.nva.unit.no/publication/01a2891241a5-67962adf-8187-426a-929a-1e109603635d", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-18T12:13:24.773174143Z", "modified": "2026-12-18T12:15:33.512967293Z", "authors": ["\tTina Karin\tKnutsvik"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
-
-## Etnisitet og konflikt i Nepal: Fra enhetsstat til føderalstat - En studie av politiske holdninger i tre marginaliserte etniske grupper etter innføringen av føderalisme i Nepal for 2017 - 2020
-Historikk-ID: 17213
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Hassel, Benjamin, Karin Dyrstad
-
-Metadata: {"source": "NVA", "id": "01a282fa3f7e-bbbfdeb0-80cc-4f24-b39b-50ac59c2eb5e", "url": "https://api.nva.unit.no/publication/01a282fa3f7e-bbbfdeb0-80cc-4f24-b39b-50ac59c2eb5e", "publication_date": {"year": "2022", "type": "PublicationDate"}, "created": "2026-12-17T07:49:28.062002051Z", "modified": "2026-12-17T07:53:01.327015618Z", "authors": ["Hassel, Benjamin", "Karin Dyrstad"], "institutions": [{"nb": "Institutt for sosiologi og statsvitenskap", "en": "Department of Sociology and Political Science"}, {"nb": "Institutt for sosiologi og statsvitenskap", "en": "Department of Sociology and Political Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Maktdeling er ofte foreslått for fredsbygging og demokratisering i heterogene postkonflikt-samfunn, men i
-litteraturen er det uenighet om dens effekter. Arend Lijphart har i sin om teori om konsosierte demokratier
-argumentert for at desentralisering gjennom føderalisme i multietniske samfunn kan være et effektivt
-maktdelingstiltak for å imøtekomme etniske gruppers selvstyringsbehov. I 2006, etter en tiårig lang borgerkrig i
-Nepal ble en omstrukturering fra enhetsstat til føderalstat argumentert for å være essensielt for å sikre landets
-mange marginaliserte grupper politisk inkludering og sosial utvikling. Overgangen til føderalisme har imidlertid
-vært problematisk, med politisk stillstand og protester fra etniske-aktivister. Jeg tar utgangspunkt i maktdelings-
-og konfliktlitteraturen og forsøker å trekke paralleller fra litteraturen til føderaliseringsprosessen i Nepal. I
-analysen undersøkes holdningsforskjeller mellom individer i tre marginaliserte etniske grupper i Nepal: magarer,
-tharuer og madhesier, hvor disse sammenlignes med befolkningen ellers. Hovedargumentet for å bruke disse
-etniske gruppene som forklaringsvariabel bygger på teori om horisontal ulikhet og etniske maktrelasjoner. I 2015
-ble de største politiske partiene omsider enige om en provinsmodell og vedtok, til tross for demonstrasjoner blant
-etniske-aktivister, en ny grunnlov. A Survey of the Nepali People har med data fra spørreundersøkelser i 2017,
-2018 og 2020 gitt meg anledning til å undersøke holdninger til føderalisme, provinsenes politiske handlekraft,
-etnisk spenning og bruk av politisk vold. Dataene analyseres ved bruk av tre logistiske regresjonsanalyser, en
-krysstabellanalyse og en lineær regresjonsanalyse. Hovedfunnet i oppgaven er at en inndeling i de etniske gruppene
-gir lite substansiell forklaring for holdningsforskjeller på individnivå, mens en inndeling etter provinser derimot
-virker å kunne forklare dette bedre.
-
-## Smart logistics planning using hybrid, traditional and ML/RL methods
-Historikk-ID: 17229
-Kategori: C – Studentarbeid
-Nøkkelordscore: 2
-Type: DegreeMaster
-Forfattere: Ole Magnus Brastein , Nils-Olav Skeie, Hakestad, Atle
-
-Metadata: {"source": "NVA", "id": "01a282cd314a-614ae2fb-d333-429f-84d1-4e10d0e67e70", "url": "https://api.nva.unit.no/publication/01a282cd314a-614ae2fb-d333-429f-84d1-4e10d0e67e70", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-17T07:00:15.306786143Z", "modified": "2026-12-17T07:00:24.744278328Z", "authors": ["Ole Magnus Brastein ", "Nils-Olav Skeie", "Hakestad, Atle"], "institutions": [{"nb": "Institutt for prosess-, energi- og miljøteknologi", "en": "Department of Process, Energy and Environmental Technology"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Efficient logistics planning is important for reducing transport time, costs and environmental impact. The transport of goods from suppliers to consumers is an important part of modern society and there is an increasing need for logistics solutions that can make better use of available transport resources. Traditional shortest-path algorithms use predefined costs to identify suitable routes, but these costs may not fully reflect variations in actual transport conditions. Machine learning (ML) offers the possibility of using historical transport data to develop more adaptive routing solutions. This thesis investigates whether traditional shortest-path algorithms can be improved by combining them with ML.
-
-A multimodal logistics network with road and rail connections was modelled as a graph, and Dijkstra’s algorithm and A* were used for route calculation. Historical shipment data were used to train Random Forest (RF) and HistGradientBoosting (HGB) models to predict transport time and provide adaptive routing costs. The ML models were evaluated using MAE, RMSE and R² and different hyperparameter settings were tested to identify the best-performing model. The traditional static routing approach was then compared with ML-supported routing to evaluate both prediction accuracy and route selection.
-
-The results show that the ML models were able to explain part of the variation in historical transport times. RF and HGB achieved similar overall prediction performance, despite evaluating different hyperparameter configurations. The use of ML-derived adaptive costs resulted in only limited changes in route selection compared with the traditional static routing method.
-
-The study shows that combining ML with classical routing algorithms is technically feasible, but improved prediction accuracy does not automatically lead to better route choices. The results also show that data quality, cost representation and network structure are important factors when ML is used in practical logistics planning.
-
 
 ## Politisk Retorikk over Grønlandssaken - En analyse av utviklingen til argumentasjonen og innflytelsen til de forskjellige politiske pressgruppene
 Historikk-ID: 17834
@@ -776,30 +736,6 @@ retningslinjer, godkjente verktøy, systematisk kompetanseheving og kollegiale a
 åpen faglig samtale. Teoretisk viser studien at affordansemismatch bør analyseres oppgave for
 oppgave og ikke på et generelt nivå.
 
-## Varetekt med elektronisk kontroll overfor mindreårige – særlig om egnethetsvurderingen etter straffeprosessloven § 184 b
-Historikk-ID: 17232
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Asbjørn Strandbakken, Fallan, Alice Marie
-
-Metadata: {"source": "NVA", "id": "01a282cd2aee-36ab5dc6-99f8-4ee9-837b-7009332620cf", "url": "https://api.nva.unit.no/publication/01a282cd2aee-36ab5dc6-99f8-4ee9-837b-7009332620cf", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-17T07:00:13.677865047Z", "modified": "2026-12-17T07:00:24.325498358Z", "authors": ["Asbjørn Strandbakken", "Fallan, Alice Marie"], "institutions": [{"nb": "Institutt for rettsvitenskap", "en": "Department of Law"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Denne masteroppgaven undersøker hvilken betydning mindreåriges særskilte vern ved frihetsberøvelse har for rettens vurdering av om varetekt med elektronisk kontroll (VTEK) «anses egnet» etter straffeprosessloven § 184 b. Bestemmelsen trådte i kraft 15. august 2025 og åpner for at varetekt kan gjennomføres som opphold på bestemte steder med elektronisk kontroll utenfor fengsel. Ved hjelp av rettsdogmatisk metode analyseres samspillet mellom de skjønnsmessige vilkårene i § 184 b og barns særskilte rettsvern etter Grunnloven § 104, EMK artikkel 5 og FNs barnekonvensjon artikkel 37. Oppgaven drøfter hvordan vernet påvirker vurderingen av fengslingsformålene (unndragelsesfare, bevisforspillelsesfare og gjentakelsesfare), siktedes personlige egnethet og gjennomføringsforholdene, samt om hensynet til barnets beste kan begrunne at en høyere restrisiko aksepteres for mindreårige enn for voksne. Videre analyseres hvilke skjerpede krav vernet stiller til rettens utredningsplikt og begrunnelse.
-
-
-## Gir Kina korrupte og autoritære stater bistand i større grad enn Norge?
-Historikk-ID: 17233
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeBachelor
-Forfattere: de Soysa, Indra, Hassel, Benjamin
-
-Metadata: {"source": "NVA", "id": "01a282cd2704-3a4fe33d-c5c4-4882-a1d4-caca52e64d5a", "url": "https://api.nva.unit.no/publication/01a282cd2704-3a4fe33d-c5c4-4882-a1d4-caca52e64d5a", "publication_date": {"month": "05", "year": "2020", "type": "PublicationDate", "day": "22"}, "created": "2026-12-17T07:00:12.675625787Z", "modified": "2026-12-17T07:00:23.520808097Z", "authors": ["de Soysa, Indra", "Hassel, Benjamin"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne oppgaven har som hensikt å utforske forskjeller mellom Kina og Norge som bilaterale bistandsdonorer. Fokuset ligger spesielt på om landene har ulik terskel for å akseptere korrupsjon og autoritære styrer hos mottakerlandene. Kina har som en voksende økonomisk makt også blitt en viktigere aktør på bistandsfeltet siden begynnelsen på 2000-tallet. Norge har en ambisiøs  bistandspolitikk og har flere ganger uttalt et mål om å være en humanitær stormakt. Kina anser seg selv fortsatt som et utviklingsland og ønsker gjensidig utvikling i sin bistandspolitikk. Samtidig har mange fryktet at kinesisk bistand vil gå på akkord med mange av de målene DAC-landene har med sin bistand. Mangelfull data for kinesisk bistand har tidligere gjort det vanskelig å sammenlikne Kina som bistandsdonorer med andre donorstater, men AidData kan nå tilby et stort og detaljert datasett for kinesisk bistand som muliggjør dette. En TSCS-regresjonsanalyse viser at norsk bistand har en statistisk signifikant negativ korrelasjon med både korrupte og autoritære stater, mens kinesisk bistand ikke oppnår statistisk signifikante verdier for noen av delene.
-
 ## Overbehandling i intensivavdelinger - En scoping review om intensivsykepleieres opplevelser
 Historikk-ID: 17836
 Kategori: C – Studentarbeid
@@ -877,27 +813,6 @@ This thesis examines how selected public submissions from people with Eritrean b
 Keywords: Transnational repression; Eritrean diaspora; Norway; Parliamentary submissions; protection; Foucauldian discourse analysis
 
 
-## Caesium-137 (137Cs) in sediment cores  from the Norwegian Sea - Including lead-210 ( 210Pb) dating and comparison with organic contamination levels.
-Historikk-ID: 18154
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeMaster
-Forfattere: Ida Bendixen Leinebø
-
-Metadata: {"source": "NVA", "id": "01a283779376-3f1694ae-a65f-4f48-b51e-76a5fa77666c", "url": "https://api.nva.unit.no/publication/01a283779376-3f1694ae-a65f-4f48-b51e-76a5fa77666c", "publication_date": {"year": "2011", "type": "PublicationDate"}, "created": "2026-12-17T10:06:21.558467589Z", "modified": "2026-12-17T13:03:00.064385204Z", "authors": ["Ida Bendixen Leinebø"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Caesium-137 (137Cs) is a radioactive isotope with a half-life of 30.1 years. The nuclide has been introduced to the environment from sources like nuclear weapons testing, releases 
-from power plants (at e.g. Sellafield in UK and La Hague in France) and through the accidental explosion in Chernobyl 1986. The radionuclide is transported to Norwegian 
-marine areas by sea currents, and low concentrations of 137Cs have been measured in marine sediments from e.g. the Norwegian and Barents Seas during previous investigation.
-In the present work, carried out at the Institute of Marine Research (IMR), 8 sediment cores from the Norwegian Sea have been analyzed for 137Cs as part of the MAREANO (Marine 
-AREA database for NOrwegian waters) program. The highest concentrations in most cores were found in the surface samples, and ranged from 3.9 to 31.7Bq/kg dry weight 
-sediment. In some of the cores higher concentrations were found in deeper layers. The 137Cs concentrations have been compared with MAREANO data on sediment grain size and 
-organic contamination from polycyclic aromatic hydrocarbons (PAHs), represented by the PAH-16 parameter. There seems to be a consistency between the levels of these two 
-contaminants. A reason for this might be that both 137Cs and PAH-16 compounds tend to adsorb to fine-grained sediments. 
-The different layers of each sediment core have also been dated by using the lead-210 (210Pb) dating method. The results have been compared with dating results obtained at The 
-Danish Hydraulic Institute (DHI), in order to make a quality assurance of the dating method used at IMR. The results from DHI were within the estimated uncertainty for most of the 
-samples analyzed at IMR, which indicates that the 210Pb-dating method implemented at IMR is of proper quality
-
 ## Fysisk aktiv læring som inkluderende praksis: En kvalitativ studie i skolen
 Historikk-ID: 18985
 Kategori: C – Studentarbeid
@@ -921,113 +836,6 @@ intervjuer, samt i analysen av datamaterialet. Vivian har hatt hovedansvaret for
 korrekturlesing og språklig gjennomgang av oppgaven, mens Robin har gjennomført en
 avsluttende gjennomlesing og kvalitetssikring av den endelige teksten. Begge forfatterne står
 ansvarlige for oppgavens innhold og konklusjoner
-
-
-## Development and Functional Characterization of Lactiplantibacillus plantarum as a Biocatalyst for Plastic Degradation
-Historikk-ID: 17129
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Geir Mathiesen, Nora Lerdalen Bonsak, Kamilla Wiull
-
-Metadata: {"source": "NVA", "id": "01a2835268c7-d770eaf0-ccad-408d-b071-c177515666d3", "url": "https://api.nva.unit.no/publication/01a2835268c7-d770eaf0-ccad-408d-b071-c177515666d3", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-17T09:25:45.799217923Z", "modified": "2026-12-17T09:34:38.530024476Z", "authors": ["Geir Mathiesen", "Nora Lerdalen Bonsak", "Kamilla Wiull"], "institutions": [{"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}, {"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}, {"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Når følelsene blir fysiske. En kvalitativ studie av hvordan barnehageansatte forstår sammenhengen mellom emosjonell språkutvikling og fysisk utagering hos gutter i alderen 3–6 år
-Historikk-ID: 17230
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Anneli Mellblom., Siri Saugestad Helland. , Sol Gabrielsen.
-
-Metadata: {"source": "NVA", "id": "01a282cd312f-ffb0cd81-bb51-4016-8ef1-ce9623360b06", "url": "https://api.nva.unit.no/publication/01a282cd312f-ffb0cd81-bb51-4016-8ef1-ce9623360b06", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-17T07:00:15.279159413Z", "modified": "2026-12-17T07:00:23.874938659Z", "authors": ["Anneli Mellblom.", "Siri Saugestad Helland. ", "Sol Gabrielsen."], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Fracture at the Two Ends of the Fimbul Ice Shelf: Wave-Driven Calving at the Front and Tide-Driven Icequakes at the Grounding Line.
-Historikk-ID: 17231
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Lu, Wenjun, Lubbad, Raed Khalil, Xu, Jingrui
-
-Metadata: {"source": "NVA", "id": "01a282cd2fbe-78c3a0d7-4b16-46c7-926c-ffc006d69d05", "url": "https://api.nva.unit.no/publication/01a282cd2fbe-78c3a0d7-4b16-46c7-926c-ffc006d69d05", "publication_date": {"month": "07", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-17T07:00:14.910231038Z", "modified": "2026-12-17T07:00:22.109534426Z", "authors": ["Lu, Wenjun", "Lubbad, Raed Khalil", "Xu, Jingrui"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne avhandlingen studerer brudd i isbremmer fra to uavhengige, men komplementære perspektiver, i hver sin ende av Fimbulisen i Dronning Maud Land, Øst-Antarktis, der den flytende isbremmen gjennomgående behandles som en utkrager fastspent ved grunnstøtingslinjen og fri ved kalvingsfronten.
-
-Første del tar for seg bølgedrevet kalving ved isfronten. Havbølger skjærer ut et hakk ved vannlinjen som etterlater isen over som en overhengende plate, som til slutt svikter under sin egen vekt. En ny utledning av den klassiske tynnplateløsningen for bøying av dette overhenget avdekker en fortegnsfeil i koeffisienten til White et al. (1980) som gjør at den opprinnelige formelen i betydelig grad overpredikerer den maksimale strekkspenningen. Korrigering av denne koeffisienten, sammen med en skjærkorreksjon for tykke plater, bringer den analytiske prediksjonen i samsvar med elementmetodemodeller i ABAQUS gjennom hele regimet med tykke overheng. Rammeverket utvides deretter til isbremgeometrien, der en responsfunksjon tilpasset elementmetodespenningene gir en kompakt prediktor på lukket form for den kritiske overhengslengden der bølgedrevet kalving begynner.
-
-Andre del tar for seg tidevannsbøying ved grunnstøtingslinjen og de isskjelvene som er registrert der av et seismisk array fra NORSAR. Isbremmen simuleres som en transient Stokes–Glen-strømning på sin observerte geometri, drevet av det virkelige CATS2008-tidevannet. For å kunne kjøre isbremmen i full lengde måtte oppdriften fra havet og islasten behandles implisitt, gjennom en sjøfjær (sea spring) og en Free-Surface Stabilisation Algorithm, for å undertrykke en frioverflate-instabilitet som ingen reduksjon av tidsskrittet kunne kurere. Det resulterende spenningsfeltet, verifisert mot en analytisk utkragerbenchmark, reproduserer de registrerte isskjelvene i tid, rate og størrelse, og peker mot dem i retning. I modellen faller hendelsene på fallende tidevann, når roten ved grunnstøtingslinjen er i strekk; raten deres øker med spenningen på samme måte som en lov for subkritisk sprekkvekst; den akkumulerte skaden konsentreres ved grunnstøtingslinjen; og den dominerende registrerte retningen peker mot grunnstøtingslinjen, der den modellerte spenningen er størst. En rent viskøs modell på den observerte geometrien reproduserer altså når og hvor sterkt isskjelvene inntreffer, og plasserer kilden deres ved grunnstøtingslinjen. Fordi dette samsvaret er oppnådd mot virkelige feltobservasjoner fra en antarktisk isbrem heller enn mot et syntetisk mål, gir det feltbasert støtte for tidevannsbøying ved grunnstøtingslinjen som en aktiv kilde til brudd i isbremmer.
-
-## PP-rådgiveres utredningspraksiser av DLD hos minoritetsspråklige elever. En kvalitativ studie om hvordan PP-rådgivere utreder DLD hos minoritetsspråklige elever.
-Historikk-ID: 17234
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Siri Steffensen Bratlie, Areej Abdullah
-
-Metadata: {"source": "NVA", "id": "01a282cd1fc5-94d1200d-7c77-45e7-960a-224afd5c1676", "url": "https://api.nva.unit.no/publication/01a282cd1fc5-94d1200d-7c77-45e7-960a-224afd5c1676", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-17T07:00:10.820945609Z", "modified": "2026-12-17T07:00:21.040003699Z", "authors": ["Siri Steffensen Bratlie", "Areej Abdullah"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
---- Sammendrag vil publiseres: 2027-10-01
-
-## Constructing Meanings of Palestinians: An Interpretive Analysis of TikTok Videos Produced by IDF Soldiers Through Representation and Dehumanization, Settler Colonialism
-Historikk-ID: 17235
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeMaster
-Forfattere: Ole Jacob Løland , Tran, Cammie
-
-Metadata: {"source": "NVA", "id": "01a282cd1ec9-40365686-9f7f-4ec2-95e5-9c3ed9fe6bf1", "url": "https://api.nva.unit.no/publication/01a282cd1ec9-40365686-9f7f-4ec2-95e5-9c3ed9fe6bf1", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-17T07:00:10.568647328Z", "modified": "2026-12-17T07:00:18.866809857Z", "authors": ["Ole Jacob Løland ", "Tran, Cammie"], "institutions": [{"nb": "Institutt for kultur, religion og samfunnsfag", "en": "Department of Culture, Religion and Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Since the outbreak of the war in Gaza in 2023, dehumanizing representations of Palestinians
-
-have received considerable attention. Such representations are not new, but they have
-
-increasingly circulated on social media, where dehumanizing statements and content can reach
-
-wide audiences. At the same time, platforms such as TikTok have become important sites for
-
-communicating and documenting war- and conflict-related content. However, TikTok is
-
-primarily an entertainment-oriented platform; this raises the question of what meanings about
-
-Palestinians are constructed when militarized violence is presented in a platform environment
-
-shaped by entertainment.
-
-This thesis examines how TikTok videos originally produced by IDF soldiers during the Gaza
-
-war construct particular meanings about Palestinians and how these representations might be
-
-understood in relation to dehumanization within a broader settler-colonial context. This study
-
-uses thematic analysis of seven purposively selected videos and draws on Hall's concept of
-
-dehumanization, Opotow's concept of moral exclusion, Butler's concept of grievability, and
-
-Wolfe's understanding of settler colonialism. The analysis identifies four themes: Playful
-
-Performances of Militarized Violence, Militarization of Civilian Spaces, Normalizing
-
-Destruction, and Constructing Absence. Rather than portraying Palestinians as less than human,
-
-the videos demonstrate destruction and violence as entertainment, playful and ordinary, while
-
-Palestinians remain unrecognized. The thesis argues that this constructed absence, together with
-
-the normalization of violence, can be understood as a form of implicit dehumanization, in which
-
-Palestinian lives and suffering remain unrecognized. This pattern can be situated within a
-
-broader settler-colonial context, in which Palestinian presence is understood as being erased.
-
-Thus, by showing how dehumanizing meanings can occur implicitly through everyday digital
-
-entertainment, this thesis contributes to research on social media, representation, and
-
-dehumanization.
 
 
 ## Ice Ridge Analysis and Identification from Upward-Looking Sonars in the Bothnian Sea: The case of Korsnäs Wind Farm Licence Area
@@ -1274,7 +1082,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Gabriela Mezzanotti, Aynur,  Özugurlu, Madondo, Kartrionae
 
-Metadata: {"source": "NVA", "id": "01a28d19d1f3-502431bc-c85f-43c6-859d-4ca867759648", "url": "https://api.nva.unit.no/publication/01a28d19d1f3-502431bc-c85f-43c6-859d-4ca867759648", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-19T07:00:09.330396038Z", "modified": "2026-12-20T07:00:13.424372101Z", "authors": ["Gabriela Mezzanotti", "Aynur", " Özugurlu", "Madondo, Kartrionae"], "institutions": [{"nb": "Institutt for kultur, religion og samfunnsfag", "en": "Department of Culture, Religion and Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a28d19d1f3-502431bc-c85f-43c6-859d-4ca867759648", "url": "https://api.nva.unit.no/publication/01a28d19d1f3-502431bc-c85f-43c6-859d-4ca867759648", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-19T07:00:09.330396038Z", "modified": "2026-12-21T07:00:14.108813236Z", "authors": ["Gabriela Mezzanotti", "Aynur", " Özugurlu", "Madondo, Kartrionae"], "institutions": [{"nb": "Institutt for kultur, religion og samfunnsfag", "en": "Department of Culture, Religion and Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract and files will be published: 2027-10-15
 
@@ -1353,3 +1161,19 @@ Forfattere: Lars Erling Killingberg
 Metadata: {"source": "NVA", "id": "01a288ee0aba-b04fe44e-c20a-4e1f-bca1-119f03c24110", "url": "https://api.nva.unit.no/publication/01a288ee0aba-b04fe44e-c20a-4e1f-bca1-119f03c24110", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-18T11:33:51.418462928Z", "modified": "2026-12-18T11:39:45.764738863Z", "authors": ["Lars Erling Killingberg"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## A Deep Reinforcement Learning Hyper-Heuristic for the Selective Capacitated Open-Shop Scheduling Problem
+Historikk-ID: 19530
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Øystein Rongevær Slyngstadli
+
+Metadata: {"source": "NVA", "id": "01a2986180c8-74534390-ef03-44bc-a78d-8495fb1a41ac", "url": "https://api.nva.unit.no/publication/01a2986180c8-74534390-ef03-44bc-a78d-8495fb1a41ac", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T11:34:16.520037902Z", "modified": "2026-12-21T11:34:32.511572942Z", "authors": ["Øystein Rongevær Slyngstadli"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Informatics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+The Selective Capacitated Open-Shop Scheduling Problem (SCOSSP) models the allocation of cruise-ship tourist groups to attractions with limited capacity and opening hours. It was introduced by Schanche together with an Adaptive Heuristic (AH) that selects among ten problem-specific operators with a score-based roulette wheel. This thesis replaces that selection rule with a policy trained by deep reinforcement learning, following
+the Deep Reinforcement Learning Hyper-Heuristic (DRLH) of Kallestad et al.: an actor-critic network, trained with Proximal Policy Optimization, chooses the next operator from the state of the search. The ten operators, the solution representation and the simulated annealing acceptance criterion are kept unchanged.
+The policy is trained on 5000 generated instances with episodes of 1000 iterations, and tested on the 13 instances of Schanche with budgets from 1000 to 100 000 iterations. With 100 000 iterations and ten runs per instance, DRLH reaches a mean average objective of 222.34 against 197.49 published for AH (+12.6 %), and a higher average on all 13 instances. The AH of Schanche uses a fixed temperature and an escape mechanism that reheats it, while DRLH calibrates the temperature to the instance and the budget. For a comparison under equal conditions, AH is given the calibrated temperature and run without the escape, which also makes it better than the published AH in long searches. DRLH is ahead of this AH at every budget, by +19.5 % at 1000 iterations and by between +6.1 and +8.1 % beyond.
+Sensitivity experiments show that the reward function decides whether training succeeds. Reward functions that give a reward for accepted non-improving moves, including the one proposed for the original DRLH, lead to policies that almost only move the mandatory visits. The learned policy concentrates on an insertion operator, while AH spreads its choices over all operators.
+Finally, the operator set is extended with one new operator, Greedy insert, which inserts the visit that raises the objective the most among those that fit, instead of a random one. It raises the mean average objective of both methods by more than 85 % at 1000 iterations and by about a third at 25 000 iterations. The policy learns to combine the new operator with a removal operator into a remove-and-repair move. AH selects few
+removals, and DRLH remains ahead.
