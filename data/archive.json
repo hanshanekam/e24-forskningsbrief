@@ -81,6 +81,16 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 20842,
+    "title": "Techno-Economic and Environmental Evaluation of Hybrid Energy Storage for Marine Power Systems",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 7176,
     "title": "Bank Risk-Taking and Deposits Around Going Concern Opinions",
     "type": "AcademicArticle",
@@ -134,6 +144,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 18086,
+    "title": "Energifattigdom i Norge  –  SSB",
+    "type": "ReportResearch",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "3"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 18556,
     "title": "Material resources and well-being — Evidence from an Ethiopian housing lottery",
     "type": "AcademicArticle",
@@ -148,18 +170,6 @@
     "title": "In Pursuit of Prosperity: Industrial Policy and the Politics of Economic Upgrading. Charles R. Hankla",
     "type": "article",
     "publication_date": "2026-12-18",
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19394,
-    "title": "Taushet og traume Energikonflikter som ‘wicked problems’ i samisk-norsk historie, med vekt på  Elle Maria Hætta Isaksen som ung aktivist, forfatter, musiker og forbilde",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "27"
-    },
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
@@ -237,6 +247,52 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 20600,
+    "title": "Contestation as Participation in Energy Transitions",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "9"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20615,
+    "title": "Korleis kan ein styre førarlaus teknologi?",
+    "type": "MediaReaderOpinion",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20792,
+    "title": "A Risk Assessment on \"Harvest Now, Decrypt Later (HNDL)\" Attacks on Norwegian Banking Infrastructure",
+    "type": "DegreeMaster",
+    "publication_date": {
+      "month": "06",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Eldre studentarbeid"
+  },
+  {
+    "id": 20823,
+    "title": "Aerodynamic and Economic Impacts of Wake Steering at Alpha Ventus",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 234,
     "title": "Implementing an adaptive management system for aquaculture environment interactions: Salmon lice and wild Atlantic salmon",
     "type": "AcademicArticle",
@@ -262,16 +318,6 @@
     "id": 2565,
     "title": "Understanding Attitudes, Emotions, and Communication Mechanisms in Wind Energy Controversy: The Case of Norway",
     "type": "DegreePhd",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 2708,
-    "title": "Combination of high throughput sequencing and morphological identification assess the diversity and distribution of key benthic taxa in anthropogenic environments",
-    "type": "AcademicArticle",
     "publication_date": {
       "year": "2026",
       "type": "PublicationDate"
@@ -429,6 +475,38 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
+    "id": 20793,
+    "title": "Inkluderingens dilemma - arbeidet med inkludering på småbarnsavdelinger",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "18"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20830,
+    "title": "Techno-Economic\nAssessment for Methane Mitigation\nthrough Catalytic Oxidation from Low-Concentration Sources",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20835,
+    "title": "Societal readiness for just energy transitions: toward an integrated conceptual framework",
+    "type": "AcademicLiteratureReview",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 2393,
     "title": "ASTROIT: An Agent-Based and Multimodal Simulation Predicting the Effects of Disruptions on Transport Networks and Identifying Effective and Eco-Friendly Mitigation Measures",
     "type": "AcademicChapter",
@@ -473,16 +551,6 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 9921,
-    "title": "A randomized study on migration of the Spectron EF and the Charnley flanged 40 cemented femoral stems: secondary analysis of a randomized controlled trial using radiostereometric analysis (RSA) with 10 years’ follow-up",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
     "id": 13271,
     "title": "Invariant-region-preserving difference schemes for nonlinear transport equations with gradient noise",
     "type": "article",
@@ -498,6 +566,18 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "15"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 15775,
+    "title": "Sustained Change Engagement: A Process of Energy Expression and Energy Restitution",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "7",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -532,18 +612,6 @@
       "day": "16"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19396,
-    "title": "Ontogeny, taxonomy, ecology and diversity of Oribatida - relations, challenges and limitations. Examples from Norway.",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "4",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "13"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
   },
   {
     "id": 19544,
@@ -722,6 +790,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 5710,
+    "title": "Youths’ Lived Experiences on Reorientation Following Forced Migration: Mental Health, Cultural Navigation, and Supportive Others",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
     "id": 5978,
     "title": "The Leray XT COI primer pair is not suitable for observing ciliates and radiolarians",
     "type": "AcademicArticle",
@@ -788,18 +868,6 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 16248,
-    "title": "Carbonated lightweight aggregates for construction applications: opportunities and challenges identified by RILEM TC 309-MCP",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "08"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
     "id": 16278,
     "title": "Investigating charm quark energy loss in medium with the nuclear modification factor of D⁰-tagged jets",
     "type": "AcademicArticle",
@@ -854,6 +922,16 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 18811,
+    "title": "A Critical Race Diagnosis of Entrepreneurial Ecosystems: Indigenous Entrepreneurs’ Lived Experiences in Ecuador",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 19035,
     "title": "Millennial-scale carbon-source changes revealed by sedimentary radiocarbon in Arctic lakes",
     "type": "AcademicArticle",
@@ -862,16 +940,6 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "21"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19051,
-    "title": "An Interactive Digital Twin Platform for Offshore Wind Farms Development",
-    "type": "AcademicChapter",
-    "publication_date": {
-      "year": "2023",
-      "type": "PublicationDate"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -974,16 +1042,6 @@
       "year": "2023",
       "type": "PublicationDate",
       "day": "14"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19735,
-    "title": "The Mind of Jesus: Reception and Generation of Parables through Artificial Intelligence",
-    "type": "AcademicChapter",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -1288,6 +1346,106 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 20500,
+    "title": "På innsiden av Norges skjulte krigsarv: - Et skattkammer",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "24"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20507,
+    "title": "Med naturen som arena for helsebringande arbeid",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20539,
+    "title": "Dette er særlig viktig for unge i økonomisk utsatte familier",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20576,
+    "title": "The interaction between car ownership and public transport – a key issue for achieving sustainable cities",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "7",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20692,
+    "title": "Kammermusikalsk arbeid 2026",
+    "type": "MusicPerformance",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20702,
+    "title": "A deliberately biased study of electric double-layer capacitors",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20726,
+    "title": "Slik holder du tekoligarkene og deres uetiske teknologi utenfor forelesningssalen",
+    "type": "MediaReaderOpinion",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20796,
+    "title": "Artificial Intelligence-Empowered Autonomous Software – Moral Dilemmas, Ethics, Regulations, Challenges and Requirements: Interdisciplinary Panel Discussion | SpringerLink",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2025",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20848,
+    "title": "Co-Simulation for Wind Turbine and Power System Dynamics",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 1174,
     "title": "Drivers of aerosol variability in the high Arctic: insights from integrated observations at Gruvebadet and Zeppelin (Ny-Ålesund)",
     "type": "AcademicArticle",
@@ -1358,6 +1516,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 8197,
+    "title": "Brain gain, brain drain and the future of fragile academia",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "9",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "26"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 8819,
     "title": "Fine-grained sugarcane varietal classification using high-resolution PRSS-1 satellite imagery: a field-validated dataset and a spatial context-aware deep learning framework",
     "type": "AcademicArticle",
@@ -1378,6 +1548,18 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "28"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 13671,
+    "title": "Språk i fysikk: Belyse «motkraft» og Newtons tredje lov ved semantisk analyse",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -1414,6 +1596,18 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "29"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 16589,
+    "title": "Blending innovation and tradition in artisan food production",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -1467,18 +1661,6 @@
     "publication_date": {
       "year": "2026",
       "type": "PublicationDate"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19060,
-    "title": "Investigative Journalism in a Networked Age",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "3",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "29"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -1724,6 +1906,30 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 20728,
+    "title": "Digital Degrowth: From technological sprawl to digital sufficiency",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "15"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20765,
+    "title": "Formation of α-SiC in the Low-Temperature Zone of Silicon Furnaces",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 1288,
     "title": "Utforsking og utvikling av fleirkulturell praksis i barnehagen",
     "type": "TextbookChapter",
@@ -1742,18 +1948,6 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "7"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 1531,
-    "title": "A longitudinal outcome-wide assessment of the association of life balance with flourishing: a 2-year cross-national analysis of 22 countries in the global flourishing study | Scientific Reports",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "05",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "15"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -1795,15 +1989,22 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 7331,
-    "title": "Food security under multiple crises. Food policy lessons from municipal-level variations in Cauca, Colombia",
-    "type": "AcademicArticle",
+    "id": 5690,
+    "title": "Youths with refugee backgrounds’ lived experiences and perspectives on support for mental health",
+    "type": "ConferenceLecture",
     "publication_date": {
-      "month": "12",
+      "month": "11",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "1"
+      "day": "25"
     },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 7531,
+    "title": "Fine-scale frequency characteristics of blue whale song across the North Atlantic Ocean",
+    "type": "article",
+    "publication_date": "2026-12-01",
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
@@ -1833,6 +2034,23 @@
     "title": "A narrative review of social prescribing and the organisation of health-related social needs in Norway",
     "type": "review",
     "publication_date": "2026-12-04",
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 10662,
+    "title": "What Can Be Achieved by Asset-Based Community Development? A Systematic Review",
+    "type": "review",
+    "publication_date": "2026-12-05",
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 11573,
+    "title": "Next-Gen Futures Cultivated Through Positive Youth Development: A Narrative Review of Challenges and Opportunities Amid Rapid Social Changes",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
@@ -1967,6 +2185,16 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
+    "id": 15102,
+    "title": "Challenges and Future Directions in Assessing the Quality and Completeness of Advanced Materials Safety Data for Re‐Usability: A Position Paper From the Nanosafety Community",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 15218,
     "title": "Detectability of Melissococcus plutonius and Paenibacillus larvae DNA in beeswax following thermal processing",
     "type": "AcademicArticle",
@@ -1989,6 +2217,16 @@
       "day": "15"
     },
     "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 15634,
+    "title": "Trends in the intervals between and distribution of diagnostic dental visits among adults in Denmark",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 16209,
@@ -2063,6 +2301,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 16655,
+    "title": "The Inflammatory Bowel Disease in South-Eastern Norway study: three decades of advancements in clinical understanding and scientific partnerships",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "11"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 17513,
     "title": "Tokenism or transformation? Conditional diversity on streaming platforms: The representation of banlieue women in French series",
     "type": "article",
@@ -2110,18 +2360,6 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "18"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19056,
-    "title": "Effect of Non-Newtonian Lubricant Rheology on the Performance of a Grooved Rubber Hydrodynamic Journal Bearing",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "5",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "15"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -2184,28 +2422,16 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
-    "id": 19397,
-    "title": "Introduction to the Artsdatabanken Project: Mites of Unexplored and Cryptic Habitats (MUCH)",
-    "type": "ConferenceLecture",
+    "id": 19391,
+    "title": "A linear collider vision for the future of particle physics",
+    "type": "AcademicArticle",
     "publication_date": {
-      "month": "10",
+      "month": "3",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "13"
+      "day": "2"
     },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19398,
-    "title": "Peatlands as biodiversity hotspots of oribatid mites: a case study from Norway",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "7",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "20"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 19426,
@@ -2216,38 +2442,6 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "1"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19428,
-    "title": "Trust and Creativity. Values, Structures and Leadership in Film Production",
-    "type": "ArtisticDegreePhd",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19429,
-    "title": "Water mite fauna (Acari: Hydrachnidia) as an indicator of the  preliminary assessment of the effects of the remediation of Lake  Jeziorko (Poland) using probiotic bacteria",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "7",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "15"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19433,
-    "title": "Advancing Urban and Local Governance in Western and Transition Europe",
-    "type": "BookAnthology",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -2332,6 +2526,18 @@
       "day": "8"
     },
     "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 19700,
+    "title": "Project-Based Data Science Education Using Local and Open Data: Framework for Ocean Engineering and Sustainability",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "7"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 19704,
@@ -3038,6 +3244,110 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 20517,
+    "title": "Sea ice microbial respiration",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "30"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20559,
+    "title": "Makhoola- Nemikaham 2026",
+    "type": "MusicPerformance",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "9"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20673,
+    "title": "#52: Hvordan jobbe med inkludering på småbarnsavdelingen? | Listen to the Podcast on Spotify",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20751,
+    "title": "Kommunikasjon i tverrfaglig rehabiliterin.  Relasjons- og kommunikasjonskompetanse for helsepersonell",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "26"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20770,
+    "title": "CRISPR-Cas9-driven genome editing in Bacillus methanolicus MGA3",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "28"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20781,
+    "title": "How long should women push? The effect of fetal position, parity, and epidural use on spontaneous delivery",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20788,
+    "title": "Cross-sectional study of calves from Norwegian dairy herds with enzootic pneumonia: pathogen occurrence, antimicrobial resistance, culture result interpretation, and sampling site agreement",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "18"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20819,
+    "title": "Accelerated ageing of silicone rubber and XLPE used in HV cable accessories: a thermomechanical analysis",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20828,
+    "title": "Quantifying the Effect of Data Sovereignty in Service Function Chain Embedding",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "30"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 45,
     "title": "Chemical and sensory signatures of Norwegian ‘Gravenstein’ apples and ciders: predominant influence of vintage over region",
     "type": "AcademicArticle",
@@ -3072,14 +3382,14 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 210,
-    "title": "Pervasive Technologies Related to Assistive Environments: 19th International Conference, PETRA 2026 Crete, Greece, July 12–15, 2026 Proceedings, Part I",
-    "type": "BookAnthology",
+    "id": 186,
+    "title": "Utforske – skape – oppleve: Et didaktisk utviklingsprosjekt i estetiske læreprosesser i musikkfaget",
+    "type": "OtherPresentation",
     "publication_date": {
       "month": "11",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "21"
+      "day": "27"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -3237,18 +3547,6 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 4456,
-    "title": "Why Are There No Tears in the University Corridors? The Role of Emotion and Personal Response in Literature Classes (27 p)",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "16"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
     "id": 4548,
     "title": "Initialization of crowd simulation using computer vision",
     "type": "AcademicArticle",
@@ -3304,6 +3602,13 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 5253,
+    "title": "Rater Drift in Assessment of Young Learners’ Texts",
+    "type": "article",
+    "publication_date": "2026-11-26",
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 5329,
     "title": "A Framework for Technological Competence in Schools: Making Technology Visible in the Curriculum",
     "type": "article",
@@ -3321,6 +3626,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 5620,
+    "title": "Mental Health Needs and Use of Digital Mental Health Services among Youth with Refugee Backgrounds in the Nordic Countries: A Systematic Review",
+    "type": "ConferencePoster",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
     "id": 5641,
     "title": "Aging Drift in Wind Turbine Normal Behavior Models: A Peer-to-Peer Compensation Approach for Condition Monitoring",
     "type": "AcademicChapter",
@@ -3331,6 +3648,18 @@
       "day": "2"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 5696,
+    "title": "Mental health services for young refugees – a youth co-researcher with lived refugee experience and a researcher discuss the results of their qualitative study",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
   },
   {
     "id": 5904,
@@ -3355,40 +3684,16 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
-    "id": 6053,
-    "title": "Non-hormonal pharmacological treatments for benign prostatic obstruction: a systematic review of trials published between 2005 and 2025",
-    "type": "AcademicLiteratureReview",
+    "id": 6098,
+    "title": "InvolveMENT med 12 presentasjoner på internasjonal konferanse om unges psykiske helse",
+    "type": "MediaBlogPost",
     "publication_date": {
-      "month": "10",
+      "month": "12",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "28"
+      "day": "2"
     },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 6340,
-    "title": "A phase-field framework for anisotropic viscoelastic–viscoplastic fracture in short fiber-reinforced polymers in hygrothermal environments",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "7",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "1"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 6598,
-    "title": "Periprosthetic femoral fracture following primary hip arthroplasty: should the choice of femoral component design and fixation method vary according to the sex and age of the patient?",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "01"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
+    "reason": "Ikke prioritert publikasjonstype"
   },
   {
     "id": 6645,
@@ -3403,6 +3708,40 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 6886,
+    "title": "Lights On and Staying Afloat: How Psychological Well-Being Fosters Academic Buoyancy through Self-Efficacy and Engagement among University Students",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 6999,
+    "title": "Early food introduction and skin intervention in the prevention of food allergy in young children (PreventADALL): 7-year follow-up of a factorial, multicentre, cluster-randomised trial",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 7188,
+    "title": "Reflections on the “Heritage” Label in Bilingualism Research",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 7306,
     "title": "Colonoscopy Complications in Patients With Inflammatory Bowel Disease at a Norwegian University Hospital: A Prospective Study",
     "type": "AcademicArticle",
@@ -3411,6 +3750,16 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "5"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 7619,
+    "title": "Continuing professional development opportunities for teachers in conflict-affected countries. The case of South Sudan",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -3471,12 +3820,14 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 8448,
-    "title": "Fred Vargas och intressets poetik (17 s.)",
-    "type": "ProfessionalArticle",
+    "id": 8237,
+    "title": "Using quantum annealing to generate test cases for cyber-physical systems",
+    "type": "AcademicArticle",
     "publication_date": {
+      "month": "11",
       "year": "2026",
-      "type": "PublicationDate"
+      "type": "PublicationDate",
+      "day": "2"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -3503,11 +3854,16 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 9300,
-    "title": "Social work education under managerial governance: an autoethnographic study",
-    "type": "article",
-    "publication_date": "2026-12-04",
-    "reason": "Eldre arbeid eller metadataoppdatering"
+    "id": 8973,
+    "title": "Om KASUTA-prosjektet - Kvenske og norskfinske ungdommers psykiske helse og erfaringer med tjenester",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
   },
   {
     "id": 9669,
@@ -3580,6 +3936,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 11245,
+    "title": "Quantifying Projected Hydroclimate Changes per Degree of Global Warming over the Contiguous United States",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 11386,
     "title": "Genetic variation in the cows' response to methane-mitigating feed additives",
     "type": "ProfessionalArticle",
@@ -3630,6 +3998,16 @@
   {
     "id": 11801,
     "title": "Educational reconstruction of nuclear astrophysics in a design-based research project",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 12313,
+    "title": "Monitoring Atlantic salmon (Salmo salar) welfare in marine closed cages at different stocking densities",
     "type": "AcademicArticle",
     "publication_date": {
       "year": "2026",
@@ -3936,6 +4314,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 14684,
+    "title": "The Fas–FADD–Caspase‐8 Axis Is a Cancer Cell‐Intrinsic Determinant of Cytotoxic Lymphocyte‐Mediated Killing",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "14"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 14714,
     "title": "Kamp for rettferdighet. Når landspørsmål går under radaren i reindriftsområder",
     "type": "AcademicArticle",
@@ -4000,18 +4390,6 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "15"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 14876,
-    "title": "Når vegen ikke blir bygd. En kontrafaktisk ex-post evaluering av nullalternativet i vegprosjekter",
-    "type": "ReportResearch",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "14"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -4082,6 +4460,16 @@
       "type": "PublicationDate"
     },
     "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 15432,
+    "title": "Niels Treschow og filosofi som visdomskjærlighet og pedagogisk system",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 15529,
@@ -4202,28 +4590,28 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 15871,
-    "title": "Physical differences in external load between U17,U19 and first team players",
-    "type": "DegreeMaster",
+    "id": 15981,
+    "title": "Numeric narratives: age, gender, completion, and dropout in a Norwegian master’s programme over 20 years",
+    "type": "AcademicArticle",
     "publication_date": {
-      "month": "10",
+      "month": "11",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "30"
+      "day": "17"
     },
-    "reason": "Eldre studentarbeid"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 16172,
-    "title": "Communication in Mathematics: Big Ideas and the Challenge of Impact",
-    "type": "ConferenceLecture",
+    "id": 16169,
+    "title": "Knowledge and practice paradox: Teachers’ experiences in teaching geometric optics using representations",
+    "type": "AcademicArticle",
     "publication_date": {
-      "month": "8",
+      "month": "12",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "26"
+      "day": "15"
     },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 16187,
@@ -4241,6 +4629,16 @@
       "year": "2026",
       "type": "PublicationDate",
       "day": "21"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 16201,
+    "title": "Human or GenAI Support? Conditions Impacting Students' Strategy Choices in an Essay Revision Task",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -4421,6 +4819,16 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
+    "id": 16391,
+    "title": "Bringing age into view: discovering age-related effects on employee-supervisor (dis)agreement in employability ratings",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 16398,
     "title": "Hvilken nytte har PSA-screening for menn?",
     "type": "PopularScienceArticle",
@@ -4467,6 +4875,16 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 16613,
+    "title": "Exploring pre-service English language teachers’ research self-efficacy",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 16618,
     "title": "Sprites Observed by ASIM: First Imaging Data Set and Temporal UV Emission Patterns",
     "type": "AcademicArticle",
@@ -4507,6 +4925,18 @@
     "publication_date": {
       "year": "2026",
       "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 16976,
+    "title": "Representasjon av samiske motiver i norske bildebøker før 1970",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "15"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -4678,6 +5108,16 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 17696,
+    "title": "Sexual Harassment at Work and Its Different Facets: Age and Gender Differences in the Post-#Metoo Era",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 17722,
     "title": "Students’ Experiences with a Nonlinear Pedagogical Approach in a Physical Education Teacher Education Course",
     "type": "AcademicArticle",
@@ -4708,6 +5148,16 @@
       "type": "PublicationDate"
     },
     "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 17744,
+    "title": "Global Burden of Anorexia Nervosa and Bulimia Nervosa, 1990 to 2023, With Forecasts to 2050: A Global Burden of Disease Study 2023 Analysis",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 17745,
@@ -4905,6 +5355,18 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
+    "id": 18310,
+    "title": "Development of Therapeutic Competencies in Health Care Students: Qualitative Focus Group Study Using 360-Degree Video and Virtual Reality Technology",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "2"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 18527,
     "title": "Rethinking the digital divide in health: a critical interpretive synthesis of research literature",
     "type": "AcademicLiteratureReview",
@@ -4915,74 +5377,30 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 18754,
-    "title": "Posttraumatic Growth Among Siblings Bereaved by a Drug-related Death. A mixed-method study",
-    "type": "ConferencePoster",
-    "publication_date": {
-      "month": "9",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "10"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 18758,
-    "title": "Nyttårsaften, tekstrekke II (Jer 29,10–14) – 31.12.2026",
-    "type": "MediaBlogPost",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "19"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 18759,
-    "title": "Universitetet, barnehagene og eliteboblene som skapes",
-    "type": "MediaFeatureArticle",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "19"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 18762,
-    "title": "Phd-prosess: noen tilbakeskuende og fremtidige tanker om begreper og problemstillinger",
-    "type": "OtherPresentation",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "17"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 18782,
-    "title": "Can Jev Contribute to an Algorithmic Trading System? A Critical Evaluation",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "19"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 18796,
-    "title": "Oslo Hydropolis – A Watershed Approach to Urban Landscapes",
-    "type": "AcademicMonograph",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
-    },
+    "id": 18740,
+    "title": "Potential tensions regarding formation perspectives in a cross-curricular project on textiles",
+    "type": "article",
+    "publication_date": "2026-12-17",
     "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 18745,
+    "title": "Reeve, Clara",
+    "type": "reference-entry",
+    "publication_date": "2026-12-18",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 18777,
+    "title": "Multinational Corporations, Due Diligence and Human Rights Violations in Africa: A Post-Structural Policy Analysis (WPR) of Critical Minerals and Toxic Waste Cases.",
+    "type": "DegreeMaster",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "15"
+    },
+    "reason": "Eldre studentarbeid"
   },
   {
     "id": 18808,
@@ -5021,14 +5439,12 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 18932,
-    "title": "Modelling the effects of cyber operations in wargames",
-    "type": "ReportResearch",
+    "id": 18895,
+    "title": "A design space for dialogic assessment in CSCL",
+    "type": "AcademicChapter",
     "publication_date": {
-      "month": "12",
       "year": "2026",
-      "type": "PublicationDate",
-      "day": "18"
+      "type": "PublicationDate"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
@@ -5159,148 +5575,6 @@
     "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 19049,
-    "title": "Henning Sommerro: Concerto for Horn and Buck Horn – LAWO Classics",
-    "type": "MusicPerformance",
-    "publication_date": {
-      "year": "2026",
-      "type": "PublicationDate"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19052,
-    "title": "Development of treatments for sarcopenia: new challenges, opportunities and perspectives",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "16"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19053,
-    "title": "Group level changes and differences in midwives’ organisational and psychological work environment in Sweden – A nation-wide ecological prospective study",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "2",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "1"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19054,
-    "title": "Older Adults and Generative AI: Exploring Use, Perceptions, and Challenges",
-    "type": "AcademicChapter",
-    "publication_date": {
-      "month": "7",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "17"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19055,
-    "title": "Livets teater",
-    "type": "JournalLeader",
-    "publication_date": {
-      "month": "6",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "25"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19057,
-    "title": "A Study of the Groove Geometry Effects on the Performance of Water-Lubricated Rubber Journal Bearings",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "4",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "7"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19058,
-    "title": "The bot did it: Theorizing covert hate speech as a flight from agency in the digital mediasphere",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "2",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "23"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19061,
-    "title": "Public Health Nurses' Experiences of Child Maltreatment Preventive Work in Primary Healthcare: A Qualitative Metasynthesis",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "3",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "29"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19062,
-    "title": "Scholarly advances of explicit and tacit knowledge among the public to fight misinformation",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "1",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "2"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19063,
-    "title": "Women’s experiences with the healthcare system during and after a late miscarriage: a qualitative meta-synthesis",
-    "type": "AcademicArticle",
-    "publication_date": {
-      "month": "1",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "5"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19065,
-    "title": "Innovative biofilm based moving bed bioreactor  (MBBR) with Trilobite separator for enhanced  wastewater treatment",
-    "type": "DegreeMaster",
-    "publication_date": {
-      "month": "12",
-      "year": "2025",
-      "type": "PublicationDate",
-      "day": "19"
-    },
-    "reason": "Eldre studentarbeid"
-  },
-  {
-    "id": 19066,
-    "title": "Erfaringer med klinisk farmasøyt i medisinsk mottaksteam",
-    "type": "DegreeMaster",
-    "publication_date": {
-      "month": "06",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "01"
-    },
-    "reason": "Eldre studentarbeid"
-  },
-  {
     "id": 19067,
     "title": "Therapeutic puppetry",
     "type": "DegreeMaster",
@@ -5311,6 +5585,26 @@
       "day": "29"
     },
     "reason": "Eldre studentarbeid"
+  },
+  {
+    "id": 19135,
+    "title": "Reflective practices and transformative pedagogies for professional growth in higher education",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 19141,
+    "title": "A conceptual clarification and advancement of pedagogical competence in higher education",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 19150,
@@ -5369,18 +5663,6 @@
       "day": "11"
     },
     "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19214,
-    "title": "Lansering av digitale læringsressurser. Paneldeltaker",
-    "type": "OtherPresentation",
-    "publication_date": {
-      "month": "10",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "13"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
   },
   {
     "id": 19262,
@@ -5529,18 +5811,6 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
-    "id": 19392,
-    "title": "På tide å skrote 30-milskravet",
-    "type": "MediaReaderOpinion",
-    "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "18"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
     "id": 19395,
     "title": "Eiendomsgrenser og rettigheter – hva kan gamle dokumenter fortelle, og hvordan finner du dem? | Listen to the Podcast on Spotify",
     "type": "MediaPodcast",
@@ -5553,100 +5823,66 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
-    "id": 19399,
-    "title": "Mites as bioindicators in peatlands",
-    "type": "ConferenceLecture",
+    "id": 19400,
+    "title": "River Habitat Survey method in the assessment of synecological characteristics of macroinvertebrates: Aquatic Heteroptera of the River Krąpiel valley",
+    "type": "AcademicArticle",
     "publication_date": {
-      "month": "10",
+      "month": "3",
       "year": "2026",
       "type": "PublicationDate",
-      "day": "9"
+      "day": "5"
     },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 19408,
-    "title": "Trump-veto mot Epstein-lov",
-    "type": "MediaParticipationInRadioOrTv",
+    "id": 19401,
+    "title": "Untersuchungen über Achillea Millefolium L. und  Achillea Pt Armica L.  Reservestoffhaushalt und Entwicklung",
+    "type": "ProfessionalArticle",
     "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "17"
+      "year": "1982",
+      "type": "PublicationDate"
     },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 19409,
-    "title": "-- Epstein har alltid vært presidentens svakeste punkt",
-    "type": "MediaInterview",
+    "id": 19402,
+    "title": "Fødselsvanskeligheter hos sau",
+    "type": "ProfessionalArticle",
     "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "19"
+      "year": "1982",
+      "type": "PublicationDate"
     },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 19410,
-    "title": "Republikanerne vendte Trump ryggen i Epstein-saken – professor advarer mot å trekke slutninger",
-    "type": "MediaInterview",
+    "id": 19403,
+    "title": "On the problem of measuring precipitation",
+    "type": "ProfessionalArticle",
     "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "19"
+      "year": "1982",
+      "type": "PublicationDate"
     },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 19411,
-    "title": "Over 7000 får synsproblemer etter hjerneslag hvert år",
-    "type": "MediaInterview",
+    "id": 19404,
+    "title": "The climate of Aas  VII: Climate correlations between neighbouring meteorological stations",
+    "type": "ProfessionalArticle",
     "publication_date": {
-      "month": "12",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "18"
+      "year": "1982",
+      "type": "PublicationDate"
     },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
-    "id": 19412,
-    "title": "Meritokrati og det gode liv",
-    "type": "MediaFeatureArticle",
+    "id": 19413,
+    "title": "Towards a robust theory toolbox for CSCL: Mechanisms, models, and AI models, and AI",
+    "type": "AcademicChapter",
     "publication_date": {
-      "month": "12",
       "year": "2026",
-      "type": "PublicationDate",
-      "day": "19"
+      "type": "PublicationDate"
     },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19415,
-    "title": "Hvordan sikre ulike former for hjelp og støtte til etterlatte? Reflekterende samtale",
-    "type": "OtherPresentation",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "17"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19416,
-    "title": "Aldri for sent å få hjelp",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "17"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
+    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 19419,
@@ -5701,54 +5937,6 @@
       "day": "15"
     },
     "reason": "Eldre studentarbeid"
-  },
-  {
-    "id": 19427,
-    "title": "Non-Archimedean Test Function Spaces",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "9",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "29"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19430,
-    "title": "Demokratisk deltagelse, menneskeverd og etisk bevissthet i matematikkundervisningen",
-    "type": "ConferenceLecture",
-    "publication_date": {
-      "month": "9",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "15"
-    },
-    "reason": "Ikke prioritert publikasjonstype"
-  },
-  {
-    "id": 19431,
-    "title": "Diagnosing Capitalism: Is this the Future We Need?",
-    "type": "BookAnthology",
-    "publication_date": {
-      "month": "11",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "15"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
-  },
-  {
-    "id": 19432,
-    "title": "Adjunct Proceedings of the 14th Nordic Conference on Human-Computer Interaction (NordiCHI '26 Adjunct)",
-    "type": "BookAnthology",
-    "publication_date": {
-      "month": "10",
-      "year": "2026",
-      "type": "PublicationDate",
-      "day": "2"
-    },
-    "reason": "Eldre arbeid eller metadataoppdatering"
   },
   {
     "id": 19479,
@@ -6754,6 +6942,18 @@
     "reason": "Ikke prioritert publikasjonstype"
   },
   {
+    "id": 19703,
+    "title": "The Musician as Compositional Material: Exploring comprovisation in the genre-free improvisation of Landstrykere",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
     "id": 19705,
     "title": "Reversal of photoperiodic flowering in temperate grasses rewired light inputs and floral outputs of the circadian clock",
     "type": "AcademicArticle",
@@ -6908,14 +7108,14 @@
   {
     "id": 19722,
     "title": "Editorial: Decolonial perspectives on Arctic resilience",
-    "type": "AcademicArticle",
+    "type": "JournalLeader",
     "publication_date": {
       "month": "5",
       "year": "2026",
       "type": "PublicationDate",
       "day": "11"
     },
-    "reason": "Eldre arbeid eller metadataoppdatering"
+    "reason": "Ikke prioritert publikasjonstype"
   },
   {
     "id": 19725,
@@ -10531,6 +10731,2203 @@
     "title": "Supplemental Material - Pre-registration - Taal in je genen en je ervaringen Study - TIJGER",
     "type": "supplementary-materials",
     "publication_date": "2026-12-21",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20497,
+    "title": "Vill Vekst: En reiseskildring etter to år på \"prosjektvandring\"",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "5"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20498,
+    "title": "«Dommedagsbunkeren» Anlegg 96: - Ville dø som fluer",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "3"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20499,
+    "title": "Derfor roer «NatureTok» ned stress – digital førstehjelp for slitne hjerner",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "9"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20502,
+    "title": "Norsk luftfartsmuseum, Flystyrt | Skal lage tv av den mystiske forsvinningen utenfor Bodø: – Ikke klar over hvor stort dette er",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "15"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20503,
+    "title": "Foredrag: Overtredelsesgebyr for foretak på objektivt grunnlag: Forholdet mellom hovedregelen om skyld i forvaltningsloven § 46 første ledd og EØS-rettens effektivitetskrav",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "11"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20519,
+    "title": "Episode 152: Hva har skjedd i Frankrike i sommer?",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20520,
+    "title": "Dette er ikke aktivitet, det er behandling",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "20"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20521,
+    "title": "Episode 153: LIVE: Samtale om filmen \"Merci patron!\" av politikeren François Ruffin",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "7"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20522,
+    "title": "Episode 156: Hva handler de franske elevprotestene om?",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "14"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20523,
+    "title": "Episode 157: Antisemittisme i Frankrike – før og nå. Med Øivind Kopperud",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "26"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20526,
+    "title": "Episode 158: Er ballett en fransk oppfinnelse? Med Ingrid Lorentzen",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "9"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20527,
+    "title": "Fransk filosof vil ha venner inn i loven",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "4"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20528,
+    "title": "Assessing Arctic Sea Ice Respiration - A Field Approach",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20529,
+    "title": "Alternative plantevernmidler mot planteskadegjørere i korn og potet",
+    "type": "PopularScienceArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20530,
+    "title": "Demonstrasjoner i Frankrike",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20531,
+    "title": "Gatene er ei eiga statsmakt i Frankrike. Det kan me læra noko av.",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20532,
+    "title": "Hvordan få folk i bevegelse",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2007",
+      "type": "PublicationDate",
+      "day": "7"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20533,
+    "title": "Overrasket over politiets maktbruk",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20534,
+    "title": "Elevprotester i Frankrike eskalerer!",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20537,
+    "title": "Opplever elevprotestene i Frankrike",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20538,
+    "title": "Ikonotekst i visuelle bøker for barn og unge. Norsk barnebokinstitutt",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "18"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20540,
+    "title": "Hvem kan stoppe Marine Le Pen?",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "7",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "31"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20541,
+    "title": "Salvini jubler – Le Pen er taus | Klassekampen",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20543,
+    "title": "De er ikke muslimer, men tar på seg hijab i protest",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "14"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20544,
+    "title": "Strength and vulnerability can coexist: Building support structures tailored to the needs of Ukrainian refugee women",
+    "type": "MediaBlogPost",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "11"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20546,
+    "title": "Fransk etterretning om protestene: «Hittil usett bevegelse»",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "5"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20547,
+    "title": "Elevopprøret i Frankrike: – Foreldre er livredde for barna sine - NRK",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20548,
+    "title": "How nature access influences well-being: physical and social activity pathways and differences by immigrant background in Norwegian adults",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "9",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20550,
+    "title": "Udir-forslag om valgfritt fremmedspråk kan skape språkkrise",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "13"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20551,
+    "title": "Opptøyer i Frankrike: 1500 butikker rammet av plyndring",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20552,
+    "title": "Macron etter protestene: – Landet trenger ro og orden, ikke eskalering",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "18"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20553,
+    "title": "Sluttord om kansellering til Frøland",
+    "type": "MediaReaderOpinion",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20554,
+    "title": "Utdannings­direktoratet er på ville veier: Langt flere trenger fremmedspråk",
+    "type": "MediaFeatureArticle",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20556,
+    "title": "Derfor brenner Paris: – Ser ut som en borgerkrig",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20560,
+    "title": "Introduction: Developments in the Law of State Immunity",
+    "type": "JournalLeader",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20561,
+    "title": "Fransk fagforbund: – Et legitimt og enormt sinne",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20562,
+    "title": "NMH s sommerakademi, kunstnerisk ledelse",
+    "type": "MusicPerformance",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20563,
+    "title": "Erfaringer med simulering: Rom for å feile og mulighet til å lære",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20564,
+    "title": "Frankrike forbereder seg på nye demonstrasjoner til helgen",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20572,
+    "title": "Tverrpiloten; digitalt læreverk og scenarier i tverfaglig rehabilitering",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "4"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20573,
+    "title": "Ink the silence Part 1",
+    "type": "MusicPerformance",
+    "publication_date": {
+      "month": "1",
+      "year": "2027",
+      "type": "PublicationDate",
+      "day": "31"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20574,
+    "title": "Norsk fagspråk er en truet art i høyere utdanning",
+    "type": "MediaFeatureArticle",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20578,
+    "title": "Opptøyene i Frankrike",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20580,
+    "title": "Presidentvalget i Frankrike - David Lisnard har blitt Marine Le Pens fremste utfordrer",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "14"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20584,
+    "title": "Kupp-trusler mot Cuba: - Desperasjon",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20594,
+    "title": "Portforbud mot opptøyer i Frankrike",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20597,
+    "title": "Cannes-ordfører vil bli president",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20604,
+    "title": "Digitale terapier i Tyskland og Norge – fra godkjenning til pasientbehandling",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20607,
+    "title": "Pasientstyrt oppfølging er mer kostnadseffektiv enn avstandsmonitorering eller tradisjonell ansikt-til-ansikt poliklinisk oppfølging ved aksial spondyloartritt \u000b- Resultater fra en randomisert non-inferiority studie",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "4"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20610,
+    "title": "Digital hjemmeoppfølging og digitale terapier ved revmatisk sykdom – økt helsekompetanse og en bedre hverdag",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20622,
+    "title": "Forecasting commodity forwards with distributional neural networks",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "4"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20623,
+    "title": "IMMU. Lærebok i immunologi",
+    "type": "Textbook",
+    "publication_date": {
+      "year": "2019",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20654,
+    "title": "Data driven headache forecasting from real-world headache e-diary",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20655,
+    "title": "Slik kan lærere møte elevers ekstreme og rasistiske holdninger",
+    "type": "MediaFeatureArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20656,
+    "title": "Kritische Lehrwerkanalyse und Arbeit mit Critical Textbook Literacy im Fach Deutsch als Fremdsprache",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20657,
+    "title": "Hvorfor hører vi så lite om demonene i kristendommen nå?",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20658,
+    "title": "Jesus drev ut demoner, men det hører vi sjelden om i dag",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "26"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20659,
+    "title": "Tro & politikk i Trefoldighet: Kristennasjonalisme (panelist)",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "21"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20660,
+    "title": "Do Good Dogs Go to Heaven? What the New Testament Says",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "5"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20661,
+    "title": "The Death of Judas: To Fall or to Hang, Are the Terms Just the Same?",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20662,
+    "title": "The Wild Word: Animals in the Gospels (panel respondent to J. C. Calaway)",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "21"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20663,
+    "title": "Can You Baptize a Fish? Part II",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "3"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20664,
+    "title": "\"Feeling not Kven enough\": Engaging Minority Youth with Identity-Affirming Research Methods",
+    "type": "ConferencePoster",
+    "publication_date": {
+      "month": "11",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20665,
+    "title": "Når kunnskap møtes: Samskapingsprosessers muligheter og utfordringer",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20667,
+    "title": "Råd til kommunene om iverksetting av råd nr. 10: Intervju med Hedda Marie Nordgård, Mental Helse Ungdom Tromsø",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20668,
+    "title": "Livet sto ikke til å redde, men vi kan redde førstehjelperen",
+    "type": "MediaReaderOpinion",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20669,
+    "title": "Barn og unge som medvirkere",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20670,
+    "title": "Når krisen rammer, må de lokale kreftene virke!",
+    "type": "MediaFeatureArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20671,
+    "title": "Vær ærlig og tydelig når barn og unge skal medvirke",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20672,
+    "title": "Kromosomtilstanden 47,XYY",
+    "type": "JournalLetter",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "18"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20674,
+    "title": "Individual differences in the production and predictive processing of differential object marking in child heritage speakers of Spanish",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20675,
+    "title": "Cognate effects on gender assignment during code-switching in Italian-German bilinguals",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20678,
+    "title": "Mary Beard – professor i klassiske fag – Store norske leksikon",
+    "type": "Encyclopedia",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "21"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20685,
+    "title": "Hva gikk galt i ex-Jugoslavia?",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "7"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20686,
+    "title": "Academic Track 2: Picking alien brains: Thought, language and meaning-making",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "13"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20687,
+    "title": "Multicultural Education in Norway: Exploring the Intersection of Language, Religion, Ethnicity, and the Role of the Media.”",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "2"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20689,
+    "title": "Your brain on handwriting vs. typing.",
+    "type": "MediaPodcast",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20690,
+    "title": "From participation to co-agency: Rethinking Social Inclusion in Education",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20691,
+    "title": "Drømmen om SMK og samfunnssikkerheten i 2026",
+    "type": "article",
+    "publication_date": "2026-12-22",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20697,
+    "title": "Klimakrisa i handlekurven din",
+    "type": "PopularScienceArticle",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "29"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20705,
+    "title": "Fornyelsen av teologien",
+    "type": "JournalReview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "11"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20708,
+    "title": "Fire store valg i Europa: – En kamp mellom ytre høyre og ytre venstre",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20711,
+    "title": "Demonstranter til TV 2: – Vi er ikke ferdige",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "25"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20712,
+    "title": "Kvantitativ innholdsanalyse i en digital tid: En underutnyttet metode innen læremiddelforskning i samfunnsfaget",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "3"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20713,
+    "title": "2700 slår ring om fremmedspråkene | Klassekampen",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "31"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20714,
+    "title": "Ethical Dimensions of Instrumental Music Education Systems: The Capability Approach",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20715,
+    "title": "Seks spørsmål og svar om skole­demonstrasjonene som ryster Frankrike",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "11"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20721,
+    "title": "Ber festivalen vurdere invitasjonen på nytt | Klassekampen",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "5"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20722,
+    "title": "Festivalleder skuffet over houellebexit | Klassekampen",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20723,
+    "title": "Jomfrunalsk - moi?",
+    "type": "MediaReaderOpinion",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20725,
+    "title": "David Lisnard seiler fram i Frankrike: – Har fått stjerner i øynene",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "15"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20727,
+    "title": "Gjorde revolusjonen comeback i Frankrike i år?",
+    "type": "JournalLetter",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20731,
+    "title": "Hva vet vi om høyreekstrem terror og vold i dag?",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "10"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20735,
+    "title": "Tverrfaglig samarbeid i skolen",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20738,
+    "title": "Promoting dietary habits in the first 1000 days – The Nutrition Now",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20739,
+    "title": "Det imaginära",
+    "type": "Encyclopedia",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20740,
+    "title": "Promoting dietary habits through the life course – from early years interventions, school meals, to the Next Generation Nordic Diet",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "11"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20741,
+    "title": "Hegemoni",
+    "type": "Encyclopedia",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20742,
+    "title": "Promoting dietary habits in the first 1000 days – Nutrition Now",
+    "type": "Lecture",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20744,
+    "title": "Special issue in honor of Johan Rooryck",
+    "type": "JournalIssue",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "30"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20746,
+    "title": "Redaksjonell innledning, Agora nr. 3-4, 2026",
+    "type": "JournalLeader",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "14"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20747,
+    "title": "Redaksjonell innledning, Agora nr. 1-2, 2026",
+    "type": "JournalLeader",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "28"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20749,
+    "title": "Den utforskende tegneprosessen og strekens muligheter",
+    "type": "PopularScienceArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20753,
+    "title": "Psychological factors associated with trial participation among patients eligible for total knee arthroplasty with a non-surgical treatment arm: a comparative cross-sectional study",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20754,
+    "title": "WHO's essential medicines list: Additions for migraine and cluster headache",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20755,
+    "title": "Nurses’ experiences with decision-making regarding life-sustaining treatment withdrawal in adult intensive care: A systematic review",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20756,
+    "title": "The Olympic Agenda 2020 as a Tool for Promoting Sustainable Development through Sports: Organisational Innovation at the Forefront?",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20757,
+    "title": "Temporal patterns in compulsory psychiatric admissions: a four-year, nationwide registry study from Norwegian acute wards",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20758,
+    "title": "Afterword: How Learning Works in Science Education",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "5"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20759,
+    "title": "Major Sports Events as Prospects for Green Innovation",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20760,
+    "title": "Innovation Failures at the Olympic and Paralympic Games",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20761,
+    "title": "Acute Respiratory Failure and Ventilatory Support in Hospitalized Adults With Viral Respiratory Infection: A Retrospective Cohort Study",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20762,
+    "title": "3. I matkø for veldedighet – om problemdefinisjoners betydning for endring i forholdet mellom velferd og veldedighet",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "20"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20763,
+    "title": "Å tenke geografisk gjennom observasjon og karttegning",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20764,
+    "title": "Structural, surface, and biological evaluation of copper-doped hydroxyapatite coatings synthesized via an adapted sol-gel method",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "7",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20766,
+    "title": "Identification of Phage RNA Polymerases That Minimize Double-Stranded RNA By-Product Formation and Their Characterization via In Vitro Transcription",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "2"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20767,
+    "title": "Cardiac troponin patterns in athletes completing Norseman Xtreme Triathlon",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "01",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "01"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20768,
+    "title": "Jakter juveltyver i Paris",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "10",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "20"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20769,
+    "title": "Promising Persisting Phylogenetic Privileges of Dyscalculia",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "24"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20771,
+    "title": "Facilitating with care: reimagining participatory design through feminist ethics",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "3"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20772,
+    "title": "Hvordan skremme barneleseren? Om grøsserserien Svingens mørke verden",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20773,
+    "title": "Modeller av nervesystemet",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "20"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20774,
+    "title": "Spørsmålsverktøy som støtte for lærere i lærende samtaler i utforskende praktisk naturfagundervisning",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20775,
+    "title": "Outcomes and management of de novo ureteral strictures following ureteroscopy: A retrospective observational study",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20776,
+    "title": "Accuracy and reliability of preoperative CT in perforated diverticulitis: Post hoc secondary analysis from the SCANDIV trial",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "01",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "01"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20777,
+    "title": "Long COVID: Deep single-cell immunophenotyping and machine learning reveal a general signature for fatigue",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "22"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20778,
+    "title": "Prognostic Factors for Long-Term Risk of Stroke After Transient Ischemic Attack or Minor Stroke: A Systematic Review and Meta-Analysis",
+    "type": "AcademicLiteratureReview",
+    "publication_date": {
+      "month": "04",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "28"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20779,
+    "title": "Emotion regulation difficulties in adults with ADHD and associations with insomnia symptoms",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "21"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20780,
+    "title": "Establishment of a humanized patient-derived xenograft mouse model of high-grade serous ovarian cancer for preclinical evaluation of combination immunotherapy",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20782,
+    "title": "Similar incidence and implant survival of multiply revised knee arthroplasties in Norway and Denmark: a register study of the Danish and Norwegian Knee Arthroplasty registries from 1998–2021",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "20"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20783,
+    "title": "Association of self-rated health and risk of incident atrial fibrillation: Findings from three cohorts",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20784,
+    "title": "Intrathecal mesenchymal stem cell therapy in progressive multiple sclerosis: integrated blood and CSF profiling in the SMART-MS randomized trial",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20785,
+    "title": "Reviewing the state of knowledge on historical stone adhesives. A cross-disciplinary account of written sources, finds and experimental reconstruction",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20786,
+    "title": "Hedonisme og eudaimonia: To separate dimensjoner av livskvalitet?",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2004",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20787,
+    "title": "From the field: a case of zoonotic transmission of Giardia duodenalis from wild reindeer?",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20789,
+    "title": "Bridging the gap: Phenotype-specific considerations for rituximab therapy in IgG4-related disease. Author's reply",
+    "type": "JournalLetter",
+    "publication_date": {
+      "month": "12",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20790,
+    "title": "Salt Poisoning in Broiler Chickens on a Diet with High Percentage of Blue Mussel (Mytilus edulis) Meal",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "04",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "01"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20791,
+    "title": "National Definitions and Legal Requirements for Biosecurity on Small-Scale Livestock Farms in Europe",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20794,
+    "title": "Academic professionalism: Meanings and self-reflections on how to continue to advance academic professionalism in higher education",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2024",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20795,
+    "title": "Overlooked Animals in the New Testament and Why They Matter... or Can You Baptize a Fish?",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20797,
+    "title": "Improving mental health services with and for indigenous and ethnic minority youth (InvolveMENT) Statusrapport for SHARE-styret.",
+    "type": "OtherPresentation",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20798,
+    "title": "Relæxt: An Educational Journey Into Accessible Arts",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20799,
+    "title": "Kven and Norwegian-Finnish Culture and Identity - Why Borders Shape Who We Are. Opening Keynote Lecture Voices of Europe Oulu 2026",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "19"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20800,
+    "title": "How can cultural safety work resolve complex inequalities in Kven and Norwegian-Finnish youth’s encounters with public services?",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20802,
+    "title": "Cross-linguistic influence in Ln processing: Gender agreement in Norwegian possessives",
+    "type": "Lecture",
+    "publication_date": {
+      "year": "2022",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20803,
+    "title": "El desarrollo lingüístico del español en niños bilingües con español como lengua de herencia en Holanda.",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2024",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20804,
+    "title": "The interpretation and online processing of gender in school-age heritage speakers of Spanish",
+    "type": "ConferencePoster",
+    "publication_date": {
+      "year": "2024",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20805,
+    "title": "Production and prediction of Differential Object Marking in school-aged heritage speakers of Spanish in the Netherlands and the UK",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2024",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20806,
+    "title": "The interpretation and online processing of gender in pre-teenage heritage speakers of Spanish.",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2024",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20807,
+    "title": "Processing, production and interpretation of grammatical gender in Spanish and Syrian Arabic child heritage speakers",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "year": "2025",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20808,
+    "title": "Editorial: Heritage languages at the crossroads: cultural contexts, individual differences, and methodologies",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2025",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20809,
+    "title": "The processing, production and interpretation of grammatical gender in child heritage speakers of Spanish",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "9",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "8"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20810,
+    "title": "Differential object marking & its predictive processing as an animacy cue among child heritage speakers of Spanish",
+    "type": "ConferencePoster",
+    "publication_date": {
+      "month": "9",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20811,
+    "title": "Predictive processing of grammatical gender and differential object marking in child heritage speakers of Spanish",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20812,
+    "title": "Differential object marking and its predictive processing as an animacy cue among child heritage speakers of spanish",
+    "type": "ConferencePoster",
+    "publication_date": {
+      "month": "6",
+      "year": "2025",
+      "type": "PublicationDate",
+      "day": "13"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20813,
+    "title": "Karikaturen: Kunst, kritikk og  journalistikk",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "12",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20814,
+    "title": "Managing complexities of inflammatory rheumatic diseases as a migrant-a qualitative exploration of health literacy experiences",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "6",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "29"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20815,
+    "title": "Adolescents’ health literacy and health-related quality of life: The mediating role of self-efficacy",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20816,
+    "title": "An integrated model of climate and environmental pathways to violent extremism",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "12"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20817,
+    "title": "Pecha Kucha - «Reisen til Julestjernen – et live radioteater»",
+    "type": "ConferencePoster",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20818,
+    "title": "Acceptance and commitment therapy in rehabilitation for chronic pain and fatigue: a qualitative interview study with patients",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20820,
+    "title": "The Educational Gradient in the Adherence to the Healthy Nordic Food Index Among Adult Men and Women in Tromsø: The Tromsø study 2015–2016",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "01",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "01"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20821,
+    "title": "Reinforcement Learning for Tuning and Evaluation of Dynamic Volt/Var Controllers Reducing Dips in Cable Connected Offshore Grids",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20822,
+    "title": "Assessing all-cause mortality and years of life lost associated with impaired biological health over time: the Tromsø study",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "2"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20824,
+    "title": "Critical Incident Reflection",
+    "type": "NonFictionChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20825,
+    "title": "Partial Discharge Ageing Effects in C4F7N and CO2-Based Insulating Gas Mixtures",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20826,
+    "title": "Impact of a patient-centred levothyroxine decision support tool on rapid achievement of target dosage and improved patient outcomes: protocol for a randomised controlled trial",
+    "type": "StudyProtocol",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "16"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20827,
+    "title": "Optical Investigation of Slow-Mode Positive and Negative Streamers in Mineral Oil",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20829,
+    "title": "Advocacy and subversion: Using the past to think about mathematics in the future.",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "month": "7",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20831,
+    "title": "Norwegian translation and adaptation of the INT4 version of the Adult Social Care Outcomes Toolkit (ASCOT)",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20832,
+    "title": "Making Collegial Learning Visible: Pedagogical Design for Teacher Development",
+    "type": "ConferenceLecture",
+    "publication_date": {
+      "month": "5",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "29"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20833,
+    "title": "Derfor er høydeforskjellen mellom de med lav og høy utdanning mindre nå enn før",
+    "type": "MediaInterview",
+    "publication_date": {
+      "month": "2",
+      "year": "2023",
+      "type": "PublicationDate",
+      "day": "23"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20834,
+    "title": "Cultural adaptation and psychometric evaluation of the Norwegian version of the neonatal eating assessment tool",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "3"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20836,
+    "title": "Differences in autism incidence among Norwegian-born preschool children by parental immigrant background and human development index in maternal country of birth",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "01",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "01"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20837,
+    "title": "Socioeconomic Differences in Student Mental Health Following a Nationwide Curriculum Reform",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "10",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20838,
+    "title": "Nurses Experiences Caring for Critically Ill Children Receiving Non-Invasive Ventilation in Intensive Care Units – A Qualitative Study",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20839,
+    "title": "Dismissed and unheard: Arab immigrant women’s experiences seeking pelvic pain care in Norway",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "4",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "27"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20840,
+    "title": "Rolness tar feil om C-Rex",
+    "type": "MediaFeatureArticle",
+    "publication_date": {
+      "month": "8",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "17"
+    },
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20841,
+    "title": "Enhanced Iterative Tuning of Power Electronic Controllers Using Global Weighting of Eigenvalue Sensitivities",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20843,
+    "title": "Expressed emotions and caregiving appraisals among relatives of patients with psychotic disorders: a cross-sectional study",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "3",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "6"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20844,
+    "title": "Hazard Identification for Ammonia Ship-To-Ship Bunkering Operations: Towards a Risk-Informed Safety Assurance",
+    "type": "AcademicChapter",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20845,
+    "title": "Influence of Upper Tropospheric and Lower Stratospheric Conditions on the March–April Total Ozone Column at Norwegian Stations (2000–2024)",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "01",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "01"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20846,
+    "title": "Democracy at the Crossroads – Challenges for Governance and Representation: Essays in Honour of Thomas Saalfeld for Governance and Representation",
+    "type": "BookAnthology",
+    "publication_date": {
+      "month": "2",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "26"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20847,
+    "title": "SPDE games driven by a Brownian sheet with applications to pollution minimization",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "month": "1",
+      "year": "2026",
+      "type": "PublicationDate",
+      "day": "1"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20849,
+    "title": "How well can we forecast local magnetic ground perturbations with existing space weather monitoring resources?",
+    "type": "AcademicArticle",
+    "publication_date": {
+      "year": "2026",
+      "type": "PublicationDate"
+    },
+    "reason": "Eldre arbeid eller metadataoppdatering"
+  },
+  {
+    "id": 20866,
+    "title": "Reply on RC2",
+    "type": "peer-review",
+    "publication_date": "2026-12-21",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20874,
+    "title": "Reply on EC1",
+    "type": "peer-review",
+    "publication_date": "2026-12-21",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20899,
+    "title": "Editorial - Institutional Escapes",
+    "type": "editorial",
+    "publication_date": "2026-12-22",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20925,
+    "title": "Reply on RC2 - Referee 1",
+    "type": "peer-review",
+    "publication_date": "2026-12-22",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20938,
+    "title": "Reply on RC3 - Referee 2",
+    "type": "peer-review",
+    "publication_date": "2026-12-22",
+    "reason": "Ikke prioritert publikasjonstype"
+  },
+  {
+    "id": 20963,
+    "title": "Editorial for the Special Issue “Geochemistry, Petrogenesis and Exploration of Li-Rich Granite-Pegmatite Systems”",
+    "type": "editorial",
+    "publication_date": "2026-12-22",
     "reason": "Ikke prioritert publikasjonstype"
   }
 ]
