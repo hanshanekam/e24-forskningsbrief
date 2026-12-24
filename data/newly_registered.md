@@ -1,124 +1,126 @@
 # E24 – nyregistrert forskning
 
-Innhentet: 2026-12-23T12:18:23.784001+00:00
+Innhentet: 2026-12-24T12:27:09.439593+00:00
 
 ```json
 {
-  "collected_at": "2026-12-23T12:18:23.784001+00:00",
-  "period_start": "2026-12-20",
-  "period_end": "2026-12-23",
+  "collected_at": "2026-12-24T12:27:09.439593+00:00",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-24",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 857,
-      "unique_downloaded": 857,
+      "reported": 904,
+      "unique_downloaded": 904,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1654,
-      "unique_downloaded": 1654,
+      "reported": 1725,
+      "unique_downloaded": 1725,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 894,
-      "unique_downloaded": 894,
+      "reported": 946,
+      "unique_downloaded": 946,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 276,
-      "unique_downloaded": 276,
+      "reported": 367,
+      "unique_downloaded": 367,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 3681,
-  "matched_existing_or_duplicate": 3199,
+  "source_records": 3942,
+  "matched_existing_or_duplicate": 3710,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 1866,
-  "new_history_ids": 482,
+  "unique_in_batch": 2019,
+  "new_history_ids": 232,
   "categories": {
-    "A_new_research": 285,
-    "B_newly_registered": 370,
-    "C_student_works": 50,
-    "D_archive": 1161
+    "A_new_research": 373,
+    "B_newly_registered": 368,
+    "C_student_works": 82,
+    "D_archive": 1196
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 689,
-    "Eldre studentarbeid": 21,
-    "Ikke prioritert publikasjonstype": 451
+    "Eldre arbeid eller metadataoppdatering": 720,
+    "Eldre studentarbeid": 16,
+    "Ikke prioritert publikasjonstype": 460
   },
   "publication_types": {
-    "article": 223,
+    "article": 289,
     "ReportResearch": 46,
-    "ReportBasic": 13,
-    "AcademicArticle": 574,
-    "preprint": 36,
-    "dataset": 6,
-    "book-chapter": 7,
-    "report": 3,
+    "preprint": 42,
+    "ReportBasic": 12,
+    "AcademicArticle": 611,
+    "dataset": 13,
+    "book-chapter": 8,
+    "report": 5,
     "data-paper": 1,
-    "conference-paper": 1,
+    "StudyProtocol": 3,
+    "software": 5,
     "other": 1,
-    "software": 4,
     "ProfessionalArticle": 29,
     "review": 11,
     "letter": 2,
-    "DegreePhd": 93,
-    "AcademicChapter": 179,
-    "BookAnthology": 54,
-    "AcademicLiteratureReview": 11,
+    "DegreePhd": 92,
+    "AcademicChapter": 175,
+    "BookAnthology": 50,
+    "AcademicLiteratureReview": 13,
     "NonFictionChapter": 35,
     "ReportWorkingPaper": 1,
+    "AcademicMonograph": 9,
     "NonFictionMonograph": 3,
-    "AcademicMonograph": 7,
-    "DegreeMaster": 66,
-    "DegreeBachelor": 5,
+    "ReportPolicy": 1,
+    "DegreeMaster": 87,
+    "DegreeBachelor": 11,
     "book": 1,
-    "JournalLetter": 13,
-    "ConferenceLecture": 89,
-    "MediaReaderOpinion": 11,
-    "Lecture": 67,
-    "ConferencePoster": 18,
-    "MediaFeatureArticle": 19,
-    "Introduction": 4,
+    "JournalLetter": 15,
+    "ConferenceLecture": 87,
+    "MediaReaderOpinion": 14,
+    "Lecture": 64,
+    "ConferencePoster": 17,
+    "MediaFeatureArticle": 18,
+    "Introduction": 5,
+    "MediaInterview": 59,
     "JournalLeader": 9,
     "MediaPodcast": 15,
-    "JournalReview": 10,
-    "MediaInterview": 57,
+    "JournalReview": 12,
     "MusicPerformance": 26,
-    "editorial": 6,
+    "MediaParticipationInRadioOrTv": 3,
     "TextbookChapter": 1,
-    "ConferenceAbstract": 4,
-    "PopularScienceArticle": 18,
-    "OtherPresentation": 55,
+    "ConferenceAbstract": 3,
+    "PopularScienceArticle": 19,
     "ReportBookOfAbstract": 2,
     "MediaBlogPost": 5,
     "Map": 1,
     "ConferenceReport": 2,
+    "OtherPresentation": 57,
+    "editorial": 7,
     "MovingPicture": 2,
     "CaseReport": 1,
     "reference-entry": 1,
-    "MediaParticipationInRadioOrTv": 3,
     "Textbook": 3,
     "ArtisticDesign": 1,
     "conference-abstract": 1,
-    "supplementary-materials": 1,
+    "supplementary-materials": 2,
     "Encyclopedia": 3,
     "JournalIssue": 1,
-    "StudyProtocol": 1,
-    "peer-review": 4
+    "peer-review": 4,
+    "book-review": 1,
+    "OtherArtisticOutput": 2
   },
-  "research_candidates": 655,
-  "student_candidates": 50,
-  "research_candidates_without_abstract": 153,
+  "research_candidates": 741,
+  "student_candidates": 82,
+  "research_candidates_without_abstract": 150,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -263,23 +265,6 @@ Forfattere: Hanna Haugen Strand, Knut Håkon Grini
 Metadata: {"source": "NVA", "id": "01a29df42316-9fd03ce4-fc0d-4b3c-9b0d-a93db43a817f", "url": "https://api.nva.unit.no/publication/01a29df42316-9fd03ce4-fc0d-4b3c-9b0d-a93db43a817f", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-22T13:32:32.406457797Z", "modified": "2026-12-22T13:37:22.134837435Z", "authors": ["Hanna Haugen Strand", "Knut Håkon Grini "], "institutions": [{"nb": "Avdeling for person- og sosialstatistikk", "en": "Department of social statistics"}, {"nb": "Avdeling for person- og sosialstatistikk", "en": "Department of social statistics"}], "type": "ReportBasic", "status": "PUBLISHED", "links": ["https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn"], "retrieved_via": "published_since"}
 
 Arbeidsmarkedet i Norge har endret seg vesentlig over de siste femti årene. Kvinner har oftere høyere utdanning enn menn i dag, og nærmer seg samme sysselsettingsandel som menn. Likevel finnes det fortsatt et lønnsgap mellom kvinner og menn i Norge. 
-
-## Å ta vare på det flyktige. Ein studie av materiell og teknologisk verknad i populærmusikkmuseet
-Historikk-ID: 19699
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 7
-Type: DegreePhd
-Forfattere: Synnøve Engevik, Nina Elisabeth Lager Vestberg
-
-Metadata: {"source": "NVA", "id": "01a29308cb78-22bc7a6e-ab4b-4c69-a2ec-24981b23869d", "url": "https://api.nva.unit.no/publication/01a29308cb78-22bc7a6e-ab4b-4c69-a2ec-24981b23869d", "publication_date": {"month": "1", "year": "2027", "type": "PublicationDate", "day": "29"}, "created": "2026-12-20T10:39:16.853531126Z", "modified": "2026-12-20T11:01:08.943268443Z", "authors": ["Synnøve Engevik", "Nina Elisabeth Lager Vestberg"], "institutions": [{"nb": "Det humanistiske fakultet", "en": "Faculty of Humanities"}, {"nb": "Institutt for kunst- og medievitenskap", "en": "Department of Art and Media Studies"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-
-Å ta vare på det flyktige undersøkjer korleis nye kulturarvsobjekt og digitale teknologiar har utfordra og endra norsk museumspraksis i møte med populærmusikkarv sidan byrjinga av 2000-talet. Studien tek utgangspunkt i Rockheim – det nasjonale museet for populærmusikk – og kombinerer museologi, arkivteori, medievitskap og populærmusikkstudie med aktør-nettverksteori for å analysere samspelet mellom institusjonelle strukturar, materiell kultur og teknologi. Avhandlinga byggjer på eit omfattande empirisk materiale som inkluderer eit institusjonsarkiv, offentlege dokument, medietekstar, konkrete delsamlingar og samlingsobjekt, digitale samlingssystem og kvalitative intervju.
-
-Analysen syner at populærmusikken er eit flyktig sosioteknisk felt, og at arva er prega av tidsbaserte og ofte digitale media og format som ikkje passar inn i etablerte museumskategoriar. Dette krev nye former for kompetanse, nye arbeidsreiskapar og ei utvida forståing av både materialitet og autentisitet. Vidare avdekkjer studien korleis val av samlingsforvaltingssystem – særleg Huldra, Primus, Rockipedia og Digitalt Museum – aktivt formar kva slags kulturarv som blir produsert, dokumentert og tilgjengeleggjort. Gjennom komparasjon med Ragnarock og Nasjonalbiblioteket synleggjer avhandlinga korleis institusjonelle modellar, teknologiske løysingar, samlings- og kulturpolitikk påverkar den autoriserte populærmusikkarva i Noreg.
-
-Avhandlinga bidreg med ny empirisk og teoretisk innsikt i eit felt som til no har vore lite utforska i norsk samanheng. Ho demonstrerer korleis populærmusikkarv oppstår gjennom komplekse relasjonar mellom menneskelege og ikkje-menneskelege aktørar, og peikar på korleis digitalisering og programvareutvikling fungerer som sentrale premissleverandørar for dagens museumspraksis.
-
 
 ## Computer vision in aquaculture systems: Application to rearing technology and high throughput behavioral phenotyping of European lobster (Homarus gammarus)
 Historikk-ID: 20188
@@ -490,6 +475,37 @@ Metadata: {"source": "NVA", "id": "01a29762fa2e-d35e4f51-31a9-4fe2-ab5b-7c7160d9
 
 High-fidelity reservoir simulators can predict well-pressure behaviour, but the mechanisms linking perforation depth, saturation changes, and injection-energy demand are often difficult to isolate. This paper presents an interpretable reduced-order 3D streamline model for water injection in anisotropic reservoirs with point-perforated vertical wells. It links perforation depth and 3D streamline geometry to well-pressure response and injection-energy consumption in an anisotropic reservoir. Traced streamlines are discretized into streamline-aligned segments to compute direction-dependent permeability, hydraulic resistance, flow redistribution, pressure drop, pumping power, cumulative energy, and production metrics. Buckley-Leverett transport along producer-connected streamlines estimates water breakthrough, water cut, cumulative production, and energy consumed per barrel produced oil. The model is applied to a North Sea-inspired configuration with a central producer and two flank injectors. The producer is perforated high in the reservoir, while injector perforation depth is varied from low to middle and high positions. The study evaluates effects on streamline geometry, well-pressure response, oil recovery and injection-energy efficiency, and assesses whether the oil-maximizing perforation strategy also minimizes energy per produced barrel. Selected benchmarks using OPM Flow, an open-source reservoir simulator, support the framework.
 
+## Translating climate commitments into practice: the institutionalization of environmental KPIs in Norway’s construction industry
+Historikk-ID: 19901
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 5
+Type: AcademicArticle
+Forfattere: Anne Sofie Handal Bjelland, Anders-Johan Almås
+
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253611547", "doi": "10.1080/09613218.2026.2775018", "url": "https://doi.org/10.1080/09613218.2026.2775018", "publication_date": "2026-12-20", "authors": ["Anne Sofie Handal Bjelland", "Anders-Johan Almås"], "institutions": ["Western Norway University of Applied Sciences"], "type": "article", "topics": ["Sustainable Building Design and Assessment", "Sustainability and Climate Change Governance", "Construction Management and Sustainability"], "links": ["https://www.tandfonline.com/doi/pdf/10.1080/09613218.2026.2775018?needAccess=true", "https://www.tandfonline.com/doi/pdf/10.1080/09613218.2026.2775018?needAccess=true"]}
+Metadata: {"source": "NVA", "id": "01a29e87f23c-50c6fe9e-2a22-4a41-8ca7-09e395045844", "doi": "10.1080/09613218.2026.2775018", "url": "https://api.nva.unit.no/publication/01a29e87f23c-50c6fe9e-2a22-4a41-8ca7-09e395045844", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "2"}, "created": "2026-12-22T16:13:59.227943049Z", "modified": "2026-12-22T16:16:13.904340276Z", "authors": ["Anne Sofie Handal Bjelland", "Anders-Johan Almås"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+The building sector is a major contributor to greenhouse gas emissions and resource depletion, 
+making it a key arena for sustainability transitions. This study examines how environmental Key 
+Performance Indicators (KPIs) become institutionalized in Norway’s construction sector and 
+translate climate ambitions into practice. Focusing on Building Energy Performance Assessment 
+(BEPA), Whole-Life Carbon Assessment (WLCA), and a Circularity Index, the study adopts a 
+longitudinal, multi-source design combining historical document analysis, 146 industry 
+statements, 60 podcast interviews, and public hearing responses.
+Drawing on institutional and sustainability transition theories, KPI adoption is conceptualized as 
+a 
+multi-stakeholder process progressing through habitualization, objectification, and 
+sedimentation. The findings show that institutionalization is enabled by public governance, 
+experimentation, intermediary organizations, certification schemes, and evolving regulation. 
+Barriers include industry fragmentation, limited SME capacity, inconsistent methodologies, and 
+weak data infrastructures.
+The study contributes theoretically by conceptualizing KPIs as governance mechanisms that 
+shape sustainability transitions and by identifying intermediary organizations, government 
+engagement, and firms’ absorptive capacity as key bridging mechanisms. More broadly, the 
+findings demonstrate how coordinated action among public, private, and knowledge-sector 
+actors can help translate climate commitments into practice.
+
 ## Improving Dementia Diagnostics in a Norwegian Memory Clinic Cohort Using Artificial Intelligence
 Historikk-ID: 19945
 Kategori: B – Ny NVA-registrering
@@ -633,17 +649,6 @@ The study then expanded from fish to zooplankton, from a single season to four s
 While legacy POPs and mercury are useful model compounds to study the seasonal pollutant mechanisms, polar biota are increasingly exposed to emerging contaminants, defined as compounds that are currently unregulated or have only recently been regulated. We therefore studied the occurrence and biomagnification of the emerging contaminant polychlorinated n-alkane (PCA), which are globally dispersed highproduction volume chemicals. We did not find PCAs to biomagnify from fish to ringed seals (Pusa hispida) and polar bears (Ursus maritimus), likely due to enhanced biotransformation capacities by the marine mammals. However, we observed a distinct Arctic signature in the homologue profile, indicating differences in exposure among Arctic and Subarctic animals, with thus far unknown implications for predators amidst ongoing climate change that restructures the food web and introduces new trophic links.
 Taken together, our findings demonstrate that while seasonal pollutant concentrations vary by species and season, biomagnification of individual compounds remains surprisingly stable, and emerging contaminants PCAs do not biomagnify to top predators but have a distinct homologue profile in Arctic and Subarctic biota. We illustrate the  complexity of seasonal pollutant dynamics and present the first polar night pollutant food web data from a High Arctic shelf sea.
 
-## Computational Performance of Finite Elements Used in Hydroelastic Analysis of Aquaculture Nets
-Historikk-ID: 19684
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 4
-Type: AcademicChapter
-Forfattere: Marin Palaversa, Zhaolong Yu, Svein Sævik
-
-Metadata: {"source": "NVA", "id": "01a2943cc445-fb3ea3a9-7c5e-4784-97ba-f94e2e29247b", "url": "https://api.nva.unit.no/publication/01a2943cc445-fb3ea3a9-7c5e-4784-97ba-f94e2e29247b", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T16:15:40.097926986Z", "modified": "2026-12-20T16:24:50.154189586Z", "authors": ["Marin Palaversa", "Zhaolong Yu", "Svein Sævik"], "institutions": [{"nb": "Institutt for marin teknikk", "en": "Department of Marine Technology"}, {"nb": "Institutt for marin teknikk", "en": "Department of Marine Technology"}, {"nb": "Institutt for marin teknikk", "en": "Department of Marine Technology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-As aquaculture facilities move to more exposed, offshore locations, they are acted upon by much stronger waves, currents and winds causing greater operational loads and increasing probability of encountering extreme loads. Hydroelastic analyses of aquaculture nets exposed to the sea loads based on the finite element method (FEM) offer an accurate and a detailed picture of strains and stresses in the twines. However, this comes at a significant computational cost, which is often prohibitive to use of these approaches in engineering practice. In this paper, we study computational performance of a recently proposed membrane quadrilateral FE and two alternative approaches-one based on a triangular membrane FE and, a traditional one, based on the truss FE-when an explicit dynamic analysis is employed to calculate the structural response. A superior performance of the quadrilateral membrane element over the other two is demonstrated by means of a comparison with two experiments and available literature results including nets of increasing complexity in a steady uniform current.
-
 ## Selection of Motor Drive for Electric Vehicle Applications Using AHP-SAW Based MCDM Approach
 Historikk-ID: 19992
 Kategori: B – Ny NVA-registrering
@@ -673,7 +678,7 @@ Nøkkelordscore: 4
 Type: AcademicArticle
 Forfattere: M Magdy, R A Ibrahim, Mohammad Mansouri, N E Zakzouk
 
-Metadata: {"source": "NVA", "id": "01a2a24893a2-90cf0020-3ea2-4340-8f8d-85b0b55b10da", "doi": "10.1088/1742-6596/3355/1/012055", "url": "https://api.nva.unit.no/publication/01a2a24893a2-90cf0020-3ea2-4340-8f8d-85b0b55b10da", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-23T09:43:15.106582425Z", "modified": "2026-12-23T10:14:05.712998953Z", "authors": ["M Magdy", "R A Ibrahim", "Mohammad Mansouri", "N E Zakzouk"], "institutions": [{"nb": "Arab Academy for Science, Technology and Maritime Transport (AASTMT)"}, {"nb": "Arab Academy for Science, Technology and Maritime Transport (AASTMT)"}, {"nb": "Institutt for energi- og petroleumsteknologi", "en": "Department of Energy and Petroleum Engineering"}, {"nb": "Arab Academy for Science, Technology and Maritime Transport (AASTMT)"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2a24893a2-90cf0020-3ea2-4340-8f8d-85b0b55b10da", "doi": "10.1088/1742-6596/3355/1/012055", "url": "https://api.nva.unit.no/publication/01a2a24893a2-90cf0020-3ea2-4340-8f8d-85b0b55b10da", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-23T09:43:15.106582425Z", "modified": "2026-12-23T12:53:28.308808866Z", "authors": ["M Magdy", "R A Ibrahim", "Mohammad Mansouri", "N E Zakzouk"], "institutions": [{"nb": "Arab Academy for Science, Technology and Maritime Transport (AASTMT)"}, {"nb": "Arab Academy for Science, Technology and Maritime Transport (AASTMT)"}, {"nb": "Institutt for energi- og petroleumsteknologi", "en": "Department of Energy and Petroleum Engineering"}, {"nb": "Arab Academy for Science, Technology and Maritime Transport (AASTMT)"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Solar water heating systems (SWHS) provide a convenient means of reducing energy consumption for both residential and commercial applications, space conditioning and domestic hot water production. Performance assessment and forecasting of solar heaters are essential for evaluating energy conversion efficiency, identifying performance degradation and predicting future thermal energy availability and required maintenance. However, conventional physics-based assessment may not fully capture the nonlinear and transient behaviour of real solar heaters, motivating the development of data-driven forecasting models which outweigh the former regarding accuracy, flexibility, computational efficiency, and reduced dependence on physical parameters. In this work, a data-driven model for an SWHS is developed, trained and evaluated based on a MATLAB/Simulink model and selected physical response trends. The model was first used to generate 1097 operating points covering a wide range of environmental and operational conditions. These operating points were defined by eight input variables, comprising three meteorological variables and five design and operating variables with collector efficiency selected as the prediction target. Second, several models were created to forecast collector efficiency including, Multiple Linear Regression (MLR), Polynomial Regression (PR), and machine learning (ML) techniques including Support Vector Regression (SVR), Random Forest (RF), Decision Tree (DT), and Extreme Gradient Boosting (XGBoost), in addition to an Artificial Neural Networks (ANN) model. The performance of these methods was analysed using different performance metrics. The results indicated the highest forecasting ability for SVR, followed by ANN, demonstrating the superiority of non-linear ML models in capturing SWH performance characteristics compared to conventional regression models.
 
@@ -787,6 +792,17 @@ Metadata: {"source": "NVA", "id": "01a297b8878f-6644482d-8191-47b4-a066-43dcef5e
 
 The rapid evolution of automation along with other technologies has improved operational efficiency in modern industrial assets and systems, such as oil and gas drilling platforms. On the other hand, modern developments in offshore industry have also introduced solutions that are increasingly opaque and cognitively demanding for human operators. For instance, in the context of increasing reliance on Remote Operation Centers and highly automated operations, overdependence on data streams and alarm-based systems generate new decision patterns and knowledge demands, while affecting the contextual sensitivity of human operators. In complex and high-risk operational contexts, such as offshore drilling operations, cognitive interface of operators with actual contextual cues plays a vital role for taking proactive measures in advance owing to multiple complex scenarios that can escalate into unwanted situations. Based on an ongoing research project, this paper explores if and how a hybrid decision process can be incorporated during complex offshore operations ahead of the conventional alarm-based practice, in order to strengthen offshore drilling operators’ cognitive capabilities for demanding decisions by enhancing their advanced situation awareness and contextual knowledge about high-risk operations.
 
+## Hvordan skalere den sirkulære økonomien?
+Historikk-ID: 19670
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 3
+Type: AcademicArticle
+Forfattere: Sveinung Jørgensen, Lars Jacob Tynes Pedersen
+
+Metadata: {"source": "NVA", "id": "01a297646362-4b7c61de-e8ac-477c-8e04-964df4bbf946", "doi": "https://www.samfunnogokonomi.no/2026/12/hva-skal-til-for-a-skalere-den-sirkulaere-okonomien/", "url": "https://api.nva.unit.no/publication/01a297646362-4b7c61de-e8ac-477c-8e04-964df4bbf946", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T06:57:48.386912586Z", "modified": "2026-12-21T07:00:48.054344568Z", "authors": ["Sveinung Jørgensen", "Lars Jacob Tynes Pedersen"], "institutions": [{"nb": "Institutt for regnskap, revisjon og rettsvitenskap", "en": "Department of Accounting, Auditing and Law"}, {"nb": "Institutt for regnskap, revisjon og rettsvitenskap", "en": "Department of Accounting, Auditing and Law"}], "type": "AcademicArticle", "status": "PUBLISHED", "links": ["https://www.samfunnogokonomi.no/2026/12/hva-skal-til-for-a-skalere-den-sirkulaere-okonomien/"], "retrieved_via": "published_since"}
+
+I denne artikkelen spør forfatterne hvordan et forretningsmodell- og økosystemperspektiv kan hjelpe oss å forstå hvorfor noen sirkulære løsninger får fotfeste og kan opprettholdes og med tiden få større utbredelse.
+
 ## The Mind of Jesus: Reception and Generation of Parables through Artificial Intelligence
 Historikk-ID: 19735
 Kategori: B – Ny NVA-registrering
@@ -894,17 +910,6 @@ Metadata: {"source": "NVA", "id": "01a2a2acf8cf-5c51a343-b647-4427-9e54-fa400f93
 
 Sammendrag mangler.
 
-## Market-Oriented Reactive Power Sharing and Voltage Sensitivity Enhancement Operating Data for Nordic 44 and CIGRE 32 Power Systems
-Historikk-ID: 20589
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicArticle
-Forfattere: Sulabh Sachan, Sambeet Mishra, Thomas Øyvang
-
-Metadata: {"source": "NVA", "id": "01a2a21b32bc-e60af411-c31e-41ef-8b20-1b1c782830d2", "url": "https://api.nva.unit.no/publication/01a2a21b32bc-e60af411-c31e-41ef-8b20-1b1c782830d2", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-23T08:53:41.180288840Z", "modified": "2026-12-23T08:59:18.485060814Z", "authors": ["Sulabh Sachan", "Sambeet Mishra", "Thomas Øyvang"], "institutions": [{"nb": "Institutt for elektro, IT og kybernetikk", "en": "Department of Electrical engineering, Information Technology and Cybernetics"}, {"nb": "Institutt for elektro, IT og kybernetikk", "en": "Department of Electrical engineering, Information Technology and Cybernetics"}, {"nb": "Institutt for elektro, IT og kybernetikk", "en": "Department of Electrical engineering, Information Technology and Cybernetics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
 ## Bird–aquaculture interactions along the Norwegian coast: first records of bird mortality and suspected salmon depredation
 Historikk-ID: 20592
 Kategori: B – Ny NVA-registrering
@@ -966,17 +971,6 @@ Metadata: {"source": "NVA", "id": "01a298c1e20c-f95c323a-b165-4eb0-a357-f2bf947a
 
 This study integrates the Contiguous Object COnnectivity Approach (COCOA) into SWAT+, couples it with a stakeholder-informed optimisation framework and assesses the results using the ParetoPick-R tool to explore effective Natural/Small Water Retention Measure (NSWRM) allocation strategies and associated trade-offs. COCOA represents landscape features at the field scale and accounts for connectivity between neighbouring land-phase units, enabling spatially explicit analysis of NSWRMs across all feasible implementation sites identified through stakeholder input, which is not supported by the traditional lumped SWAT + representation. Optimal allocation strategies were identified using the Non-dominated Sorting Genetic Algorithm (NSGA-II), embedded in the Constrained Multi-objective Optimisation of Land Use Allocation tool, with stakeholder-defined environmental and economic objectives. Most NSWRMs were consistently selected across objective combinations, indicating widespread runoff and erosion mitigation potential. Minimum tillage emerged as a feasible compromise across sectors, with greater implementation of erosion-control strips. The presented framework supports stakeholder-informed optimisation of field-scale NSWRM allocation and science-based exploration of trade-offs among environmental effectiveness, agricultural viability and economic objectives.
 
-## Teachers’ instructional practices reflecting Mathematics for Sustainable Development implementation in secondary schools in Uganda
-Historikk-ID: 19363
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: AcademicArticle
-Forfattere: Ismael Gaanya, Marjorie Sarah K. Batiibwe, Bettina Dahl
-
-Metadata: {"source": "NVA", "id": "01a292b66770-92859296-ba9d-4d8c-86ce-9a393fb14fca", "doi": "10.1080/2331186x.2026.2677421", "url": "https://api.nva.unit.no/publication/01a292b66770-92859296-ba9d-4d8c-86ce-9a393fb14fca", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "9"}, "created": "2026-12-20T09:09:17.296004642Z", "modified": "2026-12-21T07:41:35.468250669Z", "authors": ["Ismael Gaanya", "Marjorie Sarah K. Batiibwe", "Bettina Dahl"], "institutions": [{"nb": "Makerere University"}, {"nb": "Makerere University"}, {"nb": "Aalborg Universitet", "en": "Aalborg University"}, {"nb": "Matematisk institutt", "en": "Department of Mathematics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This paper explores the mathematics teachers’ practices during the implementation of Mathematics for Sustainable Development (Math4SD) in lower secondary schools in Uganda. The study used a qualitative case study research design with an embedded professional development intervention. Data was collected using lesson observation field notes, interviews, and students’ focus group discussions. The study adopted the theory of learning levels of accommodation, reformation, and transformation to evaluate teachers’ knowledge of SDGs integration in modelling Math4SD tasks when teaching business mathematics. In addition, 21st-century skills such as critical thinking, creative thinking, communication, and collaboration, associated with Math4SD teaching, were analysed. The study findings revealed that collaboration skill was the most exercised skill during the Math4SD teaching and learning process. Considering teachers’ Math4SD modelling practices, the transformation level was the most challenging for teachers to apply. The findings further revealed that teachers’ Math4SD tasks were highly related to the social and economic SD domains, possibly due to the business mathematics-related topics teachers used. The study therefore recommends further research on integrating the SDGS in Mathematics at the secondary school level, using topics unrelated to business mathematics.
-
 ## V712 Konsekvensanalyser
 Historikk-ID: 19536
 Kategori: B – Ny NVA-registrering
@@ -1016,6 +1010,18 @@ Metadata: {"source": "NVA", "id": "01a297cbef21-0b4c865f-d7e8-4261-a033-ea72aac4
 
 This article examines how cultural objects are used in art fraud beyond the traditional focus on forgery, identifying key characteristics of offenders, victims, and methods. It draws on qualitative data on 66 incidents from Norwegian police registers (2019–2023). Art fraud took multiple forms, including forgery, nondelivery of artworks, nonpayment, misrepresentation of provenance, and fraudulent fee requests associated with nonfungible tokens. Both professional art dealers and private individuals committed fraud, affecting victims across diverse social backgrounds. Offenders exploited the opacity of the art market and, as in investment fraud, misled victims with false claims about an artwork’s provenance, authenticity, attribution, or value. Contrary to common assumptions, most recorded incidents occurred in the low- and mid-value segments of the art market. The study argues for understanding art fraud as more than high-end forgery, highlighting deception in ordinary art market transactions. 
 
+## Can Robson’s Ten-Group Classification System help to audit perinatal mortality? Experiences from a referral hospital in South Ethiopia
+Historikk-ID: 19615
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 2
+Type: article
+Forfattere: Abdella Amano Abdo, Sven Gudmund Hinderaker, Achamyelesh Gebretsadik Tekle, Bernt Lindtjørn
+
+Metadata: {"source": "NVA", "id": "01a297cb0377-d564b959-3516-4aa8-b949-24d81eb8064d", "doi": "10.1080/14767058.2026.2763261", "url": "https://api.nva.unit.no/publication/01a297cb0377-d564b959-3516-4aa8-b949-24d81eb8064d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T08:49:54.039083074Z", "modified": "2026-12-21T08:55:24.508161184Z", "authors": ["Abdella Amano Abdo", "Sven Gudmund Hinderaker", "Achamyelesh Gebretsadik Tekle", "Bernt Lindtjorn"], "institutions": [{"nb": "Hawassa University"}, {"nb": "Institutt for global helse og samfunnsmedisin", "en": "Department of Global Public Health and Primary Care"}, {"nb": "Hawassa University"}, {"nb": "Institutt for global helse og samfunnsmedisin", "en": "Department of Global Public Health and Primary Care"}, {"nb": "Hawassa University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253433130", "doi": "10.1080/14767058.2026.2763261", "url": "https://doi.org/10.1080/14767058.2026.2763261", "publication_date": "2026-12-20", "authors": ["Abdella Amano Abdo", "Sven Gudmund Hinderaker", "Achamyelesh Gebretsadik Tekle", "Bernt Lindtjørn"], "institutions": ["University of Bergen"], "type": "article", "topics": ["Global Maternal and Child Health", "Maternal and Neonatal Healthcare", "Maternal and Perinatal Health Interventions"], "links": ["https://www.tandfonline.com/doi/pdf/10.1080/14767058.2026.2763261?needAccess=true", "https://www.tandfonline.com/doi/pdf/10.1080/14767058.2026.2763261?needAccess=true"]}
+
+INTRODUCTION: Perinatal mortality remains a major public health challenge globally. In Ethiopia, although national indicators show progress, facility-based mortality rates continue to be unacceptably high. Applying Robson's Ten-Group Classification System (RTGCS) to perinatal deaths (PDs) offers a valuable framework for identifying the most vulnerable maternal subgroups and guiding targeted interventions. However, no study has used this approach in the Ethiopian context. OBJECTIVE: To classify PDs using RTGCS and to analyze the association between Robson's groups and PD among women who gave birth at Hawassa University Referral Hospital. METHODS: We conducted a cross-sectional study from June 2018 to June 2019, including 4026 women who delivered 4176 babies. Data were obtained from hospital birth registers and maternal interviews. Generalized estimating equations (GEEs) logistic regression was applied to assess associations between Robson's groups and PD, adjusting for socio-demographic and clinical factors. RESULTS: The perinatal mortality rate was 81 per 1000 births (95% CI: 73-90 per 1000 births). More than 80% of deaths occurred in Robson's groups 10 (preterm deliveries), 3 (multiparous, singleton, spontaneous labor), 8 (multiple pregnancies), and 1 (nulliparous, singleton, spontaneous labor). Adjusted analyses confirmed significantly higher odds of PD in Robson's group 10 (all singleton, cephalic pre-term deliveries), 9 (transverse or oblique lie), 8 (multiple pregnancies), 7 (multiparous with single breech), and 6 (nulliparous with single breech) compared to Robson's group 1. CONCLUSIONS: This study found high perinatal mortality, with most deaths concentrated in a few RTGCS groups, especially those linked to prematurity, multiple pregnancy, and malpresentation. RTGCS offers a practical audit structure for prioritizing targeted interventions and tracking progress, particularly when combined with strengthened routine intrapartum care, neonatal readiness, and improved management of high-risk pregnancies.
+
 ## Surface roughness as a critical factor in hydrogen-assisted cracking of API 5L X52 pipeline steel
 Historikk-ID: 19659
 Kategori: B – Ny NVA-registrering
@@ -1026,17 +1032,6 @@ Forfattere: M R Danielsen, Pasindu Erange Yaddehi Guruge, Mudiyan Nirosha Damaya
 Metadata: {"source": "NVA", "id": "01a29786defd-702258de-54e2-47b7-b9d7-a8f0e694b8c2", "doi": "10.1088/1742-6596/3355/1/012012", "url": "https://api.nva.unit.no/publication/01a29786defd-702258de-54e2-47b7-b9d7-a8f0e694b8c2", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:35:28.253923673Z", "modified": "2026-12-21T07:38:53.022073944Z", "authors": ["M R Danielsen", "Pasindu Erange Yaddehi Guruge", "Mudiyan Nirosha Damayanthi Adasooriya"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Abstract The transportation of hydrogen has been a heated topic among industries and researchers for a long time due to its low carbon footprint across the value chain. However, challenging the use of pipelines for hydrogen transportation, hydrogen-assisted cracking (HAC) has been identified and explored by researchers as one of the leading degradation mechanisms of C-Mn pipeline materials. Although minimum surface roughness (SR) requirements have been specified in various standards for different applications, the relationship between HAC susceptibility and surface roughness has not been studied for widely used C-Mn pipelines such as API 5L X52. Therefore, this study investigates the effect of surface roughness on the HAC susceptibility of API 5L X52 pipeline steel under slow strain rate tensile (SSRT) testing with in-situ electrochemical hydrogen charging. Hydrogen-exposed specimens showed a significant reduction in ductility, with the lowest area reduction observed in the as-machined specimens due to higher surface defects. Significant surface cracking was also observed in microscopic images in hydrogen-exposed specimens compared to uncharged specimens. Also, it is observed that the intensity of the surface cracking is reduced with decreasing SR (smoothing) of the specimen. However, further polishing beyond an average SR of 0.2 µm did not result in a reduction in the I HAC . Instead, I HAC increased, indicating that the highest resistance to HAC was achieved at an SR of 0.20 µm, identifying a distinct characteristic for HAC of API 5L X52 pipeline steel.
-
-## Prompting i undervisning og læringsaktiviteter
-Historikk-ID: 19681
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: NonFictionChapter
-Forfattere: Marko Lukic, Marianne Hagelia
-
-Metadata: {"source": "NVA", "id": "01a294c68c7f-77e7f1c0-a0da-448c-a098-e80ebf8e0058", "url": "https://api.nva.unit.no/publication/01a294c68c7f-77e7f1c0-a0da-448c-a098-e80ebf8e0058", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-20T18:46:09.787345114Z", "modified": "2026-12-22T13:02:45.046289503Z", "authors": ["Marko Lukic", "Marianne Hagelia"], "institutions": [{"nb": "Ressurssenter for undervisning, læring og teknologi"}, {"nb": "Institutt for pedagogikk, IKT og læring", "en": "Department of Education, ICT and Learning"}], "type": "NonFictionChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Generativ kunstig intelligens (GKI) og samtalebaserte chatboter har blitt en del av skolehverdagen. Spørsmålet er ikke lenger om teknologien vil påvirke undervisning og læring, men hvordan og når den kan tas i bruk på en pedagogisk og innholdsmessig forsvarlig måte. Hvordan kan lærere bruke chatboter som støtte for læring, samtidig som elever utvikler kritisk forståelse for teknologien og dens muligheter og begrensninger? Kan chatboter brukes på måter som fremmer verdier i den norske læreplanen – som kritisk tenking, demokrati, medbestemmelse, menneskerettigheter og respekt for naturen?
 
 ## Talentutvikling i breddeklubb: ett guttelag – åtte proffkontrakter
 Historikk-ID: 20009
@@ -1067,21 +1062,6 @@ near-complete viscosity recovery after high shear deformation. This recovery beh
 In parallel with the rheological assessment, the potential of C. vulgaris starch as a pre-cursor for biopolymer production was investigated through conversion to lactic acid and sub-sequently to PLA. The starch served as the sole carbon source for fermentation by Lacto-bacillus amylophilus, producing 43.4 g of lactic acid from 81 g of starch, corresponding to a yield of 53.6% (w/w). Following purification and concentration, the recovered lactic acid was converted into PLA by melt polycondensation under vacuum in the presence of a tin-based catalyst. Structural characterization by Fourier transform infrared spectroscopy (FTIR) and nuclear magnetic resonance (NMR) supported polymer formation, while NMR analysis in-dicated a predominantly isotactic microstructure. X-ray diffraction (XRD) analysis revealed an α-PLA crystalline structure with a crystallinity of 35.2%. The synthesized PLA exhibited a number-average molecular weight of 1.46 kDa, a glass transition temperature of 45.6 °C, a melting temperature of 137.5 °C, and an onset degradation temperature of 227.0 °C. These findings demonstrate the technical feasibility of converting C. vulgaris starch into lactic acid and PLA, extending its application beyond thermoplastic starch systems toward value-added biopolymer production.
 This thesis contributes new knowledge on the bioplastic potential of starch isolated from the Lake Dendi strain of C. vulgaris. The findings expand the application scope of microal-gal starch beyond conventional thermoplastic starch (TPS) production by demonstrating its conversion to PLA via lactic acid fermentation and revealing its potential for extrusion-based additive manufacturing through rheological characterization. Together, these outcomes es-tablish new opportunities to utilize microalgal starch in both direct and indirect bioplastic production routes.
 
-
-## The Past is Political: "Crises" and Control in Recent Scandinavian Immigration History
-Historikk-ID: 20199
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: DegreePhd
-Forfattere: Mathias Hatleskog  Tjønn, Patrick Peter Bernhard, Erlend Paasche
-
-Metadata: {"source": "NVA", "id": "01a29338a01b-1a40c6d6-ed7b-4d62-bbd4-95ea0b0fad1c", "url": "https://api.nva.unit.no/publication/01a29338a01b-1a40c6d6-ed7b-4d62-bbd4-95ea0b0fad1c", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T11:31:31.483263609Z", "modified": "2026-12-23T07:20:50.820170602Z", "authors": ["Mathias Hatleskog  Tjønn", "Patrick Peter Bernhard", "Erlend Paasche"], "institutions": [{"nn": "Institutt for samfunnsforsking", "nb": "Institutt for samfunnsforskning", "en": "Norwegian Institute for Social Research"}, {"nb": "Institutt for arkeologi, konservering og historie", "en": "Department of Archaeology, Conservation and History"}, {"nb": "Historie", "en": "Historie"}, {"nn": "Institutt for samfunnsforsking", "nb": "Institutt for samfunnsforskning", "en": "Norwegian Institute for Social Research"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This thesis argues that restrictive shifts in Scandinavian immigration policy over the past half-century are partially tied to specific historical events that contemporaries understood and labeled as “crises.” Employing a critical and constructivist stance, I draw on crisis theory, event studies and norms scholarship to analyze how such framing shaped policy outcomes and societal acceptance. The thesis rests on extensive archival research across national, parliamentary, municipal, labor movement and private archives in Denmark, Norway and Sweden, as well as European Union institutions, combined with digitized newspaper collections and expert interviews.
-
-I analyze five events: Global South labor migration to Norway and the subsequent “Immigration Stop” between 1967–75; Sweden’s 1989 Lucia Day Decision restricting refugee reception, its 1991 repeal and evolving legacy; Denmark’s 1992 rejection of the Maastricht Treaty and resulting Edinburgh Agreement, granting important opt-outs on asylum policy and migration control; Norway’s approach to Bosnian refugees between 1992–95, initially seeking to introduce temporary protection and swift return as the new norm but ultimately abandoning that policy; and the effect of migration to Norway during the 2015–16 European “Migration Crisis,” which led to the development of a more stringent migrant return regime.
-
-I demonstrate that shifts resulted not as inevitable responses to migration pressures but from deliberate norm entrepreneurship that succeeded or failed based on specific historical conditions. The crisis label functioned as a powerful discursive device, delegitimizing existing policy while paving the way for more restrictive alternatives. Some of these “crises” have since been reappraised to serve present-day political concerns, illustrating the malleability of historical memory. The thesis challenges established timelines and received narratives, highlighting that the past is continuously repurposed to serve contemporary agendas.
 
 ## Digital Twin Solutions for Heat Storage Applications
 Historikk-ID: 20509
@@ -1115,6 +1095,28 @@ Forfattere: Ingrid Haugland, Håvard Bergesen Dalen
 Metadata: {"source": "NVA", "id": "01a29e05167e-60af9e28-89b4-45ee-8d5b-a63f665984ac", "url": "https://api.nva.unit.no/publication/01a29e05167e-60af9e28-89b4-45ee-8d5b-a63f665984ac", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-22T13:51:03.294766816Z", "modified": "2026-12-22T13:56:43.376968326Z", "authors": ["Ingrid Haugland", "Håvard Bergesen Dalen"], "institutions": [{"nb": "Avdeling for person- og sosialstatistikk", "en": "Department of social statistics"}, {"nb": "Avdeling for person- og sosialstatistikk", "en": "Department of social statistics"}], "type": "ReportBasic", "status": "PUBLISHED", "links": ["https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/opphoping-av-fattigdomsproblem"], "retrieved_via": "published_since"}
 
 Resultat frå Levekårsundersøkinga EU-SILC 2025 viser at ein betydeleg del av befolkninga opplever opphoping av fattigdomsproblem. Dette i form av betalingsvanskar og manglande økonomisk evne til å skaffe seg materielle og sosiale gode.
+
+## Minimal Scenario-Based Uncertainty Representation for Optimal Sizing of Isolated Power Systems
+Historikk-ID: 20992
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 2
+Type: AcademicArticle
+Forfattere: Niccolo Andreetta, Spyridon Chapaloglou, Elisabetta Tedeschi
+
+Metadata: {"source": "NVA", "id": "01a2a6f20203-d0455db7-b29b-4bcf-828c-d89b57188a66", "doi": "10.1109/eeeic/icpseurope69405.2026.11840988", "url": "https://api.nva.unit.no/publication/01a2a6f20203-d0455db7-b29b-4bcf-828c-d89b57188a66", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-24T07:26:47.810987014Z", "modified": "2026-12-24T07:36:30.179151871Z", "authors": ["Niccolo Andreetta", "Spyridon Chapaloglou", "Elisabetta Tedeschi"], "institutions": [{"nb": "Institutt for elektrisk energi", "en": "Department of Electric Energy"}, {"nb": "Institutt for elektrisk energi", "en": "Department of Electric Energy"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+A recent opportunity in the energy transition of Isolated Power Systems (IPSs) is the integration of Renewable Energy Sources (RESs), such as Wind Turbines (WTs), Photo-Voltaic Panels (PVs), and Wave Energy Converters (WECs), combined with Battery Energy Storage System (BESS), partially replacing conventional Fuel Based Generators (FBGs). The techno-economic feasibility of this process is enabled by optimization models capable of determining the size of generation and storage assets. These models typically rely on historical time series of load and renewable resource availability. However, when considering uncertainty in the operating conditions, the problem complexity can grow significantly and quickly become practically unsolvable. Therefore, methods to reduce the problem size while preserving the features of the original datasets are essential. This paper presents a data-driven approach that, starting from an input dataset, first generates time series of load and renewable production, and then reduces them to a small number of scenarios with minimum information loss. A cost-function stability criterion is used to determine the minimum number of scenarios required to reproduce the full dataset adequately. In the selected IPS test case, results show that 30 scenarios are sufficient to capture the impact of uncertainty on the objective value, while limiting unmet energy due to the necessary information loss to only 1.5% of the total load consumption.
+
+## SIANs usynlige støttespillere
+Historikk-ID: 21031
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 2
+Type: AcademicChapter
+Forfattere: Anders Ravik Jupskås, Hans Peter Tranøy
+
+Metadata: {"source": "NVA", "id": "01a2a4bbd5a3-4ebe13de-d380-4d9e-8597-9caa0bfd75d3", "doi": "https://www.scup.com/doi/10.18261/9788294167333-26-07", "url": "https://api.nva.unit.no/publication/01a2a4bbd5a3-4ebe13de-d380-4d9e-8597-9caa0bfd75d3", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-23T21:08:23.071415163Z", "modified": "2026-12-23T21:13:18.967291409Z", "authors": ["Anders Ravik Jupskås", "Hans Peter Tranøy"], "institutions": [{"nb": "Senter for ekstremismeforskning: høyreekstremisme, hatkriminalitet og politisk vold", "en": "Center for Research on Extremism: the Extreme Right, Hate Crime and Political Violence"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Kapittelet presenterer funn fra en spørreundersøkelse blant 184 medlemmer av Stopp islamiseringen av Norge (SIAN), Norges mest sentrale muslimfiendtlige bevegelse i perioden etter terrorangrepet 22. juli 2011. Undersøkelsen gjør det mulig å tegne et mer representativt bilde av medlemmenes sosiale bakgrunn, politiske orientering og motivasjoner enn studier av de mest synlige aktivistene. Medlemmene av SIAN skiller seg fra stereotype forestillinger om høyreekstreme som unge menn fra lavere sosiale lag: De er gjennomgående eldre, ressurssterke og sosialt integrerte, uten en klar yrkesmessig eller geografisk profil. Politisk er de solid forankret på ytre høyre fløy, med sterk vekt på nasjonalisme, motstand mot islam og muslimsk innvandring samt skepsis til EU. De uttrykker omfattende mistillit til sentrale liberaldemokratiske institusjoner som regjering, storting, medier, rettsvesen, politi og akademia, og deler kjerneelementer i ytre høyre-ideologi: ekskluderende nasjonalisme, autoritære holdninger og populisme. Rekrutteringen til SIAN skjer primært gjennom medieeksponering og nettaktivisme, ikke via sosiale nettverk eller lokal forankring, og medlemskapet er først og fremst drevet av ideologisk fellesskap fremfor behov for sosial tilhørighet. Medlemmene opplever ytringsfriheten som under press og ser SIAN som en arena hvor de kan uttrykke kontroversielle synspunkter og forsøke å påvirke samfunnsutviklingen, særlig gjennom digital aktivisme. Organisasjonen fremstår dermed som marginal i gatebildet, men ikke som sosialt marginalisert, og dens budskap har fortsatt betydelig resonans i befolkningen. Dette tyder på at noe av tankegodset bak 22. juli-angrepet fortsatt har fotfeste og legitimitet i Norge, og at det norske samfunnet ikke har tatt et reelt oppgjør med disse holdningene.
 
 ## Emergence of Extended-Spectrum Beta-Lactamase-Producing Haemophilus influenzae in Sweden: First Reported Strain Outside Portugal
 Historikk-ID: 9305
@@ -1422,17 +1424,6 @@ Metadata: {"source": "NVA", "id": "01a297513adb-7cc3f5d1-4efd-472a-8fcb-4d36f7b1
 
 Abstract The safe transfer of personnel to offshore wind structures in order to carry out maintenance activities remains a critical operation, especially in regions with severe environmental conditions, such as the Southern North Sea. Several methods exist for accessing OWTs; gangway-based Walk-to-Work (W2W) systems are widely used. However, crew transfer operations pose various challenges and severe risks to personnel safety and equipment. This paper presents a qualitative risk analysis to identify, evaluate, and mitigate hazards associated with W2W gangway-based personnel transfer operations by using a well-structured risk assessment methodology. In this study, two systematic approaches were used for hazard identification (HAZID). The first involves a detailed review of meeting notes from discussions with industrial experts from different offshore sectors. The second consists of an in-person HAZID session conducted with a group of professional engineers. Through these methods, a total of 78 hazards were identified and classified into different categories, i.e., human factors, environmental factors, design & engineering, operations, and health, safety & emergency preparedness. Several high and critical risks that require urgent mitigation strategies, including the emergency retraction of gangways and the failure to recover technicians from OWTs during adverse weather conditions, have been identified.
 
-## Discretionary Impairments of Finite and Indefinite Intangible Assets
-Historikk-ID: 19691
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Gopal V. Krishnan, Alexander Liss, Ulf Mohrmann, Jan Riepe
-
-Metadata: {"source": "NVA", "id": "01a2937056f0-47c9af62-4d17-4e0c-a6a8-7ea093d1c3d0", "doi": "10.2308/horizons-2025-093", "url": "https://api.nva.unit.no/publication/01a2937056f0-47c9af62-4d17-4e0c-a6a8-7ea093d1c3d0", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-20T12:32:22.768032569Z", "modified": "2026-12-21T09:42:44.795491141Z", "authors": ["Gopal V. Krishnan", "Alexander Liss", "Ulf Mohrmann", "Jan Riepe"], "institutions": [{"nb": "Bentley College"}, {"nb": "KU Leuven", "en": "University of Leuven"}, {"nb": "Institutt for regnskap, revisjon og rettsvitenskap", "en": "Department of Accounting, Auditing and Law"}, {"nb": "Universität Paderborn", "en": "University of Paderborn"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Motivated by the debate on how post-acquisition accounting should treat different types of intangibles, particularly the choice between amortization and impairment versus impairment-only approaches, we use hand-collected data on acquired intangible assets and their impairments to examine the determinants of impairments of finite and indefinite intangible assets and goodwill. Impairments of indefinite-lived intangibles and goodwill are more strongly associated with reporting-related conditions than are impairments of finite-lived intangibles, which also exhibit modest associations with economic impairment indicators. Moreover, internal governance mechanisms moderate the relation between impairment pressure and recognized impairments for indefinite-lived intangibles and goodwill, but much less so for finite-lived intangibles, consistent with greater scope for discretion under the impairment-only regime. Our results are relevant for policymakers considering proposals to subsume intangible assets into goodwill and modify impairment test procedures. Data Availability: Data are available from the public sources cited in the text.
-
 ## Semantic segmentation of forest stands using deep learning
 Historikk-ID: 19916
 Kategori: B – Ny NVA-registrering
@@ -1504,6 +1495,17 @@ Metadata: {"source": "NVA", "id": "01a29d094ed7-20c0da52-d206-4e94-a907-302d3405
 
 Abstract Battery safety, longevity, and reliability are enhanced through accurate assessment of the state of health (SOH) and remaining useful life (RUL). Traditional research often relies on a single model framework to estimate SOH/RUL in lithium-ion batteries (LIBs). However, due to the complex internal mechanisms of LIBs and varying external conditions, a single model may not provide reliable predictions. Recently, increasing attention has been given to hybrid techniques that combine data-driven and model-based approaches with filtering methods such as Kalman filters (KF) and particle filters (PFs), given their accuracy and robustness across different environments. Still, relatively few studies focus on filtering-based assessments of SOH/RUL. This work provides a review of hybrid approaches integrated with KF and PF for SOH/RUL estimation. It also examines co-estimation methods and discusses applications in electric vehicles, while outlining key challenges and future research directions.
 
+## RT-NAT: Stability-Guided Real-Time Neural Adaptation for Virtual Inertia Control in Islanded DC Microgrids
+Historikk-ID: 20016
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 1
+Type: AcademicArticle
+Forfattere: Abd Alelah Derbas, Khayrat Nawaya, Chiara Bordin, Frede Blaabjerg
+
+Metadata: {"source": "NVA", "id": "01a29d00f915-25cabcee-65c4-4f98-8b23-293f84c91f49", "doi": "10.1109/access.2026.3761341", "url": "https://api.nva.unit.no/publication/01a29d00f915-25cabcee-65c4-4f98-8b23-293f84c91f49", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "7"}, "created": "2026-12-22T09:06:56.405544159Z", "modified": "2026-12-23T16:33:30.556938030Z", "authors": ["Abd Alelah Derbas", "Khayrat Nawaya", "Chiara Bordin", "Frede Blaabjerg"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Aalborg Universitet", "en": "Aalborg University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+This paper proposes a real-time neural adaptation technique (RT-NAT) as a dedicated artificial intelligence (AI)-based control block for stability-guided tuning of virtual inertia and damping in islanded DC microgrids. RT-NAT is implemented as a standalone module that uses only local measurements and is designed for integration into existing converter controllers without modifying the baseline voltage--current control loops. A closed-loop small-signal model incorporating source, converter, feeder, and load dynamics is developed, and spectral-abscissa-based screening at sampled operating points within a prescribed operating envelope is used to establish an admissible virtual-inertia parameter region for the online adaptation. The neural adaptation acts as an error-driven virtual inertia control (VIC) parameter scheduler rather than a plant-gradient optimizer, with the applied parameters constrained to the offline-screened admissible set. The proposed RT-NAT block is integrated into a virtual-inertia loop to mitigate poorly damped oscillations and improve decentralized current sharing under load, source, and network changes. Real-time emulation studies on a multi-bus DC microgrid comprising three distributed generation (DG) units under successive constant-power-load (CPL) variations, DG plug-and-play, and topology reconfiguration show substantially improved oscillation damping and post-transient current-sharing behavior compared with droop-only operation. The settled DG#1 voltage deviation is reduced by approximately 6.58--6.63% across the investigated CPL operating conditions, while the root-mean-square (RMS) voltage error is reduced by 6.43%. Moreover, all recorded online VIC parameter trajectories during the CPL-variation scenario remain within the offline-screened region. The proposed approach therefore combines offline stability guidance with fully decentralized online adaptation without inter-DG communication or online optimization.
+
 ## Simulation-supported implementation of stroke thrombectomy in a remote region
 Historikk-ID: 20028
 Kategori: B – Ny NVA-registrering
@@ -1545,16 +1547,17 @@ Collectively, these findings demonstrate that evaluation of EVT systems should e
 
 
 
-## Resonant Countermoves in Accelerated Education – Resonance in Music Education
+## Guldalit: Resonance and Indigenous Perspectives on Listening
 Historikk-ID: 20039
 Kategori: B – Ny NVA-registrering
 Nøkkelordscore: 1
 Type: AcademicChapter
-Forfattere: Eirik Sørbø, Catharina Christophersen
+Forfattere: Åse Áva Fredheim, Øivind Varkøy, Karette Stensæth, Sigrid Røyseng
 
 Metadata: {"source": "NVA", "id": "01a29cd5f7fc-62a747bb-f69c-400b-ac1c-798430f49b2e", "doi": "https://cdforskning.no/cdf/catalog/book/310", "url": "https://api.nva.unit.no/publication/01a29cd5f7fc-62a747bb-f69c-400b-ac1c-798430f49b2e", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-22T08:19:58.076664168Z", "modified": "2026-12-22T08:24:40.226384579Z", "authors": ["Eirik Sørbø", "Catharina Christophersen"], "institutions": [{"nb": "Institutt for rytmisk musikk Kristiansand", "en": "Department of Popular Music"}, {"nb": "Institutt for kunstfag", "en": "Department of Arts Education"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a1399a7cb0-c6204b64-c6f6-4b91-9568-9042e4395621", "doi": "https://cdforskning.no/cdf/catalog/book/310", "url": "https://api.nva.unit.no/publication/01a1399a7cb0-c6204b64-c6f6-4b91-9568-9042e4395621", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-10-14T08:49:48.208095217Z", "modified": "2026-12-23T12:50:01.064897266Z", "authors": ["Åse Áva Fredheim", "Øivind Varkøy", "Karette Stensæth", "Sigrid Røyseng"], "institutions": [{"nb": "Institutt for rytmisk musikk Kristiansand", "en": "Department of Popular Music"}, {"nb": "Senter for samiske studier", "en": "Centre for Sami Studies"}, {"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}, {"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}, {"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}, {"nb": "Institutt for kommunikasjon og kultur", "en": "Department of Communication and Culture"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-This chapter critically examines Hartmut Rosa’s concept of resonance in music education under conditions of social acceleration and alienation. While experiences of harmony, inspiration or mutual ‘vibration’ in the music classroom may offer temporary relief from alienation, they do not in themselves challenge the institutional and economic structures that produce it. The concept of resonance as described in Resonanzpädagogik (Rosa & Endres, 2016) seems to privilege more or less random moments of attunement over sustained practices of resistance and reconfiguration, thus maintaining music in schools as a form of escapism, which, perhaps, it has often been. We seek to develop a richer conception of resonance in an educational context that links the experiential and structural dimensions of educational life. To do so, we read Rosa alongside Byung-Chul Han’s critique of transparency society, Biesta’s work on world-centred education and educational risk, and our own concept of ‘the explicit’ as a lens for connecting classroom practices with broader cultural conditions. In doing so, the chapter develops resonant countermoves, not as an escape from acceleration but as a critical and relational practice of negotiating educational relationships within it. 
+This chapter brings Indigenous knowledge systems into dialogue with Hartmut Rosa’s resonance theory. I investigate relational dynamics within and between these different ontologies by considering resonance and listening as interrelated concepts. When translating “to listen” into North Sámi, the word is guldalit, which also means to touch, feel, test, and try. This conveys listening as connected to other parts of human perception, depicting a multisensory orientation. I examine the research subjects—understood as interlocutors, human or non-human—by combining qualitative methods within the framework of Indigenous onto-epistemologies. Through research-creation, I exemplify this by explicating how a broadened understanding of listening may support the rematriation of luohti (yoik). An Indigenous outlook positions “being” as a bodily, perceptive, and responsive mode of enduring resonance, where guldalit offers a constant condition of relational attunement. Reading Rosa’s theory on resonance within this framework implicates that we may experience resonance at different degrees. Rosa’s definition depicts intensified, time-limited experiences; resonance-as-momentary attunement. In an Indigenous worldview, resonance is embedded within a constant mode of being in the world; resonance-as-relationality.
 
 ## AI in mental health nursing: the good, the bad and the ugly
 Historikk-ID: 20099
@@ -1733,6 +1736,21 @@ Metadata: {"source": "NVA", "id": "01a29dbb3488-676f3f01-367b-44ac-b883-a771efde
 
 The rapid changes in technology in recent years have caused massive changes in day-to-day lives and the learning styles, skills and attitudes required differ significantly from those popular in the past. Consequently, there is a need for those involved in education to continually update and change their practice to reflect the needs of a modern learner. This paper discusses and evaluates some recent projects within the community that are developing and consolidating effective control education learning resources for the 21st century. The topics range from improving the accessibility of laboratory like activities, engaging and enthusing students, supporting independent learning and self-reflection and the ever increasing role of generative AI tools.
 
+## Ice Adhesion on Hydrophilic and Hydrophobic Surfaces: Visualization with Cryo-FIB-SEM
+Historikk-ID: 20985
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 1
+Type: AcademicChapter
+Forfattere: Hassan Abbas Khawaja, Lorenz Holzer, Christian Zaubitzer, Gernot Kurt Boiger
+
+Metadata: {"source": "NVA", "id": "01a2a76a2e7d-91230185-4d32-42ec-a66e-55c576bdf871", "url": "https://api.nva.unit.no/publication/01a2a76a2e7d-91230185-4d32-42ec-a66e-55c576bdf871", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-24T09:38:03.514290485Z", "modified": "2026-12-24T10:44:20.717569185Z", "authors": ["Hassan Abbas Khawaja", "Lorenz Holzer", "Christian Zaubitzer", "Gernot Kurt Boiger"], "institutions": [{"nb": "Institutt for automasjon og prosessteknologi", "en": "Department of Automation and Process Engineering"}, {"nb": "Zürcher Hochschule für Angewandte Wissenschaften", "en": "Zurich University of Applied Sciences"}, {"nb": "ETH Zurich"}, {"nb": "Zürcher Hochschule für Angewandte Wissenschaften", "en": "Zurich University of Applied Sciences"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Ice accretion and adhesion on solid surfaces remain critical challenges for aviation, energy infrastructure, and maritime systems operating in cold climates. The performance of anti-icing and de-icing strategies strongly depends on the interfacial bonding between ice and substrate materials, yet the mechanisms governing this interaction at micro- and nanoscale remain insufficiently resolved.
+This study investigates and compares ice adhesion characteristics on hydrophilic, hydrophobic, and hybrid engineered surfaces using an advanced cryogenic microscopy workflow. We apply Cryogenic Focused Ion Beam Scanning Electron Microscopy (Cryo-FIB-SEM), performed using a TFS Helios 600i system, enabling direct visualization of the ice-substrate interface at nanometer resolution while preserving the frozen state.
+Four representative surface configurations were evaluated: (1) rime ice on a roughened hydrophilic aluminum surface, (2) glaze ice on the same aluminum surface, (3) glaze ice on a hydrophobic PDMS-coated aluminum substrate, and (4) glaze ice on a patterned hybrid Al/PDMS surface. The imaging results reveal striking differences in interfacial behavior. Hydrophilic aluminum exhibits strong, continuous contact with ice without observable voids, indicative of robust adhesion. In contrast, hydrophobic PDMS surfaces display distinct interfacial separation gaps and reduced bonding. Hybrid patterned surfaces further show spatially selective adhesion: detachment in PDMS regions and localized mechanical interlocking over exposed aluminum, demonstrating the ability to tailor adhesion through surface chemistry and topology.
+Cryo-FIB-SEM additionally enabled visualization of ice crystalline morphology (primarily Ice Ih) and localized phase transitions associated with ion beam exposure, providing deeper insight into ice deformation and damage mechanisms at sub-micron scale.
+This work demonstrates the unique capability of cryo-microscopy to resolve ice adhesion phenomena with unprecedented clarity and supports the development of engineered materials that strategically reduce ice bonding. The findings contribute to advancing durable and energy-efficient icephobic solutions for cold-region applications.
+
 ## Nurse‐Led Compassionate Care Interventions in Acute Care Hospitals: A Realist Review
 Historikk-ID: 4838
 Kategori: B – Ny NVA-registrering
@@ -1811,6 +1829,18 @@ Metadata: {"source": "NVA", "id": "01a298cb259f-c177f674-c7b1-49b9-8a58-31c9059a
 
 Background Diarrheal disease is caused by diverse species of viruses, bacteria, and protozoa transmitted from different sources, including contaminated food. Further reducing diarrheal illnesses and deaths may require interventions targeting specific pathogens. In 2015, the World Health Organization (WHO) published global and regional estimates of the 2010 burden of diarrheal diseases caused by 11 pathogens. Since then, much new evidence has been published about the epidemiology of diarrhea-causing pathogens. This study aims to update estimates to the year 2021 with the addition of Rotavirus, Cyclospora cayetanensis , and Enteroaggregative Escherichia coli . Methods and findings For low- and middle-income countries, a systematic review was conducted of publications in PubMed, Embase, and Web of Science (May 25th, 2023) reporting the prevalence of pathogens diagnosed in stool samples from asymptomatic subjects, community-detected, outpatient, and inpatient diarrhea cases. Hierarchical, mixed-effects models were fitted to prevalence data from studies meeting prespecified inclusion criteria. Population attributable fractions (PAF) were calculated from the model parameter estimates, adjusting for asymptomatic transmission where appropriate and were applied to all-cause diarrhea incidence and mortality estimates by other groups. A separate, parallel systematic review for high-income countries searched PubMed for studies estimating diarrhea incidence and mortality due to specific etiologies from surveillance data. Meta-analytical models were fitted to data extracted from these. Findings from 324 studies published between 1990 and 2023, representing diagnostic results from up to 540,000 samples were used. Globally, the 14 pathogens caused 2.2 billion diarrheal disease cases (95% uncertainty interval, UI [1.7, 2.7 billion]) and 881,400 deaths (95% UI [716,900, 1,081,300]) in 2021, with the largest number of cases occurring in South-East Asia, the largest number of deaths in sub-Saharan Africa, and Europe being the region with the lowest burden by both measures. The leading causes of diarrhea morbidity were bacterial— Shigella , with 426.4 million cases in 2021 (95% UI [234, 711 million]), Campylobacter , with 291.4 million (95% UI [169, 458.6 million]), and Enterotoxigenic Escherichia coli , with 259.7 million (95% UI [151.7, 423.4 million]) contrasting with previous studies that have ranked rotavirus and norovirus highest. In addition to several other methodological limitations, our approach yields implausibly small PAFs for pathogens that elicit prolonged residual post-symptomatic shedding (e.g., norovirus, Campylobacter , and Giardia ). Conclusions Our estimates support a much higher morbidity burden for Shigella than previously estimated with an incidence rate for 2021 of 5,400 per 100,000 (95% UI [2,900, 9,000]). This is due to its high PAF in outpatients aged ≥5 years. As causes of diarrhea mortality, our estimates rank rotavirus first with 214,700 deaths in 2021 (95% UI [162,100, 275,300), Shigella second with 152,500 (95% UI [85,300, 242,300]), and V. cholerae third with 94,100 (95% UI [34,200, 186,100), due to the latter’s large PAF in inpatients aged ≥5 years. These findings, derived from rigorous systematic review and statistical methodologies and the largest database yet compiled of pathogen detection rates, serve as inputs for WHO’s broader estimates of hazard-specific foodborne disease burden and are made publicly available to inform targeted control strategies by researchers and policymakers. Study Registration: PROSPERO protocol CRD42023427998.
 
+## Strong Ku‐band Altimetric Backscatter From Above the Waterline After Flooding on Antarctic Sea Ice
+Historikk-ID: 8307
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Robbie David Christopher Mallett, Vishnu Nandan, Julienne Stroeve, Rosemary Willatt, Gaëlle Veyssière, John Yackel, Jeremy Wilkinson
+
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7242124933", "doi": "10.1029/2026gl126356", "url": "https://doi.org/10.1029/2026gl126356", "publication_date": "2026-12-02", "authors": ["Robbie D. C. Mallett", "Vishnu Nandan", "Julienne Strœve", "Rosemary C. Willatt", "Gaëlle Veyssière", "John Yackel", "Jeremy Wilkinson"], "institutions": ["UiT The Arctic University of Norway"], "type": "article", "topics": ["Arctic and Antarctic ice dynamics", "Ocean Waves and Remote Sensing", "Cryospheric studies and observations"], "links": ["https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126356", "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126356"]}
+Metadata: {"source": "NVA", "id": "01a2a43f3679-c8fd74ea-f4f9-4d6f-b528-b8c04bf3fe49", "doi": "10.1029/2026gl126356", "url": "https://api.nva.unit.no/publication/01a2a43f3679-c8fd74ea-f4f9-4d6f-b528-b8c04bf3fe49", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "2"}, "created": "2026-12-23T18:52:15.865223616Z", "modified": "2026-12-23T18:55:04.366571495Z", "authors": ["Robbie David Christopher Mallett", "Vishnu Nandan", "Julienne Stroeve", "Rosemary Willatt", "Gaëlle Veyssière", "John Yackel", "Jeremy Wilkinson"], "institutions": [{"nb": "Institutt for fysikk og teknologi", "en": "Department of Physics and Technology"}, {"nb": "Institutt for fysikk og teknologi", "en": "Department of Physics and Technology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Abstract The interaction between Ku‐band radar waves and snow on sea ice is a key uncertainty in satellite‐derived sea ice thickness estimates. We present radar and snow/ice geophysical measurements from first‐year Antarctic sea ice before and after a snowfall‐induced flooding event that caused heavy wetting of the basal snow layer and masked the radar return from sea ice. Analysis of previous measurements collected from three other locations in the Arctic, and at the site before the flooding, indicates that backscatter from the wet snow is, on average, 2–25 times more than that of the non‐flooded ice surfaces. This suggests that even partial flooding of a CryoSat‐2 or Sentinel‐3 footprint could lead to misclassification of radar waveforms, or biasing of derived radar freeboards. However, this strong signature hints at a route to the detection of flooding itself and its contribution to sea ice mass balance, which is currently poorly constrained.
+
 ## Indication of Acute Myocardial Ischaemia and Long‐Term Myocardial Remodelling After Thermal Delousing of Farmed Atlantic Salmon (Salmo salar)
 Historikk-ID: 9273
 Kategori: B – Ny NVA-registrering
@@ -1870,6 +1900,30 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7249407609", "doi"
 Metadata: {"source": "NVA", "id": "01a297abdf91-a7beaded-7d8d-44c1-afa4-6b763a39a27a", "doi": "10.52145/mgb15367", "url": "https://api.nva.unit.no/publication/01a297abdf91-a7beaded-7d8d-44c1-afa4-6b763a39a27a", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T08:15:53.233046840Z", "modified": "2026-12-21T09:11:43.830700029Z", "authors": ["Jan Brendalsmo", "Marie Ødegaard", "Kjetil Loftsgarden"], "institutions": [{"nb": "Avdeling for Digital arkeologi", "en": "Department for Digital archaeology"}, {"nb": "Avdeling fornminner", "en": "Department of Cultural Heritage"}, {"nb": "Avdeling for kulturminneforvaltning", "en": "Cultural Heritage Management"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 In this article, we examine the emergence of a public ecclesiastical organization in the diocese of Viken (later Oslo) in the period ca. 950–1400. The study focuses on the following topics: Christianisation, the early church organisation, and the parish structure within the diocese. We follow these topics from the early missionary period to the High Middle Ages.
+
+## Age as Proxy for Participation – Global Views on Child Involvement in Decisions About Their Well-Being
+Historikk-ID: 14128
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Marit Skivenes
+
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7250229448", "doi": "10.1163/15718182-bja10087", "url": "https://doi.org/10.1163/15718182-bja10087", "publication_date": "2026-12-10", "authors": ["Marit Skivenes"], "institutions": ["University of Bergen"], "type": "article", "topics": ["Children's Rights and Participation", "Legal and Social Justice Studies", "Ethics and Legal Issues in Pediatric Healthcare"]}
+Metadata: {"source": "NVA", "id": "01a2a3a885ae-740bb175-683b-49ca-be9c-b2fdb42fc390", "doi": "10.1163/15718182-bja10087", "url": "https://api.nva.unit.no/publication/01a2a3a885ae-740bb175-683b-49ca-be9c-b2fdb42fc390", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-23T16:07:40.205865689Z", "modified": "2026-12-23T16:09:56.018823385Z", "authors": ["Marit Skivenes"], "institutions": [{"nb": "Institutt for politikk og forvaltning", "en": "Department of Government"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Abstract This study examines global attitudes toward children’s participation rights through an experimental survey, designed by the author, of over 66,000 respondents across 60 countries, representing 80% of the global population. It investigates whether age functions as a proxy for children’s competency, presenting scenarios involving children aged 5, 10, and 15 to country-representative samples. Despite near-universal ratification of children’s right to express views in matters affecting them, results reveal significant gaps between legal obligations and public support. Because age was randomly assigned, differences in support across age groups can be interpreted as causal effects of age. Around 15% oppose participation even for 15-year-olds, and cross-national variation is substantial: support ranges from 50–60%, largely unaffected by age, in some countries, to 80–90% across all ages in others. Regional differences consistent with theories of welfare-state family culture and power distance emerge for Africa and Asia, though weak. The KidsRights Index shows no association with public support, pointing to a disconnect between institutional commitments and popular attitudes.
+
+## Science and democracy in times of crises
+Historikk-ID: 14150
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: article
+Forfattere: Cathrine Holst, Øystein Linnebo
+
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7250258481", "doi": "10.1080/0020174x.2026.2760948", "url": "https://doi.org/10.1080/0020174x.2026.2760948", "publication_date": "2026-12-10", "authors": ["Cathrine Holst", "Øystein Linnebo"], "institutions": ["University of Oslo"], "type": "article", "topics": ["Political Theory and Democracy", "Logic and Philosophy of Science", "Feminist Epistemology and Gender Studies"], "links": ["https://www.tandfonline.com/doi/pdf/10.1080/0020174X.2026.2760948?needAccess=true", "https://www.tandfonline.com/doi/pdf/10.1080/0020174X.2026.2760948?needAccess=true"]}
+Metadata: {"source": "NVA", "id": "01a2a4291b29-13165fd8-3064-4da5-b780-660cfa2ea88b", "doi": "10.1080/0020174x.2026.2760948", "url": "https://api.nva.unit.no/publication/01a2a4291b29-13165fd8-3064-4da5-b780-660cfa2ea88b", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-23T18:28:07.081625829Z", "modified": "2026-12-23T18:29:35.729485613Z", "authors": ["Cathrine Holst", "Øystein Linnebo"], "institutions": [{"nb": "Filosofi", "en": "Philosophy"}, {"nb": "Filosofi", "en": "Philosophy"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+The article is an introduction to the special issue 'Science and democracy in times of crisis' which consists of eight articles. The introduction starts out by clarifying the idea of crisis and the focus of the special issue on societal emergencies, such as global pandemics, democratic backsliding, and environmental crises. It goes on to reflect on how the questions investigated, the cases relied on, but also the arguments of the articles, reflect a situation of crisis. Finally, some ideas and imperatives for future philosophical interrogation of science and democracy are sketched. It is argued that philosophical scholarship should make explicit the implications of its references to crisis, compare cases drawn from circumstances of crisis and ordinary cases, and distinguish between different types of crises. Given that our times are almost continuously ridden by poly-crisis, philosophy must also question the assumption that contemporary circumstances have an 'ordinary' mode at all, untainted by some crisis or other. Possibly, a philosophy of science and democracy cannot but be a philosophy of science and democracy in times of crises.
 
 ## Music literacy, musikkliteracy eller musikalsk kompetanse? På vei mot en felles forståelse av utvalgte kjernebegreper i norsk fagspråk
 Historikk-ID: 14161
@@ -1955,6 +2009,18 @@ Metadata: {"source": "NVA", "id": "01a29db1b936-e21ccdd0-a630-42b7-bf2c-930f1fd3
 
 This study reports from the North–South collaboration project Strengthening Numeracy in the Early Years of Primary Education through Professional Development of Teachers (2016–2022), which aimed to strengthen mathematics teaching in Malawi through professional development using Lesson Study (LS). The project involved 138 teachers from a rural area in Malawi. Drawing on Ball et al.’s framework of the mathematical tasks of teaching and sociocultural perspectives of learning, particularly boundary crossing and boundary objects, the study investigates what professional knowledge became visible and how it developed through LS across four collaborative levels. Teachers’ lesson plans, notebook reflections, and written reflections from project team members were analysed thematically. The study addresses four research questions concerning professional knowledge development in (1) teacher–teacher LS collaboration within LS groups, (2) collaboration between teachers from different LS groups, (3) collaboration between teachers and the project team, and (4) collaboration between the Norwegian and Malawian project teams. The findings show that LS functions as a hybrid collaborative boundary space where participants engage with different professional perspectives. Within LS groups, teachers moved from transmissive views of teaching towards approaches emphasising learners’ active engagement with mathematical tasks. Cross-group sharing of research lessons enabled teachers to learn instructional strategies and reflect on their practices. Collaboration between teachers and the project team refined lesson design and highlighted context-specific practices. Collaboration between the Norwegian and Malawian project teams fostered reciprocal learning about LS implementation and mathematics teaching in resource-constrained contexts. Overall, the study demonstrates the potential of LS to support professional learning in international teacher education collaborations.
 
+## A “Good and Useful Thing”: The Reception of the Silvester Legend in Twelfth-Century Norway and Iceland
+Historikk-ID: 17596
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: article
+Forfattere: Synnøve Myking
+
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252602226", "doi": "10.33112/gripla.37.3", "url": "https://doi.org/10.33112/gripla.37.3", "publication_date": "2026-12-15", "authors": ["Synnøve Myking"], "institutions": ["University of Oslo"], "type": "article", "links": ["https://gripla.arnastofnun.is/gripla/article/download/600/487", "https://gripla.arnastofnun.is/gripla/article/download/600/487"], "topics": ["Medieval Literature and History", "Viking Age and Medieval Scandinavia", "Historical, Literary, and Cultural Studies"]}
+Metadata: {"source": "NVA", "id": "01a2a2dcfe1e-faaac2ba-9132-49cb-83a4-a2868b36f249", "doi": "10.33112/gripla.37.3", "url": "https://api.nva.unit.no/publication/01a2a2dcfe1e-faaac2ba-9132-49cb-83a4-a2868b36f249", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-23T12:25:21.694547975Z", "modified": "2026-12-23T12:34:00.436539618Z", "authors": ["Synnøve Midtbø Myking"], "institutions": [{"nb": "Det norske institutt i Roma", "en": "The Norwegian Institute in Rome"}, {"nb": "Institutt for lingvistiske, litterære og estetiske studier", "en": "Department of Linguistic, Literary and Aesthetic studies"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+This article examines the reception of the Donation of Constantine and the Silvester legend in twelfth-century Norway and Iceland, connecting for the first time the Old Norse Silvesters saga to the references to Constantine and Silvester in Niðarós during the archiepiscopate of Eysteinn Erlendsson (d. 1188). These references are commonly interpreted as expressions of Eysteinn’s reforminfluenced politics and desire to use the Donation to obtain privileges for his church. The article reconsiders this interpretation in light of a close reading of the evidence, arguing that neither in Silvesters saga and contemporary Icelandic sources nor in the references to Constantine and Silvester in twelfth-century Niðarós was the Donation motif a prominent part of the legend’s reception. Rather, other aspects of the story, including the potential for both Silvester and Constantine to serve as role models, are reflected in the evidence and, therefore, were probably of more importance to the audiences.
+
 ## “Identity-related, you’re like a leftover”: experiences of cumulative discrimination in the education system among young Kvens and Norwegian-Finns
 Historikk-ID: 17734
 Kategori: B – Ny NVA-registrering
@@ -1968,26 +2034,6 @@ Metadata: {"source": "NVA", "id": "01a29d777f0e-40a62a7a-b9f0-4d1d-877c-37d55576
 
 Discrimination, whether intentional or not, has well-known negative health effects on individuals and groups. Youth with Kven and Norwegian-Finnish backgrounds live with the consequences of forced assimilation and Norwegianization, which deprived many of their language and cultural markers. Yet, education about this minority and its history is rarely included in Norwegian schools, and these youth have hardly been studied. Qualitative interviews with 21 participants aged 16 to 35 were conducted during 2024. Most of the participants lived in or originated from Northern Norway. The study shows that Kven and Norwegian-Finnish youth encounter interlinked forms of direct and indirect discrimination-through invisibilizing, diminishing, ridiculing, misdefining, and ignorance-which together produce cumulative discrimination across the educational system. The youths' responses to discrimination demonstrate agency and resilience. The youth also propose improvements to educational practices that would ensure they are seen and recognized as valued members of society, thereby helping counter cumulative discrimination and aligning schools more closely with democratic values of equality and human rights.
 
-## Bringing the CALM to organizational change: the communicative alignment and legitimacy model
-Historikk-ID: 18673
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Ester Conings Vanvik, Audra Diers-Lawson
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252546637", "doi": "10.1108/jocm-03-2026-0223", "url": "https://doi.org/10.1108/jocm-03-2026-0223", "publication_date": "2026-12-18", "authors": ["Ester Conings Vanvik", "Audra R. Diers-Lawson"], "institutions": ["Høyskolen Kristiania"], "type": "article", "topics": ["Organizational Change and Leadership", "Management and Organizational Studies", "Public Relations and Crisis Communication"]}
-Metadata: {"source": "NVA", "id": "01a295557ea2-d548ee1e-2e2d-46bb-96d4-c629dfe9ddcb", "doi": "10.1108/jocm-03-2026-0223", "url": "https://api.nva.unit.no/publication/01a295557ea2-d548ee1e-2e2d-46bb-96d4-c629dfe9ddcb", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-20T21:22:17.889452061Z", "modified": "2026-12-20T21:27:19.657438764Z", "authors": ["Ester Conings Vanvik", "Audra Diers-Lawson"], "institutions": [{"nb": "Lunds universitet", "en": "Lund University"}, {"nb": "Institutt for kommunikasjon", "en": "Department of Communication"}, {"nb": "Institutt for kommunikasjon", "en": "Department of Communication"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Purpose This article introduces the communicative alignment and legitimacy model (CALM), a theoretical framework reconceptualizing organizational change as a layered communicative process. Building on three traditions in organizational change research – processual organizational change, constitutive communication and strategic communication scholarship – while also extending Lewis's stakeholder communication model of change (SCMC), the paper develops CALM as a layered explanatory architecture that clarifies how communicative processes generate, sustain, deteriorate and repair legitimacy, stakeholder alignment and shared meaning throughout organizational transformation. 
-
-Design/methodology/approach The article adopts a theory-building approach grounded in strategic communication and organizational change scholarship. Drawing on conceptual literature and empirically grounded insights from sustainability transition contexts, the paper develops CALM as a layered explanatory architecture that organizes established communicative mechanisms according to their distinct functions in organizational transformation. 
-
-Findings CALM conceptualizes change communication across three interrelated layers: (1) foundational communicative processes (legitimacy, sensemaking/sensegiving, communication and co-creation); (2) relational outcomes (alignment, change narratives, dialog and shared purpose); and (3) strategic communicative mechanisms (institutional efficacy, co-orientation, framing the change and framing the organization). Together, these layers aim to better explain how legitimacy, stakeholder alignment, shared meaning and organizational narratives emerge, evolve, deteriorate and are repaired through ongoing communication. Beyond organizing communicative constructs, CALM provides an explanatory and diagnostic framework for understanding organizational transformation and identifying where communicative conditions begin to break down. 
-
-Research limitations/implications As a conceptual and idealized model, CALM does not specify temporal sequencing and requires empirical testing across diverse organizational contexts. Future research is encouraged to examine how CALM's processes interact over time and under varying conditions of power, culture and stakeholder complexity. Practical implications CALM offers practitioners a diagnostic and design-oriented framework for change communication, shifting attention from message dissemination to relational conditions such as legitimacy, dialog and shared purpose. It supports more participatory, transparent and stakeholder-centered change leadership. 
-
-Originality/value The article advances strategic communication and organizational change theory by organizing established communicative mechanisms into a layered explanatory architecture that explains how legitimacy, stakeholder alignment, shared meaning and organizational narratives develop throughout organizational transformation. In doing so, CALM provides an explanatory framework for theory, a diagnostic framework for practice and a conceptual foundation for future predictive research.
-
 ## Wohnen und Wohnräume. Zur Darstellung von Zeitgeschichte in deutschsprachiger Gegenwartsliteratur
 Historikk-ID: 19072
 Kategori: B – Ny NVA-registrering
@@ -2000,6 +2046,18 @@ Metadata: {"source": "NVA", "id": "01a134b8604a-fd7857ab-b45b-4ed6-96be-48121aaf
 Metadata: {"source": "NVA", "id": "01a29d8d522b-dfbb07a1-5c07-4227-8987-e4ace5e5374a", "doi": "https://www.iudicium.de/katalog/86205-771.htm", "url": "https://api.nva.unit.no/publication/01a29d8d522b-dfbb07a1-5c07-4227-8987-e4ace5e5374a", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-22T11:40:14.251424636Z", "modified": "2026-12-22T11:44:47.856104437Z", "authors": ["Elin Nesje Vestli"], "institutions": [{"nb": "Institutt for språk, litteratur og kultur", "en": "Department of Languages, Literature and Culture"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## Multi-criteria evaluation of explainable AI in health research: application to pain and psychological distress in young adults
+Historikk-ID: 19319
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Martin Gorosito, Anis Yazidi, Bjørnar Berg, Britt Elin Øiestad, Børge Sivertsen, Kåre Rønn Richardsen, Margreth Grotle, Hårek Haugerud
+
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252909971", "doi": "10.1186/s12911-026-03996-y", "url": "https://doi.org/10.1186/s12911-026-03996-y", "publication_date": "2026-12-18", "authors": ["Martin A Gorosito", "Anis Yazidi", "Bjørnar Berg", "Britt Elin Øiestad", "Børge Sivertsen", "Kåre Rønn Richardsen", "Margreth Grotle", "Hårek Haugerud"], "institutions": ["Fonna Hospital Trust", "Norwegian Institute of Public Health", "Oslo University Hospital", "OsloMet – Oslo Metropolitan University", "University of Oslo", "University of South-Eastern Norway"], "type": "article", "topics": ["Explainable Artificial Intelligence (XAI)", "Artificial Intelligence in Healthcare", "Machine Learning in Healthcare"]}
+Metadata: {"source": "NVA", "id": "01a2a675afac-e37833e0-c4f7-44ab-91fa-aa395fdac1d5", "doi": "10.1186/s12911-026-03996-y", "url": "https://api.nva.unit.no/publication/01a2a675afac-e37833e0-c4f7-44ab-91fa-aa395fdac1d5", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-24T05:11:00.268968418Z", "modified": "2026-12-24T05:17:11.041770866Z", "authors": ["Martin Gorosito", "Anis Yazidi", "Bjørnar Berg", "Britt Elin Øiestad", "Børge Sivertsen", "Kåre Rønn Richardsen", "Margreth Grotle", "Hårek Haugerud"], "institutions": [{"nb": "Institutt for informasjonsteknologi", "en": "Department of Computer Science"}, {"nb": "Simula", "en": "Simula"}, {"nb": "Avdeling for plastikk og rekonstruktiv kirurgi", "en": "Department of Plastic and Reconstructive Surgery"}, {"nb": "Institutt for informasjonsteknologi", "en": "Department of Computer Science"}, {"nb": "Vitenskapelige beregninger og maskinlæring", "en": "Scientific Computing and Machine Learning"}, {"nb": "Fakultet for helsevitenskap", "en": "Faculty of Health Sciences"}, {"nb": "Masterspesialiseringer", "en": "Postgraduate Studies"}, {"nb": "Avdeling for helsefremmende arbeid", "en": "Health Promotion"}, {"nb": "Forsknings- og innovasjonsavdelingen", "en": "Department of Research and Innovation"}, {"nb": "Fakultet for helse- og sosialvitenskap", "en": "Faculty of Health and Social Sciences"}, {"nb": "Masterspesialiseringer", "en": "Postgraduate Studies"}, {"nb": "Institutt for informasjonsteknologi", "en": "Department of Computer Science"}, {"nb": "Software engineering", "en": "Software Engineering"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Abstract Background Ensuring transparency and trustworthiness in machine learning models is essential in research. However, explanation quality remains difficult to assess due to the lack of standard evaluation practices. This study applies a unified, multi-criteria framework to systematically evaluate explanation quality across intrinsically interpretable and post-hoc explainability methods. Methods Using data from the Norwegian Students’ Health and Well-being Survey (SHoT2018; n  = 34,469), three binary classification datasets were constructed representing chronic pain, psychological distress, and their co-occurrence against a healthy group. Four explainability methods were evaluated: Logistic Regression, Tsetlin Machines, and the post-hoc explainers SHAP and LIME applied to a CatBoost classifier. Explanation quality was assessed globally using four properties—Correctness, Continuity, Consistency, and Coherence—and locally for SHAP and LIME. Results Predictive performance was similar across models, yet explanation quality varied substantially. SHAP demonstrated the strongest global Correctness, while Logistic Regression provided the most stable and reproducible explanations, particularly in Consistency. SHAP and LIME exhibited reduced stability in local explanations. Tsetlin Machines underperformed with feature-importance-based evaluation but may provide additional interpretability strengths not captured by these metrics. Higher explanation quality correlated with improved model discrimination. Conclusion Explanation quality varied substantially across XAI methods despite comparable predictive accuracy, highlighting the need for structured, multi-dimensional evaluation. The framework was generalisable across models but limited by its reliance on feature importance and a single survey-based dataset. No method was universally optimal; however, they provided complementary strengths. Combining multiple XAI approaches can enhance the reliability and trustworthiness of model interpretation in health research. Although demonstrated in a health survey setting, the framework is broadly applicable, and future work should integrate human-grounded evaluation to ensure explanations are meaningful for end-users. Clinical trial number Not applicable.
 
 ## Likeverdig partnerskap mellom lærerutdanningsbarnehager og barnehagelærerutdanningen, hva innebærer det?
 Historikk-ID: 19323
@@ -2024,138 +2082,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252931442", "doi"
 Metadata: {"source": "NVA", "id": "01a29d3325ef-cb3a65bd-01c3-4887-8c0a-2a62896ebb9c", "doi": "10.18261/nsf.16.3.7", "url": "https://api.nva.unit.no/publication/01a29d3325ef-cb3a65bd-01c3-4887-8c0a-2a62896ebb9c", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-22T10:01:44.687307135Z", "modified": "2026-12-22T10:04:44.213783210Z", "authors": ["Daniel Langerud", "Margareth Kristoffersen"], "institutions": [{"nb": "Gjesdal kommune"}, {"nb": "Avdeling for omsorg og etikk", "en": "Department of Caring and Ethics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Bakgrunn: Sykepleiere som utøver sykepleie i psykisk helsevern, skal også ivareta seg selv. Det trengs utvidet kunnskap om deres praktisering av selvivaretakelse. Hensikt: Studiens hensikt var å beskrive erfarne sykepleieres praktisering av selvivaretakelse i psykisk helsevern. Metode: En kvalitativ forskningsdesign ble benyttet. Det var seks deltakere, alle erfarne sykepleiere ansatt i psykiatriske døgnavdelinger. Individuelle intervjuer ble gjennomført, og datamaterialet er analysert i en innholdsanalyseprosess. COREQ sjekkliste ble brukt. Resultater: Fire tema ble formulert: 1) Drar fordel av sine livshendelser, 2) drar fordel av oppmerksomhet rettet mot seg selv, 3) drar fordel av sitt kollegafellesskap, og 4) drar fordel av sin humor. Konklusjon: Selvmedfølelse synes å ligge til grunn for erfarne sykepleieres selvivaretakelse, noe som innebærer å inngå i en felles menneskelig sammenheng, ha et oppmerksomt nærvær overfor seg selv og vise vennlighet overfor seg selv. Dette gir fordeler som muliggjør for erfarne sykepleiere å fortsette i psykisk helsevern.
-
-## Uncertainty in geological mapping: a rock identification confusion matrix for a bedrock mapping project in Trøndelag, Norway
-Historikk-ID: 19364
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Anna Katharina Ksienzyk, Jalil Asadi, Bernard Bingen, Terje Bjerkgården, Morgan Ganerød, Deta Gasser, Tor Grenne, Ida Hilde Gunleiksrud, Johannes Jakob, Gurli Birgitte Meyer, Hanne-Kristin Paulsen, Anne K. Svendby, Alena Bleicher, Hendrik Paasche
-
-Metadata: {"source": "NVA", "id": "01a292b3b795-b4e2a084-7aa7-4a19-8865-e880ed6e950d", "doi": "10.17850/njg106-2-3", "url": "https://api.nva.unit.no/publication/01a292b3b795-b4e2a084-7aa7-4a19-8865-e880ed6e950d", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-20T09:06:21.205296547Z", "modified": "2026-12-21T07:50:15.391218355Z", "authors": ["Anna Katharina Ksienzyk", "Jalil Asadi", "Bernard Bingen", "Terje Bjerkgården", "Morgan Ganerød", "Deta Gasser", "Tor Grenne", "Ida Hilde Gunleiksrud", "Johannes Jakob", "Gurli Birgitte Meyer", "Hanne-Kristin Paulsen", "Anne K. Svendby", "Alena Bleicher", "Hendrik Paasche"], "institutions": [{"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Helmholtz - Zentrum für Umweltforschung - UFZ", "en": "Helmholtz Centre for Environmental Research - UFZ"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Mineralressurser", "en": "Mineral Resources"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Inst. for bygg-, miljø- og naturvitskap"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Hochschule Harz - Hochschule für angewandte Wissenschaften", "en": "Harz University of Applied Sciences"}, {"nb": "Helmholtz - Zentrum für Umweltforschung - UFZ", "en": "Helmholtz Centre for Environmental Research - UFZ"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Late Ordovician trace fossils from Gauldalen, Central Norwegian Caledonides: Ichnofacies and depositional environment
-Historikk-ID: 19365
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Morten Smelror, Reidulv Bøe, Deta Gasser, Tor Grenne
-
-Metadata: {"source": "NVA", "id": "01a292b0986b-405be5cf-17e1-42ca-abe3-d6ca66d6a62f", "doi": "10.17850/njg106-3-2", "url": "https://api.nva.unit.no/publication/01a292b0986b-405be5cf-17e1-42ca-abe3-d6ca66d6a62f", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "5"}, "created": "2026-12-20T09:02:56.618876651Z", "modified": "2026-12-21T07:54:28.928626401Z", "authors": ["Morten Smelror", "Reidulv Bøe", "Deta Gasser", "Tor Grenne"], "institutions": [{"nb": "Kommunikasjon og samfunnskontakt", "en": "Communication and Public Relations"}, {"nb": "Maringeologi", "en": "Marine Geology"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Inst. for bygg-, miljø- og naturvitskap"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Transtextuality and Cultural Translation
-Historikk-ID: 19366
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Daniele Miano
-
-Metadata: {"source": "NVA", "id": "01a292ae6e54-ec34125b-43ba-4e01-b626-098690ac3dbf", "doi": "10.1515/9783112266939-006", "url": "https://api.nva.unit.no/publication/01a292ae6e54-ec34125b-43ba-4e01-b626-098690ac3dbf", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T09:00:34.771801927Z", "modified": "2026-12-20T09:06:28.336310894Z", "authors": ["Daniele Miano"], "institutions": [{"nb": "Historie", "en": "Historie"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Filologia nazionale e genesi della teoria letteraria: Aleksandr Veselovskij e Oleksandr Potebnja in dialogo
-Historikk-ID: 19367
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Boris Maslov
-
-Metadata: {"source": "NVA", "id": "01a292a811bd-7a8fbd66-e284-436f-8e33-6294339fe849", "url": "https://api.nva.unit.no/publication/01a292a811bd-7a8fbd66-e284-436f-8e33-6294339fe849", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T08:53:37.850635107Z", "modified": "2026-12-20T08:57:32.791651356Z", "authors": ["Boris Maslov"], "institutions": [{"nb": "Gresk og latin", "en": "Classics"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Late Ordovician to Silurian volcano-sedimentary evolution of the western Trondheim Nappe Complex: Continental arc-related basin infills and inversions along the Laurentian margin
-Historikk-ID: 19368
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Deta Gasser, Tor Grenne, Fernando Corfu, Lars Eivind Augland, Jasmin Schönenberger, Trond Slagstad, Anne Kathrine Svendby
-
-Metadata: {"source": "NVA", "id": "01a292a487f2-28c11d1d-fd09-4466-a027-a640858f47c9", "doi": "10.17850/njg106-2-2", "url": "https://api.nva.unit.no/publication/01a292a487f2-28c11d1d-fd09-4466-a027-a640858f47c9", "publication_date": {"month": "5", "year": "2026", "type": "PublicationDate", "day": "27"}, "created": "2026-12-20T08:49:45.970184276Z", "modified": "2026-12-21T07:56:28.282031632Z", "authors": ["Deta Gasser", "Tor Grenne", "Fernando Corfu", "Lars Eivind Augland", "Jasmin Schönenberger", "Trond Slagstad", "Anne Kathrine Svendby"], "institutions": [{"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Inst. for bygg-, miljø- og naturvitskap"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Institutt for geofag", "en": "Department of Geosciences"}, {"nb": "Jordskorpens prosesser", "en": "Crustal Processes"}, {"nb": "NGU-Lab", "en": "NGU Laboratory"}, {"nb": "Mineralressurser", "en": "Mineral Resources"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Co-Designing a Scoliosis Self-Management Mobile App with Adolescents and Parents: A Theory-Informed Qualitative Study (Preprint)
-Historikk-ID: 19370
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Kamila Sykorova, Anna Mathew, Nenad Pavel, Parisa Gazerani, Mette Fløystad Kvammen, Nataniel Wlosek, Way Kiat Bong, Trust Saidi, Marianne Bakke Johnsen, Hong-Gu He, Minna Pikkarainen
-
-Metadata: {"source": "NVA", "id": "01a292967c13-b15be2c6-826b-40c6-93ad-f3715b0e5d14", "doi": "10.2196/95698", "url": "https://api.nva.unit.no/publication/01a292967c13-b15be2c6-826b-40c6-93ad-f3715b0e5d14", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T08:34:25.427347183Z", "modified": "2026-12-20T08:45:29.301825300Z", "authors": ["Kamila Sykorova", "Anna Mathew", "Nenad Pavel", "Parisa Gazerani", "Mette Fløystad Kvammen", "Nataniel Wlosek", "Way Kiat Bong", "Trust Saidi", "Marianne Bakke Johnsen", "Hong-Gu He", "Minna Pikkarainen"], "institutions": [{"nb": "Institutt for rehabiliteringsvitenskap og helseteknologi", "en": "Department of Rehabilitation Science and Health Technology"}, {"nb": "Institutt for rehabiliteringsvitenskap og helseteknologi", "en": "Department of Rehabilitation Science and Health Technology"}, {"nb": "Institutt for produktdesign", "en": "Department of Product Design"}, {"nb": "Institutt for naturvitenskapelige helsefag", "en": "Department of Life Sciences and Health"}, {"nb": "Institutt for sosiologi og sosialt arbeid", "en": "Department of Sociology and Social Work"}, {"nb": "Timelønnede HV", "en": "Part-time lecturer/employees HV"}, {"nb": "Institutt for informasjonsteknologi", "en": "Department of Computer Science"}, {"nb": "Institutt for produktdesign", "en": "Department of Product Design"}, {"nb": "Fysioterapi", "en": "Physiotherapy"}, {"nb": "Avdeling for fysikalsk medisin og rehabilitering", "en": "Department of Physical Medicine and Rehabilitation"}, {"nb": "National University of Singapore"}, {"nb": "Institutt for rehabiliteringsvitenskap og helseteknologi", "en": "Department of Rehabilitation Science and Health Technology"}, {"nb": "Institutt for produktdesign", "en": "Department of Product Design"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Aleksandr Veselovskij nelle scienze umane dell’epoca moderna e contemporanea
-Historikk-ID: 19371
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Christiano Diddi, Mario Capaldo
-
-Metadata: {"source": "NVA", "id": "01a292868091-cb51d711-6f89-41c5-89e4-1fd1f693c7f8", "url": "https://api.nva.unit.no/publication/01a292868091-cb51d711-6f89-41c5-89e4-1fd1f693c7f8", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T08:16:57.997486030Z", "modified": "2026-12-20T08:53:28.495568928Z", "authors": ["Christiano Diddi", "Mario Capaldo"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Theories of Poetic Form
-Historikk-ID: 19372
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Boris Maslov
-
-Metadata: {"source": "NVA", "id": "01a2928259b7-78b82b63-f06b-4d0c-849b-ecfe62239085", "url": "https://api.nva.unit.no/publication/01a2928259b7-78b82b63-f06b-4d0c-849b-ecfe62239085", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T08:12:25.898103355Z", "modified": "2026-12-20T08:14:42.480725009Z", "authors": ["Boris Maslov"], "institutions": [{"nb": "Gresk og latin", "en": "Classics"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## The Oxford Handbook of Russian Poetry
-Historikk-ID: 19373
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Catherine A. Ciepiela, Luba Golburt, Stephanie Sandler 
-
-Metadata: {"source": "NVA", "id": "01a2926e2fe0-65771408-1e71-443a-89dd-39b69659ecf0", "doi": "https://academic.oup.com/edited-volume/63226", "url": "https://api.nva.unit.no/publication/01a2926e2fe0-65771408-1e71-443a-89dd-39b69659ecf0", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T07:50:24.466975528Z", "modified": "2026-12-20T08:12:14.757525100Z", "authors": ["Catherine A. Ciepiela", "Luba Golburt", "Stephanie Sandler "], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## One step beyond melic meter: choriambs and the semantics of rhythm in Isthmian 8
-Historikk-ID: 19375
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Boris Maslov
-
-Metadata: {"source": "NVA", "id": "01a2924abee4-feada36b-ea5b-455a-8b5b-4d846d11450e", "url": "https://api.nva.unit.no/publication/01a2924abee4-feada36b-ea5b-455a-8b5b-4d846d11450e", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T07:11:41.795661166Z", "modified": "2026-12-20T07:38:10.236194268Z", "authors": ["Boris Maslov"], "institutions": [{"nb": "Gresk og latin", "en": "Classics"}], "type": "AcademicChapter", "status": "PUBLISHED", "links": ["https://patroneditore.com/capitoli/209/one-step-beyond-melic-meter-choriambs-and-the-semantics-of-rhythm-in-isthmian-8"], "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## ‘Lighting up with Blazing Songs’. The Imagery of Sound and the Sound of Imagery in Pindar
-Historikk-ID: 19377
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Buè Francesco, Fanfani Giovanni
-
-Metadata: {"source": "NVA", "id": "01a2923f4aa2-adaf2c14-b0ef-4863-acbe-30339320981a", "doi": "https://patroneditore.com/volumi/9788855584807/lsquo-lighting-up-with-blazing-songs-rsquo-the-imagery-of-sound-and-the-sound-of-imagery-in-pindar", "url": "https://api.nva.unit.no/publication/01a2923f4aa2-adaf2c14-b0ef-4863-acbe-30339320981a", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T06:59:11.137858338Z", "modified": "2026-12-20T07:31:38.940519917Z", "authors": ["Buè Francesco", "Fanfani Giovanni"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Billedforbud og inkarnasjon i "Elementene i antisemittismen" i Opplysningens dialektikk
-Historikk-ID: 19378
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Ali Jones Alkazemi
-
-Metadata: {"source": "NVA", "id": "01a29212f255-13bb3b7b-4636-4744-85ce-d0f1e49faa9c", "url": "https://api.nva.unit.no/publication/01a29212f255-13bb3b7b-4636-4744-85ce-d0f1e49faa9c", "publication_date": {"year": "2027", "type": "PublicationDate"}, "created": "2026-12-20T06:10:44.925819498Z", "modified": "2026-12-20T06:14:18.746026874Z", "authors": ["Ali Jones Alkazemi"], "institutions": [{"nb": "Fagseksjonen", "en": "Fagseksjonen"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
 
 ## There needs to be someone there to pull the strings and make things work —a qualitative study of Municipal healthcare leaders’ strategic perspectives on tech champions’ role in technology implementation | BMC Health Services Research | Springer Nature Link
 Historikk-ID: 19495
@@ -2704,7 +2630,7 @@ Nøkkelordscore: 0
 Type: AcademicArticle
 Forfattere: T M Tanmoy, Sudath C. Siriwardane , S A Ahmad, F Paulsen
 
-Metadata: {"source": "NVA", "id": "01a2978e84cf-1808c120-bbeb-4cf1-bdef-7d679fba8fc9", "doi": "10.1088/1742-6596/3355/1/012013", "url": "https://api.nva.unit.no/publication/01a2978e84cf-1808c120-bbeb-4cf1-bdef-7d679fba8fc9", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:43:49.455680763Z", "modified": "2026-12-21T07:53:15.796818338Z", "authors": ["T M Tanmoy", "Sudath C. Siriwardane ", "S A Ahmad", "F Paulsen"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Diverse norske bedrifter og organisasjoner"}, {"nb": "Diverse norske bedrifter og organisasjoner"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2978e84cf-1808c120-bbeb-4cf1-bdef-7d679fba8fc9", "doi": "10.1088/1742-6596/3355/1/012013", "url": "https://api.nva.unit.no/publication/01a2978e84cf-1808c120-bbeb-4cf1-bdef-7d679fba8fc9", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:43:49.455680763Z", "modified": "2026-12-23T12:36:13.995115142Z", "authors": ["T M Tanmoy", "Sudath C. Siriwardane ", "S A Ahmad", "F Paulsen"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Diverse norske bedrifter og organisasjoner"}, {"nb": "Diverse norske bedrifter og organisasjoner"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Abstract This study evaluates the structural feasibility of a 25 m pedestrian truss bridge constructed primarily from pultruded glass fibre-reinforced polymer (GFRP) profiles. A finite element model was developed in ANSYS Mechanical APDL using BEAM188 elements for structural members and SHELL181 elements for the deck. Material stiffness was defined using test-supported properties, while support restraints and design load combinations were considered in accordance with relevant Eurocode and EUROCOMP guidance. Ultimate and serviceability limit states were assessed through stress, deflection, member buckling and modal analyses; critical bolted connections were separately investigated using IDEA StatiCa software. The maximum equivalent stress was 39.98 MPa, and the maximum serviceability deflection was 7.9 mm, below the adopted 125 mm limit. Additional end bracing and restraint increased the first natural frequency from 3.96 to 7.88 Hz, highlighting the importance of stiffness and support conditions in lightweight bridge design. The analysis indicates that serviceability and dynamic behaviour, rather than nominal strength, primarily governed iterative design refinement. Member-level stability and numerical connection checks were satisfactory within the adopted assumptions. The findings demonstrate preliminary structural feasibility, rather than complete design validation. Further assessment of anisotropic failure, pedestrian-induced accelerations, local and distortional buckling, creep and environmental degradation is required before practical implementation.
 
@@ -2751,72 +2677,6 @@ Forfattere: Carl Oscar Høimark Meyer-Johansen, J R Bell, N Daniotti, Jónas Þ�
 Metadata: {"source": "NVA", "id": "01a2975ce8d0-f4bd6f24-166a-4572-90c8-6f62d4e206a6", "doi": "10.1088/1742-6596/3355/1/012004", "url": "https://api.nva.unit.no/publication/01a2975ce8d0-f4bd6f24-166a-4572-90c8-6f62d4e206a6", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T06:49:38.256150555Z", "modified": "2026-12-21T06:53:41.664005660Z", "authors": ["Carl Oscar Høimark Meyer-Johansen", "J R Bell", "N Daniotti", "Jónas Þór Snæbjörnsson", "J B Jakobsen"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Háskólinn í Reykjavík", "en": "Reykjavik University"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Abstract The present work examines flow interaction with a streamlined bridge-girder model in a short open-section wind-tunnel facility, specifically the side-wind module of the DLR Tunnel Simulation Facility Göttingen, selected for its ability to reproduce the effects of flow on vehicles crossing the bridge in strong winds. A 1:15 sectional model of the Lysefjord Bridge, equipped with 21 surface-pressure taps, was investigated in three configurations at varying flow-incidence angles. Since the model and jet are fixed, the mean inflow angle is imposed using adjustable flaps, and the resulting effective angle of attack is deduced from the data from a traversing five-hole probe. Sectional forces, approximated by integrating the measured surface pressures, are compared with closed-section force-balance data and a full-scale monitoring record. The windward-face pressures approximately match the full-scale distribution. Re-integrating the model pressures over the twelve-tap subset that mirrors the full-scale array roughly halves the lift and moment offsets from the full-scale values, whereas the drag stays well below the closed-section reference and lift and moment vary little with incidence. The open-jet facility can therefore reproduce the windward flow and loading needed for the moving-vehicle study, but has limitations for determining girder force coefficients.
-
-## From Materials to Buildings: A Critical Assessment of Polymer Dispersed Liquid Crystal (PDLC) Films and Smart Glazings
-Historikk-ID: 19677
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Tao Gao, Lotta Berntsen, Isabel Tobhunme Borgos, Bjørn Petter Jelle, Tom Jacobus Franciscus Maria Melkert, Erling Kvavik
-
-Metadata: {"source": "NVA", "id": "01a2959f7a24-d56b1fda-1cb3-4349-8705-96cdb99d1ac0", "url": "https://api.nva.unit.no/publication/01a2959f7a24-d56b1fda-1cb3-4349-8705-96cdb99d1ac0", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T22:43:06.400895295Z", "modified": "2026-12-20T22:59:26.524910563Z", "authors": ["Tao Gao", "Lotta Berntsen", "Isabel Tobhunme Borgos", "Bjørn Petter Jelle", "Tom Jacobus Franciscus Maria Melkert", "Erling Kvavik"], "institutions": [{"nb": "Institutt for bygg- og miljøteknikk", "en": "Department of Civil and Environmental Engineering"}, {"nb": "Institutt for bygg- og miljøteknikk", "en": "Department of Civil and Environmental Engineering"}, {"nb": "Institutt for bygg- og miljøteknikk", "en": "Department of Civil and Environmental Engineering"}, {"nb": "Institutt for bygg- og miljøteknikk", "en": "Department of Civil and Environmental Engineering"}, {"nb": "Institutt for bygg- og miljøteknikk", "en": "Department of Civil and Environmental Engineering"}, {"nb": "Institutt for bygg- og miljøteknikk", "en": "Department of Civil and Environmental Engineering"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Avisene fangar blikket
-Historikk-ID: 19679
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: NonFictionMonograph
-Forfattere: Astrid Gynnild
-
-Metadata: {"source": "NVA", "id": "01a295358844-806f6d4e-a219-4cbc-b9c3-2be782a2f974", "url": "https://api.nva.unit.no/publication/01a295358844-806f6d4e-a219-4cbc-b9c3-2be782a2f974", "publication_date": {"year": "1990", "type": "PublicationDate"}, "created": "2026-12-20T20:47:23.204204585Z", "modified": "2026-12-20T21:34:14.288642780Z", "authors": ["Astrid Gynnild"], "institutions": [{"nb": "Institutt for informasjons- og medievitenskap", "en": "Department of Information Science and Media Studies"}], "type": "NonFictionMonograph", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Riktig treslag på riktig sted: Nye kart kan gi bedre støtte til treslagsvalget
-Historikk-ID: 19680
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Kjersti Holt Hanssen, Stephanie Eisner, Paul McLean, Rasmus Astrup
-
-Metadata: {"source": "NVA", "id": "01a29534db5f-7bc44af2-eb13-47ef-a31e-07eabe65b6f5", "url": "https://api.nva.unit.no/publication/01a29534db5f-7bc44af2-eb13-47ef-a31e-07eabe65b6f5", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "10"}, "created": "2026-12-20T20:46:38.939341382Z", "modified": "2026-12-20T20:55:09.128946292Z", "authors": ["Kjersti Holt Hanssen", "Stephanie Eisner", "Paul McLean", "Rasmus Astrup"], "institutions": [{"nb": "Divisjon for skog og utmark", "en": "Division of Forest and Forest Resources"}, {"nb": "Divisjon for skog og utmark", "en": "Division of Forest and Forest Resources"}, {"nb": "Divisjon for skog og utmark", "en": "Division of Forest and Forest Resources"}, {"nb": "Divisjon for skog og utmark", "en": "Division of Forest and Forest Resources"}, {"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Julian of Norwich Reads Birgitta of Sweden
-Historikk-ID: 19682
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Laura Saetveit Miles
-
-Metadata: {"source": "NVA", "id": "01a2946967c1-6a6648ec-8a08-4f73-bbd4-4b40db02c10e", "doi": "https://scholarworks.wmich.edu/mff/vol61/iss3/6/", "url": "https://api.nva.unit.no/publication/01a2946967c1-6a6648ec-8a08-4f73-bbd4-4b40db02c10e", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-20T17:04:25.534225402Z", "modified": "2026-12-21T08:03:13.880246022Z", "authors": ["Laura Saetveit Miles"], "institutions": [{"nb": "Institutt for fremmedspråk", "en": "Department of Foreign Languages"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This essay examines the potential influence of visionary Birgitta of Sweden (ca. 1303–1373) on Julian of Norwich (ca. 1342–after ca. 1416). Birgitta’s Revelaciones, a monumental collection of over 700 visions, likely reached Julian through Norwich’s vibrant religious net- works, providing a rare model of sustained female authorship. I argue that Birgitta’s work inspired Julian’s long-term commitment to writing and may have encouraged her transition from apologetic self-repre- sentation in her early texts to the confident, sophisticated theological voice of her later works. While Julian does not overtly cite sources, Bir- gitta’s example appears to have shaped her determination to write as a woman, despite prevailing gender biases. By highlighting their shared contributions to female authorship, I call for a feminist re-thinking of medieval literary history, recognizing Birgitta’s role in paving the way for Julian’s groundbreaking theological work.
-
-## When AI-Assisted Work Looks Ready
-Historikk-ID: 19688
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Peyman Teymoori
-
-Metadata: {"source": "NVA", "id": "01a29398e490-c91e460b-5109-4a1b-afe5-da800b0f31fe", "url": "https://api.nva.unit.no/publication/01a29398e490-c91e460b-5109-4a1b-afe5-da800b0f31fe", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-20T13:16:40.460757697Z", "modified": "2026-12-20T13:21:04.473413010Z", "authors": ["Peyman Teymoori"], "institutions": [{"nb": "Institutt for industriell økonomi, strategi og statsvitenskap", "en": "Department of Business, Strategy and Political Sciences"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Computing study programmes ask students to verify work produced with generative AI, yet the assignment often tells them when to check and what to look for. In professional practice, that decision may fall to the student. A dashboard can pass every technical test while counting recent buyers when the client needs to plan staffing for customers with current contracts. This conceptual paper extends Cognitive Apprenticeship 2.0, an approach to teaching students to verify AI output, coordinate tools, and make their work visible. Students raise an issue when they begin an inquiry unprompted and identify something that could change how the work is used. They route it by finding evidence that can settle the question or taking an unresolved choice to the person entitled to decide. A course exercise used in teaching, an invented thesis meeting, and an anonymous survey answered by ten working students illustrate what a completed assignment, a meeting note, or a self-report can reveal about those judgments. The framework predicts that fading reminders will help students initiate checks, and that different pairings of the same cases will affect what they learn. Comparing consequences should help students judge when a clue matters. Comparing sources should help them choose where to take the question. A proposed teaching study would test whether combining fading reminders with comparisons by consequence helps students raise more consequential issues on unfamiliar tasks than either practice alone, within a prespecified limit on needless delays. A longitudinal study would test whether separate scores for raising and routing predict later performance better than a combined score.
-
-## Global mortality associated with 101 pathogens, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023
-Historikk-ID: 19692
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Lucien R Swetschinski, Tomislav Mestrovic, Chieh Han, Daniel T Araki, Kevin S Ikuta, Rebecca L Hsu, Eve E Wool, Nicole Davis Weaver, Anna Gershberg Hayoon, Authia Gray, Vincent Mougin, null Abdullah, Hasan Aalruz, Adane Adugna Abate, Nasir Abbas, Madineh Abbasi, Mitra Abbasifard, Hedayat Abbastabar, Samar Abd ElHafeez, Atef Abdelkader, Michael Abdelmasseh, Nadin M I Abdel Razeq, Sherief Abd-Elsalam, Rasha Abdelsalam Elshenawy, Siddig Ibrahim Abdelwahab, Ali Abdolizadeh, Meriem Abdoun, Arman Abdous, Rizwan Suliankatchi Abdulkader, Auwal Abdullahi, Abisola Esther Abdulmalik, Rezheen Fatah Abdulrahman, Armita Abedi, Asrat Agalu Abejew, Syed Hani Abidi, Olifan Zewdie Abil, Olumide Abiodun, Richard Gyan Aboagye, Hassan Abolhassani, Abdullahi Tunde Aborode, Nagah M Abourashed, Dariush Abtahi, Aminu Kende Abubakar, Nermeen Abu-Elala, Rana Kamal Abu-Farha, Sawsan Abuhammad, Ahmad Y Abuhelwa, Hana J Abukhadijah, Salahdein Aburuz, Anirudh Balakrishna Acharya, Swetha Acharya, Lisa C Adams, Isaac Yeboah Addo, David Adedia, Kamoru Ademola Adedokun, Oyelola A Adegboye, Victor Adekanmbi, Olumide Thomas Adeleke, Makinde Adebayo Adeniyi, Miracle Ayomikun Adesina, Charles Oluwaseun Adetunji, Juliana Bunmi Adetunji, Ripon Kumar Adhikary, Atman Adiba, Mohd Adnan, Qorinah Estiningtyas Sakilah Adnani, Ebenezer Afrifa-Yamoah, Muhammad Sohail Afzal, Gizachew Beykaso Agafari, Mary Dada Agoi, Williams Agyemang-Duah, Tauseef Ahmad, Sajjad Ahmad, Muayyad M Ahmad, Aqeel Ahmad, Suhaib Ahmad, Meqdad Saleh Ahmed, Jivan Qasim Ahmed, Gasha Salih Ahmed, Oluwasefunmi Akeju, Muhammad Nadeem Akhtar, Karolina Akinosoglou, Mousa Ali Al-Abbadi, Walid Q Alali, Mohammad Khursheed Alam, Rabail Alam, Fahad Mashhour Alanezi, Turki M Alanzi, Abdullah M Alarifi, Fahmi Y Al-Ashwal, Salah Al Awaidy, Mohammed Albashtawy, Mohammad T AlBataineh, Shereen M Aleidi, Ali M Alfalki, Fahad D Algahtani, Abdelazeem M Algammal, Mohammed Ridha Algethami, Nma Bida Alhaji, Syed Mahfuz Al Hasan, Ashraf Alhumaidi, Fahad A Alhumaydhi, Kamran Ali, Maratab Ali, Liaqat Ali, Mohammed Usman Ali, Mohammad Daud Ali, Syed Shujait Ali, Beriwan Abdulqadir Ali, Akram Al-Ibraheem, Montaha Al-Iede, Sheikh Mohammad Alif, Hamid Alinejad Rokny, Morteza Alipour, Samah W Al-Jabi, Syed Mohamed Aljunid, Sameer Abdulmalik Alkubati, Kasim Allel, Mohammed Z Allouh, Wesam Taher Almagharbeh, Sabah Al-Marwani, Joseph Uy Almazan, Hesham M Al-Mekhlafi, Amr Almobayed, Mohmmad Minwer Alnaeem, Hasan Yaser Alniss, Saleh A Alqahtani, Ahmad Rajeh Al-Qudimat, Rajaa M Al-Raddadi, Intima Alrimawi, Mohammed A Alsabri, Najim Z Alshahrani, Zaid Altaany, Jaffar A Al-Tawfiq, Yazan Al Thaher, Malik A Althobiani, Khalid A Altirkawi, Diala Altwalbeh, Nelson Alvis-Guzman, Hany Aly, Mohammad Sharif Ibrahim Alyahya, Abdallah Alzoubi, Karem H Alzoubi, Mohammad Ahmmad Mahmoud Al Zoubi, Masoud Aman Mohammadi, Mohamed Amine Amara, Amr Amin, Kafayat Aminu, Sohrab Amiri, John Amuasi, Filippos Anagnostakis, Robert Ancuceanu, Jason R Andrews, Abhishek Anil, Abdul-Azeez Adeyemi Anjorin, Iyadunni Adesola Anuoluwa, Saeid Anvari, Razique Anwer, Anayochukwu Edward Anyasodor, Geminn Louis Carace Apostol, Jalal Arabloo, Mosab Arafat, Aleksandr Y Aravkin, Demelash Areda, Abdulfatai Aremu, Jorge Arias de la Torre, Jesu Arockiaraj, Mahwish Arooj, Anton A Artamonov, Nurila Aryntayeva, Muhammad Asaduzzaman, Syed Mohammed Basheeruddin Asdaq, Mulusew Andualem A Asemahagn, Tahira Ashraf, Mitra Ashrafi, Muhammad Shahzad Aslam, Gizew Dessie Asres, Batyrbek Assembekov, Ömer Ataç, Maha Moh'd Wahbi Atout, Alok Atreya, Matteo Augello, Avinash Aujayeb, Khursheed Aurangzeb, Sana Javaid Awan, Babafela B Awosile, Yusuf Oloruntoyin Ayipo, Akm Azad, Sadat Abdulla Aziz, Khalil Azizian, Ahmed Y Azzam, Muhammad Badar, Soroush Baghdadi, Khlood K Baghlaf, Razieh Bahreini, Atif Amin Baig, Akeem Adebola Bakare, Mohamad Amin Bakhshali, Senthilkumar Balakrishnan, Mohammadreza Balooch Hasankhani, Hansi Bansal, Simachew Animen Bante, Aleksandra Barac, Hiba Jawdat Barqawi, MD Abu Bashar, Zarrin Basharat, Muhammad Irfan Bashir, Shahid Bashir, Azadeh Bashiri, Rehana Basri, Quique Bassat, Mohammad-Mahdi Bastan, Abdul-Monim Batiha, Ravi Batra, Abdulrahman S Bazaid, Neeraj Bedi, Narasimha M Beeraka, Payam Behzadi, Abdulrahman Babatunde Bello, Muhammad Bashir Bello, Olorunjuwon Omolaja Bello, Apostolos Beloukas, Samiun Nazrin Bente Kamal Tune, Paulo J G Bettencourt, Dinesh Bhandari, Ashish Bhargava, Sonu Bhaskar, Priyadarshini Bhattacharjee, Shuvarthi Bhattacharjee, Manpreet Singh Bhatti, Jasvinder Singh Bhatti, Gurjit Kaur Bhatti, Zulfiqar A Bhutta, Bijit Biswas, Mohammad Shahangir Biswas, Trupti Bodhare, Archith Boloor, Samuel Adolf Bosoka, Alejandro Botero Carvajal, Souad Bouaoud, Jefferson Antonio Buendia, Linh Phuong Bui, Danilo Buonsenso, Akeem Olayinka Busari, Yasser Bustanji, Sravana Deepthi C, Daniela Calina, Angelo Capodici, Andrea Carugno, Felix Carvalho, Carlos A Castañeda-Orjuela, Ferrán Catalá-López, Luca Cegolon, Chiranjib Chakraborty, Sandip Chakraborty, Rama Mohan Chandika, Sara Chandy, Pablo Enrique Chaparro-Narvaez, Vijay Kumar Chattu, Anis Ahmad Chaudhary, Akhilanand Chaurasia, Fentahun Alemnew Chekole, Hui Chen, Haowei Chen, Hana Chen, Patrick R Ching, William C S Cho, Bryan Chong, Deepti Chopra, Shivani Chopra, Fazle Rabbi Chowdhury, Dinh-Toi Chu, Sunghyun Chung, Eric Chung, Sanjay C J, Natalia Cruz-Martins, Lucio D'Anna, Omid Dadras, Ephrem Mebratu Dagnew, Xiaochen Dai, Pojsakorn Danpanichkul, Samuel E Danso, Latefa Ali Dardas, Aso Mohammad Darwesh, Dimash Davletov, Sindhura Deekonda, Denise Myriam Dekker, John Gameli Deku, Ivan Delgado-Enciso, Emina Dervišević, Muamer Dervišević, Vinoth Gnana Chellaiyan Devanbu, Devananda Devegowda, Amol S Dhane, Meghnath Dhimal, Sameer Dhingra, Daniel Diaz, Stefano Di Bella, Kimia Didehvar, Antonello Di Paolo, Marcello Di Pumpo, Thao Huynh Phuong Do, Mai Ngoc Do, Sushil Dohare, Klara Georgieva Dokova, Christiane Dolecek, Fariba Dorostkar, Ojas Prakashbhai Doshi, Robert Kokou Dowou, Emeka W Dumbili, Senbagam Duraisamy, Oyewole Christopher Durojaiye, Osamudiamen Ebohon, Tim Eckmanns, Abdelaziz Ed-Dra, Hisham Atan Edinur, Nattwut Ekapirat, Martin Herbas Ekat, Michael Ekholuenetale, Rabie Adel El Arab, Muhammed Elhadi, Sally Ellis, Ehab Kotb Elmahallawy, Omar Abdelsadek Abdou Elmeligy, Iman El Sayed, Maysaa El Sayed Zaki, Mohammed Elshaer, Ibrahim Elsohaby, Abdelgawad Salah Eltahawy, Simachew Getaneh Endalamew, Majid Eslami, David William Eyre, Adewale Oluwaseun Fadaka, Heidar Fadavian, Adeniyi Francis Fagbamigbe, Ayesha Fahim, Seyed Nooreddin Faraji, Mohammad Fareed, Aisha Farhana, Folorunso Oludayo Fasina, Nicholas A Feasey, Alireza Feizkhah, Ginenus Fekadu, Ulrich Membe Femoe, Pietro Ferrara, Nuno Ferreira, Kebede Feyisa, Florian Fischer, Ida Fitriana, Marco Fonzo, Masoud Foroutan, Behzad Foroutan, Karen M Forrest, Matteo Foschi, Peter Andras Gaal, Muktar A Gadanya, Márió Gajdács, Dhanraj Ganapathy, Balasankar Ganesan, Balasubramanian Ganesh, Shivaprakash Gangachannaiah, Coralith Garcia, Esteban Garcia, David Garcia-Azorin, Jacopo Garlasco, Rupesh K Gautam, Hong-Han Ge, Gebreyohannes Teklehaimanot Gebru, Christine Geffers, Beza Addis Gelaw, Getahun Belay Gella, Kalab Yigermal Gete, Keyghobad Ghadiri, Kazem Ghaffari, Arin Ghamkhar, Lobna Gharaibeh, Ramy Mohamed Ghazy, Nermin Ghith, Sama Ghoba, Konstantinos Giannakis, Artyom Urievich Gil, Syed Abdullah Gilani, Bikash Ranjan Giri, Alem Abera Girmay, Alessandro Girombelli, Amit Goel, Mahaveer Golechha, Pouya Goleij, Davide Golinelli, Melika Golmohammadi, Melita A. Gordon, Houman Goudarzi, Ayman Grada, Giovanni Guarducci, Damitha Asanga Gunawardane, Zheng Guo, Anish Kumar Gupta, Swati Gupta, Lalit Gupta, Vijai Kumar Gupta, Roberth Steven Gutiérrez-Murillo, Jose Guzman-Esquivel, Awoke Derbie Habteyohannes, Najah R Hadi, Zahra Hadian, Abdul Hafiz, Kirubel Tesfaye Hailu, Abdulsalam M Halboup, Pritam Halder, Hassen Mosa Halil, Sebastian Haller, Islam M Hamad, Nadia M Hamdy, Asif Hanif, Ashanul Haque, Harapan Harapan, Michelle Harrison, Josep Maria Haro, Eka Mishbahatul Marah Has, Ahmed I Hasaballah, Rumina Syeda Hasan, Ikramul Hasan, Andrea Haekyung Haselbeck, Mohammad Hashem Hashempur, Md Saquib Hasnain, Ammarah Hasnain, Md Imtaiyaz Hassan, Ikrama Hassan, Nageeb Hassan, Treska S Hassan, Ibrahim Nagmeldin Hassan, Simon I Hay, Mohammad Heidari, Yosra A Helmy, Majid Heydari, Kamal Hezam, David Hillus, Yuta Hiraike, Ramesh Holla, Jon Gitz Holler, Md Sabbir Hossain, Syed Billal Hossain, Mehdi Hosseinzadeh, Sorin Hostiuc, Mihaela Hostiuc, Junjie Huang, Kiavash Hushmandi, Javid Hussain, Nawfal R Hussein, Dursa Hussein, Mohamed Ibrahim Husseiny, Khalid S Ibrahim, Anel Ibrayeva, Adalia Ikiroma, Olayinka Stephen Ilesanmi, Milena D Ilic, Mohammad Tarique Imam, Kenneth Chukwuemeka Iregbu, Lalu Muhammad Irham, Mustafa Alhaji Isa, Azfar Athar Ishaqui, Md Shahinul Islam, Md Rabiul Islam, Faisal Ismail, Nahlah Elkudssiah Ismail, Yerlan Ismoldayev, Juan S Izquierdo-Condoy, Ali Jadidi, Haitham Jahrami, Mihajlo Jakovljevic, Mahsa Jalili, Qazi Mohammad Sajid Jamal, Armaan Jamal, Jerin James, Safayet Jamil, Roland Dominic G Jamora, Esmaeil Jarrahi, Javad Javidnia, Talha Jawaid, Qassim Jawell Odah Abed, Ruwan Duminda Jayasinghe, Yovanthi Anurangi Jayasinghe, Tadesse Hailu Jember, Jae Joon Jeon, Seogsong Jeong, Mohammad Jokar, Nabi Jomehzadeh, Jost B Jonas, Tamas Joo, Jobinse Jose, Nitin Joseph, Akaninyene Paul Joseph, Alex Joseph, Krupal Joshi, Charity Ehimwenma Joshua, Billingsley Kaambwa, Dler Hussein Kadir, Mohammad Fahim Kadir, Ashish Kumar Kakkar, Khalil Kalavani, Sanjay Kalra, Mehnaz Kamal, Mohammad Azhar Kamal, Zul Kamal, Ramat T Kamorudeen, Oleksandr Kamyshnyi, Jiseung Kang, Samuel Berchi Kankam, Kehinde Kazeem Kanmodi, Suthanthira Kannan S, Dattatreya Kar, Paschalis Karakasis, Sajad Karampoor, Reema A Karasneh, Mohmed Isaqali Karobari, Tomasz M Karpiński, Faizan Zaffar Kashoo, Hengameh Kasraei, Mohd Adnan Kausar, Foad Kazemi, Yabets Tesfaye Kebede, John H Kempen, Yousef Saleh Khader, Himanshu Khajuria, Faham Khamesipour, Muhammad Umer Khan, Iqra Hamid Khan, Yusuf Saleem Khan, Sumaiya Khan, Zahid Khan, Faiz Ullah Khan, Ajmal Khan, Abdul Arif Khan, Maseer Khan, Ruby Khan, Neyaz Khan, Serab Khan, Vishnu Khanal, Sameer Uttamaro Khasbage, Haitham Khatatbeh, Moawiah Mohammad Khatatbeh, Parisa Khoshvaght, Samira Khoshvaght, Farbod Khosravi, Sepehr Khosravi, Jagdish Khubchandani, Suwimon Khusuwan, Min Seo Kim, Yun Jin Kim, Hye Jun Kim, Ruth W Kimokoti, Adnan Kisa, Ladli Kishore, Shivakumar KM Kondlahalli, Sonali Kochhar, Ali-Asghar Kolahi, Farzad Kompani, Tapos Kormoker, Vladimir Andreevich Korshunov, Oleksii Korzh, James-Paul Kretchy, Abhishek Krishna, Evangelos I Kritsotakis, Ananya Kuanar, Mohammed Kuddus, Ilari Kuitunen, Mukhtar Kulimbet, Shweta Kulshreshtha, Emmanuel Kumah, Jogender Kumar, Tushar Kumar, Sanjay Kirshan Kumar, Kamal Kumar, Dewesh Kumar, Almagul Kurmanova, Pramod Kumar Kushawaha, Dian Kusuma, Assylkhan Kuttybayev, Hmwe Hmwe Kyu, Chandrakant Lahariya, Balzhan Lakanova, Yilma Markos Larebo, Adriano La Vecchia, Teniola Lawanson, Caterina Ledda, Munjae Lee, Sergey Vadimovich Lee, Seung Won Lee, Wei-Chen Lee, Vasileios Leivaditis, Dawit Alemu Lemma, Rebecca Lester, Gang Liu, Wei Liu, Jue Liu, Xuefeng Liu, Zhe Liu, Haipeng Liu, Erand Llanaj, Madeeha Shahzad Lodhi, Michael J Loftus, Bruno Silvester Lopes, Eva Lorenz, Jailos Lubinda, Giancarlo Lucchetti, Peng Luo, John P A Lusingu, Angelina M Lutambi, Miltiadis D Lytras, Ellina Lytvyak, Kevin Sheng-Kai Ma, Zheng Feei Ma, Franciele Maboni Siqueira, Mahmoud Mabrok, Edward Augustine Magwe, Nozad Hussein Mahmood, Shima Mahmoudi, Mostafa Majidnia, Farihah Malik, Tabarak Malik, Sosina Tamre Mamo, Aseer Manilal, Kamaruddeen Mannethodi, Anand Manoharan, Farheen Mansoor, Shaista Manzoor, Tahir Maqbool, Bishnu P Marasini, Hamid Reza Marateb, Basma Hamed Marghani, Michael Marks-Hultström, Bernardo Alfonso Martinez-Guerra, Francisco Rogerlândio Martins-Melo, Miquel Martorell, Roy Rillera Marzo, Sammer Marzouk, Stefano Masi, Medha Mathur, Neeta Mathur, Fernanda Penido Matozinhos, Richard James Maude, Juergen May, Barney McManigal, Steven M McPhail, Elahe Meftah, Subhash Mehto, James Meiring, Tesfahun Mekene Meto, Hadush Negash Meles, Addisu Melese, Ziad Ahmed Memish, Walter Mendoza, Godfred Antony Menezes, Emiru Ayalew A Mengistie, Anusha Sultan Meo, Michelangelo Mercogliano, Muayad Aghali Merza, Chamila Dinushi Kukulege Mettananda, Sachith Mettananda, Mohamed M M Metwally, Giuseppe Minervini, Nouh Saad Mohamed, Khabab Abbasher Hussien Mohamed Ahmed, Taj Mohammad, Abdolreza Mohammadi, Mohammad Kazem Mohammadi, Abdollah Mohammadian-Hafshejani, Teroj Abdulrahman Mohammed, Yahaya Mohammed, Al-Kassim Hassan Mohammed, Shafiu Mohammed, Abdulwase Mohammed, Syam Mohan, Yugal Kishore Mohanta, Amin Mohsenzadeh, Ali H Mokdad, Lorenzo Monasta, Mohammad Ali Moni, Catrin E Moore, Mahdis Morovvati, Shane Douglas Morrison, Elias Mossialos, Rohith Motappa, Mohamed Awad Abdalaziz Mousnad, Sumaira Mubarik, Jibran Sualeh Muhammad, Amartya Mukhopadhyay, Sileshi Mulatu, Francesk Mulita, Malaisamy Muniyandi, Kavita Munjal, Efren Murillo-Zamora, Sani Musa, Ghulam Mustafa, Sathish Muthu, Saravanan Muthupandian, Raman Muthusamy, Claude Mambo Muvunyi, Muhammad Muzaffar, Woojae Myung, Karikalan Nagarajan, Ahamarshan Jayaraman Nagarajan, Mobin Naghshbandi, Firzan Nainu, Hastyar Hama Rashid Najmuldeen, Ibrahim A Naqid, Shumaila Nargus, Abdulqadir J Nashwan, Mahmoud Nassar, Zuhair S Natto, Zakira Naureen, Md Fahad Shahariar Nayon, Javad Nazari, Athare Nazri-Panjaki, G Takop Nchanji, Amanuel Tebabal Nega, Abigia Ashenafi Negash, Ionut Negoi, Ruxandra Irina Negoi, Jalil Nejati, Omid Nekouei, Samata Nepal, Jean Claude Semuto Ngabonziza, Huong Lan Thi Nguyen, Cuong Tat Nguyen, Hien Thu Nguyen, Hau Thi Hien Nguyen, Robina Khan Niazi, Ali Nikoobar, Jean Marie Vianney Niyonsenga, Richmond Nketia, Princess Afia Nkrumah-Boateng, Shuhei Nomura, Chisom Adaobi Nri-Ezedi, Virginia Nuñez-Samudio, Davis C Nwakanma, Chimezie Igwegbe Nzoputam, Ogochukwu Janet Nzoputam, Bogdan Oancea, Theresa J Ochoa, Fabio Massimo Oddi, Saheed Adeyinka Odediji, Michael Safo Oduro, Oluwaseun Adeolu Ogundijo, In-Hwan Oh, Sylvester Reuben Okeke, Iruka N Okeke, Olalekan John Okesanya, Osaretin Christabel Okonji, Andrew T Olagunju, Yinka Doris Oluwafemi, Atakan Orscelik, Edgar Ortiz-Brizuela, Esteban Ortiz-Prado, Augustus Osborne, Uchechukwu Levi Osuagwu, Olayinka Osuolale, Mohamed S Othman, Mostafa Monier Othman, Oche Joseph Otorkpa, Amel Ouyahia, Irene Amoakoh Owusu, Kolapo Oyebola, Tope Oyelade, Kehinde Adewole Oyeniran, Gbadebo Maroof Oyeniyi, Oyetunde T Oyeyemi, Mahesh P A, Jagadish Rao Padubidri, Sathishrajaa Palaniraja, Sujogya Kumar Panda, Seithikurippu R Pandi-Perumal, Victoria Pando-Robles, Apurvakumar Pandya, Georgios D Panos, Giovanni Paolino, Mario Virgilio Papa, Ilias Papadimopoulos, Paraskevi Papadopoulou, Shahina Pardhan, Jose L Paredes, Amrita Parida, Romil R Parikh, Chulwoo Park, Maja Pasovic, Mitesh Patel, Bhumi Hemal Patel, Satyananda Patel, Shankargouda Patil, Dimitrios Patoulias, Snigdha Pattnaik, Hamidreza Pazoki Toroudi, Jarmila Pekarcikova, Prince Peprah, João Perdigão, Gavin Pereira, Simone Perna, Pavlo Petakh, Olumuyiwa James Peter, Anil K Philip, Zahra Zahid Piracha, Edoardo Pirera, Evgenii Plotnikov, Dimitri Poddighe, Roman V Polibin, Andrew Pollard, Ramesh Poluru, Alfredo Ponce-De-Leon, Thantrira Porntaveetus, Fabio Porru, Pranil Man Singh Pradhan, Jagadeesh Puvvula, Farah Qamar, Husam Qanash, Nameer Hashim Qasim, Xiang Qi, Akeem Ganiyu Rabiu, Basuki Rachmat, Venkatraman Radhakrishnan, Clotaire Rafai, Yashpal Singh Raghav, Pracheth Raghuveer, Hawbash Mohammed-Amin Rahim, Sajjad Rahimi, Vafa Rahimi-Movaghar, Muhammad Aziz Rahman, Mahbubur Rahman, Mosiur Rahman, Hakim Rahmoune, Sunil Kumar Raina, Jeffrey Pradeep Raj, Hafsa Arshad Azam Raja, Judah Rajendran, Shaman Rajindrajith, Mahmoud Mohammed Ramadan, Chitra Ramasamy, Shakthi Kumaran Ramasamy, Pramod W Ramteke, Nemanja Rancic, Fatemeh Ranjbar Noei, Asad Gul Rao, Sowmya J Rao, Ashkan Rasouli-Saravani, Shree Rath, Isha Rathi, Devarajan Rathish, Santosh Kumar Rauniyar, Salman Rawaf, David Laith Rawaf, Reza Rawassizadeh, Elrashdy M Redwan, Cesar Reis, Bhagwan Narayan Rekadwad, Luis Felipe Reyes, Nazila Rezaei, Mohamed Anies Rizk, Syed Mohd Danish Rizvi, Moattar Raza Rizvi, Tamalee Roberts, Gisela Robles Aguilar, Leonardo Roever, Ravi Rohilla, Moustaq Karim Khan Rony, Victor D Rosenthal, Himanshu Sekhar Rout, Sharmistha Roy, Adrija Roy, Parimal Roy, Polani Rubeshkumar, Guilherme de Andrade Ruela, Tilleye Runghien, Godfrey Mutashambara Rwegerera, Khaled Saad, Aly M A Saad, Michela Sabbatucci, Maha Mohamed Saber-Ayad, Seyed Kiarash Sadat Rafiei, Bashdar Abuzed Sadee, Tarannom Sadegh, Ehsan Sadeghi, Mohammad Reza Saeb, Mohd Saeed, Umar Saeed, Maryam Saeedi, Sahar Saeedi Moghaddam, Indranil Saha, Narjes Saheb Sharif-Askari, Sushil Kumar Sahu, Morteza Saki, Joseph W Sakshaug, Noha Salah Soliman, Nasir Salam, Bukola Salami, Rahman Shah Zaib Saleem, Mohamed A Saleh, Mahdi Salehi, Malik Sallam, Yoseph Leonardo Samodra, Abdallah M Samy, Sathish Sankar, Aswini Saravanan, Jacob Owusu Sarfo, Mohammad Sarmadi, Sachin C Sarode, Gargi Sachin Sarode, Benn Sartorius, Michele Sassano, Brijesh Sathian, Mukesh Kumar Sathya Narayanan, Maheswar Satpathy, Mehrdad Savabi Far, Christophe Schinckus, Sayed Mansoor Sediqi, Anita Sejben, Durairaj Sekar, Siddharthan Selvaraj, Yuliya Semenova, Mohammad H Semreen, Subramanian Senthilkumaran, Dragos Serban, Yashendra Sethi, Seyed Mohammad Seyed Alshohadaei, Dina Seyedi, Allen Seylani, Wajeehah Shahid, Samiah Shahid, Endrit Shahini, Moyad Jamal Shahwan, Ali Shakerimoghaddam, Mehran Shams-Beyranvand, Hina Shamshad, Dan Shan, Mohd Shanawaz, Nadim Sharif, Amin Sharifan, Javad Sharifi Rad, Avimanu Sharma, Kamlesh Sharma, Ravi Kumar Sharma, Bunty Sharma, Manoj Sharma, Vishal Sharma, Shamee Shastry, Ramzi Shawahna, Ali Sheidaei, Suchitra M Shenoy, Samendra P Sherchan, Mahabalesh Shetty, Premalatha K Shetty, Pavanchand Shetty, Robert Adamu Shey, Muhammad J A Shiddiky, Md Monir Hossain Shimul, Aminu Shittu, Velizar Shivarov, Ambreen Shoaib, Sina Shool, Sunil Shrestha, Suleiman Adeiza Shuaibu, Nicole Remaliah Samantha Sibuyi, Luís Manuel Lopes Rodrigues Silva, Eric AF Simões, Colin R Simpson, Samer Singh, Baljinder Singh, Jasvinder A Singh, Harpreet Singh, Surjit Singh, Bhim Pratap Singh, Poornima Suryanath Singh, Akanksha Singh, Satwinder Singh, Harmanjit Singh, Valentin Yurievich Skryabin, Chandan S N, Farrukh Sobia, Anton Sokhan, Sameh S M Soliman, May Mohamed Sherif Soliman, Prashant Sood, Michele Sorrentino, Anna Maria Spagnolo, Oraya Srimokla, Shyamkumar Sriram, Muhammad Haroon Stanikzai, Andy Stergachis, Nicole Stoesser, Temenuga Zhekova Stoeva, Ricardo Strauss, Chen-Yang Su, Omer Subasi, Vetriselvan Subramaniyan, Agus Sudaryanto, Hasnat Sujon, Sahabi K Sulaiman, Mark J M Sullman, Tarun Kumar Suvvari, Chandan Kumar Swain, Shima Tabatabai, Mohammad Tabish, Afework Tadele, Zanan Mohammed-Ameen Taha, Alireza Tahamtan, Moslem Taheri Soodejani, Shima Tajabadi, Jacques Lukenze Tamuzi, Ker-Kan Tan, Baimakhan Tanabayev, Tenaw Baye Tarekegn, Mengistie Kassahun Tariku, Saba Tariq, Nidanuch Tasak, Nathan Y Tat, Nuno Taveira, Mebrahtu G Tedla, Mohamad-Hani Temsah, Reem Temsah, Azimeraw Arega Tesfu, Belay Tessema, Chandan Kumar Thakur, Lakshmi Thangavelu, Muthu Thiruvengadam, Rekha Thiruvengadam, Christina S Thornton, Jansje Henny Vera Ticoalu, Madi Tleshev, Marcos Roberto Tovani-Palone, Ngoc Ha Tran, Thang Huu Tran, An Thien Tran, Quynh Thuy Huong Tran, Nguyen Tran Minh Duc, Domenico Trico, Samuel Joseph Tromans, Gebiyaw Wudie Tsegaye, Vasilis Spyridon Tseriotis, Lawrence Sena Tuglo, Paul Turner, Himayat Ullah, Atta Ullah, Saeed Ullah, Riaz Ullah, Srikanth Umakanthan, Lawan Umar, Muhammad Umar, Eduardo A Undurraga, Era Upadhyay, Jeba Mahiad Urmey, Jibrin Sammani Usman, Hande Uzunçıbuk, Dilber Uzun Ozsahin, Asokan Govindaraj Vaithinathan, Pascual R Valdez, Mario Valenti, H Rogier van Doorn, Gowri Venkatraman Subramanian, Baskar Venkidasamy, Akshaya Kumar Verma, Poonam Verma, Georgios-Ioannis Verras, Giacomo Pietro Vigezzi, Simone Villa, Jorge Hugo Villafañe, Ross Vlahos, Manivanh Vongsouvath, Theo Vos, Yasir Waheed, Megha Walia, Ann Sarah Walker, Liang Wang, Yanzhong Wang, Xingxin Wang, Wei Wang, Tri Wangrangsimakul, Xueying Wei, Charity Wiafe Akenten, Nuwan Darshana Wickramasinghe, Dakshitha Praneeth Wickramasinghe, Mieszko Wieckiewicz, Phoebe Catherine May Williams, Andrew Awuah Wireko, Charles Shey Wiysonge, James Fan Wu, Felicia Wu, Zenghong Wu, Zhijia Xia, Na Xiao, Site Xu, Mukesh Kumar Yadav, Sajad Yaghoubi, Saba Yahoo, Galal Yahya, Chengliang Yang, Haibo Yang, Kaiqi Yang, Haiqiang Yao, Laiang Yao, Mohamed A Yassin, Sanni Yaya, Saber Yezli, Siyan Yi, Dehui Yin, Dong Keon Yon, Yong Yu, Quan Yuan, Manijeh Zaghampour, Fathiah Zakham, Giulia Zamagni, Iman Zare, Michael Zastrozhin, Mohammed G M Zeariya, Jehan Zeb, Eyael M Zeru, Julio Min Fei Zhang, Haijun Zhang, Murat Zhanuzakov, Magdalena Zielińska, Alimuddin Zumla, Sa'ed H Zyoud, Shaher H Zyoud, Christopher JL Murray, Mohsen Naghavi
-
-Metadata: {"source": "NVA", "id": "01a293487676-1191e6d2-57cf-4e2c-98a6-76cc26c6ffd8", "doi": "10.1016/s1473-3099(26)00583-9", "url": "https://api.nva.unit.no/publication/01a293487676-1191e6d2-57cf-4e2c-98a6-76cc26c6ffd8", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-20T11:48:49.398261305Z", "modified": "2026-12-20T11:53:00.541449779Z", "authors": ["Lucien R Swetschinski", "Tomislav Mestrovic", "Chieh Han", "Daniel T Araki", "Kevin S Ikuta", "Rebecca L Hsu", "Eve E Wool", "Nicole Davis Weaver", "Anna Gershberg Hayoon", "Authia Gray", "Vincent Mougin", "null Abdullah", "Hasan Aalruz", "Adane Adugna Abate", "Nasir Abbas", "Madineh Abbasi", "Mitra Abbasifard", "Hedayat Abbastabar", "Samar Abd ElHafeez", "Atef Abdelkader", "Michael Abdelmasseh", "Nadin M I Abdel Razeq", "Sherief Abd-Elsalam", "Rasha Abdelsalam Elshenawy", "Siddig Ibrahim Abdelwahab", "Ali Abdolizadeh", "Meriem Abdoun", "Arman Abdous", "Rizwan Suliankatchi Abdulkader", "Auwal Abdullahi", "Abisola Esther Abdulmalik", "Rezheen Fatah Abdulrahman", "Armita Abedi", "Asrat Agalu Abejew", "Syed Hani Abidi", "Olifan Zewdie Abil", "Olumide Abiodun", "Richard Gyan Aboagye", "Hassan Abolhassani", "Abdullahi Tunde Aborode", "Nagah M Abourashed", "Dariush Abtahi", "Aminu Kende Abubakar", "Nermeen Abu-Elala", "Rana Kamal Abu-Farha", "Sawsan Abuhammad", "Ahmad Y Abuhelwa", "Hana J Abukhadijah", "Salahdein Aburuz", "Anirudh Balakrishna Acharya", "Swetha Acharya", "Lisa C Adams", "Isaac Yeboah Addo", "David Adedia", "Kamoru Ademola Adedokun", "Oyelola A Adegboye", "Victor Adekanmbi", "Olumide Thomas Adeleke", "Makinde Adebayo Adeniyi", "Miracle Ayomikun Adesina", "Charles Oluwaseun Adetunji", "Juliana Bunmi Adetunji", "Ripon Kumar Adhikary", "Atman Adiba", "Mohd Adnan", "Qorinah Estiningtyas Sakilah Adnani", "Ebenezer Afrifa-Yamoah", "Muhammad Sohail Afzal", "Gizachew Beykaso Agafari", "Mary Dada Agoi", "Williams Agyemang-Duah", "Tauseef Ahmad", "Sajjad Ahmad", "Muayyad M Ahmad", "Aqeel Ahmad", "Suhaib Ahmad", "Meqdad Saleh Ahmed", "Jivan Qasim Ahmed", "Gasha Salih Ahmed", "Oluwasefunmi Akeju", "Muhammad Nadeem Akhtar", "Karolina Akinosoglou", "Mousa Ali Al-Abbadi", "Walid Q Alali", "Mohammad Khursheed Alam", "Rabail Alam", "Fahad Mashhour Alanezi", "Turki M Alanzi", "Abdullah M Alarifi", "Fahmi Y Al-Ashwal", "Salah Al Awaidy", "Mohammed Albashtawy", "Mohammad T AlBataineh", "Shereen M Aleidi", "Ali M Alfalki", "Fahad D Algahtani", "Abdelazeem M Algammal", "Mohammed Ridha Algethami", "Nma Bida Alhaji", "Syed Mahfuz Al Hasan", "Ashraf Alhumaidi", "Fahad A Alhumaydhi", "Kamran Ali", "Maratab Ali", "Liaqat Ali", "Mohammed Usman Ali", "Mohammad Daud Ali", "Syed Shujait Ali", "Beriwan Abdulqadir Ali", "Akram Al-Ibraheem", "Montaha Al-Iede", "Sheikh Mohammad Alif", "Hamid Alinejad Rokny", "Morteza Alipour", "Samah W Al-Jabi", "Syed Mohamed Aljunid", "Sameer Abdulmalik Alkubati", "Kasim Allel", "Mohammed Z Allouh", "Wesam Taher Almagharbeh", "Sabah Al-Marwani", "Joseph Uy Almazan", "Hesham M Al-Mekhlafi", "Amr Almobayed", "Mohmmad Minwer Alnaeem", "Hasan Yaser Alniss", "Saleh A Alqahtani", "Ahmad Rajeh Al-Qudimat", "Rajaa M Al-Raddadi", "Intima Alrimawi", "Mohammed A Alsabri", "Najim Z Alshahrani", "Zaid Altaany", "Jaffar A Al-Tawfiq", "Yazan Al Thaher", "Malik A Althobiani", "Khalid A Altirkawi", "Diala Altwalbeh", "Nelson Alvis-Guzman", "Hany Aly", "Mohammad Sharif Ibrahim Alyahya", "Abdallah Alzoubi", "Karem H Alzoubi", "Mohammad Ahmmad Mahmoud Al Zoubi", "Masoud Aman Mohammadi", "Mohamed Amine Amara", "Amr Amin", "Kafayat Aminu", "Sohrab Amiri", "John Amuasi", "Filippos Anagnostakis", "Robert Ancuceanu", "Jason R Andrews", "Abhishek Anil", "Abdul-Azeez Adeyemi Anjorin", "Iyadunni Adesola Anuoluwa", "Saeid Anvari", "Razique Anwer", "Anayochukwu Edward Anyasodor", "Geminn Louis Carace Apostol", "Jalal Arabloo", "Mosab Arafat", "Aleksandr Y Aravkin", "Demelash Areda", "Abdulfatai Aremu", "Jorge Arias de la Torre", "Jesu Arockiaraj", "Mahwish Arooj", "Anton A Artamonov", "Nurila Aryntayeva", "Muhammad Asaduzzaman", "Syed Mohammed Basheeruddin Asdaq", "Mulusew Andualem A Asemahagn", "Tahira Ashraf", "Mitra Ashrafi", "Muhammad Shahzad Aslam", "Gizew Dessie Asres", "Batyrbek Assembekov", "Ömer Ataç", "Maha Moh'd Wahbi Atout", "Alok Atreya", "Matteo Augello", "Avinash Aujayeb", "Khursheed Aurangzeb", "Sana Javaid Awan", "Babafela B Awosile", "Yusuf Oloruntoyin Ayipo", "Akm Azad", "Sadat Abdulla Aziz", "Khalil Azizian", "Ahmed Y Azzam", "Muhammad Badar", "Soroush Baghdadi", "Khlood K Baghlaf", "Razieh Bahreini", "Atif Amin Baig", "Akeem Adebola Bakare", "Mohamad Amin Bakhshali", "Senthilkumar Balakrishnan", "Mohammadreza Balooch Hasankhani", "Hansi Bansal", "Simachew Animen Bante", "Aleksandra Barac", "Hiba Jawdat Barqawi", "MD Abu Bashar", "Zarrin Basharat", "Muhammad Irfan Bashir", "Shahid Bashir", "Azadeh Bashiri", "Rehana Basri", "Quique Bassat", "Mohammad-Mahdi Bastan", "Abdul-Monim Batiha", "Ravi Batra", "Abdulrahman S Bazaid", "Neeraj Bedi", "Narasimha M Beeraka", "Payam Behzadi", "Abdulrahman Babatunde Bello", "Muhammad Bashir Bello", "Olorunjuwon Omolaja Bello", "Apostolos Beloukas", "Samiun Nazrin Bente Kamal Tune", "Paulo J G Bettencourt", "Dinesh Bhandari", "Ashish Bhargava", "Sonu Bhaskar", "Priyadarshini Bhattacharjee", "Shuvarthi Bhattacharjee", "Manpreet Singh Bhatti", "Jasvinder Singh Bhatti", "Gurjit Kaur Bhatti", "Zulfiqar A Bhutta", "Bijit Biswas", "Mohammad Shahangir Biswas", "Trupti Bodhare", "Archith Boloor", "Samuel Adolf Bosoka", "Alejandro Botero Carvajal", "Souad Bouaoud", "Jefferson Antonio Buendia", "Linh Phuong Bui", "Danilo Buonsenso", "Akeem Olayinka Busari", "Yasser Bustanji", "Sravana Deepthi C", "Daniela Calina", "Angelo Capodici", "Andrea Carugno", "Felix Carvalho", "Carlos A Castañeda-Orjuela", "Ferrán Catalá-López", "Luca Cegolon", "Chiranjib Chakraborty", "Sandip Chakraborty", "Rama Mohan Chandika", "Sara Chandy", "Pablo Enrique Chaparro-Narvaez", "Vijay Kumar Chattu", "Anis Ahmad Chaudhary", "Akhilanand Chaurasia", "Fentahun Alemnew Chekole", "Hui Chen", "Haowei Chen", "Hana Chen", "Patrick R Ching", "William C S Cho", "Bryan Chong", "Deepti Chopra", "Shivani Chopra", "Fazle Rabbi Chowdhury", "Dinh-Toi Chu", "Sunghyun Chung", "Eric Chung", "Sanjay C J", "Natalia Cruz-Martins", "Lucio D'Anna", "Omid Dadras", "Ephrem Mebratu Dagnew", "Xiaochen Dai", "Pojsakorn Danpanichkul", "Samuel E Danso", "Latefa Ali Dardas", "Aso Mohammad Darwesh", "Dimash Davletov", "Sindhura Deekonda", "Denise Myriam Dekker", "John Gameli Deku", "Ivan Delgado-Enciso", "Emina Dervišević", "Muamer Dervišević", "Vinoth Gnana Chellaiyan Devanbu", "Devananda Devegowda", "Amol S Dhane", "Meghnath Dhimal", "Sameer Dhingra", "Daniel Diaz", "Stefano Di Bella", "Kimia Didehvar", "Antonello Di Paolo", "Marcello Di Pumpo", "Thao Huynh Phuong Do", "Mai Ngoc Do", "Sushil Dohare", "Klara Georgieva Dokova", "Christiane Dolecek", "Fariba Dorostkar", "Ojas Prakashbhai Doshi", "Robert Kokou Dowou", "Emeka W Dumbili", "Senbagam Duraisamy", "Oyewole Christopher Durojaiye", "Osamudiamen Ebohon", "Tim Eckmanns", "Abdelaziz Ed-Dra", "Hisham Atan Edinur", "Nattwut Ekapirat", "Martin Herbas Ekat", "Michael Ekholuenetale", "Rabie Adel El Arab", "Muhammed Elhadi", "Sally Ellis", "Ehab Kotb Elmahallawy", "Omar Abdelsadek Abdou Elmeligy", "Iman El Sayed", "Maysaa El Sayed Zaki", "Mohammed Elshaer", "Ibrahim Elsohaby", "Abdelgawad Salah Eltahawy", "Simachew Getaneh Endalamew", "Majid Eslami", "David William Eyre", "Adewale Oluwaseun Fadaka", "Heidar Fadavian", "Adeniyi Francis Fagbamigbe", "Ayesha Fahim", "Seyed Nooreddin Faraji", "Mohammad Fareed", "Aisha Farhana", "Folorunso Oludayo Fasina", "Nicholas A Feasey", "Alireza Feizkhah", "Ginenus Fekadu", "Ulrich Membe Femoe", "Pietro Ferrara", "Nuno Ferreira", "Kebede Feyisa", "Florian Fischer", "Ida Fitriana", "Marco Fonzo", "Masoud Foroutan", "Behzad Foroutan", "Karen M Forrest", "Matteo Foschi", "Peter Andras Gaal", "Muktar A Gadanya", "Márió Gajdács", "Dhanraj Ganapathy", "Balasankar Ganesan", "Balasubramanian Ganesh", "Shivaprakash Gangachannaiah", "Coralith Garcia", "Esteban Garcia", "David Garcia-Azorin", "Jacopo Garlasco", "Rupesh K Gautam", "Hong-Han Ge", "Gebreyohannes Teklehaimanot Gebru", "Christine Geffers", "Beza Addis Gelaw", "Getahun Belay Gella", "Kalab Yigermal Gete", "Keyghobad Ghadiri", "Kazem Ghaffari", "Arin Ghamkhar", "Lobna Gharaibeh", "Ramy Mohamed Ghazy", "Nermin Ghith", "Sama Ghoba", "Konstantinos Giannakis", "Artyom Urievich Gil", "Syed Abdullah Gilani", "Bikash Ranjan Giri", "Alem Abera Girmay", "Alessandro Girombelli", "Amit Goel", "Mahaveer Golechha", "Pouya Goleij", "Davide Golinelli", "Melika Golmohammadi", "Melita A. Gordon", "Houman Goudarzi", "Ayman Grada", "Giovanni Guarducci", "Damitha Asanga Gunawardane", "Zheng Guo", "Anish Kumar Gupta", "Swati Gupta", "Lalit Gupta", "Vijai Kumar Gupta", "Roberth Steven Gutiérrez-Murillo", "Jose Guzman-Esquivel", "Awoke Derbie Habteyohannes", "Najah R Hadi", "Zahra Hadian", "Abdul Hafiz", "Kirubel Tesfaye Hailu", "Abdulsalam M Halboup", "Pritam Halder", "Hassen Mosa Halil", "Sebastian Haller", "Islam M Hamad", "Nadia M Hamdy", "Asif Hanif", "Ashanul Haque", "Harapan Harapan", "Michelle Harrison", "Josep Maria Haro", "Eka Mishbahatul Marah Has", "Ahmed I Hasaballah", "Rumina Syeda Hasan", "Ikramul Hasan", "Andrea Haekyung Haselbeck", "Mohammad Hashem Hashempur", "Md Saquib Hasnain", "Ammarah Hasnain", "Md Imtaiyaz Hassan", "Ikrama Hassan", "Nageeb Hassan", "Treska S Hassan", "Ibrahim Nagmeldin Hassan", "Simon I Hay", "Mohammad Heidari", "Yosra A Helmy", "Majid Heydari", "Kamal Hezam", "David Hillus", "Yuta Hiraike", "Ramesh Holla", "Jon Gitz Holler", "Md Sabbir Hossain", "Syed Billal Hossain", "Mehdi Hosseinzadeh", "Sorin Hostiuc", "Mihaela Hostiuc", "Junjie Huang", "Kiavash Hushmandi", "Javid Hussain", "Nawfal R Hussein", "Dursa Hussein", "Mohamed Ibrahim Husseiny", "Khalid S Ibrahim", "Anel Ibrayeva", "Adalia Ikiroma", "Olayinka Stephen Ilesanmi", "Milena D Ilic", "Mohammad Tarique Imam", "Kenneth Chukwuemeka Iregbu", "Lalu Muhammad Irham", "Mustafa Alhaji Isa", "Azfar Athar Ishaqui", "Md Shahinul Islam", "Md Rabiul Islam", "Faisal Ismail", "Nahlah Elkudssiah Ismail", "Yerlan Ismoldayev", "Juan S Izquierdo-Condoy", "Ali Jadidi", "Haitham Jahrami", "Mihajlo Jakovljevic", "Mahsa Jalili", "Qazi Mohammad Sajid Jamal", "Armaan Jamal", "Jerin James", "Safayet Jamil", "Roland Dominic G Jamora", "Esmaeil Jarrahi", "Javad Javidnia", "Talha Jawaid", "Qassim Jawell Odah Abed", "Ruwan Duminda Jayasinghe", "Yovanthi Anurangi Jayasinghe", "Tadesse Hailu Jember", "Jae Joon Jeon", "Seogsong Jeong", "Mohammad Jokar", "Nabi Jomehzadeh", "Jost B Jonas", "Tamas Joo", "Jobinse Jose", "Nitin Joseph", "Akaninyene Paul Joseph", "Alex Joseph", "Krupal Joshi", "Charity Ehimwenma Joshua", "Billingsley Kaambwa", "Dler Hussein Kadir", "Mohammad Fahim Kadir", "Ashish Kumar Kakkar", "Khalil Kalavani", "Sanjay Kalra", "Mehnaz Kamal", "Mohammad Azhar Kamal", "Zul Kamal", "Ramat T Kamorudeen", "Oleksandr Kamyshnyi", "Jiseung Kang", "Samuel Berchi Kankam", "Kehinde Kazeem Kanmodi", "Suthanthira Kannan S", "Dattatreya Kar", "Paschalis Karakasis", "Sajad Karampoor", "Reema A Karasneh", "Mohmed Isaqali Karobari", "Tomasz M Karpiński", "Faizan Zaffar Kashoo", "Hengameh Kasraei", "Mohd Adnan Kausar", "Foad Kazemi", "Yabets Tesfaye Kebede", "John H Kempen", "Yousef Saleh Khader", "Himanshu Khajuria", "Faham Khamesipour", "Muhammad Umer Khan", "Iqra Hamid Khan", "Yusuf Saleem Khan", "Sumaiya Khan", "Zahid Khan", "Faiz Ullah Khan", "Ajmal Khan", "Abdul Arif Khan", "Maseer Khan", "Ruby Khan", "Neyaz Khan", "Serab Khan", "Vishnu Khanal", "Sameer Uttamaro Khasbage", "Haitham Khatatbeh", "Moawiah Mohammad Khatatbeh", "Parisa Khoshvaght", "Samira Khoshvaght", "Farbod Khosravi", "Sepehr Khosravi", "Jagdish Khubchandani", "Suwimon Khusuwan", "Min Seo Kim", "Yun Jin Kim", "Hye Jun Kim", "Ruth W Kimokoti", "Adnan Kisa", "Ladli Kishore", "Shivakumar KM Kondlahalli", "Sonali Kochhar", "Ali-Asghar Kolahi", "Farzad Kompani", "Tapos Kormoker", "Vladimir Andreevich Korshunov", "Oleksii Korzh", "James-Paul Kretchy", "Abhishek Krishna", "Evangelos I Kritsotakis", "Ananya Kuanar", "Mohammed Kuddus", "Ilari Kuitunen", "Mukhtar Kulimbet", "Shweta Kulshreshtha", "Emmanuel Kumah", "Jogender Kumar", "Tushar Kumar", "Sanjay Kirshan Kumar", "Kamal Kumar", "Dewesh Kumar", "Almagul Kurmanova", "Pramod Kumar Kushawaha", "Dian Kusuma", "Assylkhan Kuttybayev", "Hmwe Hmwe Kyu", "Chandrakant Lahariya", "Balzhan Lakanova", "Yilma Markos Larebo", "Adriano La Vecchia", "Teniola Lawanson", "Caterina Ledda", "Munjae Lee", "Sergey Vadimovich Lee", "Seung Won Lee", "Wei-Chen Lee", "Vasileios Leivaditis", "Dawit Alemu Lemma", "Rebecca Lester", "Gang Liu", "Wei Liu", "Jue Liu", "Xuefeng Liu", "Zhe Liu", "Haipeng Liu", "Erand Llanaj", "Madeeha Shahzad Lodhi", "Michael J Loftus", "Bruno Silvester Lopes", "Eva Lorenz", "Jailos Lubinda", "Giancarlo Lucchetti", "Peng Luo", "John P A Lusingu", "Angelina M Lutambi", "Miltiadis D Lytras", "Ellina Lytvyak", "Kevin Sheng-Kai Ma", "Zheng Feei Ma", "Franciele Maboni Siqueira", "Mahmoud Mabrok", "Edward Augustine Magwe", "Nozad Hussein Mahmood", "Shima Mahmoudi", "Mostafa Majidnia", "Farihah Malik", "Tabarak Malik", "Sosina Tamre Mamo", "Aseer Manilal", "Kamaruddeen Mannethodi", "Anand Manoharan", "Farheen Mansoor", "Shaista Manzoor", "Tahir Maqbool", "Bishnu P Marasini", "Hamid Reza Marateb", "Basma Hamed Marghani", "Michael Marks-Hultström", "Bernardo Alfonso Martinez-Guerra", "Francisco Rogerlândio Martins-Melo", "Miquel Martorell", "Roy Rillera Marzo", "Sammer Marzouk", "Stefano Masi", "Medha Mathur", "Neeta Mathur", "Fernanda Penido Matozinhos", "Richard James Maude", "Juergen May", "Barney McManigal", "Steven M McPhail", "Elahe Meftah", "Subhash Mehto", "James Meiring", "Tesfahun Mekene Meto", "Hadush Negash Meles", "Addisu Melese", "Ziad Ahmed Memish", "Walter Mendoza", "Godfred Antony Menezes", "Emiru Ayalew A Mengistie", "Anusha Sultan Meo", "Michelangelo Mercogliano", "Muayad Aghali Merza", "Chamila Dinushi Kukulege Mettananda", "Sachith Mettananda", "Mohamed M M Metwally", "Giuseppe Minervini", "Nouh Saad Mohamed", "Khabab Abbasher Hussien Mohamed Ahmed", "Taj Mohammad", "Abdolreza Mohammadi", "Mohammad Kazem Mohammadi", "Abdollah Mohammadian-Hafshejani", "Teroj Abdulrahman Mohammed", "Yahaya Mohammed", "Al-Kassim Hassan Mohammed", "Shafiu Mohammed", "Abdulwase Mohammed", "Syam Mohan", "Yugal Kishore Mohanta", "Amin Mohsenzadeh", "Ali H Mokdad", "Lorenzo Monasta", "Mohammad Ali Moni", "Catrin E Moore", "Mahdis Morovvati", "Shane Douglas Morrison", "Elias Mossialos", "Rohith Motappa", "Mohamed Awad Abdalaziz Mousnad", "Sumaira Mubarik", "Jibran Sualeh Muhammad", "Amartya Mukhopadhyay", "Sileshi Mulatu", "Francesk Mulita", "Malaisamy Muniyandi", "Kavita Munjal", "Efren Murillo-Zamora", "Sani Musa", "Ghulam Mustafa", "Sathish Muthu", "Saravanan Muthupandian", "Raman Muthusamy", "Claude Mambo Muvunyi", "Muhammad Muzaffar", "Woojae Myung", "Karikalan Nagarajan", "Ahamarshan Jayaraman Nagarajan", "Mobin Naghshbandi", "Firzan Nainu", "Hastyar Hama Rashid Najmuldeen", "Ibrahim A Naqid", "Shumaila Nargus", "Abdulqadir J Nashwan", "Mahmoud Nassar", "Zuhair S Natto", "Zakira Naureen", "Md Fahad Shahariar Nayon", "Javad Nazari", "Athare Nazri-Panjaki", "G Takop Nchanji", "Amanuel Tebabal Nega", "Abigia Ashenafi Negash", "Ionut Negoi", "Ruxandra Irina Negoi", "Jalil Nejati", "Omid Nekouei", "Samata Nepal", "Jean Claude Semuto Ngabonziza", "Huong Lan Thi Nguyen", "Cuong Tat Nguyen", "Hien Thu Nguyen", "Hau Thi Hien Nguyen", "Robina Khan Niazi", "Ali Nikoobar", "Jean Marie Vianney Niyonsenga", "Richmond Nketia", "Princess Afia Nkrumah-Boateng", "Shuhei Nomura", "Chisom Adaobi Nri-Ezedi", "Virginia Nuñez-Samudio", "Davis C Nwakanma", "Chimezie Igwegbe Nzoputam", "Ogochukwu Janet Nzoputam", "Bogdan Oancea", "Theresa J Ochoa", "Fabio Massimo Oddi", "Saheed Adeyinka Odediji", "Michael Safo Oduro", "Oluwaseun Adeolu Ogundijo", "In-Hwan Oh", "Sylvester Reuben Okeke", "Iruka N Okeke", "Olalekan John Okesanya", "Osaretin Christabel Okonji", "Andrew T Olagunju", "Yinka Doris Oluwafemi", "Atakan Orscelik", "Edgar Ortiz-Brizuela", "Esteban Ortiz-Prado", "Augustus Osborne", "Uchechukwu Levi Osuagwu", "Olayinka Osuolale", "Mohamed S Othman", "Mostafa Monier Othman", "Oche Joseph Otorkpa", "Amel Ouyahia", "Irene Amoakoh Owusu", "Kolapo Oyebola", "Tope Oyelade", "Kehinde Adewole Oyeniran", "Gbadebo Maroof Oyeniyi", "Oyetunde T Oyeyemi", "Mahesh P A", "Jagadish Rao Padubidri", "Sathishrajaa Palaniraja", "Sujogya Kumar Panda", "Seithikurippu R Pandi-Perumal", "Victoria Pando-Robles", "Apurvakumar Pandya", "Georgios D Panos", "Giovanni Paolino", "Mario Virgilio Papa", "Ilias Papadimopoulos", "Paraskevi Papadopoulou", "Shahina Pardhan", "Jose L Paredes", "Amrita Parida", "Romil R Parikh", "Chulwoo Park", "Maja Pasovic", "Mitesh Patel", "Bhumi Hemal Patel", "Satyananda Patel", "Shankargouda Patil", "Dimitrios Patoulias", "Snigdha Pattnaik", "Hamidreza Pazoki Toroudi", "Jarmila Pekarcikova", "Prince Peprah", "João Perdigão", "Gavin Pereira", "Simone Perna", "Pavlo Petakh", "Olumuyiwa James Peter", "Anil K Philip", "Zahra Zahid Piracha", "Edoardo Pirera", "Evgenii Plotnikov", "Dimitri Poddighe", "Roman V Polibin", "Andrew Pollard", "Ramesh Poluru", "Alfredo Ponce-De-Leon", "Thantrira Porntaveetus", "Fabio Porru", "Pranil Man Singh Pradhan", "Jagadeesh Puvvula", "Farah Qamar", "Husam Qanash", "Nameer Hashim Qasim", "Xiang Qi", "Akeem Ganiyu Rabiu", "Basuki Rachmat", "Venkatraman Radhakrishnan", "Clotaire Rafai", "Yashpal Singh Raghav", "Pracheth Raghuveer", "Hawbash Mohammed-Amin Rahim", "Sajjad Rahimi", "Vafa Rahimi-Movaghar", "Muhammad Aziz Rahman", "Mahbubur Rahman", "Mosiur Rahman", "Hakim Rahmoune", "Sunil Kumar Raina", "Jeffrey Pradeep Raj", "Hafsa Arshad Azam Raja", "Judah Rajendran", "Shaman Rajindrajith", "Mahmoud Mohammed Ramadan", "Chitra Ramasamy", "Shakthi Kumaran Ramasamy", "Pramod W Ramteke", "Nemanja Rancic", "Fatemeh Ranjbar Noei", "Asad Gul Rao", "Sowmya J Rao", "Ashkan Rasouli-Saravani", "Shree Rath", "Isha Rathi", "Devarajan Rathish", "Santosh Kumar Rauniyar", "Salman Rawaf", "David Laith Rawaf", "Reza Rawassizadeh", "Elrashdy M Redwan", "Cesar Reis", "Bhagwan Narayan Rekadwad", "Luis Felipe Reyes", "Nazila Rezaei", "Mohamed Anies Rizk", "Syed Mohd Danish Rizvi", "Moattar Raza Rizvi", "Tamalee Roberts", "Gisela Robles Aguilar", "Leonardo Roever", "Ravi Rohilla", "Moustaq Karim Khan Rony", "Victor D Rosenthal", "Himanshu Sekhar Rout", "Sharmistha Roy", "Adrija Roy", "Parimal Roy", "Polani Rubeshkumar", "Guilherme de Andrade Ruela", "Tilleye Runghien", "Godfrey Mutashambara Rwegerera", "Khaled Saad", "Aly M A Saad", "Michela Sabbatucci", "Maha Mohamed Saber-Ayad", "Seyed Kiarash Sadat Rafiei", "Bashdar Abuzed Sadee", "Tarannom Sadegh", "Ehsan Sadeghi", "Mohammad Reza Saeb", "Mohd Saeed", "Umar Saeed", "Maryam Saeedi", "Sahar Saeedi Moghaddam", "Indranil Saha", "Narjes Saheb Sharif-Askari", "Sushil Kumar Sahu", "Morteza Saki", "Joseph W Sakshaug", "Noha Salah Soliman", "Nasir Salam", "Bukola Salami", "Rahman Shah Zaib Saleem", "Mohamed A Saleh", "Mahdi Salehi", "Malik Sallam", "Yoseph Leonardo Samodra", "Abdallah M Samy", "Sathish Sankar", "Aswini Saravanan", "Jacob Owusu Sarfo", "Mohammad Sarmadi", "Sachin C Sarode", "Gargi Sachin Sarode", "Benn Sartorius", "Michele Sassano", "Brijesh Sathian", "Mukesh Kumar Sathya Narayanan", "Maheswar Satpathy", "Mehrdad Savabi Far", "Christophe Schinckus", "Sayed Mansoor Sediqi", "Anita Sejben", "Durairaj Sekar", "Siddharthan Selvaraj", "Yuliya Semenova", "Mohammad H Semreen", "Subramanian Senthilkumaran", "Dragos Serban", "Yashendra Sethi", "Seyed Mohammad Seyed Alshohadaei", "Dina Seyedi", "Allen Seylani", "Wajeehah Shahid", "Samiah Shahid", "Endrit Shahini", "Moyad Jamal Shahwan", "Ali Shakerimoghaddam", "Mehran Shams-Beyranvand", "Hina Shamshad", "Dan Shan", "Mohd Shanawaz", "Nadim Sharif", "Amin Sharifan", "Javad Sharifi Rad", "Avimanu Sharma", "Kamlesh Sharma", "Ravi Kumar Sharma", "Bunty Sharma", "Manoj Sharma", "Vishal Sharma", "Shamee Shastry", "Ramzi Shawahna", "Ali Sheidaei", "Suchitra M Shenoy", "Samendra P Sherchan", "Mahabalesh Shetty", "Premalatha K Shetty", "Pavanchand Shetty", "Robert Adamu Shey", "Muhammad J A Shiddiky", "Md Monir Hossain Shimul", "Aminu Shittu", "Velizar Shivarov", "Ambreen Shoaib", "Sina Shool", "Sunil Shrestha", "Suleiman Adeiza Shuaibu", "Nicole Remaliah Samantha Sibuyi", "Luís Manuel Lopes Rodrigues Silva", "Eric AF Simões", "Colin R Simpson", "Samer Singh", "Baljinder Singh", "Jasvinder A Singh", "Harpreet Singh", "Surjit Singh", "Bhim Pratap Singh", "Poornima Suryanath Singh", "Akanksha Singh", "Satwinder Singh", "Harmanjit Singh", "Valentin Yurievich Skryabin", "Chandan S N", "Farrukh Sobia", "Anton Sokhan", "Sameh S M Soliman", "May Mohamed Sherif Soliman", "Prashant Sood", "Michele Sorrentino", "Anna Maria Spagnolo", "Oraya Srimokla", "Shyamkumar Sriram", "Muhammad Haroon Stanikzai", "Andy Stergachis", "Nicole Stoesser", "Temenuga Zhekova Stoeva", "Ricardo Strauss", "Chen-Yang Su", "Omer Subasi", "Vetriselvan Subramaniyan", "Agus Sudaryanto", "Hasnat Sujon", "Sahabi K Sulaiman", "Mark J M Sullman", "Tarun Kumar Suvvari", "Chandan Kumar Swain", "Shima Tabatabai", "Mohammad Tabish", "Afework Tadele", "Zanan Mohammed-Ameen Taha", "Alireza Tahamtan", "Moslem Taheri Soodejani", "Shima Tajabadi", "Jacques Lukenze Tamuzi", "Ker-Kan Tan", "Baimakhan Tanabayev", "Tenaw Baye Tarekegn", "Mengistie Kassahun Tariku", "Saba Tariq", "Nidanuch Tasak", "Nathan Y Tat", "Nuno Taveira", "Mebrahtu G Tedla", "Mohamad-Hani Temsah", "Reem Temsah", "Azimeraw Arega Tesfu", "Belay Tessema", "Chandan Kumar Thakur", "Lakshmi Thangavelu", "Muthu Thiruvengadam", "Rekha Thiruvengadam", "Christina S Thornton", "Jansje Henny Vera Ticoalu", "Madi Tleshev", "Marcos Roberto Tovani-Palone", "Ngoc Ha Tran", "Thang Huu Tran", "An Thien Tran", "Quynh Thuy Huong Tran", "Nguyen Tran Minh Duc", "Domenico Trico", "Samuel Joseph Tromans", "Gebiyaw Wudie Tsegaye", "Vasilis Spyridon Tseriotis", "Lawrence Sena Tuglo", "Paul Turner", "Himayat Ullah", "Atta Ullah", "Saeed Ullah", "Riaz Ullah", "Srikanth Umakanthan", "Lawan Umar", "Muhammad Umar", "Eduardo A Undurraga", "Era Upadhyay", "Jeba Mahiad Urmey", "Jibrin Sammani Usman", "Hande Uzunçıbuk", "Dilber Uzun Ozsahin", "Asokan Govindaraj Vaithinathan", "Pascual R Valdez", "Mario Valenti", "H Rogier van Doorn", "Gowri Venkatraman Subramanian", "Baskar Venkidasamy", "Akshaya Kumar Verma", "Poonam Verma", "Georgios-Ioannis Verras", "Giacomo Pietro Vigezzi", "Simone Villa", "Jorge Hugo Villafañe", "Ross Vlahos", "Manivanh Vongsouvath", "Theo Vos", "Yasir Waheed", "Megha Walia", "Ann Sarah Walker", "Liang Wang", "Yanzhong Wang", "Xingxin Wang", "Wei Wang", "Tri Wangrangsimakul", "Xueying Wei", "Charity Wiafe Akenten", "Nuwan Darshana Wickramasinghe", "Dakshitha Praneeth Wickramasinghe", "Mieszko Wieckiewicz", "Phoebe Catherine May Williams", "Andrew Awuah Wireko", "Charles Shey Wiysonge", "James Fan Wu", "Felicia Wu", "Zenghong Wu", "Zhijia Xia", "Na Xiao", "Site Xu", "Mukesh Kumar Yadav", "Sajad Yaghoubi", "Saba Yahoo", "Galal Yahya", "Chengliang Yang", "Haibo Yang", "Kaiqi Yang", "Haiqiang Yao", "Laiang Yao", "Mohamed A Yassin", "Sanni Yaya", "Saber Yezli", "Siyan Yi", "Dehui Yin", "Dong Keon Yon", "Yong Yu", "Quan Yuan", "Manijeh Zaghampour", "Fathiah Zakham", "Giulia Zamagni", "Iman Zare", "Michael Zastrozhin", "Mohammed G M Zeariya", "Jehan Zeb", "Eyael M Zeru", "Julio Min Fei Zhang", "Haijun Zhang", "Murat Zhanuzakov", "Magdalena Zielińska", "Alimuddin Zumla", "Sa'ed H Zyoud", "Shaher H Zyoud", "Christopher JL Murray", "Mohsen Naghavi"], "institutions": [{"nb": "Tulane University"}, {"nb": "Institutt for helse og trening", "en": "Department of Health and Exercise"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
 
 ## Real-world utilization of romosozumab in Sweden, Denmark and Norway: results from the ROmosozumab in Scandinavia real-world Evidence Study (ROSES)
 Historikk-ID: 19871
@@ -3323,17 +3183,6 @@ Metadata: {"source": "NVA", "id": "01a29d020365-c69abb38-d2cc-4297-b1eb-d37687bb
 
 Norway’s success in elite sports is particularly notable given its population size and Olympic medal count, making it a unique case study in this field. Thus, the following scoping review examines the unique aspects of coaching in elite sports in Norway, offering insights into the cultural and organizational conditions that shape coaching practices in this context. The aim was to explore how Norwegian elite sports coaches perceive and operate within their roles, with emphasis on the cultural and organizational influences specific to Norway. This review examines literature on the unique aspects of Norwegian elite sports coaching, highlighting distinct coaching methods, Norwegian cultural influences, and the organizational frameworks prevalent in Norway. Drawing on Bronfenbrenner’s ecological framework, this review analyzes the societal levels that uniquely influence coaching in Norway, including Norway’s macro-level cultural values, specific exosystem factors within Norwegian sports organizations, and mesosystem interactions among stakeholders in the Norwegian context. The findings illustrate that the coaching culture in Norway is characterized by an egalitarian and developmental approach that reflects the country’s values and traditions. Sources were identified through systematic literature searches across multiple databases, with specific search strings related to coaching in Norway, Scandinavia, and the Nordics. The existing literature suggests a predominantly egalitarian coaching style in Norway, emphasizing mentorship over authoritarian leadership. This review ultimately aims to address critical research gaps concerning Norwegian coaching culture and contribute to a deeper understanding of how it shapes elite sports practices within Norway’s unique social and cultural framework.
 
-## RT-NAT: Stability-Guided Real-Time Neural Adaptation for Virtual Inertia Control in Islanded DC Microgrids
-Historikk-ID: 20016
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Abd Alelah Derbas, Khayrat Nawaya, Chiara Bordin, Frede Blaabjerg
-
-Metadata: {"source": "NVA", "id": "01a29d00f915-25cabcee-65c4-4f98-8b23-293f84c91f49", "doi": "10.1109/access.2026.3761341", "url": "https://api.nva.unit.no/publication/01a29d00f915-25cabcee-65c4-4f98-8b23-293f84c91f49", "publication_date": {"month": "1", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-22T09:06:56.405544159Z", "modified": "2026-12-22T09:59:22.226096537Z", "authors": ["Abd Alelah Derbas", "Khayrat Nawaya", "Chiara Bordin", "Frede Blaabjerg"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Institutt for informatikk", "en": "Department of Computer Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
 ## Bildung between becoming and being : An educational triangle of Bildung, natality and responsibility
 Historikk-ID: 20022
 Kategori: B – Ny NVA-registrering
@@ -3400,6 +3249,19 @@ Metadata: {"source": "NVA", "id": "01a29cd6b985-4bbfff55-23bb-4734-a3f5-5c68ad92
 
 Sammendrag mangler.
 
+## På sporet av nordisk a/r/tografi
+Historikk-ID: 20041
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Ingrid Skarprud
+
+Metadata: {"source": "NVA", "id": "01a29ccd5bb0-384ad94e-62c8-4ef3-9575-1dad276c9e7d", "doi": "10.7577/ar.6538", "url": "https://api.nva.unit.no/publication/01a29ccd5bb0-384ad94e-62c8-4ef3-9575-1dad276c9e7d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-22T08:10:33.776869847Z", "modified": "2026-12-22T08:13:28.521296398Z", "authors": ["Ingrid Skarprud"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253849655", "doi": "10.7577/ar.6538", "url": "https://doi.org/10.7577/ar.6538", "publication_date": "2026-12-20", "authors": ["Ingrid Skarprud"], "institutions": ["Western Norway University of Applied Sciences"], "type": "article", "topics": ["Artistic and Creative Research", "Art Education and Development", "Posthumanist Ethics and Activism"]}
+
+Denne artikkelen er ei kartografisk lesing av temanummeret Å leve som a/r/tograf – et nordisk perspektiv, Del I og II (Vist, Waterhouse, Jensen, Danbolt (Red.), 2024/2025). Den framhevar og utforskar det som trår fram som a/r/tografiske tendensar i Norden. I kartograferinga blir lesinga til gjennom tre ulike omgrep; rhizomatiske prosessar (Deleuze & Guattari, 1987), wayfaring (Ingold, 2011) og topoi (Nyrnes, 2006). Desse omgrepa blir nytta som orienteringspunkt i lesinga, saman med visuelle framstillingar av kart.  Ei orientering i utviklinga av metodologien knytast opp mot tendensar som kjem fram i dei ulike artiklane i temanummera. I lesinga blir det sett på ulike a/r/tografiske retningar, til dømes, kva som står fram av A, R og/eller T – med fokus på kunstariske, filosofiske og teoretiske bidrag, individuelle og kollektive prosessar og ulik omtale av a/r/tografi. Dei nordiske artiklane ser ut til å bidra til utvikling av a/r/tografi-metodologien gjennom ei potensiell utviding av perspektiv.
+Foto: Ingrid Skarprud
+
 ## Visning av «Kva er varast?» Særleg om eksistensielle dimensjonar i Kjartan Hatløys kattedikting
 							| Norsk Litterær Årbok
 Historikk-ID: 20044
@@ -3460,6 +3322,17 @@ Forfattere: Sutirtha Chakraborty
 Metadata: {"source": "NVA", "id": "01a29a9bde0d-4f2e6404-0a86-4acb-9a5f-45a3692df096", "doi": "10.1016/j.lansea.2026.100754", "url": "https://api.nva.unit.no/publication/01a29a9bde0d-4f2e6404-0a86-4acb-9a5f-45a3692df096", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T21:57:15.916739458Z", "modified": "2026-12-21T21:59:14.946239483Z", "authors": ["Sutirtha Chakraborty"], "institutions": [{"nb": "Medisinsk service klinikk", "en": "Department of Medical Services"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
+
+## A Medieval Slavonic Prayer of Commemoration Mentioning the Sacred Heart
+Historikk-ID: 20065
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Aleksandr Andreev
+
+Metadata: {"source": "NVA", "id": "01a29a7d20c7-1bf30f85-b908-41d2-8498-84d06908dcbc", "doi": "10.59241/etj.12.2.307-330", "url": "https://api.nva.unit.no/publication/01a29a7d20c7-1bf30f85-b908-41d2-8498-84d06908dcbc", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T21:23:41.383299494Z", "modified": "2026-12-21T21:26:10.578218350Z", "authors": ["Aleksandr Andreev"], "institutions": [{"nb": "Fagseksjonen", "en": "Fagseksjonen"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+This paper examines a medieval Slavonic commemorative prayer preserved in the thirteenth-century Horologion St. Petersburg,National Library of Russia, Q.п.I.57, within the liturgical context of the Pannychis office attached to Vespers. After reconstructing thestructure and function of Pannychis in Byzantine and Slavic usage, the author analyzes the prayer, notable for its fusion of penitentialand commemorative elements and its unusual invocation of the “merciful Heart” of Jesus. The reference to the Sacred Heart—absentin Byzantine theology but present in Western medieval devotion—suggests either Latin influence or Slavic composition in a milieu shaped by Western spirituality, possibly linked to the Sázava Monastery in Bohemia. Comparison with later witnesses, including the Psalter of Princess Marina, where the prayer is attributed to Theodosius of the Kyiv Caves, demonstrates the priority of Q.п.I.57 and shows this attribution to be spurious. The prayer’s transmission illustrates the reception and adaptation of Constantinopolitan liturgical forms in Medieval Rus and adds to the corpus of so-called Western prayers in early East Slavic sources.
 
 ## Samfunnstryggleik: Ei etterlysing av den medisinske fagkunnskapen
 Historikk-ID: 20075
@@ -4532,17 +4405,6 @@ Metadata: {"source": "NVA", "id": "01a29dfd5538-f3d70a3a-e440-418f-9218-d5bf9337
 
 Rapporten omhandler status og utvikling innenfor norsk avløpssektor på temaene: Ressursinnsats, kommunale avløpsgebyrer, oppfyllelse av rensekrav, utslipp av fosfor, nitrogen, organisk materiale, tungmetaller og utvalgte organiske miljøgifter, renseeffekter, antall avløpsanlegg, kapasitet på anlegg, tilknytning til kommunalt ledningsnett samt disponering og innhold av tungmetall i disponert avløpsslam.
 
-## International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis
-Historikk-ID: 20732
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Lars Grøvle, Eivind Hasvik, Konstantinos Anagnostakos, Florian Barvencik, Johannes Beckmann, Tove T. Borgen, Yolanda Braun-Moscovici, Sabrina Böhle, Luciano Costarella, Chiara Crotti, Zoe Dailiana, Iris Eshed, Ansgar Espeland, Gerasimos Evangelatos, George E. Fragoulis, Fuqiang Gao, Gerard Hall, Ida K. Haugen, Henriette S. Jæger, Theofilos Karachalios, Michail E. Klontzas, George A. Komnos, Christian Konrads, Anupam Kotwal, Ioannis Kyvernitakis, Polyzois Makras, Tim Rolvien, Lothar Seefried, Nogah Shabshin, Annicken Slagsvold, Patrick Strube, Abhishek Vaish, Angelo V. Vasiliadis, Nils Vetti, Klaus Woertler, Ryosuke Yamaguchi, Maria P. Yavropoulou, Anne Julsrud Haugen
-
-Metadata: {"source": "NVA", "id": "01a29dd9cd1f-4d9ed1a1-4b6c-47bd-b05c-cf147d5b9721", "doi": "10.1016/j.bone.2026.118220", "url": "https://api.nva.unit.no/publication/01a29dd9cd1f-4d9ed1a1-4b6c-47bd-b05c-cf147d5b9721", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-22T13:03:46.463383986Z", "modified": "2026-12-22T13:05:26.250569319Z", "authors": ["Lars Grøvle", "Eivind Hasvik", "Konstantinos Anagnostakos", "Florian Barvencik", "Johannes Beckmann", "Tove T. Borgen", "Yolanda Braun-Moscovici", "Sabrina Böhle", "Luciano Costarella", "Chiara Crotti", "Zoe Dailiana", "Iris Eshed", "Ansgar Espeland", "Gerasimos Evangelatos", "George E. Fragoulis", "Fuqiang Gao", "Gerard Hall", "Ida K. Haugen", "Henriette S. Jæger", "Theofilos Karachalios", "Michail E. Klontzas", "George A. Komnos", "Christian Konrads", "Anupam Kotwal", "Ioannis Kyvernitakis", "Polyzois Makras", "Tim Rolvien", "Lothar Seefried", "Nogah Shabshin", "Annicken Slagsvold", "Patrick Strube", "Abhishek Vaish", "Angelo V. Vasiliadis", "Nils Vetti", "Klaus Woertler", "Ryosuke Yamaguchi", "Maria P. Yavropoulou", "Anne Julsrud Haugen"], "institutions": [{"nb": "Revmatologisk avdeling", "en": "Department of Rheumatology"}, {"nb": "Revmatologisk avdeling", "en": "Department of Rheumatology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
 ## Att märka ut vår mest värdefulla tillgång – Nationell säkerhet i tre EU-länders arbete med tillgängliggörandet av geodata som öppna data
 Historikk-ID: 20734
 Kategori: B – Ny NVA-registrering
@@ -4606,5 +4468,137 @@ Type: AcademicChapter
 Forfattere: Marta Kirilova, Gro Hege Saltnes Urdal
 
 Metadata: {"source": "NVA", "id": "01a29863234a-4c2d70d9-2313-4c14-a0c5-e6140e6d72d4", "doi": "10.4324/9781003562498-4", "url": "https://api.nva.unit.no/publication/01a29863234a-4c2d70d9-2313-4c14-a0c5-e6140e6d72d4", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T11:36:03.658641630Z", "modified": "2026-12-23T09:08:06.541999115Z", "authors": ["Marta Kirilova", "Gro Hege Saltnes Urdal"], "institutions": [{"nb": "Københavns Universitet", "en": "University of Copenhagen"}, {"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## 21st International Workshop on Atmospheric Icing of Structures (IWAIS 2026) Conference Proceedings
+Historikk-ID: 20983
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: BookAnthology
+Forfattere: Toshihiro Ozeki, Takahiro Chiba
+
+Metadata: {"source": "NVA", "id": "01a2a77dd48e-7e239db1-c01b-4ecd-bdb8-ab0897cf8948", "doi": "https://sites.google.com/view/iwais2026/", "url": "https://api.nva.unit.no/publication/01a2a77dd48e-7e239db1-c01b-4ecd-bdb8-ab0897cf8948", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-24T09:59:31.198442698Z", "modified": "2026-12-24T10:34:02.458977943Z", "authors": ["Toshihiro Ozeki", "Takahiro Chiba"], "institutions": [{"nb": "Hokkaido Kyoiku Daigaku", "en": "Hokkaido University of Education"}, {"nb": "Hokkaido University", "en": "Hokkaido University"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Studia Manichaica: Papers from the Tenth International Association of Manichaean Studies Conference held at Århus, 8.-11. August 202
+Historikk-ID: 20989
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: BookAnthology
+Forfattere: Nils Arne Pedersen, Gunner B. Mikkelsen, René Falkenberg
+
+Metadata: {"source": "NVA", "id": "01a2a7337a3c-2e647385-889f-4dc2-82bd-1bdb99bfb3eb", "doi": "https://www.brepols.net/products/is-9782503621678-1", "url": "https://api.nva.unit.no/publication/01a2a7337a3c-2e647385-889f-4dc2-82bd-1bdb99bfb3eb", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-24T08:38:18.424427754Z", "modified": "2026-12-24T08:50:35.426664363Z", "authors": ["Nils Arne Pedersen", "Gunner B. Mikkelsen", "René Falkenberg"], "institutions": [{"nb": "Aarhus Universitet", "en": "Aarhus University"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Souls in the Rain: The Cycle of Transmigration in the Coptic Manichaica and its Indic Roots
+Historikk-ID: 20990
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicChapter
+Forfattere: Håkon Steinar Fiane Teigen
+
+Metadata: {"source": "NVA", "id": "01a2a72431d1-5b3f8deb-6883-4c1e-b521-f8e5fd14312d", "url": "https://api.nva.unit.no/publication/01a2a72431d1-5b3f8deb-6883-4c1e-b521-f8e5fd14312d", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-24T08:21:36.845753629Z", "modified": "2026-12-24T08:52:19.257865981Z", "authors": ["Håkon Steinar Fiane Teigen"], "institutions": [{"nb": "Det teologiske fakultet", "en": "Faculty of Theology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+This study aims to elucidate certain under-appreciated aspects of Manichaean individual eschatology relating to the process of transmigration, or ‘transfusion’. Specifically, it examines the cosmic geography of transmigration, the intermediary path that the souls of catechumens and sinners took from one body to the next, drawing principally on the Coptic Manichaean texts from Medinet Madi. It is argued that these texts conceive of transmigration as a cycle of interlocking movements through specific cosmic locations, involving the sphere of the stars and weather phenomena. It concludes with an explorative discussion of the origin of this ‘soul cycle’, suggesting that its background must be sought in India.
+
+## Insomnia and sleep patterns among mothers of young children in Nepal
+Historikk-ID: 21026
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Mari Hysing, Børge Sivertsen, Suman Ranjitkar, Manjeswori Ulak, Ingrid Kvestad, Ram Krishna Chandyo, Tor Strand
+
+Metadata: {"source": "NVA", "id": "01a2a670f3a2-9a570540-860e-4f5d-a455-0352ed64a313", "doi": "10.1016/j.sleepe.2026.100192", "url": "https://api.nva.unit.no/publication/01a2a670f3a2-9a570540-860e-4f5d-a455-0352ed64a313", "publication_date": {"month": "12", "year": "2027", "type": "PublicationDate", "day": "1"}, "created": "2026-12-24T05:05:49.985831592Z", "modified": "2026-12-24T05:07:31.432122022Z", "authors": ["Mari Hysing", "Børge Sivertsen", "Suman Ranjitkar", "Manjeswori Ulak", "Ingrid Kvestad", "Ram Krishna Chandyo", "Tor Strand"], "institutions": [{"nb": "Avdeling for helsefremmende arbeid", "en": "Health Promotion"}, {"nb": "Forsknings- og innovasjonsavdelingen", "en": "Department of Research and Innovation"}, {"nb": "Det psykologiske fakultet", "en": "Faculty of Psychology"}, {"nb": "RKBU", "en": "RKBU"}, {"nb": "Avd Gyn/føde Lillehammer"}, {"nb": "Forskning og innovasjon"}, {"nb": "Institutt for global helse og samfunnsmedisin", "en": "Department of Global Public Health and Primary Care"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Konklusjon: Høyreekstremisme som sikkerhetstrussel og samfunnsutfordring
+Historikk-ID: 21029
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicChapter
+Forfattere: Anders Ravik Jupskås
+
+Metadata: {"source": "NVA", "id": "01a2a4c44b7f-6196478d-2f66-4553-afa6-e1aae88c807e", "doi": "https://www.scup.com/doi/10.18261/9788294167333-26-16", "url": "https://api.nva.unit.no/publication/01a2a4c44b7f-6196478d-2f66-4553-afa6-e1aae88c807e", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-23T21:17:37.531868125Z", "modified": "2026-12-23T21:20:36.815545303Z", "authors": ["Anders Ravik Jupskås"], "institutions": [{"nb": "Senter for ekstremismeforskning: høyreekstremisme, hatkriminalitet og politisk vold", "en": "Center for Research on Extremism: the Extreme Right, Hate Crime and Political Violence"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+I dette konklusjonskapittelet skal vi utdype disse poengene ved å oppsummere sentrale funn fra bokens fire deler og diskutere hvilken betydning 22. juli har hatt for utviklingen av det høyreekstreme landskapet. Kapittelet avslutter med en samlet vurdering av hva slags trussel høyreekstremismen utgjør mot det norske demokratiet generelt og mot ulike minoritetsgrupper spesielt.
+
+## «Ingen rasister i våre gater!» – lokale responser på høyreekstreme protester i Norge
+Historikk-ID: 21032
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicChapter
+Forfattere: Iris Beau Segers, Anders Ravik Jupskås, Christopher Rettedal Fardan
+
+Metadata: {"source": "NVA", "id": "01a2a4b27fa3-041fc137-4d2d-42da-bd6c-3dde9b65b4c9", "doi": "https://www.scup.com/doi/10.18261/9788294167333-26-15", "url": "https://api.nva.unit.no/publication/01a2a4b27fa3-041fc137-4d2d-42da-bd6c-3dde9b65b4c9", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-23T20:58:11.231536982Z", "modified": "2026-12-23T21:07:39.036921124Z", "authors": ["Iris Beau Segers", "Anders Ravik Jupskås", "Christopher Rettedal Fardan"], "institutions": [{"nb": "Senter for tverrfaglig kjønnsforskning", "en": "Centre for Gender Research"}, {"nb": "Senter for ekstremismeforskning: høyreekstremisme, hatkriminalitet og politisk vold", "en": "Center for Research on Extremism: the Extreme Right, Hate Crime and Political Violence"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Kapittelet undersøker hvordan norske lokalsamfunn møter SIANs høyreekstreme mobilisering, basert på et bredt kildetilfang: et hendelsesdatasett over SIANs protester fra 2009–2025 (N = 162), etnografiske feltobservasjoner av 14 demonstrasjoner (2016–2022) og semistrukturerte intervjuer med 17 nøkkelaktører fra sivilsamfunn, lokale myndigheter, politi, media og trossamfunn. Analysen viser at responsene fordeler seg langs tre hovedstrategier: ignorering, direkte konfrontasjon og avstandsmarkering. Direkte konfrontasjon er mest utbredt, særlig blant antirasistiske aktivister, ytre venstre, fagforeninger og deler av kommunen, som ønsker å vise tydelig motstand mot SIAN, støtte til minoriteter og sikre at også minoritetsungdom kan ta i bruk sin ytringsfrihet. Avstandsmarkering og ignorering brukes oftere av bredere lokale koalisjoner og religiøse ledere, som vektlegger å begrense SIANs synlighet og forebygge eskalering. Teoretisk videreutvikler kapittelet et rammeverk fra partiforskningen ved å skille analytisk mellom direkte konfrontasjon og avstandsmarkering, og ved å koble strategivalg til normative mål om ytringsfrihet, minoritetsbeskyttelse, ro og orden og demokratisk deltakelse. Studien viser hvordan «demokratisk grensesetting» for hatefulle ytringer og høyreekstrem aktivisme forhandles mellom aktører i både majoritets- og minoritetsbefolkningen, og argumenterer for at det ikke finnes én «riktig» strategi. I stedet må lokale aktører kontinuerlig navigere en dobbel utfordring: å redusere rekkevidden av høyreekstrem og hatefull aktivisme, og samtidig sikre et aktivt, inkluderende og demokratisk, men samtidig konfliktfylt offentlig rom.
+
+## Youth Wings of the Populist Radical Right
+Historikk-ID: 21033
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicMonograph
+Forfattere: Duncan McDonnell, Sofia Ammassari, Ann-Cathrine Jungar, Anders Ravik Jupskås, Cas Mudde
+
+Metadata: {"source": "NVA", "id": "01a2a4a82031-c3ce6430-da89-4ee1-b6f9-150cc2b95cd9", "doi": "https://academic.oup.com/book/62992", "url": "https://api.nva.unit.no/publication/01a2a4a82031-c3ce6430-da89-4ee1-b6f9-150cc2b95cd9", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-23T20:46:51.421931887Z", "modified": "2026-12-23T20:54:45.911576879Z", "authors": ["Duncan McDonnell", "Sofia Ammassari", "Ann-Cathrine Jungar", "Anders Ravik Jupskås", "Cas Mudde"], "institutions": [{"nb": "Senter for ekstremismeforskning: høyreekstremisme, hatkriminalitet og politisk vold", "en": "Center for Research on Extremism: the Extreme Right, Hate Crime and Political Violence"}], "type": "AcademicMonograph", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Many of today’s populist radical right (PRR) leaders in Europe came through their party’s youth wings. Yet, we know little about these organizations and how they support their parties. This book, which is not only the first to examine PRR youth wings, but is the first in English to look at youth wings of any ideological type, offers an in-depth investigation of their structures (organizational features, relationships with the senior party, and international networks) and agents (leaders and grassroots members). Covering ten PRR youth wings from across Europe and based on extensive interviews with over fifty PRR youth wing officials, original survey data, and document analysis, it finds that PRR youth wings are not merely peripheral future-oriented entities, but are central components of their parties in the here and now, acting as motors of mobilization, socialization, internationalization, professionalization, and normalization. The book thus offers a unique window on how PRR youth wings function as Janus-faced institutions, supporting the populist radical right today and helping build the PRR of tomorrow.
+
+## Unraveling the cryptic Neoproterozoic tectonic evolution of the western margin of Baltica
+Historikk-ID: 21035
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Trond Slagstad, Deta Gasser, Christopher L. Kirkland, Evgeniy V. Kulakov
+
+Metadata: {"source": "NVA", "id": "01a2a486986c-7e2df3d7-1a7f-4373-b4d7-30086bc98096", "doi": "10.1080/29932092.2026.2709962", "url": "https://api.nva.unit.no/publication/01a2a486986c-7e2df3d7-1a7f-4373-b4d7-30086bc98096", "publication_date": {"month": "8", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-23T20:10:13.996176505Z", "modified": "2026-12-23T20:14:03.520491443Z", "authors": ["Trond Slagstad", "Deta Gasser", "Christopher L. Kirkland", "Evgeniy V. Kulakov"], "institutions": [{"nb": "Mineralressurser", "en": "Mineral Resources"}, {"nb": "Fastfjellsgeologi", "en": "Solid Earth Geology"}, {"nb": "Inst. for bygg-, miljø- og naturvitskap"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Maternal Depression Symptom Trajectories and Adolescent Social Competence: A longitudinal Study in the Norwegian Mother, Father and Child Cohort Study
+Historikk-ID: 21036
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: StudyProtocol
+Forfattere: Camilla Roza Sadrai Rolijordet, Vibeke Moe, Yuan Fang
+
+Metadata: {"source": "NVA", "id": "01a2a478dc2d-841c823b-ebfc-418a-bc68-3769d7faa170", "url": "https://api.nva.unit.no/publication/01a2a478dc2d-841c823b-ebfc-418a-bc68-3769d7faa170", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "25"}, "created": "2026-12-23T19:55:13.823628767Z", "modified": "2026-12-23T20:03:22.738282055Z", "authors": ["Camilla Roza Sadrai Rolijordet", "Vibeke Moe", "Yuan Fang"], "institutions": [{"nb": "Psykologisk institutt", "en": "Department of Psychology"}, {"nb": "PROMENTA", "en": "PROMENTA"}], "type": "StudyProtocol", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Jürgen Habermas’ teknokratikritikk: en kritikk
+Historikk-ID: 21040
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Cathrine Holst
+
+Metadata: {"source": "NVA", "id": "01a2a426c558-7d4b89c9-d1af-4606-b857-f5fb0568e3a1", "url": "https://api.nva.unit.no/publication/01a2a426c558-7d4b89c9-d1af-4606-b857-f5fb0568e3a1", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-23T18:25:34.037104579Z", "modified": "2026-12-23T18:27:07.724018719Z", "authors": ["Cathrine Holst"], "institutions": [{"nb": "Filosofi", "en": "Philosophy"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Modernitet og mennneskesyn. Kant og andre tenkere om frihet, fornuft og fornuftskritikk
+Historikk-ID: 21056
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: NonFictionMonograph
+Forfattere: Truls Egil Wyller
+
+Metadata: {"source": "NVA", "id": "01a2a355c9aa-99566306-8332-48d2-9d58-2424b6253325", "url": "https://api.nva.unit.no/publication/01a2a355c9aa-99566306-8332-48d2-9d58-2424b6253325", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-23T14:37:18.122924979Z", "modified": "2026-12-23T14:40:38.404265596Z", "authors": ["Truls Egil Wyller"], "institutions": [{"nb": "Institutt for filosofi og religionsvitenskap", "en": "Department of Philosophy and Religious Studies"}], "type": "NonFictionMonograph", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Strategisk fremsyn i norsk politikk
+Historikk-ID: 21071
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: ReportPolicy
+Forfattere: Cathrine Holst
+
+Metadata: {"source": "NVA", "id": "01a2a32e32cc-d1ee7ef7-e64d-436c-bdc2-9db0bef70eb3", "url": "https://api.nva.unit.no/publication/01a2a32e32cc-d1ee7ef7-e64d-436c-bdc2-9db0bef70eb3", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-23T13:54:03.592296606Z", "modified": "2026-12-23T13:56:29.357082996Z", "authors": ["Cathrine Holst"], "institutions": [{"nn": "Institutt for samfunnsforsking", "nb": "Institutt for samfunnsforskning", "en": "Norwegian Institute for Social Research"}, {"nb": "Filosofi", "en": "Philosophy"}], "type": "ReportPolicy", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.
