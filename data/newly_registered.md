@@ -1,126 +1,123 @@
 # E24 – nyregistrert forskning
 
-Innhentet: 2026-12-24T12:27:09.439593+00:00
+Innhentet: 2026-12-25T12:12:46.351093+00:00
 
 ```json
 {
-  "collected_at": "2026-12-24T12:27:09.439593+00:00",
-  "period_start": "2026-12-21",
-  "period_end": "2026-12-24",
+  "collected_at": "2026-12-25T12:12:46.351093+00:00",
+  "period_start": "2026-12-22",
+  "period_end": "2026-12-25",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 904,
-      "unique_downloaded": 904,
+      "reported": 595,
+      "unique_downloaded": 595,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1725,
-      "unique_downloaded": 1725,
+      "reported": 1009,
+      "unique_downloaded": 1009,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 946,
-      "unique_downloaded": 946,
+      "reported": 627,
+      "unique_downloaded": 627,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 367,
-      "unique_downloaded": 367,
+      "reported": 300,
+      "unique_downloaded": 300,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 3942,
-  "matched_existing_or_duplicate": 3710,
+  "source_records": 2531,
+  "matched_existing_or_duplicate": 2399,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2019,
-  "new_history_ids": 232,
+  "unique_in_batch": 1270,
+  "new_history_ids": 132,
   "categories": {
-    "A_new_research": 373,
-    "B_newly_registered": 368,
-    "C_student_works": 82,
-    "D_archive": 1196
+    "A_new_research": 299,
+    "B_newly_registered": 222,
+    "C_student_works": 98,
+    "D_archive": 651
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 720,
-    "Eldre studentarbeid": 16,
-    "Ikke prioritert publikasjonstype": 460
+    "Eldre arbeid eller metadataoppdatering": 345,
+    "Eldre studentarbeid": 5,
+    "Ikke prioritert publikasjonstype": 301
   },
   "publication_types": {
-    "article": 289,
-    "ReportResearch": 46,
-    "preprint": 42,
-    "ReportBasic": 12,
-    "AcademicArticle": 611,
-    "dataset": 13,
-    "book-chapter": 8,
-    "report": 5,
+    "article": 223,
+    "preprint": 47,
+    "AcademicArticle": 363,
+    "book-chapter": 3,
+    "ReportResearch": 24,
     "data-paper": 1,
     "StudyProtocol": 3,
-    "software": 5,
-    "other": 1,
-    "ProfessionalArticle": 29,
-    "review": 11,
-    "letter": 2,
-    "DegreePhd": 92,
-    "AcademicChapter": 175,
-    "BookAnthology": 50,
-    "AcademicLiteratureReview": 13,
-    "NonFictionChapter": 35,
-    "ReportWorkingPaper": 1,
-    "AcademicMonograph": 9,
-    "NonFictionMonograph": 3,
+    "report": 2,
+    "dataset": 13,
+    "software": 4,
+    "ReportBasic": 9,
+    "editorial": 6,
+    "letter": 1,
+    "review": 6,
+    "DegreePhd": 7,
+    "AcademicChapter": 87,
+    "BookAnthology": 15,
+    "NonFictionChapter": 33,
+    "ProfessionalArticle": 8,
+    "AcademicMonograph": 4,
+    "NonFictionMonograph": 2,
     "ReportPolicy": 1,
-    "DegreeMaster": 87,
-    "DegreeBachelor": 11,
-    "book": 1,
-    "JournalLetter": 15,
-    "ConferenceLecture": 87,
-    "MediaReaderOpinion": 14,
-    "Lecture": 64,
-    "ConferencePoster": 17,
-    "MediaFeatureArticle": 18,
-    "Introduction": 5,
-    "MediaInterview": 59,
-    "JournalLeader": 9,
-    "MediaPodcast": 15,
-    "JournalReview": 12,
-    "MusicPerformance": 26,
+    "DegreeMaster": 95,
+    "DegreeBachelor": 8,
+    "ConferenceLecture": 63,
+    "MediaReaderOpinion": 9,
+    "Lecture": 35,
+    "AcademicLiteratureReview": 7,
+    "MediaInterview": 49,
+    "JournalLeader": 7,
+    "MediaPodcast": 14,
+    "MusicPerformance": 10,
     "MediaParticipationInRadioOrTv": 3,
+    "JournalLetter": 8,
     "TextbookChapter": 1,
-    "ConferenceAbstract": 3,
-    "PopularScienceArticle": 19,
-    "ReportBookOfAbstract": 2,
-    "MediaBlogPost": 5,
+    "PopularScienceArticle": 10,
     "Map": 1,
-    "ConferenceReport": 2,
-    "OtherPresentation": 57,
-    "editorial": 7,
-    "MovingPicture": 2,
+    "ConferenceReport": 1,
+    "OtherPresentation": 32,
+    "ConferencePoster": 9,
+    "MediaBlogPost": 2,
+    "MovingPicture": 1,
     "CaseReport": 1,
+    "JournalReview": 6,
     "reference-entry": 1,
-    "Textbook": 3,
+    "MediaFeatureArticle": 7,
+    "Introduction": 2,
     "ArtisticDesign": 1,
-    "conference-abstract": 1,
-    "supplementary-materials": 2,
+    "Textbook": 1,
     "Encyclopedia": 3,
     "JournalIssue": 1,
-    "peer-review": 4,
-    "book-review": 1,
-    "OtherArtisticOutput": 2
+    "peer-review": 2,
+    "book-review": 2,
+    "OtherArtisticOutput": 2,
+    "supplementary-materials": 2,
+    "PerformingArts": 10,
+    "ConferenceAbstract": 1,
+    "erratum": 1
   },
-  "research_candidates": 741,
-  "student_candidates": 82,
-  "research_candidates_without_abstract": 150,
+  "research_candidates": 521,
+  "student_candidates": 98,
+  "research_candidates_without_abstract": 113,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -132,18 +129,6 @@ Tidligere innhentet betyr ikke journalistisk vurdert.
 
 # Kategori B
 
-## Fra mistanke til melding: Hvorfor rapporterer næringsaktører økonomisk kriminalitet ulikt?
-Historikk-ID: 8357
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 18
-Type: article
-Forfattere: Runar Austmo, Anatoli Bourmistrov
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7242277273", "doi": "10.23865/magma.v29.1601", "url": "https://doi.org/10.23865/magma.v29.1601", "publication_date": "2026-12-02", "authors": ["Runar Austmo", "Anatoli Bourmistrov"], "institutions": ["Nord University"], "type": "article", "links": ["https://magmaforskning.econa.no/index.php/magma/article/download/1601/1803", "https://magmaforskning.econa.no/index.php/magma/article/download/1601/1803"], "topics": ["Crime, Illicit Activities, and Governance", "Regulation and Compliance Studies", "Taxation and Compliance Studies"]}
-Metadata: {"source": "NVA", "id": "01a298a7fd40-35bd9c24-a898-43d7-bd2e-f034a5e61ff1", "doi": "10.23865/magma.v29.1601", "url": "https://api.nva.unit.no/publication/01a298a7fd40-35bd9c24-a898-43d7-bd2e-f034a5e61ff1", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "2"}, "created": "2026-12-21T12:51:15.904706230Z", "modified": "2026-12-21T12:55:04.580788798Z", "authors": ["Runar Austmo", "Anatoli Bourmistrov"], "institutions": [{"nb": "BDO Norge", "en": "BDO Norway"}, {"nb": "Handelshøgskolen", "en": "Nord University Business School"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Økonomisk kriminalitet utgjør et betydelig samfunnsproblem, og bekjempelsen av denne kriminaliteten er i stor grad avhengig av samarbeid mellom offentlige myndigheter og rapporteringspliktige næringsaktører. Gjennom hvitvaskingsloven er banker, eiendomsmeglere, regnskapsførere, revisorer og andre virksomheter pålagt å gjennomføre kundekontroll, undersøke mistenkelige forhold og rapportere disse til Økokrim. Til tross for at aktørene opererer innenfor det samme regulatoriske rammeverket, viser statistikk at det er betydelige forskjeller i rapporteringsaktivitet mellom aktørene. Artikkelen undersøker derfor følgende forskningsspørsmål: Hvorfor rapporterer ulike næringsaktører økonomisk kriminalitet i ulik grad, og hvilke implikasjoner kan dette ha for bekjempelsen av økonomisk kriminalitet? Studien bygger på et eksplorativt kvalitativt forskningsdesign basert på dokumentanalyse og semistrukturerte intervjuer med representanter fra banker, eiendomsmeglerbransjen, revisjonsbransjen, regnskapsførere og bostyrere. Analysen er forankret i teorien om institusjonelle logikker og undersøker hvordan samspillet mellom statslogikk, profesjonslogikk og markedslogikk påvirker rapporteringspraksis. Funnene indikerer at banker og eiendomsmeglere ofte beskriver rapporteringsarbeidet som en integrert del av virksomhetens samfunnsoppdrag og regulatoriske ansvar. Hos revisorer, regnskapsførere og bostyrere synes rapporteringsbeslutninger i større grad å være knyttet til faglige vurderinger, ressursmessige hensyn og profesjonelt skjønn. Studien introduserer begrepet filtreringskostnad som en analytisk betegnelse på ressursene aktører bruker til å undersøke, vurdere og kvalitetssikre mistenkelige forhold før eventuell rapportering. Analysen antyder at variasjoner i slike filtreringskostnader kan ha sammenheng med hvordan ulike institusjonelle logikker virker sammen eller skaper spenninger i de ulike profesjonene. Studien bidrar dermed med innsikt i hvordan institusjonelle logikker kan påvirke rapporteringspraksis, og belyser mulige forklaringer på hvorfor rapporteringsplikten synes å gi ulike utslag på tvers av næringslivsaktører. ENGLISH ABSTRACT From Suspicion to Notification: Why Do Businesses Report Economic Crime Differently? Economic crime constitutes a significant societal problem. Efforts to combat it depend largely on cooperation between public authorities and reporting entities in the private sector. Under the Norwegian Anti-Money Laundering Act, banks, real estate agents, accountants, auditors, and other businesses are required to conduct customer due diligence, investigate suspicious circumstances, and report them to Norway’s National Authority for Investigation and Prosecution of Economic and Environmental Crime (Økokrim). Despite operating within the same regulatory framework, statistics indicate substantial differences in reporting activity across these actors. This article therefore addresses the following research question: Why do different business actors report economic crime to varying degrees, and what implications might this have for the fight against economic crime? The study employs an exploratory qualitative research design based on document analysis and semi-structured interviews with representatives from a bank, the real estate sector, the auditing profession, an accounting firm, and bankruptcy trustees. The analysis is grounded in institutional logics theory and examines how the interaction between state logic, professional logic, and market logic influences reporting practices. The findings indicate that banks and real estate agents often describe reporting activities as an integral part of their societal mission and legal responsibilities. Among auditors, accountants, and bankruptcy trustees, reporting decisions appear to be more closely linked to professional assessments, resource considerations, and professional judgment. The study introduces the concept of filtering costs as an analytical term referring to the resources actors spend to investigate, evaluate, and verify suspicious circumstances prior to potential reporting. The analysis suggests that variations in such filtering costs may be related to how different institutional logics pool in the same direction or create tensions within the respective professions. The study thus contributes to a deeper understanding of how institutional logics may shape reporting practices and offers possible explanations for why reporting obligations appear to produce different outcomes across business sectors.
-
 ## Decentralized AI-driven flexibility for transformer-constrained industrial energy communities
 Historikk-ID: 20536
 Kategori: B – Ny NVA-registrering
@@ -154,50 +139,6 @@ Forfattere: Merkebu Zenebe Degefa, B Grønning, J A Arnø
 Metadata: {"source": "NVA", "id": "01a2a27ad3c6-cd08d4bb-d555-40ba-ae85-2f223c25e653", "doi": "10.1088/1742-6596/3355/1/012057", "url": "https://api.nva.unit.no/publication/01a2a27ad3c6-cd08d4bb-d555-40ba-ae85-2f223c25e653", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-23T10:38:08.326325872Z", "modified": "2026-12-23T11:55:58.833578513Z", "authors": ["Merkebu Zenebe Degefa", "B Grønning", "J A Arnø"], "institutions": [{"nb": "Institutt for data- og elektroteknologi", "en": "Department of Electrical Engineering and Computer Science"}, {"nb": "Diverse norske bedrifter og organisasjoner"}, {"nb": "Diverse norske bedrifter og organisasjoner"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 This study investigates whether decentralised, AI-driven flexibility agents can collectively reduce transformer peak load in an industrial park, even when each agent has no real-time knowledge of aggregate transformer loading or co-located consumers’ actions. A two-stage simulation framework is used. First, a centralised day-ahead linear programme (LP) solves the joint scheduling problem for four industrial consumers over a synthetic training year, minimising peak transformer load subject to a ±10% per-hour flexibility envelope and daily energy neutrality. Its solutions serve as labelled training data, not an operational schedule. Second, one Random Forest model is trained per industry to map local inputs (own load profile, hour-of-day, calendar features) to the LP-optimal flexibility response; no transformer measurements or other industries’ data are used. On a held-out synthetic year never seen during training, the four independently operating models reduce annual peak transformer load by 4.1%, compared to 5.7% for the LP benchmark. They eliminate all transformer overloading hours present in the unoptimised baseline, improve the Peak-to-Average Ratio, and retain 95.8% of the LP cost saving. These results offer preliminary simulation evidence that centralised optimisation data could transfer implicit system-level knowledge to independently acting agents, enabling coordinated grid impact without real-time communication infrastructure. Scalability to larger consumer populations and robustness to real industrial load variability still require further investigation before deployment conclusions can be drawn.
-
-## Self-efficacy beliefs in bank-switching intention and behavior
-Historikk-ID: 19593
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 11
-Type: DegreePhd
-Forfattere: Øystein Bortne, Jone Ravndal Bjørnestad, Kolbjørn Kallesten Brønnick, Mads Nordmo  Arnestad, Tore Tjora
-
-Metadata: {"source": "NVA", "id": "01a297e67e34-7ec2b2ca-b151-4579-87dd-7f3eeda5b146", "url": "https://api.nva.unit.no/publication/01a297e67e34-7ec2b2ca-b151-4579-87dd-7f3eeda5b146", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T09:19:54.932375087Z", "modified": "2026-12-21T09:31:14.994292301Z", "authors": ["Øystein Bortne", "Jone Ravndal Bjørnestad", "Kolbjørn Kallesten Brønnick", "Mads Nordmo  Arnestad", "Tore Tjora"], "institutions": [{"nb": "Institutt for sosialfag", "en": "Department of Social Studies"}, {"nb": "Fag og utvikling", "en": "Science and development"}, {"nb": "Institutt for psykologi", "en": "Department of psychology"}, {"nb": "Forskningsavdelingen"}, {"nb": "Det samfunnsvitenskapelige fakultet", "en": "Faculty of Social Sciences"}, {"nb": "Institutt for ledelse og organisasjon", "en": "Department of Leadership and Organizational Behaviour"}, {"nb": "Institutt for psykologi", "en": "Department of psychology"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Background
-Consumer research has established several causes of bank-switching intention and behavior, including dwindling customer satisfaction, which is one of the most powerful determinants of such activities. However, the literature on why banking customers switch banks has not sufficiently explored social cognitive determinants, such as self-efficacy beliefs and their promoters.
-In increasingly digitized banking markets, more of the switching process is left to the intrapersonal competencies of the individual customer. If customers do not believe that they have the ability to switch banks, even when being dissatisfied, other policy measures may be in vain, resulting in decreased consumer mobility and lacking competition. Hence, understanding self-efficacy beliefs should be at the core of bank-switching research in digitized banking markets.
-
-Objective
-Self-efficacy, an individual’s belief in their capacity to organize and implement actions to reach desired outcomes, has four informational sources: Previous successful experiences, vicarious experiences or social modeling, verbal persuasion, and physiological and affective states. In this research project, their role in bank-switching intention and behavior is contrasted with customer satisfaction. In addition, perceived behavioral control from the theory of planned behavior is contrasted with self-efficacy, controlling for customer satisfaction.
-
-Method and hypotheses
-The data for this project are based on two cross-sectional studies (n = 1,245 and n = 1,207) and a longitudinal panel study with two waves of interviewing 12 months apart (n = 272), resulting in three published articles. Sampling from Kantar’s GallupPanel ensured maximal representativeness of the highly digitized Norwegian population. We hypothesized that self-efficacy and self-efficacy promoters were associated with bank-switching activities, even when controlling for customer satisfaction. We assumed that there would be interaction effects impacting bank-switching activities. We used age, gender, and educational level as sociodemographic covariates.
-
-Results
-Paper I: There was a negative association between customer satisfaction and bank-switching intention. Intention was positively associated with Persuasion and Affect. Affect interacted with satisfaction in influencing intention, and more substantial statistical effects on intention when satisfaction was moderate to high. Hence, the protective effect of being satisfied was weakened when customers found switching banks exciting.
-
-Paper II: The operationalization of self-efficacy was a stronger predictor of bank-switching intention than perceived behavioral control. Customer satisfaction was the primary predictor. There was an interaction between customer satisfaction and bank-switching self-efficacy, with the association between self-efficacy and bank-switching intention being more pronounced at customer satisfaction levels 3 and 4 on the five-point scale.
-
-Paper III: The results from the longitudinal study suggested that bank-switching intention was the most robust predictor of switching behavior after 12 months. The promotion of bank-switching self-efficacy (an index of Experiences, Vicarious, Persuasion, and Affect), intention, and their interaction also impacted predicted behavior, as customers with low switching intentions had a more substantial effect of self-efficacy promotion. There was a statistical indirect association consistent with mediation from customer satisfaction to bank-switching intention impacting bank-switching behavior.
-
-Conclusion
-In Paper I, Persuasion and Affect were related to bank-switching intention, as was the interaction between Affect and customer satisfaction. In Paper II, self-efficacy predicted bank-switching intention better than perceived behavioral control did, and self-efficacy added explanatory power to a model with customer satisfaction. In Paper III, Experiences, Vicarious, Persuasion, and Affect significantly impacted bank-switching behavior when combined into an index, also when interacting with intention.
-
-Hence, we conclude that determinants derived from social cognitive theory are important for understanding bank-switching activities. Customer satisfaction was an important predictor of intention in Papers I and II, consistent with previous research. However, when explaining bank-switching behavior in Paper III, the direct effect of customer satisfaction on behavioral outcome was not significant, as it merely impacted behavior indirectly through a statistical association with switching intention.
-
-A sound banking market rests on banks competing for customers who are adept at switching between them. Hence, decoding consumer self-efficacy means understanding how agentic consumers contribute to increased mobility and competition in digitized banking markets. The role of social cognitive determinants, also when interacting with customer satisfaction and switching intention, suggests that bank-switching research should continue to explore them. New theoretical and methodological advancements are warranted, and the thesis proposes several paths for future research.
-
-## The economics of carbon markets
-Historikk-ID: 19537
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 9
-Type: AcademicChapter
-Forfattere: Christoph Böhringer, Knut Einar Rosendahl
-
-Metadata: {"source": "NVA", "id": "01a298542362-2a63f4a7-9df1-471e-80d3-ed9bd99e79c1", "doi": "10.4337/9781035312658.00010", "url": "https://api.nva.unit.no/publication/01a298542362-2a63f4a7-9df1-471e-80d3-ed9bd99e79c1", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T11:19:40.642662823Z", "modified": "2026-12-21T11:22:04.180004786Z", "authors": ["Christoph Böhringer", "Knut Einar Rosendahl"], "institutions": [{"nb": "Carl von Ossietzky Universität Oldenburg", "en": "Carl von Ossietzky University Oldenburg"}, {"nb": "Handelshøgskolen", "en": "School of Economics and Business"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This chapter describes the basic features of an emissions trading system (ETS), both for a static single-period framework and for a dynamic framework that allows for banking and borrowing of emissions allowances. It briefly explains why an ETS is considered a cost-effective instrument to limiting emissions. The chapter discusses similarities and differences between an ETS and carbon taxes, as well as hybrid schemes where the ETS incorporates endogenous supply of emissions allowances, for example, via floors and ceilings on the price of emissions allowances. Next, the conditional allowance allocation to emissions-intensive and trade-exposed firms is laid out as a policy relevant measure to mitigate carbon leakage. Other important design elements of ETSs covered include access to carbon offsets and the possibility of linking emissions trading systems across jurisdictions. The chapter examines the effects of supplemental policies such as subsidies to renewables, and finally provides a brief discussion on whether an ETS is an appropriate instrument to achieve net-zero emissions.
 
 ## Pensjonsytelser i framtiden: Betydningen av ulike pensjonsordninger
 Historikk-ID: 20733
@@ -212,49 +153,6 @@ Denne rapporten analyserer hvordan pensjonsytelsene vil utvikle seg for framtide
 alderspensjonister i Norge fram mot 2080, med særlig vekt på samspillet mellom de tre pilarene i 
 pensjonssystemet: folketrygden, tjenestepensjoner og avtalefestet pensjon (AFP).
 
-## A small-scale Artificial Intelligence module for the initial design phases of the machinery facility layouts in the shipbuilding industry
-Historikk-ID: 19574
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 8
-Type: AcademicArticle
-Forfattere: T W Akash, Ove Tobias Gudmestad
-
-Metadata: {"source": "NVA", "id": "01a2980b5bcf-bb9410e4-2a43-424b-9d0d-09eb36d940dd", "doi": "10.1088/1742-6596/3355/1/012027", "url": "https://api.nva.unit.no/publication/01a2980b5bcf-bb9410e4-2a43-424b-9d0d-09eb36d940dd", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T10:00:10.959280298Z", "modified": "2026-12-21T10:02:32.250488721Z", "authors": ["T W Akash", "Ove Tobias Gudmestad"], "institutions": [{"nb": "Inst. for maskin- og maritime studium"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Inst. for maskin- og maritime studium"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-A deadline-based environment often degrades the quality of designs from a naval architect. This research proposes a non-human (AI) designer to automate preliminary marine designs, focusing on 2D topology optimization for ships’ engine rooms. The study investigates design automation and its potential impacts on the maritime industry. The methodology involved technical datasets from built ships to train Artificial Neural Networks (ANN) and Generative Adversarial Networks (GAN) using machine learning (ML) platforms. Data from 152 real ships, 750 virtual ships, and 6,996 synthesized ships. Quality was assured using a Conditional Tabular Generative Adversarial Network (CTGAN), with results validated with regression methods & confusion matrices. Research findings were presented with training sessions, ML results, data validation, and industry impacts. In unsupervised sessions, the success rate for design generation was nearly 0%. After the supervised sessions, success rates improved to 15% for ANN, 0.06% for GAN, and 0.15% for CTGAN. Result validation showed that the primary AI modules are on a development trend despite low success rates. Research limitations include a relatively small dataset and feature loss in geometry and length of supervised learning. However, the ANN module demonstrated potential for future research scopes.
-
-## Development of safe structures and robust materials in the Norwegian petroleum industry
-Historikk-ID: 19643
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 8
-Type: AcademicArticle
-Forfattere: M Hauge, Morten Andre Langøy, I Lotsberg
-
-Metadata: {"source": "NVA", "id": "01a297a01e32-292ddb8b-c385-43f0-9f7b-f6e5334dcb28", "doi": "10.1088/1742-6596/3355/1/012014", "url": "https://api.nva.unit.no/publication/01a297a01e32-292ddb8b-c385-43f0-9f7b-f6e5334dcb28", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:03:02.834572246Z", "modified": "2026-12-21T08:07:54.419412341Z", "authors": ["M Hauge", "Morten Andre Langøy", "I Lotsberg"], "institutions": [{"nb": "Equinor", "en": "Equinor"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Havindustritilsynet", "en": "Norwegian Ocean Industry Authority"}, {"nb": "DNV", "en": "DNV"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-What are safe structures? This technical and historical review is presenting how (and why) important knowledge about structural steel was developed during the early oil and gas projects on the Norwegian continental shelf and the work to develop common standards. It is also describing where we stand today and suggesting a way forward, relevant for our industry as well as for the emerging renewable energy sector. Major accidents and incidents in the 1970’s and early 80’s motivated the authorities to support research programs where universities, research institutes and industry joined forces to understand the critical factors for structural safety and to build competence for the coming generations of engineers. Favourable tax schemes for participation in industrial projects for oil companies made it attractive to participate in the development of new technology. The industry has also contributed to transforming the knowledge into international standards and guidelines, this may be beneficial for other emerging marine industries.
-
-## Midwives accompanying women in labour during transport: a qualitative study
-Historikk-ID: 19658
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 8
-Type: AcademicArticle
-Forfattere: Tone Engen, Leni Stavø Johansen, Kathrine Hågensen, Eline Skirnisdottir Vik
-
-Metadata: {"source": "NVA", "id": "01a2978b1ffa-7401c900-b65b-4b52-9e67-abd331af303d", "doi": "10.1186/s12913-026-15772-9", "url": "https://api.nva.unit.no/publication/01a2978b1ffa-7401c900-b65b-4b52-9e67-abd331af303d", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T07:40:07.034343039Z", "modified": "2026-12-21T09:00:12.448743232Z", "authors": ["Tone Engen", "Leni Stavø Johansen", "Kathrine Hågensen", "Eline Skirnisdottir Vik"], "institutions": [{"nb": "Institutt for helse- og omsorgsvitskap", "en": "Departement of Health and Caring Sciences"}, {"nb": "Institutt for helse- og omsorgsvitskap", "en": "Departement of Health and Caring Sciences"}, {"nb": "Universitetssykehuset Nord-Norge HF", "en": "University Hospital of North Norway"}, {"nb": "Institutt for helse- og omsorgsvitskap", "en": "Departement of Health and Caring Sciences"}], "type": "AcademicArticle", "status": "PUBLISHED", "links": ["https://link.springer.com/article/10.1186/s12913-026-15772-9"], "retrieved_via": "published_since"}
-
-Background
-Centralisation of maternity care is linked to prolonged travel distances between home and labour facilities and to born before arrival (BBA) births. Norwegian official guidelines recommend transport by ambulance with an accompanying midwife or GP for women travelling more than 90 min. BBA-births are associated with adverse pregnancy outcomes, and women experience BBA-births as chaotic and dramatic. Ambulance personnel describe feeling unqualified to handle these emergencies. Less is known about the experiences of accompanying midwives in emergency situations. This study aims to explore the experiences of midwives involved in accompaniment services for pregnant women in Norway.
-
-Methods
-Individual, semi-structured interviews were conducted in the autumn of 2022 with eight midwives experienced in accompaniment transport services in Norway. The data were analysed using systematic text condensation as described by Malterud.
-
-Results
-The analysis resulted in the following four main findings: (1) Decision-making in isolation: Midwives often felt alone in emergency situations, (2) Strong professional identity: Midwives saw themselves as essential in providing qualified care, (3) Practical and organisational concerns: The uncertainty of what might happen during a shift was experienced as stressful and constraining. The midwives questioned whether policymakers understand the impact of centralisation, and (4) Challenging yet empowering experiences: While all midwives acknowledged the risk associated with BBA-births, uncomplicated BBA-births could be empowering experiences.
-
-Conclusions
-This study highlights midwives’ experiences accompanying women in labour during transport. Some midwives recounted roadside births as empowering and unique experiences but also described demanding situations and feelings of isolation. Our study suggests that the accompaniment services require cross-professional collaboration and strong and easily accessible support systems.
-
 ## Lønnsgapet mellom kvinner og menn: Utviklingen i lønnsforskjellene de siste årene i Norge
 Historikk-ID: 20724
 Kategori: B – Ny NVA-registrering
@@ -265,35 +163,6 @@ Forfattere: Hanna Haugen Strand, Knut Håkon Grini
 Metadata: {"source": "NVA", "id": "01a29df42316-9fd03ce4-fc0d-4b3c-9b0d-a93db43a817f", "url": "https://api.nva.unit.no/publication/01a29df42316-9fd03ce4-fc0d-4b3c-9b0d-a93db43a817f", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-22T13:32:32.406457797Z", "modified": "2026-12-22T13:37:22.134837435Z", "authors": ["Hanna Haugen Strand", "Knut Håkon Grini "], "institutions": [{"nb": "Avdeling for person- og sosialstatistikk", "en": "Department of social statistics"}, {"nb": "Avdeling for person- og sosialstatistikk", "en": "Department of social statistics"}], "type": "ReportBasic", "status": "PUBLISHED", "links": ["https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn"], "retrieved_via": "published_since"}
 
 Arbeidsmarkedet i Norge har endret seg vesentlig over de siste femti årene. Kvinner har oftere høyere utdanning enn menn i dag, og nærmer seg samme sysselsettingsandel som menn. Likevel finnes det fortsatt et lønnsgap mellom kvinner og menn i Norge. 
-
-## Computer vision in aquaculture systems: Application to rearing technology and high throughput behavioral phenotyping of European lobster (Homarus gammarus)
-Historikk-ID: 20188
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 7
-Type: DegreePhd
-Forfattere: Sheng Yan, Jo Arve Alfredsen
-
-Metadata: {"source": "NVA", "id": "01a2989f2b7c-15b31b3c-de77-492c-b47d-27ceec045327", "url": "https://api.nva.unit.no/publication/01a2989f2b7c-15b31b3c-de77-492c-b47d-27ceec045327", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:41:37.916306928Z", "modified": "2026-12-22T12:04:31.349014579Z", "authors": ["Sheng Yan", "Jo Arve Alfredsen"], "institutions": [{"nb": "Institutt for teknisk kybernetikk", "en": "Department of Engineering Cybernetics"}, {"nb": "Institutt for teknisk kybernetikk", "en": "Department of Engineering Cybernetics"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The European lobster (Homarus gammarus) is a high-value seafood species of considerable ecological and economic importance globally. In Norway, however, wild stocks have undergone a long-term collapse. Annual catches of wild lobster are now less than 30 tons, a substantial reduction from the 600 to 1 000 tons recorded prior to the 1960s, while aquaculture has yet to provide a scalable and economically sustainable alternative. A central barrier to large-scale cultivation is the species’ pronounced agonistic behaviour, including aggression and cannibalism, which necessitates that cultured lobsters be kept in separate cells to avoid critical mortality. The development of such cultivation systems greatly increases infrastructure complexity and operational cost, therefore limiting the feasibility of commercial lobster farming. Previous efforts to improve production have addressed larval nutrition, hatchery technology, sea ranching, and stock enhancement. However, no effective solution has been established to overcome the persistent challenge of aggression and cannibalism. 
-
-Meanwhile, aggression in European lobster qualifies as a complex facultative trait with a polygenic basis, as these behaviors are suppressed during the mating period. Such regulated suppression suggests that, even in immature individuals, mutational changes in the genetic circuitry underlying the neurophysiological mechanisms associated with pheromone receptors could reduce aggression and inhibit cannibalistic behavior in some phenotypes. Given that mutations are more likely to negatively affect a complex behavioral trait than to improve it, exploitable natural genetic variation that affects the level of aggression is presumably present in a lobster population. In fact, studies of juvenile American lobster (Homarus americanus) indicate that such genetic variance of aggression exist. Selective breeding of more docile animals therefore emerges as a promising but underdeveloped strategy.
-
-This thesis addresses that gap by developing computer vision based methods for high-throughput behavioural phenotyping and classification of European lobster across different life stages, with particular emphasis on aggression related traits. The overarching aim is to establish the technical foundations for identifying low aggressive individuals that may serve as broodstock in future selective breeding programmes, therefore supporting the development of simpler and more cost-effective communal rearing systems.
-
-Four studies are presented in this thesis in chronological order. All algorithms developed in these studies are designed to meet real-time operational requirements. This ensures subsequent compatibility with robotic handling during the selection process and facilitates automated feeding and maintenance, contributing to reduced operational costs in the aquaculture industry. The initial study develops a real-time posture estimation method for individual lobsters based on Gaussian mixture modelling, distance transform, and skeleton extraction. This approach provides automatic trajectory and posture descriptions under varying lighting conditions and is primarily designed for young lobsters measuring approximately 10 cm in length. In order to directly facilitate selective breeding through the removal of aggressive individuals, the second research study focuses on stage IV juveniles in group settings. It introduces a real-time system for multiple-object tracking, cluster partitioning, fight detection, and winner assessment to support automatic aggressiveness ranking. The third study advances the methodology by replacing RGB imaging with infrared depth sensing for adult lobsters measuring approximately 25-30 cm in total length. This enables robust real-time behavioural measurement in darkness, reduces disturbance to this nocturnal species, removes substrate color constraints, and improves tracking under underwater reflection artefacts. The fourth study extends the work into a high-resolution behavioural analysis framework for adult lobsters and proposes a machine learning based, non-injurious aggression assessment approach using behavioural features extracted from single-animal trials. Together, these studies demonstrate the feasibility of automated behavioural phenotyping as a proof of concept for selective breeding and precision aquaculture in European lobster.
-
-
-## Environment-Assisted Cracking of Pipeline Steel in Hydrogen-Prone Environment
-Historikk-ID: 19594
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 6
-Type: AcademicChapter
-Forfattere: Pasindu Erange Yaddehi Guruge, Mudiyan Nirosha Damayanthi Adasooriya
-
-Metadata: {"source": "NVA", "id": "01a297e609aa-b3f864cd-986e-4b30-b88e-0e2bd5d5d013", "doi": "10.1007/978-3-032-19748-1_4", "url": "https://api.nva.unit.no/publication/01a297e609aa-b3f864cd-986e-4b30-b88e-0e2bd5d5d013", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T09:19:25.098247072Z", "modified": "2026-12-21T09:27:00.790112312Z", "authors": ["Pasindu Erange Yaddehi Guruge", "Mudiyan Nirosha Damayanthi Adasooriya"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Industries and researchers have identified Environment-assisted cracking (EAC) as one of the main causes of structural degradation and failure in hydrogen transport pipelines. With dwindling oil and gas reserves, interest in hydrogen as a green energy source has surged among industry, government, and stakeholders. Although repurposing existing natural gas (NG) pipeline systems for hydrogen transportation is viewed as the most economical solution, a lack of research findings and assessment criteria hinders its development and implementation. Therefore, this paper primarily presents recent research outcomes related to the effect of EAC on the structural integrity of pipeline steel in hydrogen-rich environments. This paper also proposes a conceptual framework to assess the structural integrity of NG pipelines for hydrogen transportation in the context of EAC. Additionally, an integrated experimental test procedure is proposed to evaluate the effect of EAC. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2026.
 
 ## Navigating the energy transition: Transdisciplinary insights from marine science, blue economy, energy analytics, and sustainability education
 Historikk-ID: 20004
@@ -339,141 +208,16 @@ Metadata: {"source": "NVA", "id": "01a2a26b5f4c-f71b64da-33b7-42a3-a8e1-eea38fa7
 
 The increase in demand for electricity all over the world has driven strong interest in Concentrated Solar Power (CSP) integrated with Thermal Energy Storage (TES). This paper offers an AI-assisted design framework for a 100 MW solar power tower plant in Hurghada, Egypt, integrating simulation, metaheuristic optimization, and artificial intelligence. System Advisor Model (SAM) simulations determine plant performance across 54 parametric Solar Multiple (SM)–TES combinations. The Aquila Optimizer (AO) determined the SM and TES duration minimizing the Levelized Cost of Energy (LCOE), subject to constraints on solar field area, TES capacity, and annual energy, and was benchmarked against the Grey Wolf Optimizer (GWO). An Artificial Neural Network (ANN) surrogate model, trained on AO-derived optimal configurations from seven Red Sea locations, was developed to rapidly predict the optimal solar field area and TES capacity from Direct Normal Irradiance (DNI) and mean ambient temperature. Results indicated that the AO identified an optimal configuration of SM = 2.646 and TES = 9.89 h, yielding an LCOE of 11.18 ¢/kWh, annual electricity generation of 516.22 GWh, and a capacity factor of 55.3%, where AO and GWO produced nearly identical optimal solutions over five independent trials, with GWO slightly more repeatable and AO settling in fewer iterations on average. The ANN model achieved R² values of 0.9987 and 0.9983 for solar-field area and TES capacity, respectively, on the seven training sites, whereas leave-one-out cross-validation gave a mean TES-capacity error of 5.4%; the surrogate is therefore presented as a proof of concept for rapid preliminary design screening that requires more training sites.
 
-## Didaktiske refleksjoner fra møter med bærekraftig utviklings økonomiske dimensjon
-Historikk-ID: 20748
+## Mobilitet og lønn: Karrieremønstre og lønnsforskjeller blant høyt utdannede i Norge  2015-2024
+Historikk-ID: 20709
 Kategori: B – Ny NVA-registrering
 Nøkkelordscore: 6
-Type: AcademicArticle
-Forfattere: Irene Tollefsen
+Type: ReportBasic
+Forfattere: Eirik Øye
 
-Metadata: {"source": "NVA", "id": "01a298c71817-6a1f522b-387e-4793-b026-09761d268c90", "doi": "https://journals.lub.lu.se/nordidactica/nb_no/article/view/28229/25247", "url": "https://api.nva.unit.no/publication/01a298c71817-6a1f522b-387e-4793-b026-09761d268c90", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "26"}, "created": "2026-12-21T13:25:14.391557538Z", "modified": "2026-12-23T07:26:23.152884661Z", "authors": ["Irene Tollefsen"], "institutions": [{"nb": "Inst. for ped., religion og samfunnsfag", "en": "Department of Pedagogy, Religion and Social Studies"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a29e0c4404-021e7961-fabb-451c-8261-6767bbc37b74", "url": "https://api.nva.unit.no/publication/01a29e0c4404-021e7961-fabb-451c-8261-6767bbc37b74", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T13:58:53.700020416Z", "modified": "2026-12-22T14:01:21.760147217Z", "authors": ["Eirik Øye"], "institutions": [{"nb": "Avdeling for nærings- og miljøstatistikk", "en": "Department for business and environmental statistics"}], "type": "ReportBasic", "status": "PUBLISHED", "links": ["https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/mobilitet-og-lonn"], "retrieved_via": "published_since"}
 
-The economic dimension of sustainable development is underrepresented in education. This article explores possible content and didactical approaches in social studies teaching. Inspired by Paulo Freire’s thematic investigation, student teachers and I explored socioeconomic issues such as poverty and inequality through structure-oriented perspectives, including neoliberalism, Doughnut Economics, and degrowth. Using multiple methods of data collection, an ongoing dialogue emerged between myself as a teacher educator and the student teachers. In this dialogue, we shared experiences from our encounters with socioeconomic themes. Through these reflections, several issues emerged that Freire refers to as “generative themes.” Examples include challenges related to the language often used to frame economic issues, how to navigate the sensitivity embedded in many socioeconomic topics, how to address responsibility without putting all of it on the individual, and the considerations teachers must balance. The discussion considers what questions and challenges these generative themes engender and how they can encourage further transformative didactic work in social studies.
-
-## Adherence to national minimum retesting intervals for vitamin D in primary care: a laboratory audit from Western Norway
-Historikk-ID: 13251
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: article
-Forfattere: Sutirtha Chakraborty, Bård Kristian Bårdsen
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7249680574", "doi": "10.1080/00365513.2026.2776386", "url": "https://doi.org/10.1080/00365513.2026.2776386", "publication_date": "2026-12-09", "authors": ["Sutirtha Chakraborty", "Bård Kristian Bårdsen"], "institutions": ["Fonna Hospital Trust", "Privatsykehuset Haugesund"], "type": "article", "topics": ["Clinical Laboratory Practices and Quality Control", "Vitamin D Research Studies", "Healthcare cost, quality, practices"]}
-Metadata: {"source": "NVA", "id": "01a29aa25501-4fa42d5f-4e69-435a-99b1-99c9b838e3e0", "doi": "10.1080/00365513.2026.2776386", "url": "https://api.nva.unit.no/publication/01a29aa25501-4fa42d5f-4e69-435a-99b1-99c9b838e3e0", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "9"}, "created": "2026-12-21T22:04:19.585415190Z", "modified": "2026-12-21T22:05:46.164893669Z", "authors": ["Sutirtha Chakraborty", "Bård Kristian Bårdsen"], "institutions": [{"nb": "Medisinsk service klinikk", "en": "Department of Medical Services"}, {"nb": "Medisinsk service klinikk", "en": "Department of Medical Services"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Serum 25-hydroxyvitamin D [25(OH)D] is among the most frequently requested laboratory analytes in Norwegian primary care. Norwegian guidance specifies minimum retesting intervals (MRI) for 25(OH)D of 90 days after a result is below 50 nmol/L and 180 days after a result of 50 nmol/L or above. However, adherence to this recommendation has not been evaluated in routine practice. In this retrospective laboratory audit, we examined all 25(OH)D tests requested by general practitioners in the Helse Fonna health trust over a 12-month period. A total of 47,595 tests from 36,794 patients generating 11,279 retesting events (median interval 105 days) were included in this audit. Out of these repeats, 84.5% were requested before the recommended MRI. Also, 88.5% of non-adherent retests were preceded by a 25(OH)D result of 50 nmol/L or above. 25(OH)D deficiency prevalence showed marked seasonal variation with a peak of 36.2% in February and a nadir of 9.2% in August. The trend of retesting frequency increased with age, from 14.9% in those aged 0-17 years to 30.1% in those aged 75 years and over (p < 0.001), whereas the prevalence of deficient results decreased with age. This audit showed that more than four out of every five repeat 25(OH)D tests performed in our health region did not adhere to the national MRI recommendations. This is equal to 20% of the total annual 25(OH)D testing volume in the region. Greater awareness regarding appropriate 25(OH)D testing and minimum retesting intervals among primary care physicians is needed.
-
-## Holocene landscape development of the lower Gaula River Valley, Central Norway
-Historikk-ID: 19492
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: AcademicChapter
-Forfattere: Inger-Lise Solberg, Anna Louise Alhed Hansen
-
-Metadata: {"source": "NVA", "id": "01a298a62dee-33881ad6-fc59-4959-b2d2-f3977fcefc7e", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298a62dee-33881ad6-fc59-4959-b2d2-f3977fcefc7e", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T12:49:17.294654317Z", "modified": "2026-12-21T12:54:52.825516828Z", "authors": ["Merete Moe Henriksen"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "Introduction", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298783dc3-eaec52ad-eda9-498c-b5a8-48636bf47e0b", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298783dc3-eaec52ad-eda9-498c-b5a8-48636bf47e0b", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T11:59:06.691250414Z", "modified": "2026-12-21T12:33:30.249486550Z", "authors": ["Merete Moe Henriksen", "Inger-Lise Solberg", "Anna Louise Alhed Hansen", "Merete Moe Henriksen", "Lena Grandin", "Anne Lene Melheim", "Joakim Goldhahn", "Heidrun Marie Voldheim", "Kjell Andre Brevik", "Lene Vestrum Kirkhus", "Michael Aravinthan James", "Astrid Kviseth", "Torkel Johansen", "Aina Margrethe Heen Pettersen", "Silje Elisabeth Fretheim", "Ellen J. Grav", "Anna Helena Petersen", "Ingeborg Sæhle", "Bernt Håkon Rundberget", "Arne Jouttijärvi", "Christopher McLees", "Arne Abel Stamnes"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Geofarer og jordobservasjoner", "en": "Geohazard and Earth Observation"}, {"nb": "Kvartærgeologi", "en": "Quaternary Geology"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Statens historiska museer", "en": "National Historical Museums"}, {"nb": "Avdeling for kulturminneforvaltning", "en": "Cultural Heritage Management"}, {"nb": "Australia", "en": "Australia"}, {"nb": "Institutt for historiske fag", "en": "Department of Historical Sciences"}, {"nb": "Melhus kommune"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Arkeologisk seksjon", "en": "Department of Archaeology"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Arkeologiavdelingen", "en": "Archaeology"}, {"nb": "Arkeologiavdelingen", "en": "Archaeology"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Danmark", "en": "Denmark"}, {"nb": "Arkeologiavdelingen", "en": "Archaeology"}, {"nb": "Avdeling for Digital arkeologi", "en": "Department for Digital archaeology"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298e96e77-2db7f8bd-084e-4f39-b118-65ba0d92d0bd", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298e96e77-2db7f8bd-084e-4f39-b118-65ba0d92d0bd", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T14:02:44.727534259Z", "modified": "2026-12-21T14:05:27.209660285Z", "authors": ["Christopher McLees", "Arne Abel Stamnes"], "institutions": [{"nb": "Arkeologiavdelingen", "en": "Archaeology"}, {"nb": "Avdeling for Digital arkeologi", "en": "Department for Digital archaeology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298e6264f-dbf018e3-982b-4be2-bbca-a4f7404c3c73", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298e6264f-dbf018e3-982b-4be2-bbca-a4f7404c3c73", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:59:09.646989411Z", "modified": "2026-12-21T14:02:21.278423374Z", "authors": ["Bernt Håkon Rundberget", "Arne Jouttijärvii"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Danmark", "en": "Denmark"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298dfbc69-4a4e6941-ce55-4f92-be5f-3850ad9c2df1", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298dfbc69-4a4e6941-ce55-4f92-be5f-3850ad9c2df1", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:52:09.321727298Z", "modified": "2026-12-21T13:58:41.482064575Z", "authors": ["Anna Helena Petersen", "Silje Elisabeth Fretheim", "Ingeborg Sæhle"], "institutions": [{"nb": "Arkeologiavdelingen", "en": "Archaeology"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Arkeologiavdelingen", "en": "Archaeology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298db67b5-4e7c9290-4883-41f8-9613-f0a8824dcc9a", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298db67b5-4e7c9290-4883-41f8-9613-f0a8824dcc9a", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:47:25.493512812Z", "modified": "2026-12-21T13:50:51.789067976Z", "authors": ["Silje Elisabeth Fretheim"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298d9694f-b9613804-5947-4702-b801-c3cd674f3599", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298d9694f-b9613804-5947-4702-b801-c3cd674f3599", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:45:14.831599843Z", "modified": "2026-12-21T13:47:01.826667190Z", "authors": ["Ellen J. Grav"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298d53885-845ec6b4-4ad2-4b05-b5d5-25bd2b4646e1", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298d53885-845ec6b4-4ad2-4b05-b5d5-25bd2b4646e1", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:40:40.197800192Z", "modified": "2026-12-21T13:44:55.803657389Z", "authors": ["Aina Margrethe Heen Pettersen", "Silje Elisabeth Fretheim"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Arkeologisk seksjon", "en": "Department of Archaeology"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298d324a6-042d3245-b210-4fca-a762-ecbfd1d6083a", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298d324a6-042d3245-b210-4fca-a762-ecbfd1d6083a", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:38:24.038952076Z", "modified": "2026-12-21T13:40:20.011578603Z", "authors": ["Torkel Johansen"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298cf0f99-db9becaa-1a7f-414f-b03c-8fb04f1e3219", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298cf0f99-db9becaa-1a7f-414f-b03c-8fb04f1e3219", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:33:56.505350850Z", "modified": "2026-12-21T13:37:33.704063615Z", "authors": ["Astrid Kviseth"], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298cbd075-26b9df60-45ae-4e7c-a769-d03d47ac717c", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298cbd075-26b9df60-45ae-4e7c-a769-d03d47ac717c", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:30:23.733000725Z", "modified": "2026-12-21T13:33:48.905551582Z", "authors": ["Merete Moe Henriksen", "Michael Aravinthan James"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298c4ff91-30b1bace-7359-4899-bf50-bcdc2071cb4f", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298c4ff91-30b1bace-7359-4899-bf50-bcdc2071cb4f", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:22:57.041593832Z", "modified": "2026-12-21T13:26:11.390534683Z", "authors": ["Heidrun Marie Voldheim", "Kjell Andre Brevik", "Lene Vestrum Kirkhus"], "institutions": [{"nb": "Institutt for historiske fag", "en": "Department of Historical Sciences"}, {"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298bcefaa-3c879a15-13c9-4a2a-ba82-08ab868c29fd", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298bcefaa-3c879a15-13c9-4a2a-ba82-08ab868c29fd", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:14:08.682505419Z", "modified": "2026-12-21T13:21:45.787373952Z", "authors": ["Merete Moe Henriksen", "Joakim Goldhahn"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Australia", "en": "Australia"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298b2c37b-a5b2bbed-d737-4c18-9e05-1244e2f84fd6", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298b2c37b-a5b2bbed-d737-4c18-9e05-1244e2f84fd6", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:03:02.011814295Z", "modified": "2026-12-21T13:12:25.788871231Z", "authors": ["Merete Moe Henriksen", "Lena Grandin", "Anne Lene Melheim"], "institutions": [{"nb": "Institutt for arkeologi og kulturhistorie", "en": "Department of Archaeology and Cultural History"}, {"nb": "Statens historiska museer", "en": "National Historical Museums"}, {"nb": "Avdeling for kulturminneforvaltning", "en": "Cultural Heritage Management"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298abcaf0-0466e76d-89cf-41c3-8c05-b37774b71eff", "doi": "https://en.unipress.dk/media/ja0hnnvh/riversides_ebook.pdf", "url": "https://api.nva.unit.no/publication/01a298abcaf0-0466e76d-89cf-41c3-8c05-b37774b71eff", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T12:55:25.167999796Z", "modified": "2026-12-21T13:02:05.776227519Z", "authors": ["Inger-Lise Solberg", "Anna Louise Alhed Hansen"], "institutions": [{"nb": "Geofarer og jordobservasjoner", "en": "Geohazard and Earth Observation"}, {"nb": "Kvartærgeologi", "en": "Quaternary Geology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The Gaula River Valley in Central Norway has 
-undergone dramatic changes in its landscape 
-during the Holocene period. The changes are 
-ascribed to the combined result of an overall 
-fall in relative sea level following the last Ice 
-Age, ravages of the flood-prone Gaula River 
-and catastrophic landslide activity involving 
-fjord-marine clays. If not wiped out by cata
-strophic events, early settlers in the valley have 
-had to cope with these changes that affected 
-housing, transport and land use. For this reason, 
-the archaeologists whose job it is to unravel 
-their histories need information about the pre
-historic landscapes to set their discoveries in a 
-proper geological context. The present article 
-is a synthesis of geological work carried out in 
-connection with archaeological investigations 
-in the lower Gaula River Valley in 2015-2019. 
-The methods used are field surveys, analysis of 
-aerial photos and LiDAR data, interpretation of 
-geophysical and geotechnical data, and radio
-carbon dating. General information on shoreline 
-displacement was also used.
- Geological investigations show that the Gaula 
-River’s course has shifted significantly during the 
-Holocene. Traces of landslides of up to 1.3 km3 
-have been identified. The archaeological sites are 
-all located on old river terraces, several of which 
-have been affected by landslide activity. The 
-present study focuses on three reaches within 
-the Gaula River Valley from  Gyllan in the south 
-to Melhus Centre in the north. Together, geolo
-gical and arkeological data show that the former 
-settle ments were located quite close to the re
-constructed contemporaneous river course. Only 
-one of the sites is located well outside reach of 
-landslide activity and floods. For the other sites, 
-there are traces of landslides in nearby hill
-sides, and/or landslide deposits on the  terraces. 
- Possible sources for the landslides are located 
-for some of the sites. Landslides were cata
-strophic for the settlements but have helped to 
-preserve traces of human activity.
-
-## Hvordan oppfattes praksisperioden for barnehagelærerstudenter med tidligere arbeidserfaring
-Historikk-ID: 19607
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: BookAnthology
-Forfattere: Per Einar Sæbbe
-
-Metadata: {"source": "NVA", "id": "01a297d048aa-349d51ee-a01f-4a97-8ee9-62ee3c348201", "doi": "https://cdforskning.no/cdf/catalog/book/314", "url": "https://api.nva.unit.no/publication/01a297d048aa-349d51ee-a01f-4a97-8ee9-62ee3c348201", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T08:55:39.434519804Z", "modified": "2026-12-21T09:02:05.999174640Z", "authors": ["Per Einar Sæbbe"], "institutions": [{"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne studien undersøker hvordan barnehagelærerstudenter (BLU) med tidligere arbeidserfaring opplever sine obligatoriske praksisperioder. Det finnes begrenset forskning på hvordan studentenes uformelle erfaringskompetanse samspiller med formell profesjonskvalifisering og veiledet praksis. Teoretisk er studien forankret i Harald Grimens perspektiver på praktiske og teoretiske synteser i profesjonskunnskap, samt nyere forskning på profesjonsrelevans og refleksjon. Det empiriske datamaterialet består av 27 tekster skrevet av avgangsstudenter (heltid, deltid og arbeidsplassbasert/ABLU) og to dybdeintervjuer med andreårsstudenter på arbeidsplassbasert utdanning. Dataene ble analysert ved hjelp av konvensjonell kvalitativ innholdsanalyse. Resultatene viser at studenter med lang erfaring ofte møter utdanningens første praksisperiode med skepsis og opplever den som overflødig. Denne holdningen endrer seg imidlertid gradvis i løpet av studiet. Studentene erfarer at det å gå inn i studentrollen i en ekstern barnehage gir unike muligheter til å prøve og feile under kyndig veiledning, møte praksisfeltets kompleksitet og utvikle kritisk refleksjon. Et sentralt funn er at læringsutbyttet og verdien av de tidlige praksisperiodene ofte først blir synlig i ettertid. Studien konkluderer med at uformell erfaringskompetanse ikke kan erstatte veiledet, variert og vurdert praksis, og advarer mot å utvanne utdanningens profesjonskvalifisering gjennom forenklet godkjenning av tidligere arbeidserfaring.
-
-## The riches behind the Langeid sword – Viking Age Iron Production and Trade: connecting Setesdal, Norway, and Denmark
-Historikk-ID: 19656
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: AcademicChapter
-Forfattere: Kjetil Loftsgarden
-
-Metadata: {"source": "NVA", "id": "01a2978b6f97-ab082342-325a-4341-8ecc-d05a2b60a7cc", "doi": "10.1484/m.tane-eb.5.152965", "url": "https://api.nva.unit.no/publication/01a2978b6f97-ab082342-325a-4341-8ecc-d05a2b60a7cc", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T07:40:27.415366963Z", "modified": "2026-12-21T09:23:30.664797647Z", "authors": ["Kjetil Loftsgarden"], "institutions": [{"nb": "Avdeling for kulturminneforvaltning", "en": "Cultural Heritage Management"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Most iron in Viking Age Scandinavia was produced in the inland regions of Norway and Sweden, but as production exceeded the regional demand by a significant margin some of the surplus was likely traded with Denmark, which had a substantial need for iron but insignificant production of its own. In addition to iron, there are indications that men from Setesdal (Norway) may also have travelled to Denmark (and England) to serve as hirdmen for King Canute the Great, such as the early 11th century runestone erected in Setesdal in memory Bjórr. These men would have been expected to carry weapons with ‘gilded axeheads and sword-hilts’, such as the impressive broadaxe with brass fittings and the exquisite Langeid sword found at the burial site of Langeid (Setesdal). These extraordinary weapons, as well as the many other rich burials from this area, are testament to the wealth that iron production and trade could provide and demonstrate the extensive networks and resources available within the Setesdal community.  
-This paper, therefore, aims to explore the relationship between iron production and the rich burial finds, including many trade-related artefacts, from the inland valley of Setesdal, in order to further our understanding of the economic and societal implications of this substantial surplus, which remains largely understudied. 
-
-
-## Repurposing natural gas pipeline infrastructure for hydrogen transport: A structural integrity perspective
-Historikk-ID: 19666
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: AcademicArticle
-Forfattere: A Khodabakhsh, Pasindu Erange Yaddehi Guruge, Mudiyan Nirosha Damayanthi Adasooriya
-
-Metadata: {"source": "NVA", "id": "01a2976facea-89668813-4de2-4ac1-8c2c-a93b5fe4fada", "doi": "10.1088/1742-6596/3355/1/012010", "url": "https://api.nva.unit.no/publication/01a2976facea-89668813-4de2-4ac1-8c2c-a93b5fe4fada", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:10:08.105759338Z", "modified": "2026-12-21T07:20:04.149851625Z", "authors": ["A Khodabakhsh", "Pasindu Erange Yaddehi Guruge", "Mudiyan Nirosha Damayanthi Adasooriya"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The repurposing of existing subsea natural gas pipelines for hydrogen transport may reduce infrastructure costs in the low-carbon energy transition, but hydrogen exposure can degrade pipeline steels through embrittlement and reduced fatigue resistance. This study assesses the structural integrity and remaining fatigue life of a representative subsea pipeline converted to hydrogen service, focusing on free-spanning sections subjected to cyclic hydrodynamic loading. A two-stage numerical framework was applied. A global OrcaFlex model of a 29 km route identified 43 free spans, with a maximum unsupported length of 30 m. This critical span was then analysed in ANSYS Mechanical using static, modal and harmonic response analyses. At an estimated vortex-shedding frequency of 0.46 Hz, the nominal axial stress range was 15.52 MPa. Fatigue assessment using the stress-life approach showed a reduction in life from 309 years for the natural gas baseline to 94 years using DNV-RP-C203 Curve F and 26 years using a modified BS7608:2015 F-curve. After 30 years of prior operation and applying a design fatigue factor of 6, remaining hydrogen service life decreased to 14 and 4 years, respectively. Pressure derating and free-span correction significantly improved fatigue life, supporting hydrogen repurposing under controlled integrity-management conditions.
-
-## A reduced-order 3D streamline simulation model for evaluating perforation-depth effects on injection energy in anisotropic reservoirs
-Historikk-ID: 19671
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: AcademicArticle
-Forfattere: Shipra Singh, A A Eftekhari, Enrico Riccardi, Aksel Hiorth
-
-Metadata: {"source": "NVA", "id": "01a29762fa2e-d35e4f51-31a9-4fe2-ab5b-7c7160d982e8", "doi": "10.1088/1742-6596/3355/1/012005", "url": "https://api.nva.unit.no/publication/01a29762fa2e-d35e4f51-31a9-4fe2-ab5b-7c7160d982e8", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T06:56:15.918860760Z", "modified": "2026-12-21T07:07:45.054950765Z", "authors": ["Shipra Singh", "A A Eftekhari", "Enrico Riccardi", "Aksel Hiorth"], "institutions": [{"nb": "Institutt for matematikk og fysikk", "en": "Department of Mathematics and Physics"}, {"nb": "Danmarks Tekniske Universitet", "en": "Technical University of Denmark"}, {"nb": "Institutt for matematikk og fysikk", "en": "Department of Mathematics and Physics"}, {"nb": "Institutt for matematikk og fysikk", "en": "Department of Mathematics and Physics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-High-fidelity reservoir simulators can predict well-pressure behaviour, but the mechanisms linking perforation depth, saturation changes, and injection-energy demand are often difficult to isolate. This paper presents an interpretable reduced-order 3D streamline model for water injection in anisotropic reservoirs with point-perforated vertical wells. It links perforation depth and 3D streamline geometry to well-pressure response and injection-energy consumption in an anisotropic reservoir. Traced streamlines are discretized into streamline-aligned segments to compute direction-dependent permeability, hydraulic resistance, flow redistribution, pressure drop, pumping power, cumulative energy, and production metrics. Buckley-Leverett transport along producer-connected streamlines estimates water breakthrough, water cut, cumulative production, and energy consumed per barrel produced oil. The model is applied to a North Sea-inspired configuration with a central producer and two flank injectors. The producer is perforated high in the reservoir, while injector perforation depth is varied from low to middle and high positions. The study evaluates effects on streamline geometry, well-pressure response, oil recovery and injection-energy efficiency, and assesses whether the oil-maximizing perforation strategy also minimizes energy per produced barrel. Selected benchmarks using OPM Flow, an open-source reservoir simulator, support the framework.
+Denne rapporten følger 384 755 personer med master- eller doktorgrad registrert i Norge i 2015 gjennom fire tidspunkter frem til 2024.
 
 ## Translating climate commitments into practice: the institutionalization of environmental KPIs in Norway’s construction industry
 Historikk-ID: 19901
@@ -544,17 +288,6 @@ I artikkel 3 undersøker jeg hvordan opplæringsløpet i helsearbeiderfaget for 
 Avhandlingen bidrar med paradigmatiske eksempler på hvordan integrert språk- og yrkesfagopplæring og aksjonsforskningsbasert kompetanseutvikling kan foregå i videregående skole. Innsikter som er utviklet i prosjektet kan danne grunnlag for nye forsknings- og utviklingsarbeider. Studien viser også hvordan innsikter kan utvikles fra en intern forskerposisjon og ses i et kritisk systemperspektiv.
 
 
-## Small modular reactors and our ecosystems – engagement, transparency &amp; trust; summary of a workshop held at McMaster University, Canada
-Historikk-ID: 20165
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 5
-Type: AcademicArticle
-Forfattere: Rhea Desai, Andrea Bonisoli-Alquati, Paul N. Schofield, James LeMoine, Lawrence A. Kapustka, Kentaro Ariyoshi, Soo Hyun Byun, Adrienne Ethier, Stephen Marshall, Colin Seymour, Trevor J. Stocki, Deborah Oughton, Carmel Mothersill
-
-Metadata: {"source": "NVA", "id": "01a298bf276b-fa81a809-d749-4c56-b4c2-99ad415403de", "doi": "10.1080/09553002.2026.2730059", "url": "https://api.nva.unit.no/publication/01a298bf276b-fa81a809-d749-4c56-b4c2-99ad415403de", "publication_date": {"month": "9", "year": "2026", "type": "PublicationDate", "day": "23"}, "created": "2026-12-21T13:16:34.027076703Z", "modified": "2026-12-21T13:20:14.673540840Z", "authors": ["Rhea Desai", "Andrea Bonisoli-Alquati", "Paul N. Schofield", "James LeMoine", "Lawrence A. Kapustka", "Kentaro Ariyoshi", "Soo Hyun Byun", "Adrienne Ethier", "Stephen Marshall", "Colin Seymour", "Trevor J. Stocki", "Deborah Oughton", "Carmel Mothersill"], "institutions": [{"nb": "McMaster University"}, {"nb": "California State Polytechnic University-Pomona"}, {"nb": "University of Cambridge"}, {"nb": "Canada", "en": "Canada"}, {"nb": "Fukushima Kenritsu Ika Daigaku", "en": "Fukushima Medical University"}, {"nb": "McMaster University"}, {"nb": "Canada", "en": "Canada"}, {"nb": "McMaster University"}, {"nb": "McMaster University"}, {"nb": "Canada", "en": "Canada"}, {"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}, {"nb": "McMaster University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Purpose: Globally, governments are launching national programs, demonstration projects and industrial partnerships to bring small modular reactors (SMR) to market as lower-carbon, more flexible forms of nuclear power. Current international assessments suggest the first wave of commercial projects will be built in the 2020s, followed by broader deployment. It is anticipated that SMR could provide roughly a quarter of new nuclear capacity added worldwide by 2050. Siting of reactors is expected to be distributed and distinct from traditional large-scale dedicated centers; for example, close to cities and in remote environments. Unique safety concerns exist for these sites, and concerns go beyond solely traditional radiation protection and involve the impacts of infrastructure on site which extend beyond concerns associated with conventional large nuclear facilities. These include cradle-to-grave assessment of uranium mining, milling and transport, worker accommodation, and both human and environmental disruption. Waste associated with cooling, operation, and decommissioning is also an issue. This requires monitoring potential sites appropriately to establish comprehensive ecosystem baselines. Conclusions: This paper summarizes and expands the discussion of a group of experts who gathered to discuss the environmental risks and potentials of SMR in addressing Canada’s climate goals, energy security, industrial and economic development. Experts were from areas including radiobiology, radioecology, radiation protection, engineering, regulatory authority and Indigenous community leadership. Discussions focused on scientific and governance principles that should inform the potential proliferation of multiple SMR, including design, siting, and assessment of their environmental impacts. This paper is derived from discussions among participating experts and reflects perspectives expressed by various contributors. While the paper aims to synthesize key themes that emerged during discussions, it does not represent the views of all participants, nor does it reflect a consensus position. Views expressed should not be interpreted as official positions of any participating organization, institution, or regulatory body.
-
 ## Model predictive control-based tool for multi-vector renewable energy integration on farms
 Historikk-ID: 20591
 Kategori: B – Ny NVA-registrering
@@ -600,55 +333,6 @@ Metadata: {"source": "NVA", "id": "01a29c913b4f-676fac53-a3d1-436d-8e8d-44751f20
 
 Ammonia-diesel dual direct injection delivers liquid ammonia into the cylinder near top dead center, allowing it to burn in a mixing-controlled mode alongside a diesel pilot. The timing of ammonia injection relative to the pilot is a governing control variable, but its effect, and the ammonia energy share (AES) it can support, are not established across the load range relevant to practical operation. In this work, three fixed loads (nominal overall equivalence ratio 0.30, 0.45 and 0.60) are simulated using a computational fluid dynamics framework with a reduced ammonia/n-heptane mechanism, validated against high-pressure dual-fuel experiments on the same single-cylinder engine. At each load, AES is varied from 15% to 90%, with a diesel-only reference at each load, and ammonia start of injection swept from −25° to 0° CA aTDC. Efficiency, emissions, and a tank-to-wake greenhouse gas metric are mapped across this space, including premixed admission. Injection timing governs performance differently across loads and AES, and the highest ammonia energy share at which a candidate operating condition remains near the non-dominated thermal efficiency–greenhouse gas front rises with load, from 60% at low load to 75% at mid and high load. At mid and high load, best performance occurs when ammonia injection is concurrent with, or shortly before, the diesel pilot. At mid load and 75% AES, concurrent injection reaches about 44.5% indicated thermal efficiency with about 46.5% of CO2-equivalent avoided relative to an energy-equivalent diesel case. At this timing, the simulated ammonia slip is also at its minimum, and NOx falls below the diesel-only reference at the same diesel timing at most conditions. With a suitable injection timing, direct injection gave higher combustion efficiency and thermal efficiency and lower ammonia slip than premixed admission at every load and AES tested. © 2026 The Authors.
 
-## Critical review of field maturity and challenges in photovoltaic soiling research
-Historikk-ID: 18672
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 4
-Type: AcademicLiteratureReview
-Forfattere: Bouchra Laarabi, Pavan Fuke, Mounir Abraim, Alae Azouzoute, Dounia Dahlioui, Salma Zaim, Ahmed Amine Hachicha, Shoubhik De, Ricardo Conceição, Anil Kottantharayil, Klemens Ilse, Florian Wiesinger, Abdelfettah Barhdadi, Leonardo Micheli, Greg P. Smestad
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7250307749", "doi": "10.1016/j.solener.2026.115413", "url": "https://doi.org/10.1016/j.solener.2026.115413", "publication_date": "2026-12-17", "authors": ["Bouchra Laarabi", "Fuke Pavan", "Abraim Mounir", "Azouzoute Alae", "Dahlioui Dounia", "Zaim Salma", "Hachichah Ahmed Amine", "Shoubhik De", "Ricardo Conceição", "Kottantharayil Anil", "Ilse Klemens", "Florian Wiesinger", "Barhdadi Abdelfettah", "Micheli Leonardo", "Smestad Greg P."], "institutions": ["University of Agder"], "type": "article", "topics": ["Solar Thermal and Photovoltaic Systems", "Photovoltaic System Optimization Techniques", "Photovoltaic Systems and Sustainability"]}
-Metadata: {"source": "NVA", "id": "01a298bc6fa5-ae3e25d2-d7be-403b-be8f-b0aff331ba9a", "doi": "10.1016/j.solener.2026.115413", "url": "https://api.nva.unit.no/publication/01a298bc6fa5-ae3e25d2-d7be-403b-be8f-b0aff331ba9a", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-21T13:13:35.909417070Z", "modified": "2026-12-21T13:16:05.138183941Z", "authors": ["Bouchra Laarabi", "Pavan Fuke", "Mounir Abraim", "Alae Azouzoute", "Dounia Dahlioui", "Salma Zaim", "Ahmed Amine Hachicha", "Shoubhik De", "Ricardo Conceição", "Anil Kottantharayil", "Klemens Ilse", "Florian Wiesinger", "Abdelfettah Barhdadi", "Leonardo Micheli", "Greg P. Smestad"], "institutions": [{"nb": "Institutt for ingeniørvitenskap", "en": "Department of Engineering Sciences"}], "type": "AcademicLiteratureReview", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Photovoltaic (PV) soiling, caused by dust and other particulates on module surfaces, remains a persistent and site-dependent challenge affecting energy yield and economic performance. This review assesses the evolution and maturity of PV soiling research across measurement and monitoring, modeling, preventive and corrective mitigation, and artificial soiling systems. Measurement approaches exhibit maturity levels ranging from low-moderate to high, with electrical performance-based methods representing the most mature category, supported by extensive validation, scalability, commercial implementation, and IEC 61724–1:2021. Optical methods demonstrate moderate–high maturity, whereas gravimetric and image-based techniques remain more limited by scalability, spatial representativeness, and standardization. Modeling strategies encompass empirical, physics-based, hybrid, and machine-learning approaches, with heterogeneous maturity across approaches. Physics-based and empirical models provide complementary mechanistic and practical capabilities, while hybrid models demonstrate moderate–high maturity by balancing physical representation and empirical calibration. Historical weather/PV data analysis has reached moderate–high maturity for operational monitoring, whereas machine-learning and AI approaches remain at moderate maturity due to data requirements, limited standardization, interpretability, and incomplete cross-site validation. Mitigation strategies, including anti-soiling coatings, tracking systems, and automated cleaning technologies, exhibit diverse readiness levels, spanning low–moderate to moderate–high maturity, with tracking and established mechanical cleaning technologies relatively advanced, while anti-soiling coatings remain moderately mature and electrodynamic screens require further validation and standardization. Artificial soiling systems enable controlled, repeatable testing but lack universally accepted standards, limiting comparability across studies despite recent advances such as VDI 3956–1. Further progress requires harmonized chamber configurations, dust specifications, deposition procedures and validation metrics. Future priorities include cross-site validation, standardized methodologies, improved representation of diverse soiling mechanisms, climate-aware modeling, and integration of monitoring, prediction, and economically informed maintenance.
-
-## Toward an agentic maintenance management system: A case study of UiS technical laboratories
-Historikk-ID: 19599
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 4
-Type: AcademicArticle
-Forfattere: Makafui Kwame Botsoe, Idriss El-Thalji
-
-Metadata: {"source": "NVA", "id": "01a297dbb1fe-f4a47231-2f27-488b-8146-583515f35c86", "doi": "10.1088/1742-6596/3355/1/012025", "url": "https://api.nva.unit.no/publication/01a297dbb1fe-f4a47231-2f27-488b-8146-583515f35c86", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T09:08:07.294825202Z", "modified": "2026-12-21T09:58:03.971926896Z", "authors": ["Makafui Kwame Botsoe", "Idriss El-Thalji"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Saudi-Arabia", "en": "Saudi Arabia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract Conventional computerized maintenance management systems support maintenance documentation and administration, but they rely heavily on users to interpret information, initiate workflows, and follow up on outstanding work. This dependence is most acute in distributed settings such as university laboratories, where responsibility is shared and routine follow-up is neglected. This paper presents a case study of an AI-assisted maintenance management system developed for the technical laboratories at the University of Stavanger. Built on low-code workflow orchestration with a spreadsheet data layer, the system integrates a large language model that recommends comprehensive preventive-maintenance programmes from equipment manuals with workflows for reminders, technician and fault reporting, and overdue-maintenance escalation. The system brought 245 items of equipment under a single central register, standardized fault reporting across the laboratories, and introduced function testing of dormant equipment, component-level planning, and enforced follow-up. The architecture retains human oversight of consequential decisions while automating routine coordination, positioning the system deliberately toward the workflow-orchestrated, human-in-the-loop end of the autonomy spectrum. The paper offers a practical, auditable step toward agentic maintenance management and identifies the data-quality, governance, and transparency requirements for responsible adoption.
-
-## Verification of Onshore Direct Electrical Heating Through a Pilot Installation
-Historikk-ID: 19610
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 4
-Type: AcademicArticle
-Forfattere: Kristian Thinn Solheim, Martin Høyer-Hansen, Ole Heggdal, David Liney
-
-Metadata: {"source": "NVA", "id": "01a297ceba96-44e40273-b85e-4701-84ff-092f6fbcfce1", "doi": "10.17736/ijope.2026.jc986", "url": "https://api.nva.unit.no/publication/01a297ceba96-44e40273-b85e-4701-84ff-092f6fbcfce1", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T08:53:57.526678078Z", "modified": "2026-12-21T13:53:27.346317946Z", "authors": ["Kristian Thinn Solheim", "Martin Høyer-Hansen", "Ole Heggdal", "David Liney"], "institutions": [{"nb": "Energiteknologi", "en": "Energy Technology"}, {"nb": "Energiteknologi", "en": "Energy Technology"}, {"nb": "OneSubsea"}, {"nb": "Storbritannia og Nord-Irland", "en": "United Kingdom"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This paper presents the verification of onshore direct electrical heating (DEH) through a 456-meter pilot installation. The study demonstrates that DEH technology, previously only used in subsea applications, can be effectively adapted for onshore use. Key differences in electrical and thermal properties between subsea and onshore environments are explored, and the pilot confirms that computational models can accurately predict system behavior of an onshore DEH system. These findings support the feasibility of safe and reliable onshore DEH systems tailored to site-specific conditions.
-
-## From polar day to polar night: Chemical pollution across the seasons in a High Arctic marine food web
-Historikk-ID: 19631
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 4
-Type: DegreePhd
-Forfattere: Julia Giebichenstein, Katrine Borgå, Geir W. Gabrielsen, Øystein Varpe, Tom Andersen
-
-Metadata: {"source": "NVA", "id": "01a297ae938d-648f073a-d515-41ad-bb8f-432e71149ea7", "url": "https://api.nva.unit.no/publication/01a297ae938d-648f073a-d515-41ad-bb8f-432e71149ea7", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T08:18:50.381020537Z", "modified": "2026-12-21T08:34:55.461081550Z", "authors": ["Julia Giebichenstein", "Katrine Borgå", "Geir W. Gabrielsen", "Øystein Varpe", "Tom Andersen"], "institutions": [{"nb": "Institutt for biovitenskap", "en": "Department of Biosciences"}, {"nb": "Seksjon for marinbiologi og miljøvitenskap", "en": "Section for Environmental and Marine Biology"}, {"nb": "Avdeling for arktisk biologi", "en": "Department of Arctic Biology"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Institutt for biovitenskap (BIO)", "en": "Department of Biological Sciences (BIO)"}, {"nb": "Institutt for biovitenskap", "en": "Department of Biosciences"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Although seemingly pristine, the polar regions function as sinks for global pollutants such as mercury and persistent organic pollutants (POPs). These pollutants can exert toxic effects on organisms and leave Arctic indigenous communities at risk of adverse health effects. The Arctic seas are largely inaccessible during winter due to increased sea ice cover and prevalent low temperatures. This inaccessibility has created a large knowledge gap regarding seasonal pollutant occurrence in the food web, as most samplings take place during the ice-reduced spring and summer. Consequently, management decisions often rely on extrapolations from productive seasons, failing to account for seasonal variability and introducing considerable uncertainty. High seasonality in irradiance, which alternates between consecutive months of sunlight and darkness, drives changes in sea ice concentration, temperature, primary production and species composition. These conditions require specific adaptations by biota to endure prolonged periods of food scarcity. Consequently, polar food webs are particularly susceptible to lipophilic pollutant accumulation, given the substantial lipid reserves used for energy storage. These dynamic environmental and biological factors influence pollutant exposure, uptake and trophic transfer throughout the year. 
-Therefore, this thesis aimed to advance our understanding of seasonal pollutant occurrence and biomagnification mechanisms in a High Arctic pelagic food web, utilizing the productive shelf sea Barents Sea as a field laboratory. We first quantified mercury concentrations in ecologically and economically relevant fish from two understudied regions in the North-West and North-East Barents Sea during the polar night. We showed that mercury concentrations were similar among fish from the North-West, reflecting similar trophic positions, but varied in the North-East, driven by differences in trophic positions.
-The study then expanded from fish to zooplankton, from a single season to four seasons, and from mercury to legacy POPs. Legacy POPs are compounds that have long been regulated but are still present in the environment due to their recalcitrance and lipophilic properties. Analyzed compounds included dichlorodiphenyltrichloroethane (DDTs),  Polychlorinated biphenyls (PCBs), Hexachlorocyclohexane (HCHs), Hexachlorobenzene (HCB), and chlordanes. We assessed whether mercury and legacy POP concentrations and biomagnification varied seasonally in the pelagic Barents Sea food web. Our results showed a comparable food web structure across seasons, based on the ranges of the organisms relative trophic position, and that mercury and legacy POP concentrations changed depending on species and season, but without a consistent seasonal pattern. Mercury biomagnified constantly in all seasons but was reduced during the polar night when the pteropod Clione limacina was excluded from the food web, due to its low trophic position and high mercury content. Most legacy POPs biomagnified regardless of season; only six compounds (cis-nonachlor, p,p’-DDD, p,p’-DDE, p,p’-DDT, PCB-66, and PCB-47) showed pronounced seasonality, with peak biomagnification in August, coinciding with increased biomass and rapid growth. Using a multivariate approach, we related physicochemical properties to the compound’s biomagnification, which clearly distinguished higher from lower biomagnifying compounds.
-While legacy POPs and mercury are useful model compounds to study the seasonal pollutant mechanisms, polar biota are increasingly exposed to emerging contaminants, defined as compounds that are currently unregulated or have only recently been regulated. We therefore studied the occurrence and biomagnification of the emerging contaminant polychlorinated n-alkane (PCA), which are globally dispersed highproduction volume chemicals. We did not find PCAs to biomagnify from fish to ringed seals (Pusa hispida) and polar bears (Ursus maritimus), likely due to enhanced biotransformation capacities by the marine mammals. However, we observed a distinct Arctic signature in the homologue profile, indicating differences in exposure among Arctic and Subarctic animals, with thus far unknown implications for predators amidst ongoing climate change that restructures the food web and introduces new trophic links.
-Taken together, our findings demonstrate that while seasonal pollutant concentrations vary by species and season, biomagnification of individual compounds remains surprisingly stable, and emerging contaminants PCAs do not biomagnify to top predators but have a distinct homologue profile in Arctic and Subarctic biota. We illustrate the  complexity of seasonal pollutant dynamics and present the first polar night pollutant food web data from a High Arctic shelf sea.
-
 ## Selection of Motor Drive for Electric Vehicle Applications Using AHP-SAW Based MCDM Approach
 Historikk-ID: 19992
 Kategori: B – Ny NVA-registrering
@@ -659,17 +343,6 @@ Forfattere: Kalkin Loganathan, M K Loganathan, C M Tan, Rohith Krishna C, Joshep
 Metadata: {"source": "NVA", "id": "01a29d1412d8-4a37a91c-4af8-4113-8337-a46cc23ee161", "doi": "10.1109/parc68365.2026.11453674", "url": "https://api.nva.unit.no/publication/01a29d1412d8-4a37a91c-4af8-4113-8337-a46cc23ee161", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-22T09:27:48.184564043Z", "modified": "2026-12-23T08:44:17.729467063Z", "authors": ["Kalkin Loganathan", "M K Loganathan", "C M Tan", "Rohith Krishna C", "Josheph Fernando L", "Ajit Kumar Verma"], "institutions": [{"nb": "India", "en": "India"}, {"nb": "Suresh Gyan Vihar University", "en": "Suresh Gyan Vihar University"}, {"nb": "Chang Gung University"}, {"nb": "India", "en": "India"}, {"nb": "India", "en": "India"}, {"nb": "Inst. for sikkerhet, kjemi-og bioing.fag"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Choosing a suitable motor drive is a critical decision making process in electric vehicle (EV) design, as it substantially affects overall performance, efficiency, and cost. Various motor types such as Brushed DC motors, Brushless DC (BLDC) motors, Switched Reluctance Motors (SRM), Induction Motors (IM), and Permanent Magnet Synchronous Motors (PMSM) are widely considered for EV systems. Each type offers various benefits and limitations with respect to torque, efficiency, power density, control complexity, reliability, and life cycle cost. This paper evaluates and compares these motor drive options based on multiple operational parameters to chose the best alternative for EV applications, using a well- known Multi-Criteria Decision Making (MCDM) approach; AHP-SAW. This research provides a framework for selecting optimal motor drives, supporting informed decision-making in developing efficient and reliable EVs.
-
-## Artificial Intelligence and Nursing: Freedom From the Mundane or Subservience to a New Nobility
-Historikk-ID: 20098
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 4
-Type: AcademicArticle
-Forfattere: David A. Richards
-
-Metadata: {"source": "NVA", "id": "01a2997ae21f-4aa5bd11-a8ef-43d7-bdcd-bb0de9851133", "doi": "10.1111/jan.70726", "url": "https://api.nva.unit.no/publication/01a2997ae21f-4aa5bd11-a8ef-43d7-bdcd-bb0de9851133", "publication_date": {"month": "8", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-21T16:41:37.055240438Z", "modified": "2026-12-21T16:42:36.390137798Z", "authors": ["David A. Richards"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-ABSTRACT Aim To explore the notion of post‐humanism and the impact of artificial intelligence (AI) on society, nursing and healthcare. Design Discursive paper. Methods Critical reflection on concepts relating to post‐humanism and the impact of AI, sourced from contemporary and established literature. Data Sources Information was drawn from a wide range of empirical and theoretical resources, including health services research through to sociology and philosophy, including newspapers, popular science as well as peer reviewed articles. Results At the extremes of opinion, AI is either feared as presaging the end of our current civilisation, or lauded as the beginning of a new leisure age. For many, reservations include: a lack of AI intervention transparency, rendering accurate description, replication and implementation impossible; the overwhelming presence of ‘spin’ overstating impacts for patients; the replacement of relationship‐based person‐centred fundamental care by ‘algorithm‐based care’ in nursing defined by the language of precision diagnostics and treatment; AI as the new unchallenged “King, Priest and Feudal Lord”, leading to professional infantilisation and a loss of critical thinking; the cementation of human exceptionalism and the right to exploit, or destroy, our world. Conclusion AI not only presents a potential benefit but also a severe threat to a model of fundamental nursing care defined by patient/nurse relationships and patient‐centredness, carried out by nurses applying the principles of critical reasoning. Implications for the Profession and/or Patient Care Defending nursing in an age of AI will require nurses to reiterate anew the importance of relationship‐based person‐centred fundamental care. Where AI‐based nursing interventions are proposed, nurses, whether registered or not, must remain critical thinkers, appraise the source data and guard against descending into unthinking subservience to machine‐generated ‘facts’ of unchecked provenance. Reporting Method None required. Patient or Public Contribution This article did not include patient or public involvement in its design, conduct, or reporting.
 
 ## Data-driven performance assessment and forecasting of solar water heaters using artificial intelligence techniques
 Historikk-ID: 20558
@@ -725,83 +398,6 @@ Forfattere: Adrian Usler, David Fertig, Mathijs Adriaan Janssen
 Metadata: {"source": "NVA", "id": "01a29e047d41-2a5038f4-d618-4a44-9e61-24b3e4b0b768", "doi": "10.48550/arxiv.2606.21980", "url": "https://api.nva.unit.no/publication/01a29e047d41-2a5038f4-d618-4a44-9e61-24b3e4b0b768", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-22T13:50:24.065606261Z", "modified": "2026-12-22T14:09:21.879383998Z", "authors": ["Adrian Usler", "David Fertig", "Mathijs Adriaan Janssen"], "institutions": [{"nb": "Institutt for fysikk", "en": "Department of Physics"}, {"nb": "Institutt for fysikk", "en": "Department of Physics"}, {"nb": "Institutt for fysikk", "en": "Department of Physics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 We determine the impedance of a flat-plate electric double-layer (EDL) capacitor through finite element method simulations and through asymptotic analysis of the modified Poisson−Nernst−Planck equations. Previous work found a slanted line in Nyquist plots of the impedance if the capacitor was biased by a voltage, Ubias≠0, or if the cation and anion diffusion coefficients differed, D−≠D+. Here, by inspecting the concentration perturbations, we find that the slanted line is in both cases related to ambipolar salt diffusion. Our asymptotic analysis for thin EDLs yields an analytical expression for the system's impedance, with an exact equivalent circuit representation containing Warburg open and short impedances. From the Warburg impedances' prefactors follow exact expressions for the width of the slanted line in terms of the ambipolar diffusion timescale, the chemical capacitance of the bulk electrolyte, and the differential charge efficiency of the EDLs. These relations explain why the width of the slanted line saturates at large biases, why it vanishes for large ion packing fractions, and how the closed system's overall capacitance is limited by its finite amount of ions. In this way, our work disproves previous claims that 1) the width Rsl of the slanted-line region represents an EDL resistance; and 2) the slope ksl of the slanted line is a measure of the ratio of the diffusion and charging time scales, τdiff/τc.
-
-## Proceedings of the Fortieth AAAI Conference on Artificial Intelligence
-Historikk-ID: 19501
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: BookAnthology
-Forfattere: Sven Koenig, Chad Jenkins, Matthew E. Taylor
-
-Metadata: {"source": "NVA", "id": "01a2989304fa-e147c9f3-58b5-496f-b06a-5d67e29462b2", "url": "https://api.nva.unit.no/publication/01a2989304fa-e147c9f3-58b5-496f-b06a-5d67e29462b2", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:28:21.626749859Z", "modified": "2026-12-21T12:33:32.630697255Z", "authors": ["Sven Koenig", "Chad Jenkins", "Matthew E. Taylor"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Financialisation, De-politicising and Public Administration: On the Status of Norwegian Social Democracy
-Historikk-ID: 19502
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicChapter
-Forfattere: Tomas Hostad Løding
-
-Metadata: {"source": "NVA", "id": "01a298927174-0a804e69-9226-48bc-97ad-998307e82756", "doi": "10.47622/9780639891330_3", "url": "https://api.nva.unit.no/publication/01a298927174-0a804e69-9226-48bc-97ad-998307e82756", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:27:43.860711983Z", "modified": "2026-12-21T12:29:08.836829680Z", "authors": ["Tomas Hostad Løding"], "institutions": [{"nb": "Sosiologisk institutt", "en": "Department of Sociology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## On the Socio-cultural Foundations of Democratic Socialism: Why Trade Unions Must Engage with Skills
-Historikk-ID: 19504
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicChapter
-Forfattere: Ole Johnny Olsen
-
-Metadata: {"source": "NVA", "id": "01a298903f48-fa0a4955-6770-47a4-95ec-cff5baf8f796", "doi": "10.47622/9780639891330_2", "url": "https://api.nva.unit.no/publication/01a298903f48-fa0a4955-6770-47a4-95ec-cff5baf8f796", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:25:19.944548123Z", "modified": "2026-12-21T12:26:37.236178335Z", "authors": ["Ole Johnny Olsen"], "institutions": [{"nb": "Sosiologisk institutt", "en": "Department of Sociology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Physics-based modeling of climate-induced degradation in crystalline silicon PV modules for performance-loss prediction
-Historikk-ID: 19541
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicArticle
-Forfattere: Eshetu Tadesse Ymer, Hirpa G. Lemu, M A Tolcha
-
-Metadata: {"source": "NVA", "id": "01a29849e564-f5647121-1624-4c6d-bedb-97abbbc2ec85", "doi": "10.1088/1742-6596/3355/1/012034", "url": "https://api.nva.unit.no/publication/01a29849e564-f5647121-1624-4c6d-bedb-97abbbc2ec85", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T11:08:29.412124586Z", "modified": "2026-12-21T11:17:44.099869961Z", "authors": ["Eshetu Tadesse Ymer", "Hirpa G. Lemu", "M A Tolcha"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Jimma University"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Jimma University"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Global photovoltaic (PV) growth requires accurate lifetime prediction and long-term reliability frameworks to ensure economic viability and greenhouse gas emission reduction. Conventional degradation models, which depend on historical performance trends, often fail to capture location-specific climatic variability or the coupled physical and chemical mechanisms that govern real-world material aging. This work presents a physics-based, multi-mechanism framework that links environmental stressors directly to performance loss in field-aged crystalline silicon PV modules. The model combines weather-driven encapsulant photo-oxidation kinetics with Shockley–Read–Hall recombination and metallization corrosion to predict the degradation of PV electrical parameters. We calibrated model parameters against long-term field I–V data using non-linear least-squares optimization. We propagated uncertainty through Monte Carlo sampling and quantified parameter influence via Sobol global sensitivity analysis. The calibrated model reproduced the measured degradation trajectories with high fidelity ( R 2 = 0.918 for I sc , 0.841 for V oc , and 0.934 for P max ). The model predicted an 80% of initial performance threshold at 13.69 years and an overall P max degradation rate of 1.78%/year over a 25-year operating period. Sensitivity analysis identified yellowing kinetics as the dominant contributor to long-term power loss, with defect-generation parameters gaining influence as the module ages. The climatic sensitivity analysis result show that the temperature has an important effect due to its contribution towards enhancing the kinetic rates that control the deterioration process and energy loss. However, the influence of irradiation and humidity has a relatively smaller effect compared to the temperature influence on reaction kinetics.. By replacing empirical extrapolation with mechanism-based prediction, the model identifies dominant failure modes and provides a physically interpretable basis for climate-specific PV material optimization and reliability forecasting.
-
-## Microalgal starch as a precursor material for bioplastics: A critical review of structural and functional characteristics
-Historikk-ID: 19551
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicArticle
-Forfattere: Kokeb Hurruma Jiru, Hirpa G. Lemu, E H Tamerat, M A Tolcha
-
-Metadata: {"source": "NVA", "id": "01a298247de6-28526d71-e5bb-4697-ba0d-d36e9a0b39cb", "doi": "10.1088/1742-6596/3355/1/012031", "url": "https://api.nva.unit.no/publication/01a298247de6-28526d71-e5bb-4697-ba0d-d36e9a0b39cb", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T10:27:38.086601512Z", "modified": "2026-12-21T11:01:19.844801822Z", "authors": ["Kokeb Hurruma Jiru", "Hirpa G. Lemu", "E H Tamerat", "M A Tolcha"], "institutions": [{"nb": "Etiopia", "en": "Ethiopia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Etiopia", "en": "Ethiopia"}, {"nb": "Etiopia", "en": "Ethiopia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Microalgal starch has emerged as a promising alternative to terrestrial starches for bioplastic production. This is due to its distinct physicochemical characteristics and sustainable cultivation requirements. Microalgal strains consistently show very small granule sizes, lower crystallinity, longer amylopectin chains, and species-dependent thermal and rheological behaviour. These traits influence gelatinization, plasticizer interaction, and melt formation. They also support efficient processing and enable thermoplastic starches with higher elasticity and toughness. Mechanical strength remains lower than crop-derived thermoplastic starch (TPS). However, recent studies show that blending with additives such as chitosan can improve film strength and stability. This indicates clear potential for composite development. Despite these advantages, several challenges persist, including high-energy cell disruption, variability in starch purity, and limited techno-economic evaluation. This review synthesizes current knowledge on the physicochemical properties of microalgal starch and examines their implications for bioplastic performance. It also highlights key research gaps that must be addressed to advance microalgal-based materials toward industrial application.
-
-## Operator-enabled context-sensitive decision process for high-risk offshore drilling operations: Enhancing contextual knowledge, advanced situation awareness, and operational resilience
-Historikk-ID: 19626
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicArticle
-Forfattere: Mohammad Bakhshandeh, Jayantha Prasanna Liyanage
-
-Metadata: {"source": "NVA", "id": "01a297b8878f-6644482d-8191-47b4-a066-43dcef5eacf9", "doi": "10.1088/1742-6596/3355/1/012021", "url": "https://api.nva.unit.no/publication/01a297b8878f-6644482d-8191-47b4-a066-43dcef5eacf9", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:29:42.671298447Z", "modified": "2026-12-21T08:32:56.579150794Z", "authors": ["Mohammad Bakhshandeh", "Jayantha Prasanna Liyanage"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The rapid evolution of automation along with other technologies has improved operational efficiency in modern industrial assets and systems, such as oil and gas drilling platforms. On the other hand, modern developments in offshore industry have also introduced solutions that are increasingly opaque and cognitively demanding for human operators. For instance, in the context of increasing reliance on Remote Operation Centers and highly automated operations, overdependence on data streams and alarm-based systems generate new decision patterns and knowledge demands, while affecting the contextual sensitivity of human operators. In complex and high-risk operational contexts, such as offshore drilling operations, cognitive interface of operators with actual contextual cues plays a vital role for taking proactive measures in advance owing to multiple complex scenarios that can escalate into unwanted situations. Based on an ongoing research project, this paper explores if and how a hybrid decision process can be incorporated during complex offshore operations ahead of the conventional alarm-based practice, in order to strengthen offshore drilling operators’ cognitive capabilities for demanding decisions by enhancing their advanced situation awareness and contextual knowledge about high-risk operations.
-
-## Hvordan skalere den sirkulære økonomien?
-Historikk-ID: 19670
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicArticle
-Forfattere: Sveinung Jørgensen, Lars Jacob Tynes Pedersen
-
-Metadata: {"source": "NVA", "id": "01a297646362-4b7c61de-e8ac-477c-8e04-964df4bbf946", "doi": "https://www.samfunnogokonomi.no/2026/12/hva-skal-til-for-a-skalere-den-sirkulaere-okonomien/", "url": "https://api.nva.unit.no/publication/01a297646362-4b7c61de-e8ac-477c-8e04-964df4bbf946", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T06:57:48.386912586Z", "modified": "2026-12-21T07:00:48.054344568Z", "authors": ["Sveinung Jørgensen", "Lars Jacob Tynes Pedersen"], "institutions": [{"nb": "Institutt for regnskap, revisjon og rettsvitenskap", "en": "Department of Accounting, Auditing and Law"}, {"nb": "Institutt for regnskap, revisjon og rettsvitenskap", "en": "Department of Accounting, Auditing and Law"}], "type": "AcademicArticle", "status": "PUBLISHED", "links": ["https://www.samfunnogokonomi.no/2026/12/hva-skal-til-for-a-skalere-den-sirkulaere-okonomien/"], "retrieved_via": "published_since"}
-
-I denne artikkelen spør forfatterne hvordan et forretningsmodell- og økosystemperspektiv kan hjelpe oss å forstå hvorfor noen sirkulære løsninger får fotfeste og kan opprettholdes og med tiden få større utbredelse.
 
 ## The Mind of Jesus: Reception and Generation of Parables through Artificial Intelligence
 Historikk-ID: 19735
@@ -888,17 +484,6 @@ Metadata: {"source": "NVA", "id": "01a29c96fcef-f9561656-9a86-480a-bfe4-48ba6875
 
 The recent increasing interest in CO2 handling, storage and transport highlights the necessity of developing safety guidelines tailored to the properties and characteristics of CO2. Specific applications of CO2 technology involve fire-suppression systems, typically implemented aboard ships, commercial facilities and industries in general for their effectiveness in extinguishing electric and chemical fires. However, CO₂ accidental releases can pose additional hazards – especially in confined environments or where CO2 can accumulate potentially leading to asphyxiation due to oxygen displacement. Thus, this study focuses on such release incidents, with a specific focus on events related to CO2-based fire extinguishing technologies. Rooted in the screening of various databases – which include information on large scale CO2 releases – this study classifies the dataset by failure mode, equipment type, and consequence severity, showing a significant occurrence of events connected to unintentional activations and failure/malfunction of components within fire-suppressing systems, potentially leading to unwanted CO2 discharges and hazardous events. A representative bow-tie model for CO2 release scenarios is developed to capture the key causes, the intermediate events leading to the accidental scenario and the following consequences, mainly in terms of injuries and casualties. The bow-tie model is developed through an analysis of the documented accidents, providing a basis to discuss the identified safety concerns. Special focus is given to accidents triggered by human errors, incorrect operations and unintended activations. Results highlight failure modes, contributing factors, and a considerable risk of injuries/casualties associated with the analyzed events. Through a structured overview of CO2 release risks connected to fire extinguishing systems, the outcome of this study supports improvement of design, operation, and maintenance practices. © 2026, National Technical University of Athens. All rights reserved.
 
-## Det skapende ordet : Preken, kunstig intelligens og kreativitet
-Historikk-ID: 20175
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 3
-Type: AcademicArticle
-Forfattere: Carl Petter Opsahl
-
-Metadata: {"source": "NVA", "id": "01a298b20157-81cc4001-5245-4ae3-951d-31b9d14fd6a9", "doi": "10.83055/tpt.v43i2.5680", "url": "https://api.nva.unit.no/publication/01a298b20157-81cc4001-5245-4ae3-951d-31b9d14fd6a9", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:02:12.311413191Z", "modified": "2026-12-21T13:06:12.179658715Z", "authors": ["Carl Petter Opsahl"], "institutions": [{"nb": "MF vitenskapelig høyskole for teologi, religion og samfunn", "en": "MF Norwegian School of Theology, Religion and Society"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
 ## AI and Renewable Energy Storage Synergy : Fundamentals and Applications
 Historikk-ID: 20516
 Kategori: B – Ny NVA-registrering
@@ -959,80 +544,6 @@ Metadata: {"source": "NVA", "id": "01a29de570ad-715f98c0-6eeb-4348-9568-572d35e8
 
 Embedding a Service Function Chain (SFC) means placing an ordered sequence of virtual network functions on servers and routing traffic between them. A backup can keep the service running after a failure, but reserves compute and bandwidth that could serve other requests. We study when this gain justifies its resource cost. Our main contribution is a planning framework that compares the availability gained from backup with the capacity it reserves, while accounting for failures shared by the primary and backup. It uses structure functions to represent when each complete plan works and selects plans within CPU and bandwidth limits. We compare using a primary alone, selecting primary and backup separately or jointly, and sharing backup capacity. Experiments on public backbone graphs with synthetic capacities, component availabilities, and requests show how the preferred approach changes with the required availability. At the studied baseline requirements, adding backup after choosing the primary serves the most requests at their required availability. Under stricter requirements, choosing the pair jointly serves more such requests with less reserved capacity than choosing them separately. Redundancy decisions should therefore consider required availability, available capacity, and failures that could disable both primary and backup.
 
-## Integrating field-scale connectivity into SWAT+ to support multi-objective optimisation of natural water retention measures
-Historikk-ID: 12384
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: AcademicArticle
-Forfattere: Ronald András Kolcsár, Piroska Kassai, Péter Braun, Kinga Farkas-Iványi, János Mészáros, Michael Strauch, Cordula Wittekind, Mikołaj Piniewski, Christoph Schürz, Natalja Čerkasova, Brigitta Szabó
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7247603037", "doi": "10.1016/j.envsoft.2026.107281", "url": "https://doi.org/10.1016/j.envsoft.2026.107281", "publication_date": "2026-12-07", "authors": ["Ronald András Kolcsár", "Piroska Kassai", "Péter Braun", "Kinga Farkas‐Iványi", "J. Gary Meszaros", "Michael Strauch", "Cordula Wittekind", "Mikołaj Piniewski", "Christoph Schürz", "Natalja Čerkasova", "Brigitta Szabó"], "institutions": ["Norwegian Institute of Bioeconomy Research"], "type": "article", "links": ["https://www.sciencedirect.com/science/article/pii/S1364815226004287/pdf", "https://www.sciencedirect.com/science/article/pii/S1364815226004287/pdf"], "topics": ["Hydrology and Watershed Management Studies", "Urban Stormwater Management Solutions", "Soil erosion and sediment transport"]}
-Metadata: {"source": "NVA", "id": "01a298c1e20c-f95c323a-b165-4eb0-a357-f2bf947aceae", "doi": "10.1016/j.envsoft.2026.107281", "url": "https://api.nva.unit.no/publication/01a298c1e20c-f95c323a-b165-4eb0-a357-f2bf947aceae", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "8"}, "created": "2026-12-21T13:19:32.876074799Z", "modified": "2026-12-21T13:25:54.405248699Z", "authors": ["Ronald András Kolcsár", "Piroska Kassai", "Péter Braun", "Kinga Farkas-Iványi", "János Mészáros", "Michael Strauch", "Cordula Wittekind", "Mikołaj Piniewski", "Christoph Schürz", "Natalja Čerkasova", "Brigitta Szabó"], "institutions": [{"nb": "Ungarn", "en": "Hungary"}, {"nb": "Ungarn", "en": "Hungary"}, {"nb": "Klaipedos universitetas", "en": "Klaipeda University"}, {"nb": "Ungarn", "en": "Hungary"}, {"nb": "Ungarn", "en": "Hungary"}, {"nb": "Helmholtz - Zentrum für Umweltforschung - UFZ", "en": "Helmholtz Centre for Environmental Research - UFZ"}, {"nb": "Helmholtz - Zentrum für Umweltforschung - UFZ", "en": "Helmholtz Centre for Environmental Research - UFZ"}, {"nb": " Szkoła Główna Gospodarstwa Wiejskiego w Warszawie", "en": "Warsaw University of Life Sciences"}, {"nb": "Divisjon for miljø og naturressurser", "en": "Division of Environment and Natural Resources"}, {"nb": "Texas A&M University", "en": "Texas A&M University"}, {"nb": "Klaipedos universitetas", "en": "Klaipeda University"}, {"nb": "Ungarn", "en": "Hungary"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This study integrates the Contiguous Object COnnectivity Approach (COCOA) into SWAT+, couples it with a stakeholder-informed optimisation framework and assesses the results using the ParetoPick-R tool to explore effective Natural/Small Water Retention Measure (NSWRM) allocation strategies and associated trade-offs. COCOA represents landscape features at the field scale and accounts for connectivity between neighbouring land-phase units, enabling spatially explicit analysis of NSWRMs across all feasible implementation sites identified through stakeholder input, which is not supported by the traditional lumped SWAT + representation. Optimal allocation strategies were identified using the Non-dominated Sorting Genetic Algorithm (NSGA-II), embedded in the Constrained Multi-objective Optimisation of Land Use Allocation tool, with stakeholder-defined environmental and economic objectives. Most NSWRMs were consistently selected across objective combinations, indicating widespread runoff and erosion mitigation potential. Minimum tillage emerged as a feasible compromise across sectors, with greater implementation of erosion-control strips. The presented framework supports stakeholder-informed optimisation of field-scale NSWRM allocation and science-based exploration of trade-offs among environmental effectiveness, agricultural viability and economic objectives.
-
-## V712 Konsekvensanalyser
-Historikk-ID: 19536
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: ReportBasic
-Forfattere: Stein Johannes Brembu
-
-Metadata: {"source": "NVA", "id": "01a29854b330-3a3eb34b-0e61-4621-b209-ffb1a7e57eeb", "url": "https://api.nva.unit.no/publication/01a29854b330-3a3eb34b-0e61-4621-b209-ffb1a7e57eeb", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-21T11:20:17.456479484Z", "modified": "2026-12-21T11:28:28.804943699Z", "authors": ["Stein Johannes Brembu"], "institutions": [{"nb": "Statens vegvesen", "en": "Norwegian public roads administration"}], "type": "ReportBasic", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Statens vegvesen har siden 1988 hatt en egen håndbok for konsekvensanalyser. Foreliggende veileder
-erstatter utgaven fra 2018 (justert i 2021). Det er gjort endringer i alle kapitlene, men hovedtrekkene i selve utredningsmetodikken er ikke endret.
-Veilederen er primært rettet mot fagpersoner som arbeide med konsekvensanalyser av veg- og transportprosjekter. Det er ikke en lærebok i faglige metoder. For dette henvises det til faglitteratur.
-V712 gir veiledning om hvordan konsekvensanalyser bør utføres på prosjektnivå.
-Det er en forutsetning at alle analyser utføres av faglig kompetent personell.
-En enhetlig metodikk skal sikre at prosjekter i størst mulig grad blir sammenliknbare på tvers av geografisk lokalisering og uavhengig av hvilke fagpersoner som utarbeider utredningene.
-Side
-
-## Ciliate SSU-rDNA reference alignments and trees for phylogenetic placements of metabarcoding data
-Historikk-ID: 19552
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: AcademicArticle
-Forfattere: Ľubomír Rajter, Micah Dunthorn
-
-Metadata: {"source": "NVA", "id": "01a29824365f-e453f762-c747-41ba-a897-e6c124e36467", "doi": "10.3897/mbmg.5.69602", "url": "https://api.nva.unit.no/publication/01a29824365f-e453f762-c747-41ba-a897-e6c124e36467", "publication_date": {"month": "8", "year": "2021", "type": "PublicationDate", "day": "30"}, "created": "2026-12-21T10:27:19.775163419Z", "modified": "2026-12-21T11:13:22.908212335Z", "authors": ["Ľubomír Rajter", "Micah Dunthorn"], "institutions": [{"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}, {"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Although ciliates are one of the most dominant microbial eukaryotic groups in many environments, there is a lack of updated global ciliate alignments and reference trees that can be used for phylogenetic placement methods to analyze environmental metabarcoding data. Here we fill this gap by providing reference alignments and trees for those ciliates taxa with available SSU-rDNA sequences derived from identified species. Each alignment contains 478 ciliate and six outgroup taxa, and they were made using different masking strategies for alignment positions (unmasked, masked and masked except the hypervariable V4 region). We constrained the monophyly of the major ciliate groups based on the recently updated classification of protists and based on phylogenomic data. Taxa of uncertain phylogenetic position were kept unconstrained, except for Mesodinium species that we constrained to form a clade with the Litostomatea. These ciliate reference alignments and trees can be used to perform taxonomic assignments of metabarcoding data, discover novel ciliate clades, estimate species richness, and overlay measured ecological parameters onto the phylogenetic placements.
-
-## Masterpieces or misdemeanours? Art fraud beyond high-end forgery
-Historikk-ID: 19612
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: AcademicArticle
-Forfattere: Siv Rebekka Runhovde
-
-Metadata: {"source": "NVA", "id": "01a297cbef21-0b4c865f-d7e8-4261-a033-ea72aac4e400", "doi": "10.1017/s0940739126100587", "url": "https://api.nva.unit.no/publication/01a297cbef21-0b4c865f-d7e8-4261-a033-ea72aac4e400", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "19"}, "created": "2026-12-21T08:50:54.369510256Z", "modified": "2026-12-21T09:32:07.443922715Z", "authors": ["Siv Rebekka Runhovde"], "institutions": [{"nb": "Kulturhistorisk museum", "en": "Museum of Cultural History"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This article examines how cultural objects are used in art fraud beyond the traditional focus on forgery, identifying key characteristics of offenders, victims, and methods. It draws on qualitative data on 66 incidents from Norwegian police registers (2019–2023). Art fraud took multiple forms, including forgery, nondelivery of artworks, nonpayment, misrepresentation of provenance, and fraudulent fee requests associated with nonfungible tokens. Both professional art dealers and private individuals committed fraud, affecting victims across diverse social backgrounds. Offenders exploited the opacity of the art market and, as in investment fraud, misled victims with false claims about an artwork’s provenance, authenticity, attribution, or value. Contrary to common assumptions, most recorded incidents occurred in the low- and mid-value segments of the art market. The study argues for understanding art fraud as more than high-end forgery, highlighting deception in ordinary art market transactions. 
-
-## Can Robson’s Ten-Group Classification System help to audit perinatal mortality? Experiences from a referral hospital in South Ethiopia
-Historikk-ID: 19615
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: article
-Forfattere: Abdella Amano Abdo, Sven Gudmund Hinderaker, Achamyelesh Gebretsadik Tekle, Bernt Lindtjørn
-
-Metadata: {"source": "NVA", "id": "01a297cb0377-d564b959-3516-4aa8-b949-24d81eb8064d", "doi": "10.1080/14767058.2026.2763261", "url": "https://api.nva.unit.no/publication/01a297cb0377-d564b959-3516-4aa8-b949-24d81eb8064d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T08:49:54.039083074Z", "modified": "2026-12-21T08:55:24.508161184Z", "authors": ["Abdella Amano Abdo", "Sven Gudmund Hinderaker", "Achamyelesh Gebretsadik Tekle", "Bernt Lindtjorn"], "institutions": [{"nb": "Hawassa University"}, {"nb": "Institutt for global helse og samfunnsmedisin", "en": "Department of Global Public Health and Primary Care"}, {"nb": "Hawassa University"}, {"nb": "Institutt for global helse og samfunnsmedisin", "en": "Department of Global Public Health and Primary Care"}, {"nb": "Hawassa University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253433130", "doi": "10.1080/14767058.2026.2763261", "url": "https://doi.org/10.1080/14767058.2026.2763261", "publication_date": "2026-12-20", "authors": ["Abdella Amano Abdo", "Sven Gudmund Hinderaker", "Achamyelesh Gebretsadik Tekle", "Bernt Lindtjørn"], "institutions": ["University of Bergen"], "type": "article", "topics": ["Global Maternal and Child Health", "Maternal and Neonatal Healthcare", "Maternal and Perinatal Health Interventions"], "links": ["https://www.tandfonline.com/doi/pdf/10.1080/14767058.2026.2763261?needAccess=true", "https://www.tandfonline.com/doi/pdf/10.1080/14767058.2026.2763261?needAccess=true"]}
-
-INTRODUCTION: Perinatal mortality remains a major public health challenge globally. In Ethiopia, although national indicators show progress, facility-based mortality rates continue to be unacceptably high. Applying Robson's Ten-Group Classification System (RTGCS) to perinatal deaths (PDs) offers a valuable framework for identifying the most vulnerable maternal subgroups and guiding targeted interventions. However, no study has used this approach in the Ethiopian context. OBJECTIVE: To classify PDs using RTGCS and to analyze the association between Robson's groups and PD among women who gave birth at Hawassa University Referral Hospital. METHODS: We conducted a cross-sectional study from June 2018 to June 2019, including 4026 women who delivered 4176 babies. Data were obtained from hospital birth registers and maternal interviews. Generalized estimating equations (GEEs) logistic regression was applied to assess associations between Robson's groups and PD, adjusting for socio-demographic and clinical factors. RESULTS: The perinatal mortality rate was 81 per 1000 births (95% CI: 73-90 per 1000 births). More than 80% of deaths occurred in Robson's groups 10 (preterm deliveries), 3 (multiparous, singleton, spontaneous labor), 8 (multiple pregnancies), and 1 (nulliparous, singleton, spontaneous labor). Adjusted analyses confirmed significantly higher odds of PD in Robson's group 10 (all singleton, cephalic pre-term deliveries), 9 (transverse or oblique lie), 8 (multiple pregnancies), 7 (multiparous with single breech), and 6 (nulliparous with single breech) compared to Robson's group 1. CONCLUSIONS: This study found high perinatal mortality, with most deaths concentrated in a few RTGCS groups, especially those linked to prematurity, multiple pregnancy, and malpresentation. RTGCS offers a practical audit structure for prioritizing targeted interventions and tracking progress, particularly when combined with strengthened routine intrapartum care, neonatal readiness, and improved management of high-risk pregnancies.
-
-## Surface roughness as a critical factor in hydrogen-assisted cracking of API 5L X52 pipeline steel
-Historikk-ID: 19659
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: AcademicArticle
-Forfattere: M R Danielsen, Pasindu Erange Yaddehi Guruge, Mudiyan Nirosha Damayanthi Adasooriya
-
-Metadata: {"source": "NVA", "id": "01a29786defd-702258de-54e2-47b7-b9d7-a8f0e694b8c2", "doi": "10.1088/1742-6596/3355/1/012012", "url": "https://api.nva.unit.no/publication/01a29786defd-702258de-54e2-47b7-b9d7-a8f0e694b8c2", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:35:28.253923673Z", "modified": "2026-12-21T07:38:53.022073944Z", "authors": ["M R Danielsen", "Pasindu Erange Yaddehi Guruge", "Mudiyan Nirosha Damayanthi Adasooriya"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract The transportation of hydrogen has been a heated topic among industries and researchers for a long time due to its low carbon footprint across the value chain. However, challenging the use of pipelines for hydrogen transportation, hydrogen-assisted cracking (HAC) has been identified and explored by researchers as one of the leading degradation mechanisms of C-Mn pipeline materials. Although minimum surface roughness (SR) requirements have been specified in various standards for different applications, the relationship between HAC susceptibility and surface roughness has not been studied for widely used C-Mn pipelines such as API 5L X52. Therefore, this study investigates the effect of surface roughness on the HAC susceptibility of API 5L X52 pipeline steel under slow strain rate tensile (SSRT) testing with in-situ electrochemical hydrogen charging. Hydrogen-exposed specimens showed a significant reduction in ductility, with the lowest area reduction observed in the as-machined specimens due to higher surface defects. Significant surface cracking was also observed in microscopic images in hydrogen-exposed specimens compared to uncharged specimens. Also, it is observed that the intensity of the surface cracking is reduced with decreasing SR (smoothing) of the specimen. However, further polishing beyond an average SR of 0.2 µm did not result in a reduction in the I HAC . Instead, I HAC increased, indicating that the highest resistance to HAC was achieved at an SR of 0.20 µm, identifying a distinct characteristic for HAC of API 5L X52 pipeline steel.
-
 ## Talentutvikling i breddeklubb: ett guttelag – åtte proffkontrakter
 Historikk-ID: 20009
 Kategori: B – Ny NVA-registrering
@@ -1043,25 +554,6 @@ Forfattere: Dag Vidar Hanstad
 Metadata: {"source": "NVA", "id": "01a29d07fc70-242dc69e-e01f-41d6-8fae-c56e48b2ee20", "doi": "10.23865/cdf.282.ch6", "url": "https://api.nva.unit.no/publication/01a29d07fc70-242dc69e-e01f-41d6-8fae-c56e48b2ee20", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-22T09:14:36.016499427Z", "modified": "2026-12-22T09:15:50.904138525Z", "authors": ["Dag Vidar Hanstad"], "institutions": [{"nb": "Institutt for idrett og samfunnsvitenskap", "en": "Department of Sport and Social Sciences"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 This chapter examines the success factors behind the talent development of a youth team for boys at a grassroots club in Norway. Ten years after the team started in 2015 at thirteen year, eight of the sixteen players had signed professional contracts, and five had represented Norwegian national teams (U15–Senior A). The holistic and ecological approach, inspired by Bronfenbrenner’s (1979, 2004) ecological model, is used to understand the factors that contributed to this success. The Athletic Talent Development Environment (ATDE) encompasses structural components that surround the athletes. At the micro-level, findings show that two coaches, a private football academy, and teammates were central actors. The team had limited or no access to expertise in the form of physical coaches, a goalkeeper coach, and medical staff, which is common in higher-level clubs. At the macro-level, socio-economic conditions were important. Regarding the environmental success factors (ESF), preconditions included challenging factors such as poor club economy and lack of facilities, but this was resolved by the families (economy) and players (creativity to find places to play football). The process was characterized by extensive and varied training in different forms. The players took ownership of their development and often trained together outside of organized sessions. This contributed to a strong organizational culture with camaraderie, a will to win, and a sense of responsibility. However, the tough tone from demanding coaches and between the players did not always contribute to joy.
-
-## Development and Characterization of Chlorella vulgaris Starch for Polylactic Acid Production and as a Material for Extrusion-Based Additive Manufacturing
-Historikk-ID: 20164
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 2
-Type: DegreePhd
-Forfattere: Kokeb Hurruma Jiru, Mesay Alemu Tolcha, Hirpa G. Lemu
-
-Metadata: {"source": "NVA", "id": "01a298c19b59-013dcb17-275a-45e7-8697-f6adf8c8a322", "url": "https://api.nva.unit.no/publication/01a298c19b59-013dcb17-275a-45e7-8697-f6adf8c8a322", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:19:14.777007963Z", "modified": "2026-12-21T13:40:39.362552970Z", "authors": ["Kokeb Hurruma Jiru", "Mesay Alemu Tolcha", "Hirpa G. Lemu"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Jimma University"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The growing demand for sustainable materials has intensified the search for renewable feed-stocks for bioplastic applications. In this context, microalgae have emerged as promising candidates due to their high biomass productivity, aquatic nature, and limited competition with food resources. Among these organisms, Chlorella vulgaris has attracted considerable attention owing to its high starch accumulation, adaptability to diverse environmental con-ditions, and established large-scale cultivation practices. However, studies on its bioplastic development have focused predominantly on strains from regions outside Ethiopia, leaving the characteristics and bioplastic potential of starch from the Ethiopian Lake Dendi isolate unexplored. Furthermore, research on microalgal starch has largely centered on conventional thermoplastic starch systems, while its applicability to emerging manufacturing approaches, such as extrusion-based additive manufacturing, remains largely unknown. Similarly, the use of this starch as a renewable feedstock for polylactic acid (PLA) production has received lim-ited attention. Therefore, this thesis provides the first comprehensive compositional, struc-tural, and thermal characterization of starch extracted from the Lake Dendi strain of C. vul-garis to assess its suitability for bioplastic formulation. It further investigates the rheological properties to evaluate its potential for extrusion-based additive manufacturing and explores the starch’s use as a feedstock for PLA synthesis.
-The microalga was cultivated using a two-stage strategy comprising nitrogen supplemen-tation followed by four days of nitrogen starvation to promote starch accumulation. This ap-proach yielded a biomass productivity of approximately 231 g biomass and a starch content of 46.39%. Starch was extracted through ultrasonic homogenization in Dimethyl sulfoxide (DMSO) followed by ethanol precipitation, resulting in an extraction recovery of approxi-mately 89%. Comprehensive physicochemical characterization revealed an amylose content of 20.74% and an average granule size of 1.12 µm. Structural analysis revealed an A-type crystalline structure with 39.3% relative crystallinity, while thermal analysis showed gela-tinization over a broad temperature range of 43.3–98.6 °C. Surface wettability measurements indicated moderate hydrophilicity, and spectroscopic analysis confirmed the characteristic functional groups of starch. Collectively, these findings establish a foundation for under-standing the rheological behavior of C. vulgaris starch and evaluating its potential utilization in bioplastic production.
-Rheological evaluation revealed promising characteristics for extrusion-based additive manufacturing. Steady shear measurements showed shear-thinning behavior and a yield stress of 271.93 Pa, indicating flow under applied stress while maintaining structural stabil-ity at rest. Dynamic oscillatory analysis demonstrated predominantly elastic behavior, with the storage modulus exceeding the loss modulus across the measured frequency range and a
-low loss factor (tan δ ≈ 0.1), suggesting a structured network that may contribute to shape retention. Temperature sweep measurements further showed progressive strengthening of
-the starch network upon heating, reaching a maximum storage modulus of 6.6 × 105 Pa at 92.7 °C. Thixotropic testing revealed rapid structural rebuilding following shear removal, with
-near-complete viscosity recovery after high shear deformation. This recovery behavior was further supported by time sweep measurements, which showed a continuous increase in stor-age modulus of approximately 50% over 20 min, indicating ongoing network reinforcement during resting.
-In parallel with the rheological assessment, the potential of C. vulgaris starch as a pre-cursor for biopolymer production was investigated through conversion to lactic acid and sub-sequently to PLA. The starch served as the sole carbon source for fermentation by Lacto-bacillus amylophilus, producing 43.4 g of lactic acid from 81 g of starch, corresponding to a yield of 53.6% (w/w). Following purification and concentration, the recovered lactic acid was converted into PLA by melt polycondensation under vacuum in the presence of a tin-based catalyst. Structural characterization by Fourier transform infrared spectroscopy (FTIR) and nuclear magnetic resonance (NMR) supported polymer formation, while NMR analysis in-dicated a predominantly isotactic microstructure. X-ray diffraction (XRD) analysis revealed an α-PLA crystalline structure with a crystallinity of 35.2%. The synthesized PLA exhibited a number-average molecular weight of 1.46 kDa, a glass transition temperature of 45.6 °C, a melting temperature of 137.5 °C, and an onset degradation temperature of 227.0 °C. These findings demonstrate the technical feasibility of converting C. vulgaris starch into lactic acid and PLA, extending its application beyond thermoplastic starch systems toward value-added biopolymer production.
-This thesis contributes new knowledge on the bioplastic potential of starch isolated from the Lake Dendi strain of C. vulgaris. The findings expand the application scope of microal-gal starch beyond conventional thermoplastic starch (TPS) production by demonstrating its conversion to PLA via lactic acid fermentation and revealing its potential for extrusion-based additive manufacturing through rheological characterization. Together, these outcomes es-tablish new opportunities to utilize microalgal starch in both direct and indirect bioplastic production routes.
-
 
 ## Digital Twin Solutions for Heat Storage Applications
 Historikk-ID: 20509
@@ -1118,6 +610,17 @@ Metadata: {"source": "NVA", "id": "01a2a4bbd5a3-4ebe13de-d380-4d9e-8597-9caa0bfd
 
 Kapittelet presenterer funn fra en spørreundersøkelse blant 184 medlemmer av Stopp islamiseringen av Norge (SIAN), Norges mest sentrale muslimfiendtlige bevegelse i perioden etter terrorangrepet 22. juli 2011. Undersøkelsen gjør det mulig å tegne et mer representativt bilde av medlemmenes sosiale bakgrunn, politiske orientering og motivasjoner enn studier av de mest synlige aktivistene. Medlemmene av SIAN skiller seg fra stereotype forestillinger om høyreekstreme som unge menn fra lavere sosiale lag: De er gjennomgående eldre, ressurssterke og sosialt integrerte, uten en klar yrkesmessig eller geografisk profil. Politisk er de solid forankret på ytre høyre fløy, med sterk vekt på nasjonalisme, motstand mot islam og muslimsk innvandring samt skepsis til EU. De uttrykker omfattende mistillit til sentrale liberaldemokratiske institusjoner som regjering, storting, medier, rettsvesen, politi og akademia, og deler kjerneelementer i ytre høyre-ideologi: ekskluderende nasjonalisme, autoritære holdninger og populisme. Rekrutteringen til SIAN skjer primært gjennom medieeksponering og nettaktivisme, ikke via sosiale nettverk eller lokal forankring, og medlemskapet er først og fremst drevet av ideologisk fellesskap fremfor behov for sosial tilhørighet. Medlemmene opplever ytringsfriheten som under press og ser SIAN som en arena hvor de kan uttrykke kontroversielle synspunkter og forsøke å påvirke samfunnsutviklingen, særlig gjennom digital aktivisme. Organisasjonen fremstår dermed som marginal i gatebildet, men ikke som sosialt marginalisert, og dens budskap har fortsatt betydelig resonans i befolkningen. Dette tyder på at noe av tankegodset bak 22. juli-angrepet fortsatt har fotfeste og legitimitet i Norge, og at det norske samfunnet ikke har tatt et reelt oppgjør med disse holdningene.
 
+## Complexity, Risk, and Resilience in Circular Supply Chains: A Systematic Literature Review
+Historikk-ID: 21256
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 2
+Type: AcademicArticle
+Forfattere: Simbarashe Muparangi, Terje Andersen
+
+Metadata: {"source": "NVA", "id": "01a2aa376f36-e09851ba-e740-4c40-bcc4-0bbe3b064725", "doi": "10.55845/joce-2026-41315", "url": "https://api.nva.unit.no/publication/01a2aa376f36-e09851ba-e740-4c40-bcc4-0bbe3b064725", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-24T22:41:29.398616784Z", "modified": "2026-12-24T22:55:00.258522237Z", "authors": ["Simbarashe Muparangi", "Terje Andersen"], "institutions": [{"nb": "Avdeling for logistikk", "en": "Faculty of Logistics"}, {"nb": "Avdeling for logistikk", "en": "Faculty of Logistics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+The adoption of Circular Economy is increasingly promoted as a sustainable alternative to traditional linear supply chains. The popularity of the concept is based on its effectiveness in reducing the consumption of virgin resources by keeping materials in circulation. However, the transition to circular economy introduces new challenges and complexity, resulting in risk exposure. This in turn requires resilience strategies for adaptation and viability. This study conducts a systematic literature review of 55 peer-reviewed articles using PRISMA approach. Relevant studies were systematically retrieved from Scopus and Web of Science databases, covering the period 2013–2025, and analyzed through a combination of frequency analysis and thematic coding in MAXQDA. Through this review, authors identify complexity as a source of risks in circular supply chains. The implementation of circular economy strategies is associated with complexities related to product characteristics, consumer needs, and emerging technologies.  These complexities, in turn, generate risks which affect the implementation of circular economy. Furthermore, resilience strategies provide more mitigation against circular supply chain risks. This study contributes to theory by proposing an integrative framework that explains the sources and management of risks in circular supply chains. The study calls for future research to explore the impact of resilience strategies on the management of risks and complexity.
+
 ## Emergence of Extended-Spectrum Beta-Lactamase-Producing Haemophilus influenzae in Sweden: First Reported Strain Outside Portugal
 Historikk-ID: 9305
 Kategori: B – Ny NVA-registrering
@@ -1129,18 +632,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7242597722", "doi"
 Metadata: {"source": "NVA", "id": "01a29d29be6c-527125da-3139-4a1c-99c3-fe2dcc6dd0ce", "doi": "10.3390/antibiotics15121220", "url": "https://api.nva.unit.no/publication/01a29d29be6c-527125da-3139-4a1c-99c3-fe2dcc6dd0ce", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-22T09:51:28.363982347Z", "modified": "2026-12-22T10:48:59.723752790Z", "authors": ["Dagfinn Skaare", "Mara Saule", "Zecic Nermin", "Ola Bjørang", "Erika Matuschek"], "institutions": [{"nb": "Klinikk medisinsk diagnostikk", "en": "Division of Diagnostics"}, {"nb": "Medisinsk klinikk", "en": "Division of Medicine"}, {"nb": "Karolinska Universitetssjukhuset", "en": "Karolinska University Hospital"}, {"nb": "Klinikk medisinsk diagnostikk", "en": "Division of Diagnostics"}, {"nb": "Klinikk medisinsk diagnostikk", "en": "Division of Diagnostics"}, {"nb": "Centrallasarettet Växjö"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Background/Objectives: Haemophilus influenzae is a common cause of lower respiratory tract infections, and antimicrobial resistance is an increasing challenge. Following the recent report of the first extended-spectrum beta-lactamase (ESBL)-producing H. influenzae strain in Portugal, we identified and characterised a Swedish isolate with unusually low susceptibility to cefotaxime. Methods: Antimicrobial susceptibility testing was performed using broth microdilution and disk diffusion according to recommendations and interpretive criteria from the European Committee on Antimicrobial Susceptibility Testing (EUCAST). Cefotaxime/clavulanic acid synergy was investigated using double-disk diffusion and combined-disk methods. Whole-genome sequencing was performed using a MinION device (Oxford Nanopore Technologies), followed by bioinformatic analysis with the MOSTAR pipeline. The complete genome sequence was submitted to the PubMLST Haemophilus database for molecular typing. Results: Phenotypic testing demonstrated resistance to cefotaxime together with cefotaxime/clavulanic acid synergy, consistent with ESBL production. Genomic characterisation identified a predicted integrative conjugative element (ICE), here designated Tn8052, harbouring the ESBL gene blaCTX-M-15 on a Tn3-like transposon. An identical copy of Tn8052 was present in the previously reported, genetically unrelated ESBL-producing strain from Portugal. Conclusions: We report what is, to our knowledge, the first blaCTX-M-15-carrying H. influenzae strain identified outside Portugal and only the second ESBL-producing strain reported worldwide. The presence of Tn8052 in unrelated H. influenzae strains suggests that ICEs may contribute to the emergence of blaCTX-M-15 within this species, although the conjugative potential of Tn8052 remains to be determined. Increased awareness, surveillance, improved microbiological sampling, and reliable laboratory detection methods are needed to monitor further dissemination of ESBL-producing H. influenzae.
-
-## Distributions and impacts of light-absorbing particles in the cryosphere
-Historikk-ID: 11499
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: review
-Forfattere: Donghang Shao, Wenzheng Ji, Shichang Kang, Nikolaos Evangeliou, Yun Qian, Alexander A. Kokhanovsky, Raúl R. Cordero, Sarah C. Feron, Guoqing Zhang, Zhen Zhang, Hongyi Li, Haojie Li, Tianwen Feng, Biagio Di Mauro, Xufeng Wang, Guanghui Huang, Xinyue Zhong, Xintong Chen, Xiaohua Hao, Tao Che
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7247666465", "doi": "10.1038/s43017-026-00860-5", "url": "https://doi.org/10.1038/s43017-026-00860-5", "publication_date": "2026-12-07", "authors": ["Donghang Shao", "Wenzheng Ji", "Shichang Kang", "Nikolaos Evangeliou", "Yun Qian", "Alexander A. Kokhanovsky", "Raúl R. Cordero", "Sarah C. Feron", "Guoqing Zhang", "Zhen Zhang", "Hongyi Li", "Haojie Li", "Tianwen Feng", "Biagio Di Mauro", "Xufeng Wang", "Guanghui Huang", "Xinyue Zhong", "Xintong Chen", "Xiaohua Hao", "Tao Che"], "institutions": ["NILU"], "type": "review", "topics": ["Cryospheric studies and observations", "Atmospheric chemistry and aerosols", "Atmospheric aerosols and clouds"]}
-Metadata: {"source": "NVA", "id": "01a2989324c9-5057e79c-b667-4357-9f7a-1917024cb0c0", "doi": "10.1038/s43017-026-00860-5", "url": "https://api.nva.unit.no/publication/01a2989324c9-5057e79c-b667-4357-9f7a-1917024cb0c0", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "7"}, "created": "2026-12-21T12:28:29.769392580Z", "modified": "2026-12-21T12:42:47.527545036Z", "authors": ["Donghang Shao", "Wenzheng Ji", "Shichang Kang", "Nikolaos Evangeliou", "Yun Qian", "Alexander A. Kokhanovsky", "Raul R. Cordero", "Sarah Feron", "Guoqing Zhang", "Zhen Zhang", "Hongyi Li", "Haojie Li", "Tianwen Feng", "Biagio Di Mauro", "Xufeng Wang", "Guanghui Huang", "Xinyue Zhong", "Xintong Chen", "Xiaohua Hao", "Tao Che"], "institutions": [{"nb": "Chinese Academy of Sciences"}, {"nb": "University of Chinese Academy of Sciences", "en": "University of Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "University of Chinese Academy of Sciences", "en": "University of Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Forskningsseksjonen", "en": "Research Section"}, {"nb": "Pacific Northwest National Laboratory"}, {"nb": "Philipps-Universität Marburg", "en": "Philipps-University of Marburg"}, {"nb": "Universidad de Santiago de Chile", "en": "University of Santiago de Chile"}, {"nb": "Rijksuniversiteit Groningen", "en": "University of Groningen"}, {"nb": "Rijksuniversiteit Groningen", "en": "University of Groningen"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Northwest Normal University"}, {"nb": "Kina", "en": "China"}, {"nb": "Consiglio Nazionale delle Ricerche", "en": "National Research Council"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Lanzhou University"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}, {"nb": "Chinese Academy of Sciences"}], "type": "AcademicLiteratureReview", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Light-absorbing particles (LAPs) deposited on snow and ice can substantially affect the cryosphere by accelerating melt and exerting major radiative and climatic effects. In this Review, we synthesize the current understanding of LAP sources, spatiotemporal variability, albedo effects, radiative forcing values and climate impacts across the cryosphere. LAPs are ubiquitous throughout the global cryosphere, with the highest concentrations detected in High Mountain Asia. Their spatiotemporal distribution is governed by interactions among emission source, atmospheric transport, snowfall renewal and biological activity. So far, black carbon is the dominant driver of radiative forcing across most of the global cryosphere, whereas brown carbon, cryospheric algae and volcanic ash act as supplementary but regionally important darkening agents. In the future, it is predicted that increases in black carbon from intensified boreal wildfires might offset the cryospheric benefits gained from reduced anthropogenic emissions. Increasing mineral dust emissions from expanding arid regions are also predicted to cause a shift in the dominant cryosphere darkening and melting agent from black carbon to mineral dust. Future research should prioritize refining and standardizing LAP detection methods, performing coordinated multimodel LAP–cryosphere–climate interaction analyses, and developing integrated observation frameworks that enable LAP monitoring to scale seamlessly from snow pits to satellite observations.
 
 ## Coupling of acid–base sites in Fe–Ni–Ca–O bifunctional catalysts: mechanistic insights into CO2 capture-assisted dry reforming of methane
 Historikk-ID: 14473
@@ -1166,60 +657,6 @@ Metadata: {"source": "NVA", "id": "01a29da3a307-813ae9bd-8424-4bd9-bd01-834e8b88
 
 BACKGROUND: PPU is a severe gastrointestinal emergency associated with high morbidity and mortality, and its epidemiology varies by geography. Although the incidence of gastroduodenal ulcers has declined over recent decades, the incidence of perforated peptic ulcer (PPU) has not shown a similar decrease. AIM: This study aimed to analyze if the incidence rates of PPU changed over the last two decades, and to describe demographics, clinical characteristics and epidemiological trends of patients with PPU in a population-based cohort. METHODS: This retrospective study included a consecutive cohort of patients surgically treated for PPU between 2001 and 2020 at a population-based hospital serving a well-defined geographic population. Clinical data were obtained from electronic records and operative notes. Crude and adjusted incidence rates were calculated using the national population register. RESULTS: Among 313 included patients, 54.3% were women. Median age was 69 years. Women were older than men, 73 vs 62 years (p < 0.001). The crude annual incidence was 5.3/100,000, while adjusted incidence rate were 5.7/100,000 in men and 6.6/100,000 in women. The incidence decreased from 7.6/100,000 to 5.7/100,000 between the first and final 5-year period. This decline was estimated to be a reduction of 2% annually (p = 0.024). Laparoscopic technique was performed in 16.3% of the cases during in the first period, increasing to 79.3% toward the end the study. Overall, 30-day mortality was 16% and remained stable over time. CONCLUSION: The incidence of perforated peptic ulcer declined over the study period. During the same period, laparoscopy replaced laparotomy as the primary surgical approach.
 
-## Nordic Literature: A comparative history: Volume II: Figural nodes
-Historikk-ID: 16336
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: BookAnthology
-Forfattere: Steven P. Sondrup, Mark B. Sandberg, Nathaniel Kramer, Christopher Oscarson, Linda Haverty Rugg, Karin Sanders
-
-Metadata: {"source": "NVA", "id": "01a27ebfa58a-ce907333-6ea4-4af9-bfaf-4ea26a7c7783", "doi": "10.1075/chlel.xxxviii", "url": "https://api.nva.unit.no/publication/01a27ebfa58a-ce907333-6ea4-4af9-bfaf-4ea26a7c7783", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "5"}, "created": "2026-12-16T12:06:58.698575503Z", "modified": "2026-12-16T12:10:20.542597258Z", "authors": ["Steven P. Sondrup", "Mark B. Sandberg", "Nathaniel Kramer", "Christopher Oscarson", "Linda Haverty Rugg", "Karin Sanders"], "institutions": [{"nb": "Brigham Young University"}, {"nb": "University of California, Berkeley"}, {"nb": "Brigham Young University"}, {"nb": "Brigham Young University"}, {"nb": "University of California, Berkeley"}, {"nb": "University of California, Berkeley"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a29898b90d-00921ebb-5de3-40be-84a4-a19dc5e22d01", "doi": "10.1075/chlel.xxxviii", "url": "https://api.nva.unit.no/publication/01a29898b90d-00921ebb-5de3-40be-84a4-a19dc5e22d01", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:34:35.405208230Z", "modified": "2026-12-21T13:07:08.837280145Z", "authors": ["Henning Howlid Wærp"], "institutions": [{"nb": "Institutt for språk og kultur", "en": "Department of Language and Culture"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Nordic Literature: A comparative history is a two-volume comparative analysis of the literature of the Nordic region. Bringing together the literature of Finland, continental Scandinavia (Sweden, Norway, Denmark, and Sápmi), and the insular region (Iceland, Greenland, and the Faroe Islands), each volume of this two-volume project adopts a new frame through which one can recognize and analyze significant nodes of literary practice. Stretching existing notions of temporally linear, nationally centered literary history, this approach allows questions of internal regional similarities and differences to emerge more strongly. This second volume, Figural nodes, devotes its attention to the prominent figural clusters in literature by Nordic writers from medieval to contemporary times. Organized around various figurations of affect, need, detachment, and embodiment, this volume examines the productive historical contingency of the “North” as a literary space through nationally juxtaposed and comparative synthetic analysis.
-
-## Field-based methodology for quantifying snow and frost losses in PV systems: Case study from Grimstad, Norway
-Historikk-ID: 16881
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Dounia Dahlioui, Mari Benedikte Øgaard, Papri Mitra, Souman Rudra
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7251495203", "doi": "10.1016/j.ecmx.2026.102541", "url": "https://doi.org/10.1016/j.ecmx.2026.102541", "publication_date": "2026-12-13", "authors": ["Dounia Dahlioui", "Mari Benedikte Øgaard", "Papri Mitra", "Souman Rudra"], "institutions": ["Institute for Energy Technology", "University of Agder"], "type": "article", "links": ["https://www.sciencedirect.com/science/article/pii/S259017452601024X/pdf", "https://www.sciencedirect.com/science/article/pii/S259017452601024X/pdf"], "topics": ["Solar Radiation and Photovoltaics", "Photovoltaic System Optimization Techniques", "Solar Thermal and Photovoltaic Systems"]}
-Metadata: {"source": "NVA", "id": "01a298b64679-03add999-ee16-44b6-8ebc-901bbefd2759", "doi": "10.1016/j.ecmx.2026.102541", "url": "https://api.nva.unit.no/publication/01a298b64679-03add999-ee16-44b6-8ebc-901bbefd2759", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-21T13:06:52.153249510Z", "modified": "2026-12-21T13:13:03.639504203Z", "authors": ["Dounia Dahlioui", "Mari Benedikte Øgaard", "Papri Mitra", "Souman Rudra"], "institutions": [{"nb": "Institutt for ingeniørvitenskap", "en": "Department of Engineering Sciences"}, {"nb": "Institutt for ingeniørvitenskap", "en": "Department of Engineering Sciences"}, {"nb": "Institutt for ingeniørvitenskap", "en": "Department of Engineering Sciences"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Snow losses in Nordic countries can cause substantial reductions in photovoltaic energy yield during winter, yet quantitative, field-based measurements from these climates remain scarce. This study presents, to the best of our knowledge, one of the first simultaneous quantitative evaluations of both snow and frost losses using a paired-module measurement method applied to a low-tilt PV installation in coastal southern Norway. Measured snow losses reached 100% under total module coverage and ranged from almost 10% to 80% under partial coverage. Frost losses, while modest, contributed up to 4% of monthly energy loss during frost-only periods in November 2025. A total energy loss of 7.66 kWh/kWp was recorded over the November–February period, representing 16.8% of the winter yield according to PVGIS simulations. Comparison with the Marion model revealed systematic overestimation of losses, due to the assumption in the model that all snowfalls will give 100% loss, while at this site snowfalls giving partial covers or covers with high transmittance are common. A key strength of the proposed measurement approach is demonstrated through the strong agreement between measurement-based and energy-based monthly snow loss metrics, with differences below 1 percentage point throughout the monitoring period, confirming the representativeness of the approach. The experimental dataset presented here provides ground truth measurements for validating and refining snow loss models in Nordic conditions and underscores the value of snow cover fraction monitoring, dedicated snow sensors, and active removal strategies in future yield assessments and modeling frameworks.
-
-## Sørsamer og kongemakten – møter under eneveldet
-Historikk-ID: 17565
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: article
-Forfattere: Magne Njåstad, Håkon Hermanstrand
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252573728", "doi": "10.18261/heimen.63.4.2", "url": "https://doi.org/10.18261/heimen.63.4.2", "publication_date": "2026-12-16", "authors": ["Magne Njåstad", "Håkon Hermanstrand"], "institutions": ["Norwegian University of Science and Technology", "Saemien Sijte"], "type": "article", "topics": ["Indigenous Cultures and History", "Viking Age and Medieval Scandinavia", "Historical Legal Studies and Society"], "links": ["https://www.scup.com/doi/pdf/10.18261/heimen.63.4.2", "https://www.scup.com/doi/pdf/10.18261/heimen.63.4.2"]}
-Metadata: {"source": "NVA", "id": "01a29843e463-6539c36a-c581-41eb-84da-ee0e09692a38", "doi": "https://www.scup.com/doi/10.18261/heimen.63.4.2", "url": "https://api.nva.unit.no/publication/01a29843e463-6539c36a-c581-41eb-84da-ee0e09692a38", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T11:01:55.939604550Z", "modified": "2026-12-21T11:08:55.914352154Z", "authors": ["Magne Njåstad", "Håkon Hermanstrand"], "institutions": [{"nb": "Institutt for historiske fag", "en": "Department of Historical Sciences"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-I artikkelen presenterer vi en kilde til sørsamisk historie fra 1685 som viser at sørsamer fra områdene ved Røros som på vinteren var nord eller øst for Brekken, ble leid inn til å opptre for kong Kristian 5. i Larvik under hans norgesbesøk sommeren samme året. Kilden og kildeopplysningene blir satt i sammenheng med samisk historie i Sør-Norge og tilgrensende områder i Sverige, områdene mellom Herjedalen, Østerdalen, Røros og Tydalen. Kildeopplysningene kan blant annet bidra til større kunnskap om samisk bosetting i området og reindriftshistorien. Siden kilden viser hvordan samer målretta ble innleid til å opptre ved kongebesøk, undersøker vi hvordan den sørsamiske befolkninga interagerte med kongemakta i enevoldstida. Sørsamer har ved flere kongebesøk aktivt søkt å oppnå kontakt med kongemakta for å få ført fram sine ærender. Vi kjenner også til en skriftlig henvendelse til Kristian 6. i 1742 fra en samisk sagmester i Namdalen. Videre er det klart at samer var en del av de eksotiske innslagene som ble presentert for kongen ved besøk i Norge, og et element av iscensettelsen fra kongemaktas side. Disse innslagene kunne samene bruke til å møte kongemakta. Nøkkelord sørsamisk samisk kongemakta agens eksotisisme
-
-## Alice i Eventyrland-syndromet
-Historikk-ID: 18735
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Mia Tuft, Karl O. Nakken
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252721746", "doi": "10.52734/jpci8037", "url": "https://doi.org/10.52734/jpci8037", "publication_date": "2026-12-18", "authors": ["Mia Tuft", "Karl Otto Nakken"], "institutions": ["Oslo University Hospital"], "type": "article", "topics": ["Psychoanalysis and Psychopathology Research", "Psychology and Mental Health", "Schizophrenia research and treatment"]}
-Metadata: {"source": "NVA", "id": "01a298b38d88-e93a30a2-865e-4d44-b8ff-ef7bdbf72fa4", "doi": "10.52734/jpci8037", "url": "https://api.nva.unit.no/publication/01a298b38d88-e93a30a2-865e-4d44-b8ff-ef7bdbf72fa4", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T13:03:53.736326063Z", "modified": "2026-12-21T13:12:09.021536795Z", "authors": ["Mia Tuft", "Karl O. Nakken"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Plutselige og uforutsigbare anfall med tapt eller svekket bevissthet kan være skremmende.
-
-Det er få sykdommer som har vært så myteomspunnet som epilepsi. Epilepsi er et paraplybegrep på flere tilstander som alle har gjentatte epileptiske anfall som fellesnevner. Vi snakker gjerne om epilepsiene i flertallsform. Anfallene skyldes et sykt cellenettverk i hjernen der den elektriske aktiviteten har tendens til å «løpe løpsk», dvs. at nettverket kan bli gjenstand for plutselige utladninger. Epilepsi er en av de vanligste nevrologiske sykdommene og rammer snaut 1 % av befolkningen (Syvertsen et al., 2015). Det betyr knappe 40 000 mennesker i Norge.
-
-Store epileptiske krampeanfall, der personen ser ut til å dø, for nokså raskt å kvikne til igjen, har alltid virket skremmende. Det var vanskelig å forestille seg at dette kunne være en «ordinær» sykdom, og mange teorier og myter fikk flyte fritt. En seiglivet myte gikk ut på at personer med slike anfall var besatt av en ond ånd, og at krampene var et forsøk på å komme løs av favntaket. Lenge sto de geistlige for behandlingen, som besto av åndeutdrivelse (eksorsisme) (Nakken & Tuft, 2019). I tillegg ble det forsøkt behandling med en rekke remedier med lokale variasjoner inntil til de første virksomme behandlingsmetodene ble oppdaget på siste halvdel av 1800-tallet (Tuft et al., 2017). Men uvirksom behandling basert på gammel folketro forekommer faktisk mange steder i verden den dag i dag (World Health Organization, 2022b).
-
-Med artikkelen ønsker vi å gi psykologer oppdatert kunnskap om epilepsi. Vi har særlig lagt vekt på sykdommens mange og til dels underlige ytringsformer, og vi har valgt å illustrere det ved å gi en nærmere beskrivelse av Alice i Eventyrland-syndromet.
-
 ## Process support or cognitive substitution? Faculty norms on student use of generative AI in classroom presentations
 Historikk-ID: 19327
 Kategori: B – Ny NVA-registrering
@@ -1231,198 +668,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252917712", "doi"
 Metadata: {"source": "NVA", "id": "01a29cd17534-da893bde-ee22-492f-ab18-6ba7ce28a9ef", "doi": "10.1080/2331186x.2026.2750057", "url": "https://api.nva.unit.no/publication/01a29cd17534-da893bde-ee22-492f-ab18-6ba7ce28a9ef", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-22T08:15:02.452635245Z", "modified": "2026-12-22T08:21:23.525510220Z", "authors": ["Hiba Abdelkafi", "Luca Paolo Ardigò", "Ahmed Ghorbel", "Mohamed Yaakoubi", "Georgian Badicu", "Åke Elden", "Adnene Gharbi", "Omar Trabelsi"], "institutions": [{"nb": "Avdeling for lærerutdanning", "en": "Department of Teacher Education"}, {"nb": "NLA Høgskolen", "en": "NLA University College"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Generative artificial intelligence (GenAI) is rapidly transforming how students prepare classroom presentations, yet normative boundaries governing its acceptable use in this specific pedagogical context remain under-specified. This study examines faculty judgments of acceptability regarding AI-assisted presentation preparation and identifies underlying patterns structuring these evaluations. A survey of 728 university teachers assessed the perceived legitimacy of 19 presentation-specific GenAI-supported tasks using a purpose-developed multi-dimensional instrument with preliminary psychometric support. Results indicate a consistent distinction between process-oriented support and product-oriented substitution within the presentation workflow. Tasks perceived as supporting student effort, including language correction, design assistance, and feedback, were broadly accepted. In contrast, tasks perceived as replacing core intellectual or communicative work, such as generating slide content or drafting presentation speech, were evaluated more critically. After correction for multiple comparisons, a small number of gender differences remained statistically significant, consistently favoring higher acceptance among female teachers, with small to medium effect sizes. The findings suggest that faculty norms in this sample are organized around a perceived boundary: GenAI use is generally seen as legitimate when it is perceived to enhance student agency (augmentation) and is viewed more critically when it is perceived to displace it (substitution). The augmentation-substitution distinction is therefore proposed as a heuristic interpretation of faculty perceptions, not as a validated or prescriptive framework for determining appropriate student AI use, and may inform, pending further validation, the development of coherent institutional guidelines.
-
-## Near‐surface investigation from train‐induced surface waves using distributed acoustic sensing along railway infrastructure: The Bolstadstrandi test site, Western Norway
-Historikk-ID: 19338
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Lkhagvadorj Dalaijargal, Isabelle Lecomte, Bent Ole Ruud, Peter James Thomas, Elco Luijendijk, Dario Chieppa
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252928358", "doi": "10.1002/nsg.70108", "url": "https://doi.org/10.1002/nsg.70108", "publication_date": "2026-12-17", "authors": ["Lkhagvadorj Dalaijargal", "Isabelle Lecomte", "Bent Ole Ruud", "Peter James Thomas", "Elco Luijendijk", "Dario Chieppa"], "institutions": ["NORCE Research AS", "University of Bergen"], "type": "article", "topics": ["Seismic Waves and Analysis", "Railway Engineering and Dynamics", "Seismic Imaging and Inversion Techniques"], "links": ["https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nsg.70108", "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nsg.70108"]}
-Metadata: {"source": "NVA", "id": "01a29847e5d8-4d89b69d-a490-4930-ac50-d40d3d2d0626", "doi": "10.1002/nsg.70108", "url": "https://api.nva.unit.no/publication/01a29847e5d8-4d89b69d-a490-4930-ac50-d40d3d2d0626", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-21T11:06:18.456133937Z", "modified": "2026-12-21T13:32:15.541498224Z", "authors": ["Lkhagvadorj Dalaijargal", "Isabelle Lecomte", "Bent Ole Ruud", "Peter James Thomas", "Elco Luijendijk", "Dario Chieppa"], "institutions": [{"nb": "Institutt for geovitenskap", "en": "Department of Earth Science"}, {"nb": "Institutt for geovitenskap", "en": "Department of Earth Science"}, {"nb": "Institutt for geovitenskap", "en": "Department of Earth Science"}, {"nb": "Teknologi og digitale systemer", "en": "Technology and Digital Systems"}, {"nb": "Institutt for geovitenskap", "en": "Department of Earth Science"}, {"nb": "Politecnico di Torino"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Characterizing the shallow shear‐wave velocity ( V S ) structure beneath railways provides a baseline for monitoring spatial and temporal variations of the mechanical properties of the railway foundation and may, therefore, contribute to the early identification of potentially vulnerable sections along railway networks. In this study, we repurposed an existing telecommunications fibre‐optic cable as a continuous seismic sensor along a 320‐m section of the Bergen Line, Western Norway, using distributed acoustic sensing (DAS). Train‐induced surface waves were recorded along an existing trackside cable housed in a concrete duct and analysed using seismic interferometry to construct virtual shot gathers from short 31‐m subarrays. Applying multichannel analysis of surface waves (MASW), we recovered the shallow, laterally variable V S structure along well‐coupled sections of the investigated fibre. In addition, complementary geotechnical (cone penetration tests—CPTs), geophysical (controlled‐source seismic, ground‐penetrating radar—GPR) and hydrogeological (piezometer) measurements were used to calibrate the derived structure. The results indicate two major subsurface layers, with their interface varying between depths of ∼2 and 8 m beneath the track, although the V S contrasts and the GPR reflections are expressed differently by the individual methods. The uppermost layer is better resolved by the controlled‐source MASW survey and is qualitatively consistent with the nearby CPT profile. An additional subhorizontal reflection observed in the GPR data at ∼2.8‐m depth broadly overlaps with the measured groundwater‐level depth and is, therefore, interpreted as the water table, whereas the DAS‐derived dispersion measurements lacked sufficiently short wavelengths to resolve this shallow feature. We, therefore, highlight several important limitations of DAS for near‐surface applications that should be carefully considered in future mapping and monitoring studies: (i) the trade‐off associated with subarray length in MASW analysis; (ii) the DAS wavenumber response associated with gauge length and pulse width; and (iii) cable–ground coupling conditions and cable installation. Despite these challenges at the test site, DAS‐based MASW using train‐induced vibrations recorded along existing telecommunications fibre‐optic cables shows potential as a cost‐effective approach for characterizing near‐surface structure along railway networks, although resolving the uppermost few metres remains challenging.
-
-## Plant diversity modifies multi-trophic interactions in croplands, grasslands and forests
-Historikk-ID: 19491
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Nian-Feng Wan, Muyao Li, Siyuan Shen, Jun-Xiang Zhou, Yu-Tong Zhu, Ben A. Woodcock, Yue-Qing Hu, Shinichi Nakagawa, David Tilman, Andy Hector, Michel Loreau, Peter B. Reich, Matteo Dainese, Forest Isbell, Bernhard Schmid, Kris A. G. Wyckhuys, Geoff M. Gurr, Linsheng Wan, Nico Eisenhauer, Yann Hautier, Anu Eskelinen, Richard D. Bardgett, Paul Kardol, Lauchlan H. Fraser, Qi Su, Shiyun Qiu, Yavanna Aartsma, Ramon Albajes, Matthias Albrecht, Md Panna Ali, Hugo Alejandro Alvarez, Corinne Anagonou, Jan Christoph Axmacher, Dan Bahauddin, Yongfei Bai, Elisabeth S. Bakker, Péter Batáry, Felix J. J. A. Bianchi, Fabian A. Boetzl, Jana Brandmeier, Helge Bruelheide, Buntika Areekul Butcher, Abida Butt, Zhiping Cai, Alistair John Campbell, Fengqin Cao, Simone Cesarz, Lourdes Chamorro-Lorenzo, Fajun Chen, Jing-Ting Chen, Julian Chen, Li-Lin Chen, Yiying Chen, Gemma Clemente-Orta, Luuk Croijmans, David Crowder, Jéssica Karina da Silva Pachú, Anicet Dassou, Francisco de Sousa Ramalho, Thomas F. Döring, Anne Ebeling, Francisco Sales Fernandes, Stefan Geisen, Tesfay Gidey, Wesley Augusto Conde Godoy, Jingwei Guo, Séverin Hatt, George Heimpel, Johannes Heinze, Chris Helzer, Finbarr G. Horgan, Xiaoli Hu, Zixuan Huang, Stine Kramer Jacobsen, Hervé Jactel, Anthony Joern, Mattias Jonsson, Agnes Waringa Kiriga, Margaret Kosmala, Luhui Kuang, Sarwan Kumar, Minoo Heidari Latiberi, Chaoxu Li, Feng-Rui Li, Frank Yonghong Li, Jinhua Li, Likun Li, Qi Li, Xiaofei Li, Yi Li, Yingbin Li, Ji-Liang Liu, Jushan Liu, Wei-Jia Liu, Yinzhan Liu, Zhanfeng Liu, Gianalberto Losapio, Xiaoming Lu, Ola Lundin, Quanhui Ma, Filipe Madeira, José Bruno Malaquias, Mostafa Ghafouri Moghaddam, Ana Carolina Monmany-Garzia, Xoaquín Moreira, Marina Morente, Bretor Katuku Mutua, Daniel Munyao Mutyambai, Yuta Nakano, Vojtech Novotny, Lawrence O. Ochieng, Silvia Pappagallo, Daniel Paredes, Jana S. Petermann, Erik H. Poelman, Orelvis Portal, Ming-Jing Qu, Yordanys Ramos, Syed Rizvi, Francisca Ruano, Weiguo Sang, F. Xavier Sans-Serra, Cornelia Sattler, Christian Schöb, Julian Schrader, Andreas Schuldt, Josef Settele, Jing Shang, Lene Sigsgaard, Daniel Ricardo Sosa-Gómez, Michael Staab, Ingolf Steffan-Dewenter, Philip C. Stevenson, Cory Straub, Edison Ryoiti Sujii, Louis Sutter, Piotr Szefer, Hafiz Muhammad Tahir, Xiaoling Tan, Aimi Tanada, Pedro Henrique Brum Togni, Edina Török, Alba Tous-Fandos, Silvère Tovignan, Matthias Tschumi, Alina Twerski, Shunsuke Utsumi, Dirk F. van Apeldoorn, Cassandra Vogel, Felix L. Wäckers, Deli Wang, Lianjie Wang, Ling Wang, Ming-Qiang Wang, Su Wang, Xiaodong Wang, Xinyu Wang, Yadong Wang, Yong-Zhen Wang, Wolfgang W. Weisser, Ellen A. R. Welti, Anna Wenda-Piesik, Wenjia Wu, Xinqiang Xi, Qingxuan Xu, Zhenzhu Xu, Huimin Yi, Lixia Zhang, Xiaoke Zhang, Xiaoming Zhang, Zhengqun Zhang, Zhiwei Zhong, Chao-Dong Zhu, Hui Zhu, Pingyang Zhu, Yu Zhu, Yi Zou, Christoph Scherber
-
-Metadata: {"source": "NVA", "id": "01a298aa6a01-0afac2a2-2791-4c40-ace8-e52d7945c044", "doi": "10.1126/sciadv.aeb8680", "url": "https://api.nva.unit.no/publication/01a298aa6a01-0afac2a2-2791-4c40-ace8-e52d7945c044", "publication_date": {"month": "7", "year": "2026", "type": "PublicationDate", "day": "24"}, "created": "2026-12-21T12:53:54.817534128Z", "modified": "2026-12-21T12:57:19.518004488Z", "authors": ["Nian-Feng Wan", "Muyao Li", "Siyuan Shen", "Jun-Xiang Zhou", "Yu-Tong Zhu", "Ben A. Woodcock", "Yue-Qing Hu", "Shinichi Nakagawa", "David Tilman", "Andy Hector", "Michel Loreau", "Peter B. Reich", "Matteo Dainese", "Forest Isbell", "Bernhard Schmid", "Kris A. G. Wyckhuys", "Geoff M. Gurr", "Linsheng Wan", "Nico Eisenhauer", "Yann Hautier", "Anu Eskelinen", "Richard D. Bardgett", "Paul Kardol", "Lauchlan H. Fraser", "Qi Su", "Shiyun Qiu", "Yavanna Aartsma", "Ramon Albajes", "Matthias Albrecht", "Md Panna Ali", "Hugo Alejandro Alvarez", "Corinne Anagonou", "Jan Christoph Axmacher", "Dan Bahauddin", "Yongfei Bai", "Elisabeth S. Bakker", "Péter Batáry", "Felix J. J. A. Bianchi", "Fabian A. Boetzl", "Jana Brandmeier", "Helge Bruelheide", "Buntika Areekul Butcher", "Abida Butt", "Zhiping Cai", "Alistair John Campbell", "Fengqin Cao", "Simone Cesarz", "Lourdes Chamorro-Lorenzo", "Fajun Chen", "Jing-Ting Chen", "Julian Chen", "Li-Lin Chen", "Yiying Chen", "Gemma Clemente-Orta", "Luuk Croijmans", "David Crowder", "Jéssica Karina da Silva Pachú", "Anicet Dassou", "Francisco de Sousa Ramalho", "Thomas F. Döring", "Anne Ebeling", "Francisco Sales Fernandes", "Stefan Geisen", "Tesfay Gidey", "Wesley Augusto Conde Godoy", "Jingwei Guo", "Séverin Hatt", "George Heimpel", "Johannes Heinze", "Chris Helzer", "Finbarr G. Horgan", "Xiaoli Hu", "Zixuan Huang", "Stine Kramer Jacobsen", "Hervé Jactel", "Anthony Joern", "Mattias Jonsson", "Agnes Waringa Kiriga", "Margaret Kosmala", "Luhui Kuang", "Sarwan Kumar", "Minoo Heidari Latiberi", "Chaoxu Li", "Feng-Rui Li", "Frank Yonghong Li", "Jinhua Li", "Likun Li", "Qi Li", "Xiaofei Li", "Yi Li", "Yingbin Li", "Ji-Liang Liu", "Jushan Liu", "Wei-Jia Liu", "Yinzhan Liu", "Zhanfeng Liu", "Gianalberto Losapio", "Xiaoming Lu", "Ola Lundin", "Quanhui Ma", "Filipe Madeira", "José Bruno Malaquias", "Mostafa Ghafouri Moghaddam", "Ana Carolina Monmany-Garzia", "Xoaquín Moreira", "Marina Morente", "Bretor Katuku Mutua", "Daniel Munyao Mutyambai", "Yuta Nakano", "Vojtech Novotny", "Lawrence O. Ochieng", "Silvia Pappagallo", "Daniel Paredes", "Jana S. Petermann", "Erik H. Poelman", "Orelvis Portal", "Ming-Jing Qu", "Yordanys Ramos", "Syed Rizvi", "Francisca Ruano", "Weiguo Sang", "F. Xavier Sans-Serra", "Cornelia Sattler", "Christian Schöb", "Julian Schrader", "Andreas Schuldt", "Josef Settele", "Jing Shang", "Lene Sigsgaard", "Daniel Ricardo Sosa-Gómez", "Michael Staab", "Ingolf Steffan-Dewenter", "Philip C. Stevenson", "Cory Straub", "Edison Ryoiti Sujii", "Louis Sutter", "Piotr Szefer", "Hafiz Muhammad Tahir", "Xiaoling Tan", "Aimi Tanada", "Pedro Henrique Brum Togni", "Edina Török", "Alba Tous-Fandos", "Silvère Tovignan", "Matthias Tschumi", "Alina Twerski", "Shunsuke Utsumi", "Dirk F. van Apeldoorn", "Cassandra Vogel", "Felix L. Wäckers", "Deli Wang", "Lianjie Wang", "Ling Wang", "Ming-Qiang Wang", "Su Wang", "Xiaodong Wang", "Xinyu Wang", "Yadong Wang", "Yong-Zhen Wang", "Wolfgang W. Weisser", "Ellen A. R. Welti", "Anna Wenda-Piesik", "Wenjia Wu", "Xinqiang Xi", "Qingxuan Xu", "Zhenzhu Xu", "Huimin Yi", "Lixia Zhang", "Xiaoke Zhang", "Xiaoming Zhang", "Zhengqun Zhang", "Zhiwei Zhong", "Chao-Dong Zhu", "Hui Zhu", "Pingyang Zhu", "Yu Zhu", "Yi Zou", "Christoph Scherber"], "institutions": [{"nb": "Institutt for plantevitenskap", "en": "Department of Plant Sciences"}, {"nb": "Københavns Universitet", "en": "University of Copenhagen"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Multitrophic interactions can strongly influence the structure and functioning of ecosystems, but how plant diversity influences the direction and predictability of multitrophic interactions across agricultural and natural ecosystems remains unclear. Using 149 field studies across five continents, we found that, on average, increasing plant diversity tended to exert differential top-down and bottom-up effects in croplands versus grasslands and forests. Organic and nonorganic croplands exhibited 846 and 148% higher invertebrate natural enemy-to-herbivore abundance ratios under increased plant diversity, consistent with top-down control patterns where predator gains cause herbivore declines, enhancing crop outcomes. In grasslands and forests, increasing plant diversity was associated with bottom-up effects where enhanced productivity increased both herbivore and predator populations, with the enemy-to-herbivore ratio increasing 4.73% for grasslands and 21.2% for forests. Our findings suggest that biodiversity effects on productivity are not solely explained by direct plant-plant interactions and the resulting biodiversity-productivity relationship. Rather, they reveal patterns consistent with the framework of top-down and bottom-up effects, the relative balance of which may vary depending on ecosystem and management type. The magnitude of the effects of diversified farming on crop pests suggests that crop diversification may be an important avenue for managing crop pests preventatively and thereby enhancing agricultural sustainability.
-
-## Rethinking our relationship with the unforeseen
-Historikk-ID: 19506
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: ProfessionalArticle
-Forfattere: Lisa Adina Scordato
-
-Metadata: {"source": "NVA", "id": "01a2988d7a94-5a186feb-6b88-46f7-8a9a-128627809626", "url": "https://api.nva.unit.no/publication/01a2988d7a94-5a186feb-6b88-46f7-8a9a-128627809626", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "8"}, "created": "2026-12-21T12:22:18.516500729Z", "modified": "2026-12-21T12:31:13.709405269Z", "authors": ["Lisa Adina Scordato"], "institutions": [{"nb": "NIFU Nordisk institutt for studier av innovasjon, forskning og utdanning", "en": "NIFU Nordic Institute for Studies in Innovation, Research and Education"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The world feels messier than it used to. More unpredictable. And, in many ways, more dangerous. Crises that once seemed unlikely—or even unthinkable—now arrive with unsettling regularity. Climate breakdown, financial meltdowns, pandemics, Russia’s war on Ukraine, the humanitarian catastrophe in Gaza, and President Trump’s dismantling of the rule based global order have reshaped our sense of stability. Events we did not want, and often did not seriously believe could happen, keep happening anyway.
-This raises a simple but uncomfortable question: Can we really prepare for something we don’t yet know?
-
-
-## Konservering av panelmaleri (1569) med påvekst av muggsopp. Andebu kirke, Sandefjord Kommune
-Historikk-ID: 19527
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: ReportBasic
-Forfattere: Lena Porsmo Stoveland, Anne Apalnes Ørnhøi, Elisabeth Andersen, Ole Fredrik Unhammer
-
-Metadata: {"source": "NVA", "id": "01a29868fc52-fc2eff58-becd-4d5a-bba8-7b14814b1945", "url": "https://api.nva.unit.no/publication/01a29868fc52-fc2eff58-becd-4d5a-bba8-7b14814b1945", "publication_date": {"month": "3", "year": "2026", "type": "PublicationDate", "day": "6"}, "created": "2026-12-21T11:42:26.898537496Z", "modified": "2026-12-21T11:54:10.934686630Z", "authors": ["Lena Porsmo Stoveland", "Anne Apalnes Ørnhøi", "Elisabeth Andersen", "Ole Fredrik Unhammer"], "institutions": [{"nb": "Konserveringsavdelingen", "en": "Conservation"}, {"nb": "Konserveringsavdelingen", "en": "Conservation"}, {"nb": "Bygningsavdelingen", "en": "Buildings"}, {"nb": "Avdeling for Digital arkeologi", "en": "Department for Digital archaeology"}], "type": "ReportBasic", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Andebu kirke har et nederlandsk panelmaleri med motiv av Nattverden datert 1569, angivelig malt av Pieter Aertsen eller hans krets. Maleriet har tilhørt Andebu kirke siden 1866. I desember 2022 ble Riksantikvaren kontaktet av kirkevergen i Andebu kirke, etter observasjoner av muggsopp på panelmaleriet. Under NIKUs første befaringen i kirken i januar 2023 ble det observert hvitaktig påvekst av muggsopp langs motivets ytterkanter og omfattende påvekst på hele maleriets bakside. Det ble tatt avtrekksprøver som ble sendt til Mycoteam for videre analyse. Maleriet ble demontert og hentet inn av NIKU med kunsttransportør den 12.10.2023. Denne rapporten beskriver behandlingen av maleriet, som inkluderte fjerning av muggsopp, konsolidering, overflaterens, retusjering og ny baksidebeskyttelse. Maleriet ble dokumentert før og etter behandling med fotogrammetri og UV. Rapporten gir også en sammenfatning av tidligere og pågående arbeid på inneklima i kirken og klimadata fra september 2023 til september 2024. Rapporten avslutter med råd om videre bevaring og oppfølging.
-
-## Working paper:  Intergenerational justice in  environmental politics
-Historikk-ID: 19528
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: ReportWorkingPaper
-Forfattere: Lisa Adina Scordato, Veronica Ski-Berg, Bjørn Erik Løken, Sina Øversveen 
-
-Metadata: {"source": "NVA", "id": "01a29866b910-aa1ae84b-d03e-427d-ba83-ca52f1523af6", "doi": "https://trans4demo.eu/sites/default/files/materials/d5.1%20working%20paper%20on%20intergenerational%20justice.pdf", "url": "https://api.nva.unit.no/publication/01a29866b910-aa1ae84b-d03e-427d-ba83-ca52f1523af6", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "8"}, "created": "2026-12-21T11:39:58.608922286Z", "modified": "2026-12-21T11:58:51.356085669Z", "authors": ["Lisa Adina Scordato", "Veronica Ski-Berg", "Bjørn Erik Løken", "Sina Øversveen "], "institutions": [{"nb": "NIFU Nordisk institutt for studier av innovasjon, forskning og utdanning", "en": "NIFU Nordic Institute for Studies in Innovation, Research and Education"}, {"nb": "NIFU Nordisk institutt for studier av innovasjon, forskning og utdanning", "en": "NIFU Nordic Institute for Studies in Innovation, Research and Education"}], "type": "ReportWorkingPaper", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This working paper maps key actors and initiatives addressing intergenerational justice in climate and 
-environmental politics. The concept of intergenerational justice emphasizes how the negative impacts of 
-global warming and environmental degradation, driven by human activity, have severe implications for 
-justice and equity between current and future generations. Drawing on a review of scientific literature, 
-policy documents and institutional practices, the paper examines how grassroots movements, educators, 
-NGOs, policymakers, and legal practitioners incorporate intergenerational concerns into their frameworks.  
-Youth-led climate movements, including school-aged children, play a central role in mobilizing action and 
-expressing frustration over political inaction of established authorities. Organizations such as Fridays for 
-Future, Extinction Rebellion and the Sunrise Movement demand not only urgent action to combat climate 
-change but also direct fundamental critique toward the legitimacy and efficacy of prevailing political and 
-economic systems. These movements provide young people, including those below the legal voting age 
-with platforms (school strikes, street protests and acts of civil disobedience) for political expression that 
-operate outside electoral channels. These movements blend scientific authority, moral urgency, and 
-systemic critique, while facing challenges of inclusivity, representation, and strategic coherence. 
-Understanding these dynamics is essential to assess both the transformative potential and limitations of 
-youth climate activism. Recent trends indicate that youth climate activism is increasingly intersecting 
-with peace, human rights and global solidarity movements.  
-National governments are experimenting with structured youth engagement in climate policymaking, as 
-seen in Ireland’s Youth Climate Justice Fund, Denmark’s Youth Climate Council, and France’s deliberative 
-Youth Forum. At the international level, UN agencies and institutions such as the OECD and EU are 
-beginning to institutionalize intergenerational fairness through dedicated strategies and platforms.  
-Beyond policymaking arenas, street protests or acts of civil disobedience, young people are increasingly 
-using rights-based legal strategies to hold governments and companies accountable, with cases involving 
-children, youth, and child-focused NGOs.  
-Despite growing academic interest, significant knowledge gaps remain in understanding how youth and 
-schoolchildren can be involved in decision-making processes—particularly around youth–institution 
-relationships, internal movement ideologies, and the implications of youth disillusionment in formal 
-political institutions for representative democracy. In addition, strategic litigation remains underexplored, 
-and more research is needed to assess its impact on children’s rights and long-term outcomes. 
-Methodological and ethical challenges have limited research on school-aged children leaving their 
-perspectives underrepresented. 
-
-## Fysioterapeutens rolle i behandling av personer med  psykisk utviklingshemming i bofellesskap
-Historikk-ID: 19529
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Hilde Lie-Svenning, Per Koren Solvang
-
-Metadata: {"source": "NVA", "id": "01a29864f75c-3c155135-6d6e-4ab1-b1b1-e12a4add5202", "url": "https://api.nva.unit.no/publication/01a29864f75c-3c155135-6d6e-4ab1-b1b1-e12a4add5202", "publication_date": {"month": "5", "year": "2026", "type": "PublicationDate", "day": "5"}, "created": "2026-12-21T11:38:03.483979906Z", "modified": "2026-12-21T14:27:50.297540645Z", "authors": ["Hilde Lie-Svenning", "Per Koren Solvang"], "institutions": [{"nb": "Sørlandet sykehus HF", "en": "Sørlandet Hospital Trust"}, {"nb": "Masterspesialiseringer", "en": "Postgraduate Studies"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since", "doi": "https://www.fysioterapeuten.no/bofellesskap-fagfellevurdert-fysioterapi/fysioterapeutens-rolle-i-behandling-av-personer-med-psykisk-utviklingshemming-i-bofellesskap/166399"}
-
-Innledning: Voksne personer med psykisk utviklingshemming (PMU) har ofte komplekse og sammensatte behov som krever samtidig innsats fra ulike profesjoner. I tverrprofesjonelt samarbeid (TPS) er bevissthet om egen fagrolle avgjørende for helhetlig og tilpasset helsehjelp. Denne studien utforsker erfaringer med TPS mellom kommunale fysioterapeuter og primærkontakter i bofellesskap for PMU. Formålet er å styrke samhandlingen og kvaliteten på helsehjelpen som gis av fysioterapeuter til PMU.
-
-Metode: Studien bygger på seks dyadiske intervjuer med totalt 12 deltakere bestående av fysioterapeuter og primærkontakter i bofellesskap. Intervjumaterialet ble analysert ved systematisk tekstkondensering.
-
-Funn og konklusjon: Fysioterapeutene bidro til å fremme brukermedvirkning gjennom samarbeid med ansatte om tolkning av kommunikasjon og ved å vise fleksibilitet i tiltak. Det oppsto spenninger mellom å styrke motivasjon og respekt for brukerens selvbestemmelse. Et tydelig spenningsfelt ble identifisert mellom fysioterapeuten som individuell behandler og som nærværende støtteperson. Primærkontaktene etterspurte trygging og veiledning i gjennomføring av tiltak i bolig. Fysioterapeuten hadde et sentralt ansvar for å tilby tilstrekkelig veiledning, inkludere andre i behandlingsprosessen og tydeliggjøre roller, oppgaver og målsetting. Rollen som kunnskapsformidler i TPS fremstår som etterspurt, og TPS bør integreres som en ordinær del av fysioterapeutens oppdrag ved henvisning av PMU.
-
-## The Windblown: possible explanations for dinophyte DNA in forest soils
-Historikk-ID: 19531
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Marc Gottschling, Lucas Czech, Frédéric Mahé, Sina Adl, Micah Dunthorn
-
-Metadata: {"source": "NVA", "id": "01a298605778-5ae1d971-c1fd-42fe-8858-7cb314f9522b", "doi": "10.1111/jeu.12833", "url": "https://api.nva.unit.no/publication/01a298605778-5ae1d971-c1fd-42fe-8858-7cb314f9522b", "publication_date": {"month": "12", "year": "2020", "type": "PublicationDate", "day": "10"}, "created": "2026-12-21T11:33:00.408154020Z", "modified": "2026-12-21T11:34:01.552603459Z", "authors": ["Marc Gottschling", "Lucas Czech", "Frédéric Mahé", "Sina Adl", "Micah Dunthorn"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract Dinophytes are widely distributed in marine‐ and fresh‐waters, but have yet to be conclusively documented in terrestrial environments. Here, we evaluated the presence of these protists from an environmental DNA metabarcoding dataset of Neotropical rainforest soils. Using a phylogenetic placement approach with a reference alignment and tree, we showed that the numerous sequencing reads that were phylogenetically placed as dinophytes did not correlate with taxonomic assignment, environmental preference, nutritional mode, or dormancy. All the dinophytes in the soils are rather windblown dispersal units of aquatic species and are not biologically active residents of terrestrial environments.
-
-## Identifying potential hosts of short-branch microsporidia
-Historikk-ID: 19532
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Annemie Doliwa, Micah Dunthorn, Erika Rassoshanska, Frédéric Mahé, David Bass, Camila Duarte Ritter
-
-Metadata: {"source": "NVA", "id": "01a2985c86e2-9ebe812d-a054-42de-a289-325af14e0678", "doi": "10.1007/s00248-020-01657-9", "url": "https://api.nva.unit.no/publication/01a2985c86e2-9ebe812d-a054-42de-a289-325af14e0678", "publication_date": {"month": "1", "year": "2021", "type": "PublicationDate", "day": "9"}, "created": "2026-12-21T11:28:50.402664260Z", "modified": "2026-12-21T11:29:57.263114492Z", "authors": ["Annemie Doliwa", "Micah Dunthorn", "Erika Rassoshanska", "Frédéric Mahé", "David Bass", "Camila Duarte Ritter"], "institutions": [{"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}, {"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract Microsporidia are obligate parasites that are closely related to Fungi. While the widely known “long-branch” Microsporidia infect mostly metazoans, the hosts of “short-branch” Microsporidia are only partially characterized or not known at all. Here, we used network analyses from Neotropical rainforest soil metabarcoding data, to infer co-occurrences between environmental lineages of short-branch microsporidians and their potential hosts. We found significant co-occurrences with several taxa, especially with Apicomplexa, Cercozoa, and Fungi, as well as some Metazoa. Our results are the first step to identify potential hosts of the environmental lineages of short-branch microsporidians, which can be targeted in future molecular and microscopic studies.
-
-## Assessing Biotic and Abiotic Interactions of Microorganisms in Amazonia through Co-Occurrence Networks and DNA Metabarcoding
-Historikk-ID: 19535
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Camila Duarte Ritter, Dominik Forster, Josue A. R. Azevedo, Alexandre Antonelli, R. Henrik Nilsson, Martha E. Trujillo, Micah Dunthorn
-
-Metadata: {"source": "NVA", "id": "01a29856db80-2fb2abf8-62b8-482f-b84f-05b4033a1d2b", "doi": "10.1007/s00248-021-01719-6", "url": "https://api.nva.unit.no/publication/01a29856db80-2fb2abf8-62b8-482f-b84f-05b4033a1d2b", "publication_date": {"month": "2", "year": "2021", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T11:22:38.848434723Z", "modified": "2026-12-21T11:24:00.161702412Z", "authors": ["Camila Duarte Ritter", "Dominik Forster", "Josue A. R. Azevedo", "Alexandre Antonelli", "R. Henrik Nilsson", "Martha E. Trujillo", "Micah Dunthorn"], "institutions": [{"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract Species may co-occur due to responses to similar environmental conditions, biological associations, or simply because of coincident geographical distributions. Disentangling patterns of co-occurrence and potential biotic and abiotic interactions is crucial to understand ecosystem function. Here, we used DNA metabarcoding data from litter and mineral soils collected from a longitudinal transect in Amazonia to explore patterns of co-occurrence. We compared data from different Amazonian habitat types, each with a characteristic biota and environmental conditions. These included non-flooded rainforests (terra-firme), forests seasonally flooded by fertile white waters (várzeas) or by unfertile black waters (igapós), and open areas associated with white sand soil (campinas). We ran co-occurrence network analyses based on null models and Spearman correlation for all samples and for each habitat separately. We found that one third of all operational taxonomic units (OTUs) were bacteria and two thirds were eukaryotes. The resulting networks were nevertheless mostly composed of bacteria, with fewer fungi, protists, and metazoans. Considering the functional traits of the OTUs, there is a combination of metabolism modes including respiration and fermentation for bacteria, and a high frequency of saprotrophic fungi (those that feed on dead organic matter), indicating a high turnover of organic material. The organic carbon and base saturation indices were important in the co-occurrences in Amazonian networks, whereas several other soil properties were important for the co-exclusion. Different habitats had similar network properties with some variation in terms of modularity, probably associated with flooding pulse. We show that Amazonian microorganism communities form highly interconnected co-occurrence and co-exclusion networks, which highlights the importance of complex biotic and abiotic interactions in explaining the outstanding biodiversity of the region.
-
-## Towards an Ocean Theology: Climate Change, Ocean Politics and Scandinavian Creation Theology
-Historikk-ID: 19563
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Kjetil Fretheim
-
-Metadata: {"source": "NVA", "id": "01a298186e59-7a49731f-ca60-4700-a506-5ae81d4c14ce", "doi": "10.3390/rel17121510", "url": "https://api.nva.unit.no/publication/01a298186e59-7a49731f-ca60-4700-a506-5ae81d4c14ce", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "19"}, "created": "2026-12-21T10:14:27.673853956Z", "modified": "2026-12-21T10:20:34.727289640Z", "authors": ["Kjetil Fretheim"], "institutions": [{"nb": "MF vitenskapelig høyskole for teologi, religion og samfunn", "en": "MF Norwegian School of Theology, Religion and Society"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253919044", "doi": "10.3390/rel17121510", "url": "https://doi.org/10.3390/rel17121510", "publication_date": "2026-12-19", "authors": ["Kjetil Fretheim"], "institutions": ["MF Norwegian School of Theology, Religion and Society"], "type": "article", "links": ["https://www.mdpi.com/2077-1444/17/12/1510/pdf", "https://www.mdpi.com/2077-1444/17/12/1510/pdf"], "topics": ["Religion, Ecology, and Ethics", "Christian Theology and Mission", "Karl Barth and Christian Theology"]}
-
-In the Anthropocene, human activity drives unprecedented change in the ocean, threatening life as we know it both at sea and on land. This condition raises questions about the value of the ocean and about the understanding of ocean politics, governance and justice. There is therefore a need to reconsider interpretations of creation and humanity, including their implications for the ocean. This paper addresses these issues from the perspective of Protestant creation theology and, more specifically, Scandinavian creation theology (SCT). The aim is to survey key contributions to Scandinavian creation theology (SCT) and to identify theological resources of relevance to the larger, constructive task: a comprehensive (Scandinavian) theology of the ocean. The paper falls into three parts. It begins by outlining international law in relation to the sea and Norwegian policies on maritime transport, marine resources, and ocean extraction, as examples of national laws and regulations concerning maritime governance and resource management. It then presents SCT as a particular expression of creation theology and traces its development and application to ecological issues. The conclusion outlines the resources SCT offers for interpreting the ocean in the Anthropocene and its key contributions to ocean theology.
-
-## Assessing the Sustainability and Reuse Potential of Prefabricated Hollow Core Slabs: A Feasibility Study
-Historikk-ID: 19585
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicChapter
-Forfattere: Abhiram Sivapalakumar, Mudiyan Nirosha Damayanthi Adasooriya
-
-Metadata: {"source": "NVA", "id": "01a297f6b4df-78a578e8-afd1-4201-b457-577365f75b5e", "doi": "10.1007/978-3-032-19748-1_18", "url": "https://api.nva.unit.no/publication/01a297f6b4df-78a578e8-afd1-4201-b457-577365f75b5e", "publication_date": {"month": "1", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T09:37:37.502982643Z", "modified": "2026-12-21T09:43:11.078997963Z", "authors": ["Abhiram Sivapalakumar", "Mudiyan Nirosha Damayanthi Adasooriya"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sustainability in construction is increasingly critical due to the need to reduce environmental impact while maintaining structural performance. Hollow-Core Slabs (HCSs), as widely used prefabricated components, offer significant potential for sustainable reuse. This study investigates the feasibility of repurposing HCSs instead of demolition, highlighting their role in reducing construction waste and supporting a circular economy. A mixed-method approach integrating literature review, case study analysis, and environmental impact assessment was used to evaluate both theoretical and practical aspects. The research also presents structured guidelines for pre-disassembly evaluation, disassembly procedures, and testing procedures to optimize reuse. Findings confirm that reusing HCSs can meaningfully lower the environmental footprint of construction, promoting more sustainable and resource-efficient building practices.
-
-## Det er ikke flyreisen din som setter størst press på klimaet
-Historikk-ID: 19633
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: ProfessionalArticle
-Forfattere: Idun Haugan, Caroline Y Cheng, Inger Andresen
-
-Metadata: {"source": "NVA", "id": "01a297add1f3-cc221d42-de07-4ebd-9b5f-2afdf0fd3416", "doi": "https://www.sintef.no/siste-nytt/2026/det-er-ikke-flyreisen-din-som-setter-storst-press-pa-klimaet/", "url": "https://api.nva.unit.no/publication/01a297add1f3-cc221d42-de07-4ebd-9b5f-2afdf0fd3416", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T08:18:00.819460018Z", "modified": "2026-12-21T08:28:42.777151462Z", "authors": ["Idun Haugan", "Caroline Y Cheng", "Inger Andresen"], "institutions": [{"nb": "Arkitektur, byggematerialer og konstruksjoner", "en": "Architecture, Materials and Structures"}, {"nb": "Institutt for arkitektur og teknologi", "en": "Department of Architecture and Technology"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "links": ["https://www.sintef.no/siste-nytt/2026/det-er-ikke-flyreisen-din-som-setter-storst-press-pa-klimaet/"], "retrieved_via": "published_since"}
-
-Det er boligene våre og andre bygg vi omgir oss med, særlig nybygg, som gir mest klimaavtrykk. Nå er det laget gode løsninger, men hva skal til for å ta dem i bruk?
-
-## Norwegian iron and the Danish Dominion in the Viking Age
-Historikk-ID: 19662
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicChapter
-Forfattere: Kjetil Loftsgarden
-
-Metadata: {"source": "NVA", "id": "01a2977c6741-62d805e5-5a00-4b29-a6b3-43190b484537", "url": "https://api.nva.unit.no/publication/01a2977c6741-62d805e5-5a00-4b29-a6b3-43190b484537", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T07:24:02.241890786Z", "modified": "2026-12-21T09:19:57.307744107Z", "authors": ["Kjetil Loftsgarden"], "institutions": [{"nb": "Avdeling for kulturminneforvaltning", "en": "Cultural Heritage Management"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-During the Viking Age, iron production significantly increased in the inland regions of South Norway, where specialized farmers produced iron for trade. In contrast, domestic iron production in Denmark, which had been extensive in earlier centuries, largely ceased. At the same time, Danish kings exercised varying degrees of control over Viken, the coastal areas surrounding the Oslo Fjord. This article examines the role of iron as both a resource and a commodity in the relationship between Denmark and Norway. Imported iron, traded in the form of standardised bars, finished or semi-finished products, was critical for the Danish Viking Age society. Archaeological data and metallurgical analyses suggest that much of the iron in Denmark likely originated from Norway. The substantial demand for iron in Denmark indicates that securing a stable supply of iron, alongside other non-agrarian resources, was a key driving force behind Danish dominion in Viken during the Viking Age.
-
-## HAZID and qualitative risk analysis of gangway-based personnel transfers to Offshore wind turbine structures
-Historikk-ID: 19675
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: S Idrees, Ove Tobias Gudmestad
-
-Metadata: {"source": "NVA", "id": "01a297513adb-7cc3f5d1-4efd-472a-8fcb-4d36f7b1158d", "doi": "10.1088/1742-6596/3355/1/012003", "url": "https://api.nva.unit.no/publication/01a297513adb-7cc3f5d1-4efd-472a-8fcb-4d36f7b1158d", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T06:36:52.827381045Z", "modified": "2026-12-21T06:46:32.317142650Z", "authors": ["S Idrees", "Ove Tobias Gudmestad"], "institutions": [{"nb": "Inst. for maskin- og maritime studium"}, {"nb": "Inst. for maskin- og maritime studium"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract The safe transfer of personnel to offshore wind structures in order to carry out maintenance activities remains a critical operation, especially in regions with severe environmental conditions, such as the Southern North Sea. Several methods exist for accessing OWTs; gangway-based Walk-to-Work (W2W) systems are widely used. However, crew transfer operations pose various challenges and severe risks to personnel safety and equipment. This paper presents a qualitative risk analysis to identify, evaluate, and mitigate hazards associated with W2W gangway-based personnel transfer operations by using a well-structured risk assessment methodology. In this study, two systematic approaches were used for hazard identification (HAZID). The first involves a detailed review of meeting notes from discussions with industrial experts from different offshore sectors. The second consists of an in-person HAZID session conducted with a group of professional engineers. Through these methods, a total of 78 hazards were identified and classified into different categories, i.e., human factors, environmental factors, design & engineering, operations, and health, safety & emergency preparedness. Several high and critical risks that require urgent mitigation strategies, including the emergency retraction of gangways and the failure to recover technicians from OWTs during adverse weather conditions, have been identified.
 
 ## Semantic segmentation of forest stands using deep learning
 Historikk-ID: 19916
@@ -1461,6 +706,18 @@ Forfattere: Bhavana Singh Bondili, Margareta Lützhöft, Simon Norheim Colclough
 Metadata: {"source": "NVA", "id": "01a29d996fbf-854da0d7-3d58-4f22-b4d0-9633797c3d27", "doi": "10.1016/j.trip.2026.102423", "url": "https://api.nva.unit.no/publication/01a29d996fbf-854da0d7-3d58-4f22-b4d0-9633797c3d27", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "9"}, "created": "2026-12-22T11:53:28.255610036Z", "modified": "2026-12-23T08:13:43.455444863Z", "authors": ["Bhavana Singh Bondili", "Margareta Lützhöft", "Simon Norheim Colclough", "Joel Scanlan"], "institutions": [{"nb": "Handelshøgskulen HVL"}, {"nb": "Inst. for maskin- og maritime studium"}, {"nb": "Inst. for maskin- og maritime studium"}, {"nb": "Handelshøgskulen HVL"}, {"nb": "Inst. for maskin- og maritime studium"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 The maritime industry’s reliance on the human workforce highlights the importance of personnel safety, especially as the sector undergoes technological transitions to comply with evolving regulations. This scoping review maps the existing literature on human safety in the context of maritime green and digital transitions. A comprehensive literature search was conducted across three databases, Scopus, Web of Science, and GreenFILE, to identify peer-reviewed studies relevant to the topic. The search yielded 6663 records, of which 88 full-text studies were assessed for eligibility, and 27 studies were included in the review. A narrative synthesis was used to interpret key findings, identify gaps, and map the existing evidence. The review indicates that technologies introduced for emissions reduction and digitalisation do not explicitly address human safety. In most studies, human safety considerations appear as a byproduct of safe design, design optimisation and operational efficiency. As a result, personnel safety often remains implicit rather than being examined directly. The existing literature primarily focuses on improving working environments and strategies to enhance human performance. Notable gaps persist in several areas, including the safety implications of alternative fuels, the marginalisation of seafarers’ views, and the limited integration of human-centred design principles within the maritime sector. By systematically mapping these gaps, this review highlights the need to address them to ensure workforce safety during the maritime transition, rather than treating safety as a secondary outcome of technological innovation. 
+
+## From Reel to Real: Truth-Based Labeling and Construction of the “Real Muslim” in Norwegian Film Synopses
+Historikk-ID: 19932
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 1
+Type: article
+Forfattere: Annette Gjerde-Hansen
+
+Metadata: {"source": "NVA", "id": "01a29d7b8341-46cc2221-dd55-4d61-9ed1-d5af1454dc15", "doi": "10.18261/njrs.39.2.3", "url": "https://api.nva.unit.no/publication/01a29d7b8341-46cc2221-dd55-4d61-9ed1-d5af1454dc15", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T11:20:47.169105170Z", "modified": "2026-12-22T11:23:04.298533053Z", "authors": ["Annette Gjerde Hansen"], "institutions": [{"nb": "Institutt for religion og livssyn", "en": "Department of Religious Studies"}, {"nb": "Det teologiske fakultet", "en": "Faculty of Theology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253862320", "doi": "10.18261/njrs.39.2.3", "url": "https://doi.org/10.18261/njrs.39.2.3", "publication_date": "2026-12-21", "authors": ["Annette Gjerde-Hansen"], "institutions": ["University of Oslo"], "type": "article", "topics": ["Media Discourse and Social  Analysis", "Cultural Identity and Representation", "Religious, Philosophical, and Educational Studies"]}
+
+Truth-based labeling (TBL) is a marketing strategy observed in film synopses. This article investigates how Muslims are represented in the synopses of all films screened in Norwegian cinemas from 2017–2024 (n = 1640). Inspired by Stuart Hall’s encoding/decoding this study combines the quantitative coding of synopses with qualitative discursive analysis. The findings reveal the term “real events” in synopses, which functions as a marker of authenticity—a truth claim—reinforcing the perceived truth of religious representations. Whereas previous studies have uncovered the dichotomy of the “good” and the “bad” Muslim, this study reveals how the practice of stating films as “based on real/true events” constructs what I term “the real Muslim.” TBL makes it difficult to negate or reject a message sealed with the stamp “real events,” effectively forecloses critique, and leaves the representation of Muslims as violent and unmodern unchallenged as factual information. The study also underscores how the message about the real Muslim sold to a Norwegian audience is largely shaped by US cultural production, follows the narratology of the drama genre, it is created by men (directors) and embodied by male protagonists.
 
 ## Buffalo-bur (Solanum rostratum Dunal) invasiveness, bioactivities, and utilization: a review
 Historikk-ID: 19954
@@ -1505,6 +762,18 @@ Forfattere: Abd Alelah Derbas, Khayrat Nawaya, Chiara Bordin, Frede Blaabjerg
 Metadata: {"source": "NVA", "id": "01a29d00f915-25cabcee-65c4-4f98-8b23-293f84c91f49", "doi": "10.1109/access.2026.3761341", "url": "https://api.nva.unit.no/publication/01a29d00f915-25cabcee-65c4-4f98-8b23-293f84c91f49", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "7"}, "created": "2026-12-22T09:06:56.405544159Z", "modified": "2026-12-23T16:33:30.556938030Z", "authors": ["Abd Alelah Derbas", "Khayrat Nawaya", "Chiara Bordin", "Frede Blaabjerg"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Institutt for informatikk", "en": "Department of Computer Science"}, {"nb": "Aalborg Universitet", "en": "Aalborg University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 This paper proposes a real-time neural adaptation technique (RT-NAT) as a dedicated artificial intelligence (AI)-based control block for stability-guided tuning of virtual inertia and damping in islanded DC microgrids. RT-NAT is implemented as a standalone module that uses only local measurements and is designed for integration into existing converter controllers without modifying the baseline voltage--current control loops. A closed-loop small-signal model incorporating source, converter, feeder, and load dynamics is developed, and spectral-abscissa-based screening at sampled operating points within a prescribed operating envelope is used to establish an admissible virtual-inertia parameter region for the online adaptation. The neural adaptation acts as an error-driven virtual inertia control (VIC) parameter scheduler rather than a plant-gradient optimizer, with the applied parameters constrained to the offline-screened admissible set. The proposed RT-NAT block is integrated into a virtual-inertia loop to mitigate poorly damped oscillations and improve decentralized current sharing under load, source, and network changes. Real-time emulation studies on a multi-bus DC microgrid comprising three distributed generation (DG) units under successive constant-power-load (CPL) variations, DG plug-and-play, and topology reconfiguration show substantially improved oscillation damping and post-transient current-sharing behavior compared with droop-only operation. The settled DG#1 voltage deviation is reduced by approximately 6.58--6.63% across the investigated CPL operating conditions, while the root-mean-square (RMS) voltage error is reduced by 6.43%. Moreover, all recorded online VIC parameter trajectories during the CPL-variation scenario remain within the offline-screened region. The proposed approach therefore combines offline stability guidance with fully decentralized online adaptation without inter-DG communication or online optimization.
+
+## Reforming adult immigrant education in Norway: teachers’ and leaders’ experiences implementing the new basic education model below upper secondary level
+Historikk-ID: 20020
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 1
+Type: article
+Forfattere: Marina Yurievna Prilutskaya, Ruta Zabityte Andreassen
+
+Metadata: {"source": "NVA", "id": "01a29cfe01ac-1a3d80bf-ab32-4e4e-b2c8-c4880e05a0f8", "doi": "10.1080/02601370.2026.2782158", "url": "https://api.nva.unit.no/publication/01a29cfe01ac-1a3d80bf-ab32-4e4e-b2c8-c4880e05a0f8", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T09:03:41.996263369Z", "modified": "2026-12-22T09:09:16.644768993Z", "authors": ["M. Prilutskaya", "R. Z. Andreassen"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253919644", "doi": "10.1080/02601370.2026.2782158", "url": "https://doi.org/10.1080/02601370.2026.2782158", "publication_date": "2026-12-21", "authors": ["Marina Yurievna Prilutskaya", "Ruta Zabityte Andreassen"], "institutions": ["Nord University"], "type": "article", "topics": ["Adult and Continuing Education Topics", "Education and experiences of immigrants and refugees", "Second Language Learning and Teaching"], "links": ["https://www.tandfonline.com/doi/pdf/10.1080/02601370.2026.2782158?needAccess=true", "https://www.tandfonline.com/doi/pdf/10.1080/02601370.2026.2782158?needAccess=true"]}
+
+This study examines how teachers and leaders experience the implementation of Norway’s new modular model for adult basic education (FOV), targeting immigrant adults without upper secondary education. The model emphasizes flexibility and integrates subject learning with Norwegian language development through a Content and Language Integrated Learning (CLIL) approach. Drawing on semi-structured interviews with ten teachers and four leaders from three adult education centers (AECs), the study explores how FOV is enacted in practice, focusing on perceived strengths, challenges, and areas for improvement. The analysis is informed by the Theory of Practice Architectures, providing an integrated theoretical and analytical framework for understanding the conditions that enable and constrain FOV implementation and possibilities for practice transformation. Findings show that the opportunities and challenges of FOV are shaped by interactions between cultural-discursive, material-economic, and social-political arrangements rather than individual competence or willingness to adapt. The study contributes to research on adult basic education beyond Norway by demonstrating how national policy reforms are mediated through local practice architectures and offering transferable insights into conditions that may support more sustainable and equitable implementation of adult education reforms across diverse educational settings and institutional contexts, while acknowledging the importance of locally situated practices and conditions.
 
 ## Simulation-supported implementation of stroke thrombectomy in a remote region
 Historikk-ID: 20028
@@ -1559,93 +828,17 @@ Metadata: {"source": "NVA", "id": "01a1399a7cb0-c6204b64-c6f6-4b91-9568-9042e439
 
 This chapter brings Indigenous knowledge systems into dialogue with Hartmut Rosa’s resonance theory. I investigate relational dynamics within and between these different ontologies by considering resonance and listening as interrelated concepts. When translating “to listen” into North Sámi, the word is guldalit, which also means to touch, feel, test, and try. This conveys listening as connected to other parts of human perception, depicting a multisensory orientation. I examine the research subjects—understood as interlocutors, human or non-human—by combining qualitative methods within the framework of Indigenous onto-epistemologies. Through research-creation, I exemplify this by explicating how a broadened understanding of listening may support the rematriation of luohti (yoik). An Indigenous outlook positions “being” as a bodily, perceptive, and responsive mode of enduring resonance, where guldalit offers a constant condition of relational attunement. Reading Rosa’s theory on resonance within this framework implicates that we may experience resonance at different degrees. Rosa’s definition depicts intensified, time-limited experiences; resonance-as-momentary attunement. In an Indigenous worldview, resonance is embedded within a constant mode of being in the world; resonance-as-relationality.
 
-## AI in mental health nursing: the good, the bad and the ugly
-Historikk-ID: 20099
+## Governing quantum sensing: a policy-design perspective
+Historikk-ID: 20448
 Kategori: B – Ny NVA-registrering
 Nøkkelordscore: 1
-Type: ProfessionalArticle
-Forfattere: David A Richards
+Type: article
+Forfattere: Raymond Andreas Stokke, Trond Halvorsen, Hans Yngvar Torvatn, Klaus Magnus Johansen, Lasse Vines
 
-Metadata: {"source": "NVA", "id": "01a299744552-e0f27a8a-6a36-4d86-a61d-c124d4b2ac9b", "url": "https://api.nva.unit.no/publication/01a299744552-e0f27a8a-6a36-4d86-a61d-c124d4b2ac9b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T16:34:23.698361173Z", "modified": "2026-12-21T16:40:53.968995410Z", "authors": ["David A Richards"], "institutions": [{"nb": "Institutt for helse- og omsorgsvitskap", "en": "Departement of Health and Caring Sciences"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253863693", "doi": "10.1140/epjqt/s40507-026-00622-8", "url": "https://doi.org/10.1140/epjqt/s40507-026-00622-8", "publication_date": "2026-12-21", "authors": ["Raymond Andreas Stokke", "Trond Halvorsen", "Hans Yngvar Torvatn", "Klaus Magnus Johansen", "Lasse Vines"], "institutions": ["SINTEF Digital"], "type": "article", "topics": ["Technology Assessment and Management", "Quantum Information and Cryptography", "Research, Science, and Academia"]}
+Metadata: {"source": "NVA", "id": "01a2a2f1c062-669b7a44-ce32-4f94-b215-90628b8ed62b", "doi": "10.1140/epjqt/s40507-026-00622-8", "url": "https://api.nva.unit.no/publication/01a2a2f1c062-669b7a44-ce32-4f94-b215-90628b8ed62b", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-23T12:48:02.145706961Z", "modified": "2026-12-23T13:02:31.935402764Z", "authors": ["Raymond Andreas Stokke", "Trond Halvorsen", "Hans Yngvar Torvatn", "Klaus Magnus H Johansen", "Lasse Vines"], "institutions": [{"nb": "Teknologiledelse", "en": "Technology Management"}, {"nb": "Teknologiledelse", "en": "Technology Management"}, {"nb": "Teknologiledelse", "en": "Technology Management"}, {"nb": "Smart Sensors and Microsystems", "en": "Smart Sensors and Microsystems"}, {"nb": "Seksjon for materialfysikk og kvanteteknologi", "en": "Solid-state Physics and Quantum Technology"}, {"nb": "Seksjon for materialfysikk og kvanteteknologi", "en": "Solid-state Physics and Quantum Technology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Hands up anyone who doesn’t use AI? Ask your colleagues or students that question and chances are everyone will be firmly sat on their hands.
-AI has rapidly become the norm. From the mundane (what art galleries are in Milan?) to the technical (what is the evidence for the Tidal Model?), AI is now the default search mode.
-We never asked for this. Let us be honest; the ubiquitous arrival of AI search engines in our day-to-day lives is a consequence of big corporations seeking to recoup a buck or two on the back of huge technological investment.
-It is not driven by a desperate need for enhanced data management in our daily lives. It’s the low-hanging fruit of impatient investors.
-Is it good? Is it bad? Or is it just plain ugly? Or maybe all three.
-
-## Machine Resonance in the Age of  Surveillance Capitalism: Music as a Means of Postdigital Control
-Historikk-ID: 20113
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicChapter
-Forfattere: Øyvind Tolmar Berg
-
-Metadata: {"source": "NVA", "id": "01a2990cdaf7-1eabac26-e78c-4f8d-a3e4-576b4776db55", "url": "https://api.nva.unit.no/publication/01a2990cdaf7-1eabac26-e78c-4f8d-a3e4-576b4776db55", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-21T14:41:26.263057902Z", "modified": "2026-12-21T14:48:32.675258357Z", "authors": ["Øyvind Tolmar Berg"], "institutions": [{"nb": "Institutt for kunstfag og kulturstudier", "en": "Department of Art and Cultural Studies"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The aim of this chapter is to discuss the interplay between Hartmut  Rosa’s concept of resonance, surveillance capitalism, and music in relation to  ‘the postdigital’ – the contemporary human condition where past distinctions between online and offline existence become blurred. The author argues that novel techniques of power related to surveillance capitalism – such as datafication, hyperconnectivity, and predictive analytics – have become instrumental in shaping contemporary postdigital world-relations. This gives rise to a shift from what Foucault identified as neoliberal governmentality to what the author describes as postdigital governmentality. Within this framework, the appropriation of musical experience holds a crucial role in maintaining those positions of power held by digital platforms such as Facebook, Spotify, and TikTok. As these platforms reify and commodify musical experience, resonance becomes a matter of algorithmic automation that operates according to what the author calls ‘machine resonance’. Music in the postdigital thus becomes an important means for exercising visible and invisible oppressive control upon human life. Towards the end of the chapter, the author builds on Shoshana Zuboff’s (2022) political analysis of surveillance capitalism so as to understand postdigital oppression as an intimate threat to democracy. The author concludes by calling for critical resistance to this democratic threat.
-
-## Proceedings of the Twenty-second ERME Topic Conference on Communication and Diversity in Mathematics Education: Exploring Language, Meaning Making and Methodologies, University College Cork (2026, August 25–27).  - Archive ouverte HAL
-Historikk-ID: 20147
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: BookAnthology
-Forfattere: Marie Therese Farrugia, Maire Ni Riordain
-
-Metadata: {"source": "NVA", "id": "01a298dad060-98581d6a-119b-4be8-9b84-fdfb9857ca49", "url": "https://api.nva.unit.no/publication/01a298dad060-98581d6a-119b-4be8-9b84-fdfb9857ca49", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:46:46.752714002Z", "modified": "2026-12-21T14:01:28.404415220Z", "authors": ["Marie Therese Farrugia", "Maire Ni Riordain"], "institutions": [{"nb": "L-Università ta' Malta", "en": "University of Malta"}, {"nn": "University College Cork - National University of Ireland", "nb": "University College Cork - National University of Ireland", "en": "University College Cork - National University of Ireland"}], "type": "BookAnthology", "status": "PUBLISHED", "links": ["https://hal.science/hal-05889079"], "retrieved_via": "published_since"}
-
-The ETC22 conference, titled “Communication and diversity in mathematics education: Exploring language, meaning making and methodologies,” took place at University College Cork in Ireland in 2026. This event marked the fifth topic conference of the Working Group 09 (TWG09), within the CERME conferences, “Interaction, Communication and Language in Mathematics Education”.
-
-## Simulation-based study of enset fiber-reinforced Tough 1500 resin composites for automotive mounting bracket applications
-Historikk-ID: 20148
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Tishager Taye Teriya, Hirpa G. Lemu, E M Gutema, P I Anand
-
-Metadata: {"source": "NVA", "id": "01a298d7746d-aad10bc2-20a4-4583-bd12-3b7c79b1dfcd", "doi": "10.1088/1742-6596/3355/1/012039", "url": "https://api.nva.unit.no/publication/01a298d7746d-aad10bc2-20a4-4583-bd12-3b7c79b1dfcd", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T13:43:06.605750585Z", "modified": "2026-12-21T13:47:09.775280290Z", "authors": ["Tishager Taye Teriya", "Hirpa G. Lemu", "E M Gutema", "P I Anand"], "institutions": [{"nb": "Etiopia", "en": "Ethiopia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Etiopia", "en": "Ethiopia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Indian Institute of Technology Indore"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Natural fiber-reinforced polymer composites exhibit notable strength, lightweight characteristics, and durability, making them attractive alternatives for applications such as automotive components, aerospace structures, acoustic and vibration isolation systems, impact energy absorption devices, and building construction materials. This study investigates the potential of enset fiber-reinforced Tough 1500 composites as a lightweight material for automotive structural component. A numerical analysis method was used to evaluate the natural fiber composites prior to component-level implementation. A randomly oriented enset fiber composite was modeled using a three-dimensional representative volume element (RVE) to capture the heterogeneous microstructure of the composite in COMSOL Multiphysics. The RVE consisted of randomly distributed enset fibers with a length of 2 mm and a diameter of 0.125 mm was embedded within a Tough 1500 resin matrix. The unit-cell homogenization approach was employed to determine the effective mechanical response of the composite, including stress transfer mechanisms between the fiber and matrix and the equivalent elastic properties. The homogenized material properties were subsequently incorporated into a tensile specimen model and numerically simulated. The simulation results were then compared with experimental data for validation. The findings demonstrate the potential of enset fiber-reinforced composites as environmentally friendly materials capable of reducing the environmental impact of automotive structural applications.
-
-## Samfunnfaglæreres erfaringer med dialogisk undervisning og egen profesjonsutvikling gjennom Partners in Practice
-Historikk-ID: 20170
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicChapter
-Forfattere: David-Alexandre Wagner
-
-Metadata: {"source": "NVA", "id": "01a298b6df13-1d3d60fa-b664-4b15-86e3-e0479f16d646", "url": "https://api.nva.unit.no/publication/01a298b6df13-1d3d60fa-b664-4b15-86e3-e0479f16d646", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T13:07:31.219447523Z", "modified": "2026-12-22T10:18:52.979916586Z", "authors": ["David-Alexandre Wagner"], "institutions": [{"nb": "Institutt for kultur- og språkvitenskap", "en": "Department of Cultural Studies and Languages"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Kapittelet undersøker hvordan samfunnsfaglærere erfarte deltakelsen i profesjonsutviklingsprogrammet Partners in Practice (PiP), og hvordan samarbeidet med universitetsforskere påvirket deres forståelse og praktisering av dialogisk undervisning. Studien bygger på en kvalitativ analyse av gruppeintervjuer med lærere før og etter prosjektet, supplert med opptak fra profesjonsutviklingssamlinger.
-Resultatene viser at programmet først og fremst bidro til økt kvalitet på dialogisk undervisning, snarere enn økt omfang. Lærerne utviklet et felles profesjonsspråk, større bevissthet om betydningen av gode spørsmål og mer målrettet bruk av dialogregler. Særlig gruppesamtalene ble opplevd som mer strukturerte og faglig produktive. Systematisk analyse av opptak fra undervisningen styrket lærernes didaktiske refleksjon og gjorde det lettere å identifisere elevenes deltakelse og faglige kompetanse. Lærerne rapporterte økt elevengasjement, mer selvstendige samtaler og bedre muligheter for å inkludere mindre muntlig aktive elever. Det kunne imidlertid ikke dokumenteres at programmet førte til økt faglig læringsutbytte. Overføringen av dialogiske ferdigheter til ordinær undervisning var også begrenset. Tidspress, fysiske rammebetingelser og utfordringer med helklassesamtaler begrenset videre utvikling. Studien konkluderer med at praksisnær, kollektiv analyse og langsiktig samarbeid mellom lærere og forskere kan styrke lærernes profesjonelle dømmekraft og utvikle
-mer kvalitativt gode dialogiske undervisningspraksiser. Varige endringer forutsetter imidlertid organisatorisk støtte, kontinuitet og systematisk oppfølging.
-
-## A Small-Molecule Approach to Sepsis : Methods and insights from global metabolomics and lipidomics for laying the groundwork for personalized therapy
-Historikk-ID: 20185
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: DegreePhd
-Forfattere: Sander Johannes Thorbjørnsen Guttorm
-
-Metadata: {"source": "NVA", "id": "01a298a59122-04d2dd05-c7c0-4df9-8ada-5fcecaacdd55", "url": "https://api.nva.unit.no/publication/01a298a59122-04d2dd05-c7c0-4df9-8ada-5fcecaacdd55", "publication_date": {"year": "2027", "type": "PublicationDate"}, "created": "2026-12-21T12:48:37.154099380Z", "modified": "2026-12-21T13:00:13.698158369Z", "authors": ["Sander Johannes Thorbjørnsen Guttorm"], "institutions": [{"nb": "Institutt for naturvitenskapelige helsefag", "en": "Department of Life Sciences and Health"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sepsis is defined as a dysregulated host response to an infection, leading to organ dysfunction and failure. Since sepsis can arise from different pathogens and infection sources, affect different organ systems independently, and the host response can be influenced by underlying comorbidities, it is regarded as an extremely complex and heterogeneous syndrome. Further understanding of the host response leading to sepsis is needed for potential application of precision medicine. In this thesis we aim to elucidate aspects of the pathophysiology underlying the host response to infection that causes sepsis by using global metabolomics and lipidomics analyses, with the objective of identifying novel small-molecule markers and pathways relevant to sepsis.
-
-To address this, four complementary studies were performed. First, to cover a broader chemical space of the metabolome, a global liquid chromatography-mass spectrometry lipidomics method was optimized and evaluated for clinically derived samples (Paper 1). With the use of scheduled data-dependent acquisition and reverse phase separation, we were able to identify and resolve several lipid isomers, covering a broad range of lipid subclasses. Second, the stability of the plasma metabolome and lipidome was assessed in hospitalized patients under common preanalytical conditions, including refrigerated storage and an additional freeze-thaw cycle (Paper 2). Most detected features were stable, although a subset of metabolites and lipids showed clinically relevant changes. Third, global metabolomics was applied to emergency department patients to distinguish sepsis
-from non-septic infection and non-infectious organ dysfunction, revealing sepsisassociated metabolites and pathways, including alterations in polyamine metabolism and related redox and energy pathways (Paper 3). Fourth, longitudinal metabolomic and lipidomic profiling in patients with bloodstream infection indicated molecular patterns associated with early adverse outcome and found disturbed energy metabolism, altered phospholipid and sphingolipid homeostasis in the poor outcome group (Paper 4).
-
-Overall, this thesis demonstrates that global metabolomics and lipidomics can capture clinically relevant aspects of sepsis biology, identify candidate markers, and provide insight into the sepsis syndrome. These findings support further validation and development of small-molecule profiling as a foundation for improved sepsis stratification and precision medicine.
-
-## The street crime paradox: An ethnographic study of the attractions and repulsions of street culture
-Historikk-ID: 20198
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 1
-Type: AcademicArticle
-Forfattere: Sébastien Tutenges, Mette-Louise E Johansen, Anna Hedlund, Sveinung Sandberg
-
-Metadata: {"source": "NVA", "id": "01a29812049d-e7824e39-b805-4b8e-b55c-8017e5aedbb5", "doi": "10.1093/bjc/azag023", "url": "https://api.nva.unit.no/publication/01a29812049d-e7824e39-b805-4b8e-b55c-8017e5aedbb5", "publication_date": {"month": "3", "year": "2026", "type": "PublicationDate", "day": "22"}, "created": "2026-12-21T10:07:27.389044118Z", "modified": "2026-12-22T09:48:22.306543627Z", "authors": ["Sébastien Tutenges", "Mette-Louise E Johansen", "Anna Hedlund", "Sveinung Sandberg"], "institutions": [{"nb": "Institutt for kriminologi og rettssosiologi", "en": "Department of Criminology and Sociology of Law"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This article draws on ethnographic data from Sweden, Denmark, and Norway to examine movement into and out of street crime. Based on participant observations and interviews with individuals involved in drug dealing and other street crimes, we show that some of the very same aspects of street life that attract individuals, most notably community, violence, and drugs, also motivate attempts to leave it. We conceptualize this dynamic as the street crime paradox. Drawing on Georges Bataille, we argue that these aspects constitute heterogeneous social domains marked by excess, collective effervescence, and contradictory forces of attraction and repulsion. By foregrounding this paradox, the article offers an ethnographic and theoretical framework for understanding criminal trajectories as non-linear, volatile, and emotionally charged.
+Quantum sensing is moving unevenly from laboratory demonstrations into field trials and early deployment in biomedicine, infrastructure, geophysics, navigation, and timing. The same capacity to measure the physical world can have military and intelligence value, yet neither readiness nor strategic sensitivity is uniform across applications. This Perspective argues that governance should focus on demonstrated tasks and consequential information rather than treating quantum sensing as a homogeneous dual-use technology. Each application should be assessed by what it can reveal, under which conditions, who can access the information, and the consequences of its use. We use a two-dimensional typology of radical or incremental innovation and lower or higher dual-use potential to distinguish four governance orientations: open promotion, standards-based governance, strategic anticipatory governance, and targeted dual-use governance. Our principal contribution is a four-step, revisable decision cycle that connects application profiling, field-performance evidence, exposure and data access, and documented triggers for reassessment. A published quantum-gravity survey illustrates how credible civil measurement does not by itself establish operational suitability for more sensitive uses. The framework links innovation support to proportionate, accountable review without confusing policy judgements with binding export-control classifications.
 
 ## Bodø Hovedflystasjon og verden rundt: Storbritannia og USA
 Historikk-ID: 20508
@@ -1678,6 +871,22 @@ Metode: Kvalitativ studie med eit utforskande, fenomenologisk inspirert design. 
 Resultat: Analysen gav tre hovudtema: (1) Betre kjent med barnet, (2) Frå skytteltrafikk til fritid og (3) Frå skepsis til tryggleik. Før kurset opplevde fedrane at mykje av ansvaret for legginga låg på mor, og søvnvanskane gjekk ut over energi, tolmod og parforholdet. Etter kurset skildra sju av åtte fedrar raskare innsovning og færre oppvakningar. Dei fortalde om ei meir likestilt legging, nærare kontakt med barnet og at dei fekk kveldane tilbake. Kunnskapsbasert informasjon, støtte frå helsesjukepleiarane og det å delta saman med mor og i gruppe snudde skepsis til tryggleik. Éin far hadde negative erfaringar og peikte på at det er viktig å vere open om at metoden ikkje verkar for alle.
 
 Konklusjon: Fedrane opplevde søvnkurset som nyttig for seg sjølve, for relasjonen til barnet og mor og for heile familien. Studien støttar strukturerte, kunnskapsbaserte søvnkurs i helsestasjonstenesta og at begge foreldra bør inkluderast. Vidare forsking bør undersøkje langtidseffektar på søvnen til barnet og på relasjonen mellom far og barn.
+
+## E-scooter micromobility in Cluj-Napoca (Romania): Safety, security, satisfaction and user profiles
+Historikk-ID: 20666
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 1
+Type: AcademicArticle
+Forfattere: Emanuel-Cristian Adorean, Cristian Tosa, Manuel García-Ruiz, Filipe Moura
+
+Metadata: {"source": "NVA", "id": "01a29f9cbdd2-53df10b2-eaff-4c09-88f3-ababe62b0e89", "doi": "10.1016/j.cstp.2026.102055", "url": "https://api.nva.unit.no/publication/01a29f9cbdd2-53df10b2-eaff-4c09-88f3-ababe62b0e89", "publication_date": {"year": "2027", "type": "PublicationDate"}, "created": "2026-12-22T21:16:19.271611373Z", "modified": "2026-12-22T21:24:52.696721336Z", "authors": ["Emanuel-Cristian Adorean", "Cristian Tosa", "Manuel García-Ruiz", "Filipe Moura"], "institutions": [{"nb": "Institutt for sikkerhet, økonomi og planlegging", "en": "Department of Safety, Economics and Planning"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253882517", "doi": "10.1016/j.cstp.2026.102055", "url": "https://doi.org/10.1016/j.cstp.2026.102055", "publication_date": "2026-12-21", "authors": ["Adorean Emanuel-Cristian", "T. Cristian", "García-Ruiz Manuel", "Moura Filipe"], "institutions": ["University of Stavanger"], "type": "article", "topics": ["Transportation and Mobility Innovations", "Urban Transport and Accessibility", "Transportation Planning and Optimization"]}
+
+This study examines ES use in Cluj-Napoca, Romania, combining survey data from 310 ES users with official crash records. Descriptive and spatial analyses were used to compare shared and privately owned ES users and to examine the correspondence between recorded crash occurrence and neighbourhoods perceived as less safe.
+Binary logistic regression was applied to identify user characteristics associated with reported harassment, while a weighted MCA-PCA representation was used as input to k-means clustering to identify broad user profiles based on socio-demographic characteristics, mobility behaviour and satisfaction with ES operating conditions. Shared ES users were generally younger, less experienced and associated with shorter and less frequent trips, whereas privately owned ES users displayed more regular and utilitarian mobility patterns. Recorded crash occurrence
+was strongly associated with neighbourhoods identified as less safe by both shared and privately owned ES users.
+Privately owned ES use and greater user experience were independently associated with higher odds of reporting harassment. The profile analysis identified two broad groups: young occasional users, strongly associated with shared ES and shorter trips, and established experienced users, characterised by more regular use and more critical evaluations of infrastructure and multimodal integration. These findings highlight substantial hetero-
+geneity among ES users and extend empirical evidence to a Central and Eastern European urban context that remains underrepresented in micromobility research.
 
 ## The acquisition of grammatical gender in Dutch
 Historikk-ID: 20676
@@ -1751,17 +960,34 @@ Four representative surface configurations were evaluated: (1) rime ice on a rou
 Cryo-FIB-SEM additionally enabled visualization of ice crystalline morphology (primarily Ice Ih) and localized phase transitions associated with ion beam exposure, providing deeper insight into ice deformation and damage mechanisms at sub-micron scale.
 This work demonstrates the unique capability of cryo-microscopy to resolve ice adhesion phenomena with unprecedented clarity and supports the development of engineered materials that strategically reduce ice bonding. The findings contribute to advancing durable and energy-efficient icephobic solutions for cold-region applications.
 
-## Nurse‐Led Compassionate Care Interventions in Acute Care Hospitals: A Realist Review
-Historikk-ID: 4838
+## Resonance and Gender in Heavy Metal: A Posthuman Reconfiguration of Hartmut Rosa’s Theory
+Historikk-ID: 21255
 Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: review
-Forfattere: Marianne Saragosa, David A. Richards, Alison A. Kitson, Lianne P. Jeffs
+Nøkkelordscore: 1
+Type: AcademicChapter
+Forfattere: Gaute Storsve, Mari Ystanes Fjeldstad
 
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7204580830", "doi": "10.1111/jocn.70681", "url": "https://doi.org/10.1111/jocn.70681", "publication_date": "2026-11-28", "authors": ["Marianne Saragosa", "David A. Richards", "Alison A. Kitson", "Lianne P. Jeffs"], "institutions": ["Western Norway University of Applied Sciences"], "type": "review", "topics": ["Nursing education and management", "Health Policy Implementation Science", "Healthcare Quality and Management"], "links": ["https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jocn.70681", "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jocn.70681"]}
-Metadata: {"source": "NVA", "id": "01a2997195ac-726372d4-482a-4887-9352-dcecbdda6aba", "doi": "10.1111/jocn.70681", "url": "https://api.nva.unit.no/publication/01a2997195ac-726372d4-482a-4887-9352-dcecbdda6aba", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "28"}, "created": "2026-12-21T16:31:27.659951333Z", "modified": "2026-12-21T16:33:18.874767571Z", "authors": ["Marianne Saragosa", "David A. Richards", "Alison Kitson", "Lianne Jeffs"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2aa51dfa4-02be09c8-acc9-4deb-a291-66ec4db33737", "url": "https://api.nva.unit.no/publication/01a2aa51dfa4-02be09c8-acc9-4deb-a291-66ec4db33737", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-24T23:10:22.102141454Z", "modified": "2026-12-24T23:21:59.273439373Z", "authors": ["Gaute Storsve", "Mari Ystanes Fjeldstad"], "institutions": [{"nb": "Norges musikkhøgskole, Diverse fagseksjoner"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-AIM: To explain how, why and under what circumstances nurse-led compassionate care interventions work in acute care hospitals. BACKGROUND: Compassionate care is central to fundamental nursing care, yet nurses' capacity to provide it is shaped by organisational conditions. Previous reviews identify interventions and outcomes but offer limited explanation of how context and mechanisms influence impact. DESIGN: Realist synthesis. METHODS: We included primary studies of nurse-led interventions intended to strengthen compassionate, relational, person-centred, or fundamental care in acute hospitals. Evidence was assessed for relevance and contribution to programme theory and synthesised using realist logic to develop context-mechanism-outcome configurations. DATA SOURCES: MEDLINE, CINAHL and Embase were searched for studies published from July 2015 to March 2024, with searches updated through December 2025. RESULTS: We included 21 studies describing 19 interventions. Interventions addressed patient-facing care delivery, workforce and organisational capacity-building, or nurses' self-compassion and mindfulness. Three overarching configurations were developed. Supportive cultures, psychological safety, engaged leadership and workflow integration enabled nurses to view relational care as legitimate and feasible, strengthening meaningful communication and caring practices. Conversely, workload pressures, insufficient implementation support, and compliance-driven cultures contributed to perceived burden, resistance, and task-oriented care. Self-compassion and mindfulness interventions were associated with reported improvements in nurses' psychological outcomes, although evidence of subsequent patient benefits was limited. Evidence of sustained organisational and health-system impact was limited. CONCLUSION: Compassionate care is a relational quality of healthcare systems, not an isolated nursing behaviour. Our findings suggest that interventions may be better supported when they strengthen nurses' relational and emotional capacity while addressing organisational constraints on compassionate care. IMPLICATIONS FOR THE PROFESSION AND/OR PATIENT CARE: Healthcare organisations should integrate compassionate care into clinical workflows, foster psychologically safe leadership and pair nurse well-being interventions with structural action on workload, staffing and implementation support. IMPACT: This review addresses uncertainty about why compassionate care interventions succeed or fail. Findings inform nurses, leaders and organisations implementing interventions in acute care. REPORTING METHOD: The RAMESES publication standards for realist syntheses guided reporting. PATIENT OR PUBLIC CONTRIBUTION: No patient or public contribution. PROTOCOL REGISTRATION: This realist synthesis was retrospectively registered with the Open Science Framework (https://osf.io/3phcs/overview?utm_source=chatgpt.com).
+This chapter takes the form of a dialogue between two researchers
+who approach Rosa’s theory of resonance with curiosity and a desire to think
+with theoretical concepts. Rosa’s framework has gained traction in music educa-
+tion research as a counterpoint to alienation and acceleration. As musicians, we
+find it particularly relevant to engage with his book Når monstre brøler og engle
+synger [When Monsters Roar and Angels Sing] (Rosa, 2024), where resonance is
+explored through heavy metal. Drawing on empirical excerpts from a study of
+electric guitar and bass students (Storsve, 2024, 2025, 2026; Storsve & Johansen,
+2025), we explore how resonance emerges through volume, feedback, vibration,
+bodily engagement and gendered dynamics within and beyond school settings. We
+read Rosa’s resonance theory (Rosa, 2019) through Barad’s posthuman theory of
+agential realism, particularly the concept of diffraction (Barad, 2007), asking how
+interference, distortion and friction might generate new understandings of learn-
+ing, gender and relationality in music education. In doing so, we discuss the pos-
+sibility of expanding resonance from a metaphor to a figuration (Haraway, 2004),
+attending to its physical, musical and material doings. Furthermore, inspired by
+Barad’s (2007) agential realism, we reconceptualise resonance as re/sonance.
+Rather than positioning our contribution as a critique of resonance, we extend its
+meaning towards relational and more-than-human agencies.
 
 ## Sleep in Non-Offending Parents of Children and Adolescents Exposed to Maltreatment: The Association with Parental Victimization History
 Historikk-ID: 4997
@@ -1780,18 +1006,6 @@ Methods: The analytic cohort comprised 585 non-offending parents recruited throu
 Results: Overall, 74.0% reported childhood and/or adulthood victimization, and 28.2% had probable insomnia. Compared with parents without reported victimization, all three victimization groups had lower sleep efficiency, greater sleep deficit, more wake after sleep onset, and shorter weekend sleep duration. Probable insomnia was more prevalent in the childhood-only group (PR 1.85, 95% CI 1.09–3.14) and the combined group (PR 1.86, 95% CI 1.16–2.99). Sensitivity analyses yielded similar estimates.
 
 Conclusions: Non-offending parents of children exposed to maltreatment experience substantial sleep difficulties. Associations were most consistent for wake after sleep onset, sleep efficiency, and sleep deficit, and were also evident for sleep duration and probable insomnia, particularly among parents with childhood or repeated life-course victimization.
-
-## Hacia una teoría empíricamente fundamentada de la producción participativa de conocimientos en la gobernanza ambiental
-Historikk-ID: 5067
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: article
-Forfattere: Zora Kovacic, Roger Strand
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7239844554", "doi": "10.35362/issn.1850-0013-1251", "url": "https://doi.org/10.35362/issn.1850-0013-1251", "publication_date": "2026-11-26", "authors": ["Zora Kovacic", "Roger Strand"], "institutions": ["University of Bergen"], "type": "article", "topics": ["Sustainability and Climate Change Governance", "Social Science and Policy Research", "Science, Technology, and Education in Latin America"], "links": ["https://ojs.revistacts.net/index.php/CTS/article/download/1251/990"]}
-Metadata: {"source": "NVA", "id": "01a2986ee9c7-64951e35-335e-4fc8-b759-6c2f016eca76", "doi": "10.35362/issn.1850-0013-1251", "url": "https://api.nva.unit.no/publication/01a2986ee9c7-64951e35-335e-4fc8-b759-6c2f016eca76", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "26"}, "created": "2026-12-21T11:48:55.367932229Z", "modified": "2026-12-21T13:34:36.709362150Z", "authors": ["Zora Kovacic", "Roger Strand"], "institutions": [{"nb": "Universitat Oberta de Catalunya", "en": "Open University of Cataluña"}, {"nb": "Senter for vitenskapsteori", "en": "Centre for the Study of the Sciences and the Humanities"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-La incorporación de saberes extracientíficos constituye una piedra angular en la formulación de políticas medioambientales ante retos posnormales. Sin embargo, falta una teorización empíricamente fundamentada sobre los efectos de dicha diversidad en las relaciones entre ciencia y política. Este artículo propone superar esa limitación mediante un giro empírico que articula la teoría de la coproducción de los estudios de ciencia, tecnología y sociedad con la perspectiva neoinstitucionalista de las ciencias políticas, entendiendo la producción participativa de conocimiento como un fenómeno condicionado por lógicas institucionales. A partir de tres casos ilustrativos (las reservas extractivas en Brasil, la adaptación a las sequías en África Oriental y la aproximación posnormal a las políticas ambientales de la Generalitat de Catalunya), el artículo muestra que la inclusión de saberes extracientíficos no sustituye a la ciencia, sino que genera híbridos de conocimientos, procesos y lógicas institucionales cuyo alcance no puede determinarse a priori. El artículo concluye con una nueva agenda de investigación que emplaza a estudiar —de forma situada, crítica y contingente— lo que la participación realmente hace dentro de las ecologías institucionales, proponiendo la noción de “gobernanza en la complejidad” como marco teórico.
 
 ## Effect of Chemical Treatment on Mechanical, Morphological, and Thermal Properties of Enset Fiber-Reinforced Composite
 Historikk-ID: 5107
@@ -1817,18 +1031,6 @@ Metadata: {"source": "NVA", "id": "01a29daf00b0-b96e178b-fa41-4a2a-b293-f8605c9a
 
 This study compared the effects of processing methods on raffinose family oligosaccharides (RFOs) and phytic acid content in two varieties of Norwegian-grown yellow peas and faba beans. Soaking reduced RFOs by up to 50%, and germination for 24 h achieved a 70–90% reduction across cultivars, with the final RFO levels below 0.4 g/100 g dry matter after 72 h of germination. Fermentation decreased RFOs by up to 70% in one cultivar of faba bean, while phytic acid content was only modestly reduced (≤25%) by germination and unaffected by fermentation across all cultivars. Dehulling shifted the distribution of RFO and phytic acid, while air classification resulted in co-enrichment of protein, phytic acid, and RFO. These results demonstrate that soaking, germination, and fermentation are effective for reducing RFOs and may improve the digestive tolerance of pulses. However, targeted strategies for reducing antinutrients are necessary, especially for protein-enriched pulse ingredients, where fractionation can lead to their accumulation.
 
-## Pathogen-attributable global burden of diarrhoeal diseases: A systematic review and meta-analytic model for the World Health Organization
-Historikk-ID: 7339
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Josh M. Colston, Peter MacPherson, Brecht Devleesschauwer, Thomas Flynn, Francesca Schiaffino, Adhvikaa Ambikapathi Revathi, Nasif Hossain, Yen Ting Chen, Danielle Meister, Ava Bagherian, Olivia Binggeli, Emily Zheng, Nhiya David, Elaine Scallan Walter, Martyn D. Kirk, Carlotta Di Bari, Robin Lake, Arie H. Havelaar, Sara M. Pires, Lucy J. Robertson, Yuki Minato, Shannon E. Majowicz, Margaret N. Kosek
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7125782705", "doi": "10.1371/journal.pmed.1005307", "url": "https://doi.org/10.1371/journal.pmed.1005307", "publication_date": "2026-11-30", "authors": ["Josh Michael Colston", "Brecht Devleesschauwer", "Thomas G. Flynn", "Francesca Schiaffino", "Adhvikaa Ambikapathi Revathi", "Nasif Hossain", "Yen Ting Chen", "Danielle Meister", "Ava Bagherian", "Olivia Binggeli", "Emily Zheng", "Nhiya David", "Elaine Scallan Walter", "Martyn D. Kirk", "Carlotta Di Bari", "Robin Lake", "Arie Hendrik Havelaar", "Sara M. Pires", "Lucy Jane Robertson", "Yuki Minato", "Shannon E. Majowicz", "Margaret  N. Kosek"], "institutions": ["Norwegian University of Life Sciences"], "type": "review", "links": ["https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1005307&type=printable", "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1005307&type=printable"], "topics": ["Viral gastroenteritis research and epidemiology", "Salmonella and Campylobacter epidemiology", "Parasitic Infections and Diagnostics"]}
-Metadata: {"source": "NVA", "id": "01a298cb259f-c177f674-c7b1-49b9-8a58-31c9059a1830", "doi": "10.1371/journal.pmed.1005307", "url": "https://api.nva.unit.no/publication/01a298cb259f-c177f674-c7b1-49b9-8a58-31c9059a1830", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-21T13:29:39.999523440Z", "modified": "2026-12-21T13:39:42.376893172Z", "authors": ["Josh M. Colston", "Peter MacPherson", "Brecht Devleesschauwer", "Thomas Flynn", "Francesca Schiaffino", "Adhvikaa Ambikapathi Revathi", "Nasif Hossain", "Yen Ting Chen", "Danielle Meister", "Ava Bagherian", "Olivia Binggeli", "Emily Zheng", "Nhiya David", "Elaine Scallan Walter", "Martyn D. Kirk", "Carlotta Di Bari", "Robin Lake", "Arie H. Havelaar", "Sara M. Pires", "Lucy J. Robertson", "Yuki Minato", "Shannon E. Majowicz", "Margaret N. Kosek"], "institutions": [{"nb": "University of Virginia"}, {"nb": "University of Glasgow"}, {"nb": "Universiteit Gent", "en": "Ghent University"}, {"nb": "University of Virginia"}, {"nb": "Universidad Peruana 'Cayetano Heredia'", "en": "Peruvian University 'Cayetano Heredia', San Martín de Porres"}, {"nb": "University of Virginia"}, {"nb": "University of Virginia"}, {"nb": "University of Virginia"}, {"nb": "USA", "en": "USA"}, {"nb": "University of Virginia"}, {"nb": "University of Virginia"}, {"nb": "University of Virginia"}, {"nb": "University of Virginia"}, {"nb": "University of Virginia"}, {"nb": "University of Colorado at Denver"}, {"nb": "The Australian National University"}, {"nb": "Universiteit Gent", "en": "Ghent University"}, {"nb": "New Zealand", "en": "New Zealand"}, {"nb": "University of Florida"}, {"nb": "Danmarks Tekniske Universitet", "en": "Technical University of Denmark"}, {"nb": "Institutt for parakliniske fag", "en": "Department of Paraclinical Sciences"}, {"nb": "Verdens helseorganisasjon", "en": "World Health Organization"}, {"nb": "University of Waterloo"}, {"nb": "University of Virginia"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Background Diarrheal disease is caused by diverse species of viruses, bacteria, and protozoa transmitted from different sources, including contaminated food. Further reducing diarrheal illnesses and deaths may require interventions targeting specific pathogens. In 2015, the World Health Organization (WHO) published global and regional estimates of the 2010 burden of diarrheal diseases caused by 11 pathogens. Since then, much new evidence has been published about the epidemiology of diarrhea-causing pathogens. This study aims to update estimates to the year 2021 with the addition of Rotavirus, Cyclospora cayetanensis , and Enteroaggregative Escherichia coli . Methods and findings For low- and middle-income countries, a systematic review was conducted of publications in PubMed, Embase, and Web of Science (May 25th, 2023) reporting the prevalence of pathogens diagnosed in stool samples from asymptomatic subjects, community-detected, outpatient, and inpatient diarrhea cases. Hierarchical, mixed-effects models were fitted to prevalence data from studies meeting prespecified inclusion criteria. Population attributable fractions (PAF) were calculated from the model parameter estimates, adjusting for asymptomatic transmission where appropriate and were applied to all-cause diarrhea incidence and mortality estimates by other groups. A separate, parallel systematic review for high-income countries searched PubMed for studies estimating diarrhea incidence and mortality due to specific etiologies from surveillance data. Meta-analytical models were fitted to data extracted from these. Findings from 324 studies published between 1990 and 2023, representing diagnostic results from up to 540,000 samples were used. Globally, the 14 pathogens caused 2.2 billion diarrheal disease cases (95% uncertainty interval, UI [1.7, 2.7 billion]) and 881,400 deaths (95% UI [716,900, 1,081,300]) in 2021, with the largest number of cases occurring in South-East Asia, the largest number of deaths in sub-Saharan Africa, and Europe being the region with the lowest burden by both measures. The leading causes of diarrhea morbidity were bacterial— Shigella , with 426.4 million cases in 2021 (95% UI [234, 711 million]), Campylobacter , with 291.4 million (95% UI [169, 458.6 million]), and Enterotoxigenic Escherichia coli , with 259.7 million (95% UI [151.7, 423.4 million]) contrasting with previous studies that have ranked rotavirus and norovirus highest. In addition to several other methodological limitations, our approach yields implausibly small PAFs for pathogens that elicit prolonged residual post-symptomatic shedding (e.g., norovirus, Campylobacter , and Giardia ). Conclusions Our estimates support a much higher morbidity burden for Shigella than previously estimated with an incidence rate for 2021 of 5,400 per 100,000 (95% UI [2,900, 9,000]). This is due to its high PAF in outpatients aged ≥5 years. As causes of diarrhea mortality, our estimates rank rotavirus first with 214,700 deaths in 2021 (95% UI [162,100, 275,300), Shigella second with 152,500 (95% UI [85,300, 242,300]), and V. cholerae third with 94,100 (95% UI [34,200, 186,100), due to the latter’s large PAF in inpatients aged ≥5 years. These findings, derived from rigorous systematic review and statistical methodologies and the largest database yet compiled of pathogen detection rates, serve as inputs for WHO’s broader estimates of hazard-specific foodborne disease burden and are made publicly available to inform targeted control strategies by researchers and policymakers. Study Registration: PROSPERO protocol CRD42023427998.
-
 ## Strong Ku‐band Altimetric Backscatter From Above the Waterline After Flooding on Antarctic Sea Ice
 Historikk-ID: 8307
 Kategori: B – Ny NVA-registrering
@@ -1840,18 +1042,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7242124933", "doi"
 Metadata: {"source": "NVA", "id": "01a2a43f3679-c8fd74ea-f4f9-4d6f-b528-b8c04bf3fe49", "doi": "10.1029/2026gl126356", "url": "https://api.nva.unit.no/publication/01a2a43f3679-c8fd74ea-f4f9-4d6f-b528-b8c04bf3fe49", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "2"}, "created": "2026-12-23T18:52:15.865223616Z", "modified": "2026-12-23T18:55:04.366571495Z", "authors": ["Robbie David Christopher Mallett", "Vishnu Nandan", "Julienne Stroeve", "Rosemary Willatt", "Gaëlle Veyssière", "John Yackel", "Jeremy Wilkinson"], "institutions": [{"nb": "Institutt for fysikk og teknologi", "en": "Department of Physics and Technology"}, {"nb": "Institutt for fysikk og teknologi", "en": "Department of Physics and Technology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Abstract The interaction between Ku‐band radar waves and snow on sea ice is a key uncertainty in satellite‐derived sea ice thickness estimates. We present radar and snow/ice geophysical measurements from first‐year Antarctic sea ice before and after a snowfall‐induced flooding event that caused heavy wetting of the basal snow layer and masked the radar return from sea ice. Analysis of previous measurements collected from three other locations in the Arctic, and at the site before the flooding, indicates that backscatter from the wet snow is, on average, 2–25 times more than that of the non‐flooded ice surfaces. This suggests that even partial flooding of a CryoSat‐2 or Sentinel‐3 footprint could lead to misclassification of radar waveforms, or biasing of derived radar freeboards. However, this strong signature hints at a route to the detection of flooding itself and its contribution to sea ice mass balance, which is currently poorly constrained.
-
-## Indication of Acute Myocardial Ischaemia and Long‐Term Myocardial Remodelling After Thermal Delousing of Farmed Atlantic Salmon (Salmo salar)
-Historikk-ID: 9273
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: article
-Forfattere: Heidi S. Mortensen, Erik Sandblom, Lucas A. Zena, Albin Gräns, Ida Beitnes Johansen, Elin Egholm, Helene Wisløff
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7242565036", "doi": "10.1111/jfd.70337", "url": "https://doi.org/10.1111/jfd.70337", "publication_date": "2026-12-03", "authors": ["Heidi S. Mortensen", "Erik Sandblom", "Lucas A. Zena", "Albin Gräns", "Ida Beitnes Johansen", "Elin Egholm", "Helene Wisløff"], "institutions": ["Nofima", "Norwegian University of Life Sciences"], "type": "article", "links": ["https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfd.70337", "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfd.70337"], "topics": ["Aquaculture disease management and microbiota", "Environmental Toxicology and Ecotoxicology", "Physiological and biochemical adaptations"]}
-Metadata: {"source": "NVA", "id": "01a2983fe2da-9d57c97c-b21f-452c-bb07-3a0f9e6276ba", "doi": "10.1111/jfd.70337", "url": "https://api.nva.unit.no/publication/01a2983fe2da-9d57c97c-b21f-452c-bb07-3a0f9e6276ba", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "3"}, "created": "2026-12-21T10:57:33.402126555Z", "modified": "2026-12-21T11:00:27.010010786Z", "authors": ["Heidi S. Mortensen", "Erik Sandblom", "Lucas Zena", "Albin Gräns", "Ida Beitnes Johansen", "Elin Egholm", "Helene Wisløff"], "institutions": [{"nb": "Göteborgs universitet", "en": "University of Gothenburg"}, {"nb": "Færøyene", "en": "Faroe Islands"}, {"nb": "Göteborgs universitet", "en": "University of Gothenburg"}, {"nb": "Produksjonsbiologi", "en": "Production Biology"}, {"nb": "Göteborgs universitet", "en": "University of Gothenburg"}, {"nb": "Institutt for prekliniske fag og patologi", "en": "Department of Preclinical Sciences and Pathology"}, {"nb": "Færøyene", "en": "Faroe Islands"}, {"nb": "Pharmaq AS"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
 
 ## Hospital referral and subsequent risk of self-harm among people with recurrent mental health crises: a nationwide target trial emulation
 Historikk-ID: 9294
@@ -1865,18 +1055,6 @@ Metadata: {"source": "NVA", "id": "01a29cc760da-08665eed-26e3-4a83-a655-2af1f335
 
 Background Acute hospital admission is a commonly used intervention for people experiencing mental health crises. However, the evidence supporting its effectiveness in reducing subsequent self-harm or suicide remains limited. We examined the combined risk of self-harm and suicide, as well as health service utilisation and costs, in the period following acute hospital referral compared with no referral, among people experiencing recurrent mental health crises in an out‑of‑hours setting. Methods Using nationwide data from Norwegian out-of-hours primary care services and hospital records between 2015 and 2021, we emulated a target trial. Referral decisions were classified into four mutually exclusive categories: no referral, referral for general medical admission, voluntary psychiatric admission, or involuntary psychiatric admission, and compared using within-individual Poisson regression and instrumental variable analyses. Outcomes included incidence of self-harm/suicide, secondary or primary care follow-up, and hospital costs within 30 days following referral. Results We included 72,328 adults with multiple mental health-related contacts in out-of-hours primary care, totalling 347,941 consultations over seven years. Acute hospital referral occurred in 27% of out-of-hours primary care services contacts. We found that when referred to hospital, patients had similar risk of self-harm/suicide in the period following the index out-of-hours contact compared with periods with no referral. Referral to hospital admission was associated with a 3% (95% confidence interval (CI) -3% to 9%) increased risk of confirmed self-harm/suicide compared with no referral. Effect estimates were similar across admission types compared with no referral: medical/surgical (RR 1.03, 95% CI: 0.87 to 1.23), voluntary psychiatric (RR 1.02, 95% CI: 0.95 to 1.10), and involuntary psychiatric (RR 1.04, 95% CI: 0.95 to 1.13) care. When referred to hospital, patients had similar rates of subsequent secondary and primary care outpatient follow-up appointments. Psychiatric referrals, especially involuntary, were associated with higher hospital costs. Conclusions Our findings do not provide evidence that referral for hospital admission reduces self-harm risk in the 3–30 days following out-of-hours primary care consultations among patients with repeated mental health crises. However, the direct costs of hospital admissions were considerable.
 
-## Sinne og tapperhet i Nord-Norge
-Historikk-ID: 11525
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: article
-Forfattere: Kristin Buvik Sivertsen
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7247730482", "doi": "10.7557/13.8760", "url": "https://doi.org/10.7557/13.8760", "publication_date": "2026-12-07", "authors": ["Kristin Buvik Sivertsen"], "institutions": ["Nord University"], "type": "article", "topics": ["Themes in Literature Analysis", "Narrative Theory and Analysis", "History of Emotions Research"], "links": ["https://septentrio.uit.no/index.php/nordlit/article/download/8760/9480", "https://septentrio.uit.no/index.php/nordlit/article/download/8760/9480"]}
-Metadata: {"source": "NVA", "id": "01a2975b7d80-8ead3839-b2ce-4068-9048-24b967674885", "doi": "10.7557/13.8760", "url": "https://api.nva.unit.no/publication/01a2975b7d80-8ead3839-b2ce-4068-9048-24b967674885", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "7"}, "created": "2026-12-21T06:48:05.248211659Z", "modified": "2026-12-21T06:50:51.900593229Z", "authors": ["Kristin Buvik Sivertsen"], "institutions": [{"nb": "Fakultet for lærerutdanning og kunst- og kulturfag", "en": "Faculty of Education and Arts"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The article examines how places in children’s literature are emotionally coded, and how the protagonist’s emotions are understood in interaction with their surroundings. Drawing on affective narratology, the study analyzes the emotional coding of literary places in three works of children’s and young adult literature: Kampen om Veslevågen (Hanssen, 1973), Buffy by er eventyrlysten (Arvola, 2021), and Alt for flokken (Nedrejord, 2023). The article’s contribution lies in demonstrating how affective narratology can be used to analyze literary places in children’s and young adult literature as emotionally operative spaces, and how processes of centralization contribute to shaping structures of emotion.
-
 ## Satisfaction of Basic Psychological Needs, Social Connectedness, and Perseverance Account for Associations Between Organised Leisure-Time Activity Participation and Well-Being in Early Adolescents
 Historikk-ID: 12394
 Kategori: B – Ny NVA-registrering
@@ -1888,18 +1066,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7248762212", "doi"
 Metadata: {"source": "NVA", "id": "01a2a279145b-8fc2eaca-27c5-415f-8fe3-494c0a60df8d", "doi": "10.1007/s12187-026-10491-3", "url": "https://api.nva.unit.no/publication/01a2a279145b-8fc2eaca-27c5-415f-8fe3-494c0a60df8d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "08"}, "created": "2026-12-23T10:36:13.787856847Z", "modified": "2026-12-23T10:44:08.480545675Z", "authors": ["Catherine Anne Nicole Lorentzen", "Mari Katrine Nicholls Espetvedt", "Lars Bauger"], "institutions": [{"nb": "Institutt for helse-, sosial- og velferdsfag", "en": "Department of Health, Social and Welfare Studies"}, {"nb": "Vestfold fylkeskommune"}, {"nb": "Institutt for helse-, sosial- og velferdsfag", "en": "Department of Health, Social and Welfare Studies"}], "type": "AcademicArticle", "status": "PUBLISHED", "links": ["https://link.springer.com/article/10.1007/s12187-026-10491-3"], "retrieved_via": "published_since"}
 
 Participation in organised leisure time activities (OLTAs) positively impacts adolescents’ well-being, but the mechanisms underlying these effects remain underexplored. This cross-sectional study investigated whether OLTA participation frequency is associated with subjective well-being (SWB) among Norwegian adolescents aged 11–13 years, whether this association is accounted for by basic psychological needs’ (BPNs) satisfaction within activities, general social connectedness, and perseverance, and whether gender moderates these associations. Results showed small positive associations between OLTA participation frequency and SWB (life satisfaction: β = 0.08, n = 4391; life excitement: β = 0.17, n = 4388). In serial and parallel mediation models (estimated separately for life satisfaction and life excitement), these associations were partly statistically accounted for by three indirect pathways: (1) higher participation frequency was associated with greater BPNs’ satisfaction, which in turn was associated with higher SWB (indirect β = 0.03 for both outcomes); (2) higher participation frequency was associated with greater BPNs’ satisfaction, which was associated with higher social connectedness, and in turn with higher SWB (indirect β = 0.01 for both outcomes); and (3) higher participation frequency was associated with greater perseverance, which was associated with higher SWB (indirect β = 0.01 for both outcomes). Gender did not moderate these indirect associations. These findings indicate that more frequent OLTA participation might contribute to adolescents’ well-being by supporting BPNs, overall social connectedness, and perseverance.
-
-## Den tidlige kirkeorganisasjonen i Viken/Oslo bispedømme
-Historikk-ID: 13229
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: article
-Forfattere: Jan Brendalsmo, Marie Ødegaard, Kjetil Loftsgarden
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7249407609", "doi": "10.52145/mgb15367", "url": "https://doi.org/10.52145/mgb15367", "publication_date": "2026-12-09", "authors": ["Jan Brendalsmo", "Marie Ødegaard", "Kjetil Loftsgarden"], "institutions": ["University of Oslo", "University of Stavanger"], "type": "article", "topics": ["Viking Age and Medieval Scandinavia", "Medieval Literature and History", "Medieval European History and Architecture"], "links": ["https://ojs.novus.no/index.php/CM/article/download/2581/2583", "https://ojs.novus.no/index.php/CM/article/download/2581/2583"]}
-Metadata: {"source": "NVA", "id": "01a297abdf91-a7beaded-7d8d-44c1-afa4-6b763a39a27a", "doi": "10.52145/mgb15367", "url": "https://api.nva.unit.no/publication/01a297abdf91-a7beaded-7d8d-44c1-afa4-6b763a39a27a", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T08:15:53.233046840Z", "modified": "2026-12-21T09:11:43.830700029Z", "authors": ["Jan Brendalsmo", "Marie Ødegaard", "Kjetil Loftsgarden"], "institutions": [{"nb": "Avdeling for Digital arkeologi", "en": "Department for Digital archaeology"}, {"nb": "Avdeling fornminner", "en": "Department of Cultural Heritage"}, {"nb": "Avdeling for kulturminneforvaltning", "en": "Cultural Heritage Management"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-In this article, we examine the emergence of a public ecclesiastical organization in the diocese of Viken (later Oslo) in the period ca. 950–1400. The study focuses on the following topics: Christianisation, the early church organisation, and the parish structure within the diocese. We follow these topics from the early missionary period to the High Middle Ages.
 
 ## Age as Proxy for Participation – Global Views on Child Involvement in Decisions About Their Well-Being
 Historikk-ID: 14128
@@ -1960,18 +1126,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252398806", "doi"
 Metadata: {"source": "NVA", "id": "01a29d02cd5a-08e5df3a-e121-4a04-bb2a-0d16927a05fe", "doi": "10.1056/nejmoa2613294", "url": "https://api.nva.unit.no/publication/01a29d02cd5a-08e5df3a-e121-4a04-bb2a-0d16927a05fe", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-22T09:08:56.282130081Z", "modified": "2026-12-22T09:46:05.226661538Z", "authors": ["Ola Landgren", "María Victoria Mateos", "Aurore Perrot", "Cyrille Touzeau", "Meletios A. Dimopoulos", "Hang Quach", "Elena Zamagni", "Fredrik Schjesvold", "Ludek Pour", "Paola Ochoa", "Miriam Kull", "Rayan Kaedbey", "Juha Lievonen", "Thomas Chalopin", "Magnus Moksnes", "James Campbell Wagemann", "Ronan Le Calloch", "Simon Hallam", "Tobias Schmidt Slørdahl", "Jorge Milone", "Monika Engelhardt", "Sebastian Schlaweck", "Laura Abril Sabater", "Jindriska Lindsay", "Supratik Basu", "Hannah Giles", "Vittorio Montefusco", "Catharina van Elssen", "Max Flogegård", "Saulius Girnius", "Youngil Koh", "Hiroshi Handa", "Jaimal Kothari", "Natalie Callander", "Javier de la Rubia", "Steven Schuster", "Fangxin Hong", "Ashleigh O’Connell", "Anne Yver", "Samhita Chakraborty", "Charlotte Pawlyn"], "institutions": [{"nb": "University of Miami", "en": "University of Miami"}, {"nb": "Universidad de Salamanca", "en": "University of Salamanca"}, {"nb": "Frankrike", "en": "France"}, {"nb": "Centre Hospitalier Universitaire de Nantes", "en": "Centre Hospitalier Universitaire de Nantes"}, {"nb": "Korea University"}, {"nb": "National and Kapodistrian University of Athens", "en": "National and Kapodistrian University of Athens"}, {"nb": "University of Melbourne"}, {"nb": "Università degli Studi di Bologna", "en": "University of Bologna"}, {"nb": "Avdeling for immunologi og transfusjonmedisin", "en": "Department of Immunology"}, {"nb": "Fakultní Nemocnice Brno", "en": "University Hospital Brno"}, {"nb": "Argentina", "en": "Argentina"}, {"nb": "Tyskland", "en": "Germany"}, {"nb": "McGill University"}, {"nb": "HUS Helsingin Yliopistollinen Sairaala", "en": "HUS Helsinki University Hospital"}, {"nb": "Frankrike", "en": "France"}, {"nb": "Medisinsk klinikk", "en": "Division of Medicine"}, {"nb": "Chile", "en": "Chile"}, {"nb": "Frankrike", "en": "France"}, {"nb": "St Bartholomew's Hospital"}, {"nb": "Institutt for klinisk og molekylær medisin", "en": "Department of Clinical and Molecular Medicine"}, {"nb": "Argentina", "en": "Argentina"}, {"nb": "Albert-Ludwigs-Universität Freiburg", "en": "University of Freiburg"}, {"nb": "Universitätsklinikum Bonn", "en": "University Hospital Bonn"}, {"nb": "Universitat Autònoma de Barcelona", "en": "Autonomous University of Barcelona"}, {"nb": "Storbritannia og Nord-Irland", "en": "United Kingdom"}, {"nb": "University of Wolverhampton"}, {"nb": "Storbritannia og Nord-Irland", "en": "United Kingdom"}, {"nb": "Italia", "en": "Italy"}, {"nb": "Universiteit Maastricht", "en": "Maastricht University"}, {"nb": "Sverige", "en": "Sweden"}, {"nb": "USA", "en": "USA"}, {"nb": "Seoul National University"}, {"nb": "Gunma Daigaku", "en": "Gunma University"}, {"nb": "Storbritannia og Nord-Irland", "en": "United Kingdom"}, {"nb": "University of Wisconsin-Madison"}, {"nb": "Hospital Universitari i Politècnic La Fe de Valencia"}, {"nb": "USA", "en": "USA"}, {"nb": "Pfizer Inc."}, {"nb": "Pfizer Inc."}, {"nb": "Frankrike", "en": "France"}, {"nb": "Pfizer Inc."}, {"nb": "Institute of Cancer Research"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 BACKGROUND: Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options. METHODS: We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end point was progression-free survival, assessed by independent review. The key secondary end point was overall survival. Additional secondary end points included a complete response or better and minimal residual disease (MRD) negativity. Here, we report the results from the prespecified second interim analysis. RESULTS: Overall, 263 patients were assigned to elranatamab and 260 to combination therapy. At a median follow-up of 9.6 months, treatment with elranatamab significantly prolonged progression-free survival as compared with combination therapy (P<0.001); 12-month progression-free survival was 74.1% with elranatamab and 48.3% with combination therapy. The results appeared to favor elranatamab across most clinically relevant subgroups. Data on overall survival remain immature. A complete response or better occurred in 42.6% of patients with elranatamab and in 7.7% with combination therapy; MRD negativity was reported in 26.6% and 1.2%, respectively. Grade 3 or 4 adverse events occurred in 72.9% and 66.9%, and fatal adverse events in 2.7% and 3.6%. Among elranatamab-treated patients, cytokine release syndrome occurred in 69.8% and immune effector cell-associated neurotoxicity syndrome in 3.9%. Grade 3 or 4 infections occurred in 26.7% of patients with elranatamab and in 18.1% with combination therapy. CONCLUSIONS: In patients with multiple myeloma previously treated with anti-CD38 therapy and lenalidomide, treatment with elranatamab led to significantly longer progression-free survival than the investigator's choice of combination therapy; however, the risk of infection associated with elranatamab warrants monitoring and proactive management. (Funded by Pfizer; MagnetisMM-32 ClinicalTrials.gov number, NCT06152575.).
-
-## The Motivational Problem in Climate Action and Moral Uncertainty
-Historikk-ID: 16902
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: article
-Forfattere: Espen Dyrnes Stabell
-
-Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252403775", "doi": "10.5324/eip.v20i2.6822", "url": "https://doi.org/10.5324/eip.v20i2.6822", "publication_date": "2026-12-15", "authors": ["Espen Dyrnes Stabell"], "institutions": ["Norwegian University of Science and Technology"], "type": "article", "topics": ["Climate Change Communication and Perception", "Environmental Philosophy and Ethics", "Pro-Environmental Behavior and Attitudes"], "links": ["https://www.ntnu.no/ojs/index.php/etikk_i_praksis/article/download/6822/6064", "https://www.ntnu.no/ojs/index.php/etikk_i_praksis/article/download/6822/6064"]}
-Metadata: {"source": "NVA", "id": "01a2997f9543-434d100f-66fd-4faa-a497-a53d983b9040", "url": "https://api.nva.unit.no/publication/01a2997f9543-434d100f-66fd-4faa-a497-a53d983b9040", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T16:46:45.059228633Z", "modified": "2026-12-21T16:57:24.757627254Z", "authors": ["Espen Dyrnes Stabell"], "institutions": [{"nb": "Handelshøgskulen HVL"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This commentary responds to Nordgren (2026), who proposes a model for using Mark Johnson's theory of moral imagination in climate communication. The commentary argues that the paper does not fully address moral and normative uncertainty. Making people see climate action as being in their self-interest does not remove its real costs, and weighing costs against benefits under empirical and moral uncertainty may itself explain why people stay inactive. Some inaction also comes from genuine moral conflict, for instance when someone holds that duties to family and community outweigh duties to strangers and future generations. The commentary suggests that the paper treats people as passive or unable to imagine their own interests, which gives it a patronizing tone, and concludes that this distinction between being unmotivated and being uncertain deserves more attention in work on the motivational gap.
 
 ## Physics-based digital twin for fixed monopile offshore wind turbines
 Historikk-ID: 16984
@@ -2082,601 +1236,6 @@ Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7252931442", "doi"
 Metadata: {"source": "NVA", "id": "01a29d3325ef-cb3a65bd-01c3-4887-8c0a-2a62896ebb9c", "doi": "10.18261/nsf.16.3.7", "url": "https://api.nva.unit.no/publication/01a29d3325ef-cb3a65bd-01c3-4887-8c0a-2a62896ebb9c", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-22T10:01:44.687307135Z", "modified": "2026-12-22T10:04:44.213783210Z", "authors": ["Daniel Langerud", "Margareth Kristoffersen"], "institutions": [{"nb": "Gjesdal kommune"}, {"nb": "Avdeling for omsorg og etikk", "en": "Department of Caring and Ethics"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Bakgrunn: Sykepleiere som utøver sykepleie i psykisk helsevern, skal også ivareta seg selv. Det trengs utvidet kunnskap om deres praktisering av selvivaretakelse. Hensikt: Studiens hensikt var å beskrive erfarne sykepleieres praktisering av selvivaretakelse i psykisk helsevern. Metode: En kvalitativ forskningsdesign ble benyttet. Det var seks deltakere, alle erfarne sykepleiere ansatt i psykiatriske døgnavdelinger. Individuelle intervjuer ble gjennomført, og datamaterialet er analysert i en innholdsanalyseprosess. COREQ sjekkliste ble brukt. Resultater: Fire tema ble formulert: 1) Drar fordel av sine livshendelser, 2) drar fordel av oppmerksomhet rettet mot seg selv, 3) drar fordel av sitt kollegafellesskap, og 4) drar fordel av sin humor. Konklusjon: Selvmedfølelse synes å ligge til grunn for erfarne sykepleieres selvivaretakelse, noe som innebærer å inngå i en felles menneskelig sammenheng, ha et oppmerksomt nærvær overfor seg selv og vise vennlighet overfor seg selv. Dette gir fordeler som muliggjør for erfarne sykepleiere å fortsette i psykisk helsevern.
-
-## There needs to be someone there to pull the strings and make things work —a qualitative study of Municipal healthcare leaders’ strategic perspectives on tech champions’ role in technology implementation | BMC Health Services Research | Springer Nature Link
-Historikk-ID: 19495
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Sissel Pettersen, Hilde Eide, Anita Berg
-
-Metadata: {"source": "NVA", "id": "01a2989f7cc7-49c0d29c-6d08-4d23-a57d-fc55e3adc95b", "doi": "10.1186/s12913-026-16188-1", "url": "https://api.nva.unit.no/publication/01a2989f7cc7-49c0d29c-6d08-4d23-a57d-fc55e3adc95b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T12:41:58.727255038Z", "modified": "2026-12-21T12:54:55.254694465Z", "authors": ["Sissel Pettersen", "Hilde Eide", "Anita Berg"], "institutions": [{"nb": "Fakultet for sykepleie og helsevitenskap", "en": "Faculty of Nursing and Health Sciences"}, {"nb": "Institutt for sykepleie- og helsevitenskap", "en": "Department of Nursing and Health Sciences"}, {"nb": "Fakultet for sykepleie og helsevitenskap", "en": "Faculty of Nursing and Health Sciences"}], "type": "AcademicArticle", "status": "PUBLISHED", "links": ["https://link.springer.com/article/10.1186/s12913-026-16188-1"], "retrieved_via": "published_since"}
-
-Strategic leadership—including guiding, supporting, and directing staff—is a critical determinant of successful technology implementation. Having tech champions is a recommended measure for leaders to support staff adoption of technology in their everyday practice. However, there is limited research on leaders’ perspectives on tech champions’ role as a strategic measure in technology implementation processes. This study aimed to explore healthcare leaders’ strategic perspectives on tech champions’ role in technology implementation processes in municipal healthcare. Semi-structured interviews were conducted with ten healthcare leaders in municipal healthcare, representing six Norwegian municipalities. The data were analyzed using reflexive thematic analysis based on Braun and Clarke’s (2022) descriptions. Municipal healthcare leaders’ strategic perspectives on the role of tech champions in technology implementation were contextual and reflected implementation-related considerations at the organizational, collective, and individual levels. Three interrelated themes emerged from these considerations: (1) leading the technology implementation process, (2) allocating staff resources, and (3) seeking specific qualities in tech champions. Healthcare leaders’ perspectives on tech champions are based on considerations regarding the type of technology, healthcare leaders’ own capacity and competences and those of their staff, and individual champion competencies. Tech champions are perceived as healthcare leaders’ representatives, performing transformative leadership roles without training, dedicated time, compensation, or job descriptions.
-
-## Developing and Validating Machine Learning Models (PROGRESS-Spine) to Enhance Clinical Decision-Making in Degenerative Spine Surgery Among Surgeons and Their Perspectives: A Multi-Phase Study.
-Historikk-ID: 19497
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: DegreePhd
-Forfattere: Zheng An Toh
-
-Metadata: {"source": "NVA", "id": "01a2989b2172-3f17f10f-17bc-480a-9a31-6333e8f5e74c", "url": "https://api.nva.unit.no/publication/01a2989b2172-3f17f10f-17bc-480a-9a31-6333e8f5e74c", "publication_date": {"year": "2024", "type": "PublicationDate"}, "created": "2026-12-21T12:37:13.202823903Z", "modified": "2026-12-21T12:43:23.045390545Z", "authors": ["Zheng An Toh"], "institutions": [{"nb": "National University of Singapore"}], "type": "DegreePhd", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Conclusion
-Historikk-ID: 19498
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: NonFictionChapter
-Forfattere: Chris Tapscott, Tor Halvorsen
-
-Metadata: {"source": "NVA", "id": "01a29897d650-2565381b-6ad3-4938-95f1-ee5981107669", "doi": "10.47622/9780639891330_11", "url": "https://api.nva.unit.no/publication/01a29897d650-2565381b-6ad3-4938-95f1-ee5981107669", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:33:37.360536890Z", "modified": "2026-12-21T12:35:55.317871169Z", "authors": ["Chris Tapscott", "Tor Halvorsen"], "institutions": [{"nb": "University of the Western Cape"}, {"nb": "University of the Western Cape"}, {"nb": "Institutt for politikk og forvaltning", "en": "Department of Government"}], "type": "NonFictionChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## The Sustainable Development Goals and the Eco-social Development Model: A Challenge to the Neoliberal World?
-Historikk-ID: 19499
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Tor Halvorsen
-
-Metadata: {"source": "NVA", "id": "01a298946635-66ba4d4c-c3a4-43d1-8984-f58a5dc07a32", "doi": "10.47622/9780639891330_8", "url": "https://api.nva.unit.no/publication/01a298946635-66ba4d4c-c3a4-43d1-8984-f58a5dc07a32", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:29:52.053143031Z", "modified": "2026-12-21T12:32:31.247949037Z", "authors": ["Tor Halvorsen"], "institutions": [{"nb": "University of the Western Cape"}, {"nb": "Institutt for politikk og forvaltning", "en": "Department of Government"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Patient and healthcare factors associated with treatment response in patients with hand osteoarthritis: secondary analyses from a randomised controlled, noninferiority trial
-Historikk-ID: 19500
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Unni Olsen, Anne Therese Tveter, Kjetil Bergsmark, Barbara S. Christensen, Ida K. Haugen, Toril Hennig, Merete Hermann-Eriksen, Åshild Hove, Trine A. Sjøvold, Ingvild Kjeken
-
-Metadata: {"source": "NVA", "id": "01a29893a7a9-df2a7c3d-be47-4f6d-8208-a7ca038fec9a", "doi": "10.1016/j.ero.2026.100204", "url": "https://api.nva.unit.no/publication/01a29893a7a9-df2a7c3d-be47-4f6d-8208-a7ca038fec9a", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:29:03.273450585Z", "modified": "2026-12-21T12:36:24.563678746Z", "authors": ["Unni Olsen", "Anne Therese Tveter", "Kjetil Bergsmark", "Barbara S. Christensen", "Ida K. Haugen", "Toril Hennig", "Merete Hermann-Eriksen", "Åshild Hove", "Trine A. Sjøvold", "Ingvild Kjeken"], "institutions": [{"nb": "Klinikk for revmatologi poliklinikk og forskning", "en": "Clinic for Rheumatology Outpatient Clinic and Research"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Objectives: This study aimed to explore patient- and healthcare-related factors associated with treatment response 6 months after receiving recommended care for hand osteoarthritis (HOA) in specialist health services. Methods: We analysed data from 340 individuals with HOA who participated in a randomised controlled trial. Participants received patient education, medication, and/or guided hand exercises. Those with thumb carpometacarpal (CMC1-OA) were also offered a thumb orthosis. Multivariable logistic regression analyses examined associations between treatment response (OMERACT-OARSI responder criteria) and patient-related variables (age, sex, severity of CMC1OA, pain, stiffness, grip strength, hand function, and general health), and patients’ experience with care (PasOpp questionnaire). Results: Eighty percent of participants were women, and the mean age was 63.6 years. After 6 months, 96 participants (28%) were classified as OMERACT-OARSI responders. Less severe CMC1OA (Kellgren-Lawrence grade <2) was associated with nearly doubled odds of being a responder (odds ratio [OR] 1.95, 95% CI: 1.07-3.55). Higher baseline pain intensity also increased the likelihood of good response (OR 1.18, 95% CI: 1.05-1.33). Regarding care-related factors, high scores on ‘confidence in health professionals’ competence’ (OR 2.09, 95% CI: 1.10-3.96) and ‘perceived benefitoftreatment’ (OR 1.74, 95% CI: 1.28-2.36) were positively associated with good response. Unexpectedly, higher scores on ‘sufficient information about diagnosis and treatment’ were associated with a lower probability of good response (OR 0.63, 95% CI: 0.42-0.96). Conclusions: Findings highlight the importance of early, individualized care and suggest that providing too much detailed information may unintentionally reduce patients’ hope for improvement.
-
-## The Discord Between Democracy and Capitalism in the Neoliberal Order
-Historikk-ID: 19507
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Chris Tapscott, Tor Halvorsen
-
-Metadata: {"source": "NVA", "id": "01a2988c27df-f15dcdbe-d2fd-4da9-aea1-5537a08e621e", "doi": "10.47622/9780639891330_1", "url": "https://api.nva.unit.no/publication/01a2988c27df-f15dcdbe-d2fd-4da9-aea1-5537a08e621e", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:20:51.807916595Z", "modified": "2026-12-21T12:24:35.869596013Z", "authors": ["Chris Tapscott", "Tor Halvorsen"], "institutions": [{"nb": "University of the Western Cape"}, {"nb": "University of the Western Cape"}, {"nb": "Institutt for politikk og forvaltning", "en": "Department of Government"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Mapping pretend mode across developmental and clinical contexts: A scoping review
-Historikk-ID: 19509
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Maria Svernell, Lois Choi‐Kain, Malin Anniko, Siri Jakobsson Støre, Erik Wästlund, Line Indrevoll Stänicke
-
-Metadata: {"source": "NVA", "id": "01a29887dbd7-68d20551-c796-44c1-b7c5-042b08a2e4dc", "doi": "10.1111/papt.70117", "url": "https://api.nva.unit.no/publication/01a29887dbd7-68d20551-c796-44c1-b7c5-042b08a2e4dc", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "4"}, "created": "2026-12-21T12:16:10.199423031Z", "modified": "2026-12-21T12:18:40.046276309Z", "authors": ["Maria Svernell", "Lois Choi‐Kain", "Malin Anniko", "Siri Jakobsson Støre", "Erik Wästlund", "Line Indrevoll Stänicke"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract Purpose Pretend mode is a widely used but conceptually unstable term in mentalization theory, applied to developmental, therapeutic and clinical phenomena that are not consistently differentiated. This scoping review mapped how pretend mode has been described, labelled, operationalized and clinically applied across developmental stages and clinical and non‐clinical contexts. Methods Following PRISMA‐ScR guidance, five databases were searched for peer‐reviewed papers published between 1995 and 2025 that explicitly used the term pretend mode. A total of 148 papers met inclusion criteria and were charted and synthesized thematically. Results Pretend mode was rarely examined as a primary construct. The literature showed substantial conceptual and terminological variability, with 87 labels and descriptors identified. Childhood papers largely reiterated foundational developmental formulations, adolescence was sparsely represented and adult clinical papers predominated. Pretend mode was variously linked to developmental pretence, therapeutic ‘as‐if’ work, defensive detachment, pseudomentalizing, hypermentalizing and mentalizing breakdown. Only three studies attempted systematic operationalization. Clinical recommendations were common but largely theoretical or case‐based. Conclusions Pretend mode remains clinically important but insufficiently developed. The review identifies a boundary problem: the term is used across partly overlapping contexts, from developmental pretence, pretend play and therapeutic ‘as‐if’ processes to defensive retreat, mentalizing breakdown and detached or pseudo‐reflective discourse. These uses are rarely differentiated, making reliable identification, operationalization and clinical guidance difficult. Future work should clarify which use or function of ‘pretend’ is being described and how it relates to affective, relational and reality‐based experience.
-
-## EU KIDS Act - consultation response from EU Kids Online
-Historikk-ID: 19510
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportBasic
-Forfattere: EU Kids Online
-
-Metadata: {"source": "NVA", "id": "01a29885bc6e-d6053481-ba7b-493f-965e-6827bd885bd2", "doi": "https://www.hf.uio.no/imk/forskning/senter/barn-unge-medier/eu-kids-online/eu-kids-act---consultation-response-from-eu-kids-online-submitted-3-dec-2026.pdf", "url": "https://api.nva.unit.no/publication/01a29885bc6e-d6053481-ba7b-493f-965e-6827bd885bd2", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "3"}, "created": "2026-12-21T12:13:51.086783327Z", "modified": "2026-12-21T12:30:59.935125835Z", "authors": ["EU Kids Online"], "type": "ReportBasic", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The EU Kids Online network is pleased to respond to the European Commission’s public 
-consultation, “Child online safety - keeping digital spaces accountable and trustworthy (EU 
-Kids Act)”. EU Kids Online is a multinational, independent, self-funded research network. It 
-seeks to enhance knowledge of European children's online opportunities, risks and safety. It 
-uses multiple methods to map children's and parents' experiences of the internet, in dialogue 
-with national and European policy stakeholders. Several members of the EU Kids Online 
-Management Group participated in the President’s Special Panel on Child Safety Online, 
-and we welcomed the co-chairs’ final report in July. 
-
-In this response, we draw especially on the EU Kids Online 2026 comparative study, which 
-surveyed 28,465 children aged 10–16 in 19 European countries between April 2025 and 
-April 2026 about their views, experiences, opportunities and risks in a digital world. We 
-frame these findings within a children’s rights perspective that emphasises the rights of all 
-children, regardless of age, circumstances or individual vulnerabilities, to access, participate 
-and be protected in digital environments, and note our earlier call for regulation of the 
-systems that produce risk. 
-
-We welcome the EU KIDS Act’s ambition to make providers accountable for children’s digital 
-environments. Its proposed actions on harmful design and its reach beyond social media 
-promise substantial advances. 
-
-However, we remain concerned that some proposed measures may unnecessarily restrict 
-children’s opportunities or exacerbate existing inequalities. Effective and proportionate 
-regulation must balance protection with participation and empowerment, and be subject to 
-continuous independent evaluation informed by children’s own experiences. 
-
-Our comparative research points to several areas where the proposed regulation would 
-benefit from stronger empirical grounding, clearer safeguards and greater attention to 
-children’s diverse experiences and circumstances.
-
-## Graph-Theoretic Concepts in Computer Science 51st International Workshop, WG 2025
-Historikk-ID: 19513
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Henning Fernau, Philipp Kindermann
-
-Metadata: {"source": "NVA", "id": "01a29883d05d-324bb222-9a18-4ef8-a942-be8013bf4025", "doi": "10.1007/978-3-032-11835-6", "url": "https://api.nva.unit.no/publication/01a29883d05d-324bb222-9a18-4ef8-a942-be8013bf4025", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:11:45.117286290Z", "modified": "2026-12-21T12:19:03.879263959Z", "authors": ["Henning Fernau", "Philipp Kindermann"], "type": "BookAnthology", "status": "PUBLISHED", "links": ["https://link.springer.com/book/10.1007/978-3-032-11835-6"], "retrieved_via": "published_since"}
-
-The WG 2025 proceedings deal with graph-theoretic concepts focusing on efficient algorithms of various types for problems on graphs and networks.  
-
-## Kalvetellinger og strukturtellinger av villrein. Metodebeskrivelse for datainnsamling under kvalitetsnormen
-Historikk-ID: 19518
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Brage Bremset Hansen, Roy Andersen, Anders Mossing, Olav Strand
-
-Metadata: {"source": "NVA", "id": "01a2987936ff-c32cfe0b-978e-4f23-a3eb-90e249263e0f", "url": "https://api.nva.unit.no/publication/01a2987936ff-c32cfe0b-978e-4f23-a3eb-90e249263e0f", "publication_date": {"month": "1", "year": "2027", "type": "PublicationDate", "day": "4"}, "created": "2026-12-21T12:00:10.495375228Z", "modified": "2026-12-21T13:11:47.313642784Z", "authors": ["Brage Bremset Hansen", "Roy Andersen", "Anders Mossing", "Olav Strand"], "institutions": [{"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Rapporten publiseres i januar 2027
-
-## Attributes to Support the Formulation of Practically Relevant Research Problems in Software Engineering
-Historikk-ID: 19519
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Anrafel Fernandes Pereira, Marcos Kalinowski, Maria Teresa Baldassarre, Daniel Mendez, Jürgen Börstler, Nauman bin Ali, Stefan Biffl, Davide Falessi, Daniel Graziotin, Rogardt Heldal, Rahul Mohanani, Darja Smite
-
-Metadata: {"source": "NVA", "id": "01a29875b5ed-28ec243e-194f-4808-9016-e7f2d45c82d8", "doi": "10.1145/3786149.3788303", "url": "https://api.nva.unit.no/publication/01a29875b5ed-28ec243e-194f-4808-9016-e7f2d45c82d8", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-21T11:56:20.845846610Z", "modified": "2026-12-21T12:02:20.671272734Z", "authors": ["Anrafel Fernandes Pereira", "Marcos Kalinowski", "Maria Teresa Baldassarre", "Daniel Mendez", "Jürgen Börstler", "Nauman bin Ali", "Stefan Biffl", "Davide Falessi", "Daniel Graziotin", "Rogardt Heldal", "Rahul Mohanani", "Darja Smite"], "institutions": [{"nb": "Pontifícia Universidade Católica do Rio de Janeiro", "en": "Pontifical Catholic University of Rio de Janeiro"}, {"nb": "Pontifícia Universidade Católica do Rio de Janeiro", "en": "Pontifical Catholic University of Rio de Janeiro"}, {"nb": "Università degli Studi di Bari Aldo Moro", "en": "University of Bari Aldo Moro"}, {"nb": "Blekinge Tekniska Högskola", "en": "Blekinge Institute of Technology"}, {"nb": "Blekinge Tekniska Högskola", "en": "Blekinge Institute of Technology"}, {"nb": "Blekinge Tekniska Högskola", "en": "Blekinge Institute of Technology"}, {"nb": "Technische Universität Wien", "en": "TU Wien"}, {"nb": "Università degli Studi di Roma Tor Vergata", "en": "University of Rome Tor Vergata"}, {"nb": "Universität Hohenheim", "en": "University of Hohenheim"}, {"nb": "Inst. for data- elektrotekn. og realfag"}, {"nb": "Oulun yliopisto", "en": "University of Oulu"}, {"nb": "Blekinge Tekniska Högskola", "en": "Blekinge Institute of Technology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Proceedings of the 2026 IEEE/ACM International Workshop on Methodological Issues with Empirical Studies in Software Engineering
-Historikk-ID: 19520
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: IEEE/ACM
-
-Metadata: {"source": "NVA", "id": "01a298734f42-43c8693c-d875-405a-9fc8-cfa1dfb153ac", "doi": "10.1145/3786149", "url": "https://api.nva.unit.no/publication/01a298734f42-43c8693c-d875-405a-9fc8-cfa1dfb153ac", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-21T11:53:43.490872302Z", "modified": "2026-12-21T11:56:06.812617753Z", "authors": ["IEEE/ACM"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Cross-training of nurses during a global pandemic: a two-stage stochastic programming approach
-Historikk-ID: 19525
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Hendrik Winzer, Jens Bengtsson
-
-Metadata: {"source": "NVA", "id": "01a2986e2b1a-12224919-f671-4419-b573-c30c1f7f5ce0", "doi": "10.1007/s10729-026-09781-7", "url": "https://api.nva.unit.no/publication/01a2986e2b1a-12224919-f671-4419-b573-c30c1f7f5ce0", "publication_date": {"month": "7", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T11:48:06.554215968Z", "modified": "2026-12-21T11:49:40.678429525Z", "authors": ["Hendrik Winzer", "Jens Bengtsson"], "institutions": [{"nb": "Handelshøgskolen", "en": "School of Economics and Business"}, {"nb": "Handelshøgskolen", "en": "School of Economics and Business"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-During a global pandemic, hospitals face challenges of uncertain patient influx and increased risk of absenteeism among medical personnel, both of which adversely impact patient safety. To address these challenges, we propose a two-stage stochastic program for nurse staffing that incorporates uncertainties in patient demand and absenteeism. Our model supports two critical staffing decisions to optimize nurse allocation. The first is a tactical decision regarding the number of nurses to be cross-trained, and the second is an operational decision concerning the number of temporary nurses that need to be hired. Applied to data from a Norwegian tertiary public hospital during the first wave of the COVID-19 pandemic, our model identifies a bottleneck in intensive care unit nurse availability. Sensitivity analyses reveal that the effect of increasing the penalty for untreated patients is much larger than the effect of changes in cross-training parameters, such as the number of trainees per mentoring nurse or cross-training cost. Moreover, we highlight that cross-training helps to reduce bottlenecks and improves future service levels. Thus, cross-training remains advantageous overall, despite temporarily reducing nurse availability during the cross-training period. Despite the study’s limited scope on a single patient pathway and its focus solely on nurses, it provides valuable insights into nurse staffing strategies for practitioners. To the best of our knowledge, this is the first study to model cross-training as a tactical staffing decision and its implications for workforce availability during the cross-training period, while also accounting for an increased risk of absenteeism.
-
-## Computational simulation and machine-learning prediction of 4D printing: Modeling PLA’s time-dependent deformation using thermal response
-Historikk-ID: 19533
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Robsan Abebe Asefa, Hirpa G. Lemu, E M Gutema
-
-Metadata: {"source": "NVA", "id": "01a2985b9d4a-841151af-b124-42f0-a7ba-1ffee446b0e6", "doi": "10.1088/1742-6596/3355/1/012035", "url": "https://api.nva.unit.no/publication/01a2985b9d4a-841151af-b124-42f0-a7ba-1ffee446b0e6", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T11:27:50.602967600Z", "modified": "2026-12-21T11:31:03.143109792Z", "authors": ["Robsan Abebe Asefa", "Hirpa G. Lemu", "E M Gutema"], "institutions": [{"nb": "Etiopia", "en": "Ethiopia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Etiopia", "en": "Ethiopia"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Extending 3D printing to another dimension of shape transformation involves incorporating smart materials and programmability to enable time-dependent responses to external stimuli. Time-dependent responses are challenging because process and design parameters interact in complex, nonlinear ways. Related reviews have researched the design of active composites using hyperelastic materials. However, the brittle and tough properties of polylactic acid material require new computational and optimization techniques. Integrating machine learning with the computation and dynamic behaviour of 4D printing structures clearly predicts the model transformation. This work used deformation techniques to simulate the time-dependent evolution of kinematic structures under thermal stimuli to be employed in finite element analysis. The simulation considered the glass transition and melting point of polylactic acid to constrain thermal properties and simulation time. The computational modelling spanned 323.15 - 433.15 K over 50 s with a 10 s time interval to generate datasets. The rheological von Mises stress within 0 to 50 s reached a maximum value of 0.463 MPa at a surface displacement of 0.045 m. The variation in stress across uniform surface displacement was due to the negligible change in thermal stimulus from 384 to 394 K, which caused a shape response. All COMSOL Multiphysics dataset distributions were trained with a 70:30 ratio in an Extra Trees model, yielding an RMSE of 6.4e-5 mm and R 2 = 0.99 that ensured a close fit of the prediction. Therefore, during 12 simulations with 60 min of computation and 0.04 min of prediction, 99.93% of optimization fidelity is saved. The forward and inverse kinematics response of nodes and shear strains per 0.05 m confirm the applicability of the 4D printing framework in adaptive soft robot manufacturing.
-
-## Colpodean ciliate phylogeny and reference alignments for phylogenetic placements
-Historikk-ID: 19534
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Ľubomír Rajter, Isabelle Ewers, Nadine Graupner, Peter Vďačný, Micah Dunthorn
-
-Metadata: {"source": "NVA", "id": "01a298590387-545f0950-8010-4576-ab99-4317c24b37cc", "doi": "10.1016/j.ejop.2020.125747", "url": "https://api.nva.unit.no/publication/01a298590387-545f0950-8010-4576-ab99-4317c24b37cc", "publication_date": {"month": "2", "year": "2021", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T11:25:00.167063214Z", "modified": "2026-12-21T11:26:35.009523956Z", "authors": ["Ľubomír Rajter", "Isabelle Ewers", "Nadine Graupner", "Peter Vďačný", "Micah Dunthorn"], "institutions": [{"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}, {"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}, {"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Report of the 2021 meeting of the German Society for Protozoology
-Historikk-ID: 19538
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Micah Dunthorn, Nadine Graupner
-
-Metadata: {"source": "NVA", "id": "01a2985299be-431f216c-d99a-4d94-82d0-af7f511aa01a", "doi": "10.1016/j.ejop.2021.125790", "url": "https://api.nva.unit.no/publication/01a2985299be-431f216c-d99a-4d94-82d0-af7f511aa01a", "publication_date": {"month": "6", "year": "2021", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T11:17:59.870881248Z", "modified": "2026-12-21T11:20:23.902447847Z", "authors": ["Micah Dunthorn", "Nadine Graupner"], "institutions": [{"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}, {"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Revisjon av klassegrenser for alle bentiske kvalitetselementer tilpasset ny typologi
-Historikk-ID: 19542
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Janne Kim Gitmark, Maia Røst Kile, Trine Bekkby, Gunhild Borgersen, Siri Røang Moy
-
-Metadata: {"source": "NVA", "id": "01a29847c9d0-a57fd840-8b80-41c3-93e5-54fddb7f4ee3", "url": "https://api.nva.unit.no/publication/01a29847c9d0-a57fd840-8b80-41c3-93e5-54fddb7f4ee3", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T11:06:11.280077927Z", "modified": "2026-12-21T11:16:22.936834025Z", "authors": ["Janne Kim Gitmark", "Maia Røst Kile", "Trine Bekkby", "Gunhild Borgersen", "Siri Røang Moy"], "institutions": [{"nn": "Marinbiologi", "nb": "Marinbiologi", "en": "Marine biology"}, {"nn": "Marinbiologi", "nb": "Marinbiologi", "en": "Marine biology"}, {"nn": "Marinbiologi", "nb": "Marinbiologi", "en": "Marine biology"}, {"nn": "Marinbiologi", "nb": "Marinbiologi", "en": "Marine biology"}, {"nn": "Marinbiologi", "nb": "Marinbiologi", "en": "Marine biology"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-NIVA har revidert klassegrensene for alle de bentiske kvalitetselementene tilpasset ny typologi. De bentiske kvalitetselementene består av: Makroalger (fjæreindeksen (RSLA/RSL) og nedre voksegrenseindeksen (MSMDI), bløtbunnsfauna og angiospermer (ålegress). Vi har også vurdert om det foreligger tilstrekkelig med data for fjæreindeksen (RSL) i gammel vanntype 4 («ferskvannspåvirket beskyttet fjord») til å inkludere mengdeangivelseparametere (RSLA).
-
-## Nordic variations of Protestant Governance. Parish, Household, and State
-Historikk-ID: 19547
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Jørn Øyrehagen Sunde, Nina J. Koefoed, Urban Classon
-
-Metadata: {"source": "NVA", "id": "01a29834ab64-1923f4a2-5c60-45e5-bded-acf88a883f79", "url": "https://api.nva.unit.no/publication/01a29834ab64-1923f4a2-5c60-45e5-bded-acf88a883f79", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T10:45:18.308058158Z", "modified": "2026-12-21T10:49:20.902027545Z", "authors": ["Jørn Øyrehagen Sunde", "Nina J. Koefoed", "Urban Classon"], "institutions": [{"nb": "Institutt for offentlig rett", "en": "Department of Public and International Law"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Indigenous microbial communities in heavy oil show a threshold response to salinity
-Historikk-ID: 19556
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Lisa Voskuhl, Ali Akbari, Hubert Müller, Mark Pannekens, Darya Brusilova, Stefan Dyksma, Shirin Haque, Nadine Graupner, Micah Dunthorn, Rainer U Meckenstock, Verena S Brauer
-
-Metadata: {"source": "NVA", "id": "01a2981c9f47-f2ba2f7e-e6de-41e4-9fc0-dd3b2bb6d8ec", "doi": "10.1093/femsec/fiab157", "url": "https://api.nva.unit.no/publication/01a2981c9f47-f2ba2f7e-e6de-41e4-9fc0-dd3b2bb6d8ec", "publication_date": {"month": "12", "year": "2021", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T10:19:02.343582543Z", "modified": "2026-12-21T10:22:33.595020436Z", "authors": ["Lisa Voskuhl", "Ali Akbari", "Hubert Müller", "Mark Pannekens", "Darya Brusilova", "Stefan Dyksma", "Shirin Haque", "Nadine Graupner", "Micah Dunthorn", "Rainer U Meckenstock", "Verena S Brauer"], "institutions": [{"nb": "Universität Duisburg-Essen", "en": "Duisburg-Essen University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-ABSTRACT Microbial degradation influences the quality of oil resources. The environmental factors that shape the composition of oil microbial communities are largely unknown because most samples from oil fields are impacted by anthropogenic oil production, perturbing the native ecosystem with exogenous fluids and microorganisms. We investigated the relationship between formation water geochemistry and microbial community composition in undisturbed oil samples. We isolated 43 microliter-sized water droplets naturally enclosed in the heavy oil of the Pitch Lake, Trinidad and Tobago. The water chemistry and microbial community composition within the same water droplet were determined by ion chromatography and 16S rRNA gene amplicon sequencing, respectively. The results revealed a high variability in ion concentrations and community composition between water droplets. Microbial community composition was mostly affected by the chloride concentration, which ranged from freshwater to brackish-sea water. Remarkably, microbial communities did not respond gradually to increasing chloride concentration but showed a sudden change to less diverse and uneven communities when exceeding a chloride concentration of 57.3 mM. The results reveal a threshold-regulated response of microbial communities to salinity, offering new insights into the microbial ecology of oil reservoirs.
-
-## ClouDens: Operational Context-Aware Anomaly Detection for Large-Scale Cloud System Monitoring
-Historikk-ID: 19559
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Thu T. H. Doan, Mohammad Saiful Islam, Andriy Miranskyy, Ngoc Thanh Nguyen, Rogardt Heldal, Patrizio Pelliccione
-
-Metadata: {"source": "NVA", "id": "01a2981aa750-bb9f0bcf-2d5f-41de-b675-a3248dd86ca7", "doi": "10.1109/tnsm.2026.3761553", "url": "https://api.nva.unit.no/publication/01a2981aa750-bb9f0bcf-2d5f-41de-b675-a3248dd86ca7", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "7"}, "created": "2026-12-21T10:16:53.328693098Z", "modified": "2026-12-23T08:20:26.196290616Z", "authors": ["Thu T. H. Doan", "Mohammad Saiful Islam", "Andriy Miranskyy", "Ngoc Thanh Nguyen", "Rogardt Heldal", "Patrizio Pelliccione"], "institutions": [{"nb": "Gran Sasso Science Institute", "en": "Gran Sasso Science Institute"}, {"nb": "Toronto Metropolitan University", "en": "Toronto Metropolitan University"}, {"nb": "Toronto Metropolitan University", "en": "Toronto Metropolitan University"}, {"nb": "Inst. for data- elektrotekn. og realfag"}, {"nb": "Inst. for data- elektrotekn. og realfag"}, {"nb": "Gran Sasso Science Institute", "en": "Gran Sasso Science Institute"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Assessing confidence in the evidence using the GRADE‐CERQual approach
-Historikk-ID: 19560
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Meghan A. Bohren, Claire Glenton, Jane Noyes, Megan Wainwright, Simon Arnold Lewin
-
-Metadata: {"source": "NVA", "id": "01a29819e581-60e429c1-d542-42b5-a336-d019208e21b7", "doi": "10.1002/9781119843252.ch13", "url": "https://api.nva.unit.no/publication/01a29819e581-60e429c1-d542-42b5-a336-d019208e21b7", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "27"}, "created": "2026-12-21T10:16:03.713538096Z", "modified": "2026-12-21T10:17:38.072435155Z", "authors": ["Meghan A. Bohren", "Claire Glenton", "Jane Noyes", "Megan Wainwright", "Simon Arnold Lewin"], "institutions": [{"nb": "Institutt for helse og funksjon"}, {"nb": "Forskning på epidemitiltak", "en": "Centre for Epidemic Interventions Research"}, {"nb": "Institutt for helsevitenskap Ålesund", "en": "Department of Health Sciences Ålesund"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Parametric design and optimization of a shredder rotor carriage using ANSYS Workbench
-Historikk-ID: 19564
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: E K Tesema, Hirpa G. Lemu, F T Daba
-
-Metadata: {"source": "NVA", "id": "01a298163c55-2145ee96-d6e6-4511-a406-4861a79b0ab3", "doi": "10.1088/1742-6596/3355/1/012030", "url": "https://api.nva.unit.no/publication/01a298163c55-2145ee96-d6e6-4511-a406-4861a79b0ab3", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T10:12:03.797595453Z", "modified": "2026-12-21T10:16:07.761909001Z", "authors": ["E K Tesema", "Hirpa G. Lemu", "F T Daba"], "institutions": [{"nb": "Technion - Israel Institute of Technology", "en": "Technion - Israel Institute of Technology"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Etiopia", "en": "Ethiopia"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This study investigates the response-surface-based parametric optimization of a plastic-shredder rotor blade carriage using SolidWorks and ANSYS Workbench. Five geometric dimensions were considered using a 27-point central composite design and response-surface optimization. The geometric design space was defined using parameter-specific bounds. Static finite element analysis provided maximum deformation, maximum von Mises stress, and minimum factor of safety. Response surfaces were constructed using the Genetic Aggregation method, and a multi-objective genetic algorithm was employed to identify candidate designs. Of the three reported candidates, Candidate 3 was selected for dimensional reconstruction. Relative to the original finite element results, its unrounded surrogate predictions indicate an 11.12% reduction in deformation, a 7.83% reduction in equivalent stress, and a 10.06% increase in minimum factor of safety. The reported improvements are surrogate-based predictions rather than direct finite element results for the reconstructed final geometry.
-
-## Cochrane‐Campbell Handbook for Qualitative Evidence Synthesis
-Historikk-ID: 19566
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Jane Noyes, Angela Harden, Heather Melanie R Ames, Andrew Booth, Kate Flemming, Emma France, Ruth Garside, Catherine Houghton, Tomas Pantoja, Katy Sutcliffe, James Thomas
-
-Metadata: {"source": "NVA", "id": "01a298150de6-83f820c1-59e6-4ade-8a48-7018eaef0137", "doi": "10.1002/9781119843252", "url": "https://api.nva.unit.no/publication/01a298150de6-83f820c1-59e6-4ade-8a48-7018eaef0137", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "27"}, "created": "2026-12-21T10:10:46.374175910Z", "modified": "2026-12-21T12:30:06.744289780Z", "authors": ["Jane Noyes", "Angela Harden", "Heather Melanie R Ames", "Andrew Booth", "Kate Flemming", "Emma France", "Ruth Garside", "Catherine Houghton", "Tomas Pantoja", "Katy Sutcliffe", "James Thomas"], "institutions": [{"nb": "Avdeling for vurdering av tiltak", "en": "Reviews and Health Technology Assessments"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)
-Historikk-ID: 19571
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: IEEE
-
-Metadata: {"source": "NVA", "id": "01a2980cf2d4-be0961d2-6a75-4afe-a0c4-3e3a71854224", "doi": "10.1109/icsa-c68850.2026", "url": "https://api.nva.unit.no/publication/01a2980cf2d4-be0961d2-6a75-4afe-a0c4-3e3a71854224", "publication_date": {"month": "1", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T10:01:55.156040675Z", "modified": "2026-12-22T11:50:23.643530895Z", "authors": ["IEEE"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Speculating the welfare state: Cathrine Knudsen and Nordic Science Fiction
-Historikk-ID: 19572
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Ingvil  Hellstrand
-
-Metadata: {"source": "NVA", "id": "01a2980bcfdb-9a545b02-5e96-4a43-880c-3fc5bfa136bc", "url": "https://api.nva.unit.no/publication/01a2980bcfdb-9a545b02-5e96-4a43-880c-3fc5bfa136bc", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T10:00:40.667095212Z", "modified": "2026-12-21T10:11:13.119928827Z", "authors": ["Ingvil  Hellstrand"], "institutions": [{"nb": "Institutt for medie- og samfunnsfag", "en": "Department of Media and Social Sciences"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Reproduksjon - den uunngåelige forskjellen?
-Historikk-ID: 19575
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Guro Korsnes Kristensen, Merete Lie, Ingvill Stuvøy
-
-Metadata: {"source": "NVA", "id": "01a2980aba5c-3f68ae6c-df63-474e-af41-9796a88e83c3", "url": "https://api.nva.unit.no/publication/01a2980aba5c-3f68ae6c-df63-474e-af41-9796a88e83c3", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T09:59:29.628668614Z", "modified": "2026-12-21T10:05:56.390357166Z", "authors": ["Guro Korsnes Kristensen", "Merete Lie", "Ingvill Stuvøy"], "institutions": [{"nb": "Institutt for tverrfaglige kulturstudier", "en": "Department of Interdisciplinary Studies of Culture"}, {"nb": "Institutt for tverrfaglige kulturstudier", "en": "Department of Interdisciplinary Studies of Culture"}, {"nb": "Institutt for sosiologi og statsvitenskap", "en": "Department of Sociology and Political Science"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Split Architecture for Limited Bandwidth and Storage Capacity
-Historikk-ID: 19576
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Espen Oen Lie, Rogardt Heldal, Keila Lima, Patrizio Pelliccione
-
-Metadata: {"source": "NVA", "id": "01a2980a1379-a9452c3e-9666-4cd5-bbf5-be6e8f7f9c88", "doi": "10.1109/icsa-c68850.2026.00015", "url": "https://api.nva.unit.no/publication/01a2980a1379-a9452c3e-9666-4cd5-bbf5-be6e8f7f9c88", "publication_date": {"month": "8", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T09:58:46.904984081Z", "modified": "2026-12-21T10:08:29.102317638Z", "authors": ["Espen Oen Lie", "Rogardt Heldal", "Keila Lima", "Patrizio Pelliccione"], "institutions": [{"nb": "Inst. for data- elektrotekn. og realfag"}, {"nb": "Inst. for data- elektrotekn. og realfag"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Mapping the Megatext in Global Science Fiction
-Historikk-ID: 19577
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Dale Knickerbocker, Bodhisattva Chattopadhyay
-
-Metadata: {"source": "NVA", "id": "01a298050648-d112d48e-b99d-42d8-9299-5cb4b538d60d", "url": "https://api.nva.unit.no/publication/01a298050648-d112d48e-b99d-42d8-9299-5cb4b538d60d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T09:53:15.848855435Z", "modified": "2026-12-21T09:59:02.558492215Z", "authors": ["Dale Knickerbocker", "Bodhisattva Chattopadhyay"], "institutions": [{"nb": "East Carolina University"}, {"nb": "Institutt for kultur, religion, Asia- og Midtøstenstudier", "en": "Department of Culture, Religion, Asian and Middle Eastern Studies"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Science-fictional (SF) narratives help humanity to make sense of its reality and place in the universe. The twin phenomena of globalization and the emergence of new science fiction and futurism from outside the Anglophone world, and in minority languages or Indigenous societies, present a challenging yet exciting new frontier for criticism in the field. Critics can explore the relationship between such SF narratives and the different cultural realities they mediate, as well as their relationship to that storehouse of tropes, plots, themes, and images known as the SF megatext. The introduction and nine essays contained in Mapping the Megatext in Global Science Fiction take up that challenge, addressing texts by important authors from Bangladesh, the Afro-Caribbean, Syria, Hungary, Israel, Wales, Norway, Sweden, and the native Noongar peoples of Australia.
-
-## Empowering Healthcare Professionals with Resilience Theory
-Historikk-ID: 19582
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Hilda Bø Lyng, Cecilie Haraldseid-Driftland, Veslemøy Guise, Eline Ree, Birte Fagerdal, Siri Wiig
-
-Metadata: {"source": "NVA", "id": "01a2980032c7-677fdd2c-edb3-4c71-9b3d-b5f4c8583fa9", "doi": "10.1201/9781003489689-10", "url": "https://api.nva.unit.no/publication/01a2980032c7-677fdd2c-edb3-4c71-9b3d-b5f4c8583fa9", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-21T09:47:59.559825892Z", "modified": "2026-12-21T09:51:16.350669419Z", "authors": ["Hilda Bø Lyng", "Cecilie Haraldseid-Driftland", "Veslemøy Guise", "Eline Ree", "Birte Fagerdal", "Siri Wiig"], "institutions": [{"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Despite the increasing importance of resilience theory among health-care researchers, the practical application of resilience theory in clinical settings remains limited. To bridge this gap, it’s crucial to translate and operationalize resilience concepts and frameworks to health-care practice. Translation and operationalization are two sides of the same coin when it comes to enhancing the practical impact of resilience in healthcare. Translation makes theoretical concepts accessible and relevant, while operationalization adapts theoretical concepts to the clinical context, making them actionable and effective. This chapter provides examples of the interplay among operationalization, translation, and practical application to ensure that theoretical insights are effectively translated into meaningful, context-specific actions
-
-## Multimodal Video Summarization with Mamba and Bayesian Approach
-Historikk-ID: 19584
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Adane Nega Tarekegn, Fazle Rabbi, Andreas Lothe Opdahl, Bjørnar Tessem
-
-Metadata: {"source": "NVA", "id": "01a297fd1a6b-4e37d351-cd17-4990-aff1-794e668f832a", "doi": "10.1007/978-981-95-6950-2_39", "url": "https://api.nva.unit.no/publication/01a297fd1a6b-4e37d351-cd17-4990-aff1-794e668f832a", "publication_date": {"month": "2", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-21T09:44:36.715121249Z", "modified": "2026-12-21T09:49:32.433357560Z", "authors": ["Adane Nega Tarekegn", "Fazle Rabbi", "Andreas Lothe Opdahl", "Bjørnar Tessem"], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The immense volume of user-generated video content demands scalable summarization methods that do not require costly human annotations. Unsupervised approaches provide this flexibility but still face key limitations: reliance on unimodal inputs, weak temporal modeling, and deterministic outputs that fail to capture uncertainty. To overcome these limitations, we propose MBSum, a novel unsupervised multimodal video summarization framework that leverages both visual and textual modalities without requiring labeled data. MBSum combines a Mamba-based state space backbone for efficient long-range temporal modeling with Bayesian variational decoder for a robust, uncertainty-aware summary generation. In addition, we propose a text-guided contrastive loss to align visual and textual features, enhancing cross-modal coherence. MBSum supports both unimodal and multimodal inputs, which makes it adaptable to diverse real-world scenarios. Extensive experiments on five benchmarks (TVSum, SumMe, Soccer, MLB, and LoL) demonstrate the effectiveness of MBSum, achieving state-of-the-art performances on all datasets.
-
-## Fortellinger om feminisme
-Historikk-ID: 19587
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: NonFictionChapter
-Forfattere: Ingvil  Hellstrand
-
-Metadata: {"source": "NVA", "id": "01a297f4b4af-a09a6061-0bb3-4f38-b13c-e27e4c3d433d", "url": "https://api.nva.unit.no/publication/01a297f4b4af-a09a6061-0bb3-4f38-b13c-e27e4c3d433d", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T09:35:26.383800992Z", "modified": "2026-12-21T09:51:41.134541601Z", "authors": ["Ingvil  Hellstrand"], "institutions": [{"nb": "Institutt for medie- og samfunnsfag", "en": "Department of Media and Social Sciences"}], "type": "NonFictionChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Ny rapport: Slik kan vi ta bedre vare på Svalbards kulturminner
-Historikk-ID: 19589
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Kathrine Nitter, Anatoly Sinitsyn, Sebastian Westermann
-
-Metadata: {"source": "NVA", "id": "01a297f0ed0d-c0dc15b9-036f-4120-b8a0-f40f582f7407", "doi": "https://www.forskning.no/arktis-klimaendringer-kulturhistorie/ny-rapport-slik-kan-vi-ta-bedre-vare-pa-svalbards-kulturminner/2757415", "url": "https://api.nva.unit.no/publication/01a297f0ed0d-c0dc15b9-036f-4120-b8a0-f40f582f7407", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T09:31:18.669965579Z", "modified": "2026-12-21T09:40:16.858483971Z", "authors": ["Kathrine Nitter", "Anatoly Sinitsyn", "Sebastian Westermann"], "institutions": [{"nb": "Kunnskapsformidling og sertifisering"}, {"nb": "Infrastruktur", "en": "Infrastructure"}, {"nb": "Seksjon for naturgeografi og hydrologi", "en": "Section of Physical geography and Hydrology"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "links": ["https://www.forskning.no/arktis-klimaendringer-kulturhistorie/ny-rapport-slik-kan-vi-ta-bedre-vare-pa-svalbards-kulturminner/2757415"], "retrieved_via": "published_since"}
-
-Når permafrosten tiner, råtner treverk og gamle bygninger begynner å synke. Nå anbefaler forskere nye løsninger for bevaring.
-
-## First-Year Baccalaureate Nursing Students Experiences of Using the Flipped Classroom Approach When Learning the Nursing Process. A Qualitative Study
-Historikk-ID: 19591
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Christin Thompson, Marte Bodil Rød, Janira Colomina Lopez, Elisabeth Grov Beisland
-
-Metadata: {"source": "NVA", "id": "01a297ed0092-b9e2cd50-23b6-4e6d-939c-4e379fb6d176", "doi": "10.1177/23779608261511283", "url": "https://api.nva.unit.no/publication/01a297ed0092-b9e2cd50-23b6-4e6d-939c-4e379fb6d176", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T09:27:01.522223452Z", "modified": "2026-12-23T07:22:03.066717851Z", "authors": ["Christin Thompson", "Marte Bodil Rød", "Janira Colomina Lopez", "Elisabeth Grov Beisland"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Introduction Despite the growing use of the flipped classroom, there is limited evidence on first-year nursing students’ experiences of using this pedagogical approach to learn the nursing process. Adapting to new pedagogical methods can be challenging for both staff and students, and it is crucial to take students’ perspectives into account. Objective To explore and describe first-year baccalaureate nursing students’ experiences of using the flipped classroom as a pedagogical method to learn the nursing process as a problem-solving approach. Methods A qualitative method with a descriptive design was used. Individual semi-structured interviews were conducted (n=9). Data were analysed using Malterud’s systematic text condensation. Results Most students were unfamiliar with the flipped classroom as a teaching method. They reported that their individual preparation and prior understanding of the nursing process as a problem-solving method influenced their experience of the flipped classroom and their perceived learning outcome. Being active and sharing knowledge and experiences with fellow students increased the perceived relevance of the nursing process and enhanced students’ interest, engagement, and motivation to learn and apply it in clinical practice. Conclusion First-year baccalaureate nursing students experienced the flipped classroom methodology as a suitable approach for learning the nursing process as a problem-solving method. The findings help address a gap in the literature and offer guidance for educators seeking to implement innovative teaching strategies early in nursing education. Recommendations for future implementation are that the seminar should be divided into two smaller sessions to avoid having too many participants, and that a verbal reminder of the importance of preparation should be given in advance.
-
-## 8288250 The impact of occupational exposures on ischemic heart disease and stroke
-Historikk-ID: 19592
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Claudia Lissåker, Maria Albin, Bendik Brinchmann, Merete Bugge, Tosca OE de Crom, Per Gustavsson, Rune Hoff, Katarina Kjellberg, Henrik Kolstad, Damien McElvenny, Ingrid Sivesind Mehlum, Anjoeka Pronk, Vivi Schlünssen, Svetlana Solovieva, Zara Stokholm, Pernilla Wiebert, Jenny Selander
-
-Metadata: {"source": "NVA", "id": "01a297e812bb-24a77299-5da1-438d-a72f-c08bc800518e", "doi": "10.1136/oemed-2025-epicohabstracts.137", "url": "https://api.nva.unit.no/publication/01a297e812bb-24a77299-5da1-438d-a72f-c08bc800518e", "publication_date": {"year": "2025", "type": "PublicationDate"}, "created": "2026-12-21T09:21:38.491165817Z", "modified": "2026-12-21T09:32:37.970302837Z", "authors": ["Claudia Lissåker", "Maria Albin", "Bendik Brinchmann", "Merete Bugge", "Tosca OE de Crom", "Per Gustavsson", "Rune Hoff", "Katarina Kjellberg", "Henrik Kolstad", "Damien McElvenny", "Ingrid Sivesind Mehlum", "Anjoeka Pronk", "Vivi Schlünssen", "Svetlana Solovieva", "Zara Stokholm", "Pernilla Wiebert", "Jenny Selander"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This multinational study investigates the associations between eight occupational exposures and the risk of ischemic heart disease, myocardial infarction, and stroke across five European cohorts, including Nor-Work. Preliminary Swedish results indicate that noise and physical workload are associated with increased risk of all three outcomes, while diesel engine exhaust is associated with myocardial infarction only, after adjustment for co-exposures. Analyses of cumulative exposure and a meta-analysis across cohorts are ongoing.
-
-## HUNT fra et gastromedisinsk perspektiv | Indremedisineren
-Historikk-ID: 19595
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Eivind Ness-Jensen
-
-Metadata: {"source": "NVA", "id": "01a297e4ad5b-3b5d04fe-24f4-4a1c-9584-117919ff77d6", "url": "https://api.nva.unit.no/publication/01a297e4ad5b-3b5d04fe-24f4-4a1c-9584-117919ff77d6", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-21T09:17:55.931507416Z", "modified": "2026-12-21T09:22:52.791264608Z", "authors": ["Eivind Ness-Jensen"], "institutions": [{"nb": "Klinikk for medisin og rehabilitering, Levanger", "en": "Clinic of medicine and rehabilitation, Levanger"}, {"nb": "HUNT forskningssenter", "en": "HUNT Research Centre"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "links": ["https://indremedisineren.no/2026/12/hunt-fra-et-gastromedisinsk-perspektiv/"], "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## A Cyanopolyyne-rich but Complex-organic-molecule-poor Massive Protostar: The First Hot Carbon-chain Chemistry Source G28.28-0.36
-Historikk-ID: 19596
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Kotomi Taniguchi, Masao Saito, Prasanta Gorai, Olli Sipilä, Kazuhito Dobashi, Paola Caselli, Tirupati Kumara Sridharan, Tomomi Shimoikura, Jonathan C. Tan
-
-Metadata: {"source": "NVA", "id": "01a297e28705-acf7ba89-dc84-4592-a630-8d9dff919469", "doi": "10.3847/1538-4357/aeacdb", "url": "https://api.nva.unit.no/publication/01a297e28705-acf7ba89-dc84-4592-a630-8d9dff919469", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "2"}, "created": "2026-12-21T09:15:35.045631297Z", "modified": "2026-12-22T09:54:01.054944113Z", "authors": ["Kotomi Taniguchi", "Masao Saito", "Prasanta Gorai", "Olli Sipilä", "Kazuhito Dobashi", "Paola Caselli", "Tirupati Kumara Sridharan", "Tomomi Shimoikura", "Jonathan C. Tan"], "institutions": [{"nb": "Sogo Kenkyu Daigakuin Daigaku", "en": "The Graduate University for Advanced Studies"}, {"nb": "National Astronomical Observatory of Japan"}, {"nb": "Sogo Kenkyu Daigakuin Daigaku", "en": "The Graduate University for Advanced Studies"}, {"nb": "National Astronomical Observatory of Japan"}, {"nb": "Universität Heidelberg", "en": "University of Heidelberg"}, {"nb": "Rosseland senter for solfysikk", "en": "Rosseland Centre for Solar Physics"}, {"nb": "Max-Planck-Institut für extraterrestrische Physik", "en": "Max Planck Institute for Extraterrestrial Physics"}, {"nb": "Tokyo Gakugei University", "en": "Tokyo Gakugei University"}, {"nb": "Max-Planck-Institut für extraterrestrische Physik", "en": "Max Planck Institute for Extraterrestrial Physics"}, {"nb": "National Radio Astronomy Observatory"}, {"nb": "Otsuma Joshi Daigaku", "en": "Otsuma Women's University"}, {"nb": "University of Virginia"}, {"nb": "Chalmers tekniska högskola", "en": "Chalmers University of Technology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-We present molecular emission line data from the massive young stellar object (MYSO) G28.28-0.36 (G28.28) obtained with the Atacama Large Millimeter/submillimeter Array Band 3. Cyanopolyynes (HC3N and HC5N) and three complex organic molecules (COMs; CH3OH, CH3CN, and CH3CHO) are detected from the MYSO G28.28. In addition, strong emission regions of cyanopolyynes are identified between G28.28 and a nearby ultracompact H ii region. The HC5N emission is coincident with the dust continuum peak, where an excitation temperature of 100 K is derived from CH3CN. These results suggest that the hot carbon-chain chemistry (HCCC) mechanism produces cyanopolyynes in the hot region around G28.28. We find that G28.28 exhibits a unique chemical feature: cyanopolyynes are abundant, but COMs are deficient, unlike the other MYSOs studied previously. These results imply that G28.28 is a counterpart of the warm carbon-chain chemistry (WCCC) low-mass source L1527. G28.28 is the first HCCC source identified so far.
-
-## Nitrogen-doped carbon supported cobalt single-atom catalysts for enhanced Cl2 adsorption and conversion in sodium-chlorine batteries
-Historikk-ID: 19597
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Siwen Jin, Juan Wang, Xinru Wei, Yujie Gao, Debin Kong, Han Hu, Xiang Feng, de Chen
-
-Metadata: {"source": "NVA", "id": "01a297e04daa-61a86507-c321-4bbc-9994-e05419dde9b8", "doi": "10.1016/j.scenem.2026.100037", "url": "https://api.nva.unit.no/publication/01a297e04daa-61a86507-c321-4bbc-9994-e05419dde9b8", "publication_date": {"month": "3", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T09:13:09.290179266Z", "modified": "2026-12-21T09:13:13.722611442Z", "authors": ["Siwen Jin", "Juan Wang", "Xinru Wei", "Yujie Gao", "Debin Kong", "Han Hu", "Xiang Feng", "de Chen"], "institutions": [{"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "China University of Petroleum (East China)", "en": "China University of Petroleum (East China)"}, {"nb": "Institutt for kjemisk prosessteknologi", "en": "Department of Chemical Engineering"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Efficacy of Mechanical Insufflation-Exsufflation Devices as Analyzed in Lung Models: Systematic Review and Network Meta-Analysis of Peak Expiratory Flow Data
-Historikk-ID: 19601
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicLiteratureReview
-Forfattere: Raúl Escudero-Romero, Merete Salveson Engeset, Tiina Maarit Andersen, Aitor Martín-Pintado Zugasti, Juan Nicolás Cuenca-Zaldívar, Myriam Cabrera-Guerra, Jadranka Spahija
-
-Metadata: {"source": "NVA", "id": "01a297d7bb6d-ebf59279-88d1-4d87-afd1-ffc24a5ae1d7", "doi": "10.1177/19433654261454978", "url": "https://api.nva.unit.no/publication/01a297d7bb6d-ebf59279-88d1-4d87-afd1-ffc24a5ae1d7", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T09:03:47.565133672Z", "modified": "2026-12-21T11:05:57.679506698Z", "authors": ["Raúl Escudero-Romero", "Merete Salveson Engeset", "Tiina Maarit Andersen", "Aitor Martín-Pintado Zugasti", "Juan Nicolás Cuenca-Zaldívar", "Myriam Cabrera-Guerra", "Jadranka Spahija"], "institutions": [{"nb": "Universidad San Pablo-CEU", "en": "University San Pablo-CEU, Madrid"}, {"nb": "Institutt for helse og funksjon"}, {"nb": "Institutt for helse og funksjon"}, {"nb": "Universidad San Pablo-CEU", "en": "University San Pablo-CEU, Madrid"}, {"nb": "Universidad de Alcalá", "en": "University of Alcalá"}, {"nb": "Universidad San Pablo-CEU", "en": "University San Pablo-CEU, Madrid"}, {"nb": "McGill University"}], "type": "AcademicLiteratureReview", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Background: Mechanical insufflation-exsufflation (MI-E) devices support airway clearance by generating positive and negative pressure cycles that simulate a cough. Bench studies using lung models provide a controlled environment to investigate device performance and optimize settings; however, the lack of methodological standardization limits reproducibility and clinical translation. 
-
-Methods: A systematic review and network meta-analysis were conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines and registered in PROSPERO (International Prospective Register of Systematic Reviews) (CRD42023486537). Experimental studies using adult mechanical lung models were identified from MEDLINE, Embase, and Web of Science (search updated November 2024). Two reviewers independently extracted data and assessed methodological quality using a customized risk-of-bias tool specifically developed for bench studies of respiratory devices. The primary outcome was peak expiratory flow (PEF); secondary outcomes included insufflation and exsufflation parameters. Random-effects meta-analyses were performed. 
-
-Results: Eleven studies (2002–2024) met the inclusion criteria, encompassing 6 MI-E devices and a range of simulated lung mechanics. The most frequently used settings were +40/−40 cm H 2 O with 3-s insufflation, 1-s exsufflation, and 1-s pause. Higher pressure pairs (+50/−50 cm H 2 O) produced significantly greater PEF compared with lower pressures, particularly in obstructive models (mean difference = 134 L/min, 95% CI 2–267). Methodological quality varied widely, with limited information on calibration, sensor characteristics, and study reproducibility. 
-
-Conclusions: Higher pressure differentials generally enhance PEF, but optimal MI-E settings are not universal. MI-E performance depends on pressure settings and simulated respiratory mechanics. Clinically, these findings support individualized adjustment of MI-E parameters based on patient-specific characteristics. The lack of methodological standardization and calibration reporting limits comparability. A structured protocol for MI-E bench studies is proposed to enhance reproducibility, transparency, and translational relevance.
-
-## Tanemstunnelen Fv. 704. Avbøtende tiltak for å hindre tap av amfibier
-Historikk-ID: 19602
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Børre Kind Dervo
-
-Metadata: {"source": "NVA", "id": "01a297d786f8-39810f08-d207-4241-b5bd-1328fe64a2c8", "url": "https://api.nva.unit.no/publication/01a297d786f8-39810f08-d207-4241-b5bd-1328fe64a2c8", "publication_date": {"month": "1", "year": "2027", "type": "PublicationDate", "day": "4"}, "created": "2026-12-21T09:03:34.136450076Z", "modified": "2026-12-21T09:08:21.404990436Z", "authors": ["Børre Kind Dervo"], "institutions": [{"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Rapporten publiseres i januar 2027
-
-## When real faults are too rare to wait for: A fault injection methodology for labelled diagnostic data
-Historikk-ID: 19613
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Idriss El-Thalji, M K Botsoe
-
-Metadata: {"source": "NVA", "id": "01a297cb6c4e-ef1a6cdd-34e7-4972-8afc-90c0232e40d4", "doi": "10.1088/1742-6596/3355/1/012024", "url": "https://api.nva.unit.no/publication/01a297cb6c4e-ef1a6cdd-34e7-4972-8afc-90c0232e40d4", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:50:20.878596645Z", "modified": "2026-12-23T12:18:58.665005527Z", "authors": ["Idriss El-Thalji", "M K Botsoe"], "institutions": [{"nb": "Saudi-Arabia", "en": "Saudi Arabia"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Saudi-Arabia", "en": "Saudi Arabia"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Data-driven fault diagnosis is limited by the scarcity of labelled faulty data. Faults are rare, slow to develop or unsafe to reproduce, while healthy records are abundant. Algorithms trained only on healthy data support anomaly detection, which flags deviations but cannot identify the type, location or severity of a fault. Little work offers a general, automated procedure that turns a historical healthy record and prior engineering knowledge into a labelled, validated dataset for full diagnostic training. This paper proposes such a framework and demonstrates part of it in a pilot study. The framework injects time-evolving, operating-condition-dependent faults into real healthy signals at the raw-waveform level, specifies design rules for failure modes, degradation anchors, onset, co-occurring faults and speed coverage, and releases a dataset only after a reliability gate, together with a validity statement of its scope and assumptions. The pilot implements an outer-race bearing defect on the Intelligent Maintenance Systems (IMS) run-to-failure dataset and runs a five-level ablation on prior knowledge, scored at the root-mean-square (RMS) level against the real degradation of IMS Test 2, bearing 1. The error falls from 15.8% of the real range for an unguided random walk to 4.8–5.5% when the shape of a real-world degradation curve is supplied. No level reproduces the long hidden-degradation plateau of the real bearing, and the assumed failure level changes the error about four-fold, which makes the definition of anchors and scale inputs the main open problem.
-
-## Striatal memory networks: integrating functional connectivity, neurochemistry, and neuromodulation
-Historikk-ID: 19625
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Morteza Esmaeili, Casper Cappelen, Parisa Gazerani
-
-Metadata: {"source": "NVA", "id": "01a297ba4997-0764dc04-49db-45c9-ba02-e4375106d4d6", "doi": "10.1016/j.neuroscience.2026.12.033", "url": "https://api.nva.unit.no/publication/01a297ba4997-0764dc04-49db-45c9-ba02-e4375106d4d6", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:31:37.879485990Z", "modified": "2026-12-22T11:50:42.272292507Z", "authors": ["Morteza Esmaeili", "Casper Cappelen", "Parisa Gazerani"], "institutions": [{"nb": "Institutt for data- og elektroteknologi", "en": "Department of Electrical Engineering and Computer Science"}, {"nb": "Institutt for data- og elektroteknologi", "en": "Department of Electrical Engineering and Computer Science"}, {"nb": "Institutt for maskin, elektronikk og kjemi", "en": "Department of Mechanical, Electrical and Chemical engineering"}, {"nb": "Institutt for naturvitenskapelige helsefag", "en": "Department of Life Sciences and Health"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The striatum has long been implicated in procedural and reward-based learning. Converging evidence from functional neuroimaging, neurochemistry, and neuromodulatory research increasingly positions the striatum within distributed memory networks involving hippocampal and prefrontal systems. Here, we review how the striatum contributes to memory as a network node rather than an isolated processing hub. We integrate evidence from resting-state and task-based fMRI, magnetic resonance spectroscopy, quantitative susceptibility mapping, and positron emission tomography to examine the hypothesis that memory-related striatal function reflects interactions among large-scale network organization, local neurochemical state, and dopaminergic neuromodulation. Across these modalities, striatal contributions to episodic encoding, working-memory updating, and memory-guided prediction reflect coordinated activity across cortical and subcortical systems rather than isolated regional activation. This theme emerges from separate bodies of work rather than from studies that applied all four methods together, and few studies have combined them within the same participants. We discuss how different spatial, temporal, and physiological scales captured by these methods are both complementary and non-interchangeable, and we identify key methodological challenges and open questions that constrain current interpretations.
-
-## Becoming a good coach: Sports coaching and phronesis
-Historikk-ID: 19627
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Øyvind Førland Standal, Liv B Hemmestad
-
-Metadata: {"source": "NVA", "id": "01a297b5870c-03d920c6-b103-4c43-8445-bc418b9dcbf7", "doi": "https://doi.dx.org/10.4324/9781003545484-7", "url": "https://api.nva.unit.no/publication/01a297b5870c-03d920c6-b103-4c43-8445-bc418b9dcbf7", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T08:26:25.932663924Z", "modified": "2026-12-21T08:47:52.751816469Z", "authors": ["Øyvind Førland Standal", "Liv B Hemmestad"], "institutions": [{"nb": "Institutt for lærerutdanning og friluftslivsstudier", "en": "Department of Teacher Education and Outdoor Studies"}, {"nb": "Institutt for friluftsliv, idrett og kroppsøving", "en": "Department of Sports, Physical Education and Outdoor Studies"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Effect of post-cooling time on the residual bond strength of GFRP bars in reinforced concrete after elevated-temperature exposure
-Historikk-ID: 19632
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: H E K Bertheussen, Samdar Kakay, Sudath C. Siriwardane 
-
-Metadata: {"source": "NVA", "id": "01a297ae54b7-71189e02-7883-459e-950a-73fa117d2c26", "doi": "10.1088/1742-6596/3355/1/012017", "url": "https://api.nva.unit.no/publication/01a297ae54b7-71189e02-7883-459e-950a-73fa117d2c26", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:18:34.295157574Z", "modified": "2026-12-21T08:27:56.403581683Z", "authors": ["H E K Bertheussen", "Samdar Kakay", "Sudath C. Siriwardane "], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This paper investigated whether residual bond strength between GFRP reinforcement and concrete stabilizes immediately after cooling from elevated temperatures or continues to evolve over time. Pull-out tests were conducted on sand-coated vinyl ester bars embedded in concrete cubes exposed to 100, 200 and 300°C. Specimens were tested 24 hours, 7 days and 14 days after cooling to assess elapsed time effects. Results showed elapsed time effects depended on temperature. At 100°C, no immediate reduction was observed: 9.91 MPa (control) and 9.90 MPa after 24 hours, increasing to 11.04 MPa after 7 days. At 200°C, strength dropped from 9.91 to 7.81 MPa, then recovered to 8.87 MPa (7 days) and 9.64 MPa (14 days), approximately 87% recovery of initial loss. At 300°C, values remained stable between 7.77-7.98 MPa over 14 days. These findings indicate residual bond strength depends on both maximum temperature and time after cooling. They do not contradict existing literature on detrimental effects of elevated temperature on GFRP-concrete bond performance but suggest reported residual strength may represent a transient post-cooling stage rather than a fully stabilized condition. Accordingly, timing of post-fire bond assessment is critical.
-
-## Nature‐Based Integration in Norway: Between Well‐being and Moral Regulation
-Historikk-ID: 19637
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Gunhild Setten, Gordon Waitt, Sarah Anderson
-
-Metadata: {"source": "NVA", "id": "01a297a8bbf3-5fa3dbcb-0bd2-49ac-a74e-71a7375312f4", "doi": "10.1111/area.70170", "url": "https://api.nva.unit.no/publication/01a297a8bbf3-5fa3dbcb-0bd2-49ac-a74e-71a7375312f4", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:12:27.507812881Z", "modified": "2026-12-21T08:13:39.825624375Z", "authors": ["Gunhild Setten", "Gordon Waitt", "Sarah Anderson"], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-ABSTRACT Recent research increasingly examines nature‐based initiatives as mechanisms of refugee integration and well‐being in Europe. Drawing on Fleuret and Atkinson's (2007) Spaces of Well‐being framework, this article moves beyond individualised understandings of well‐being to examine how well‐being is produced through culturally situated spatial practices. Based on qualitative research with newly arrived refugees and integration organisers in Norway, we investigate state‐supported outdoor recreation initiatives centred on friluftsliv (literally meaning ‘free air life’) as spaces through which well‐being and belonging are co‐produced. Although such initiatives generate opportunities for connection, capability and restoration, they also communicate moral expectations about how the outdoors should be experienced, inhabited and valued. Nature‐based integration therefore appears to operate simultaneously as a practice of care and a form of moral regulation, revealing how particular relationships with nature become tied to belonging and the good life.
-
-## Multiaxial rolling contact fatigue assessment of R260 rail steel: Effects of cyclic plasticity and longitudinal traction
-Historikk-ID: 19639
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: G G Sirata, Hirpa G. Lemu, M A Tolcha
-
-Metadata: {"source": "NVA", "id": "01a297a7042e-8b315a38-47c3-4cec-8fd8-f0ceb6df841c", "doi": "10.1088/1742-6596/3355/1/012015", "url": "https://api.nva.unit.no/publication/01a297a7042e-8b315a38-47c3-4cec-8fd8-f0ceb6df841c", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T08:10:34.926500049Z", "modified": "2026-12-21T08:17:26.424057401Z", "authors": ["G G Sirata", "Hirpa G. Lemu", "M A Tolcha"], "institutions": [{"nb": "Jimma University"}, {"nb": "Politechnika Śląska", "en": "Silesian University of Technology"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Jimma University"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Repeated wheel passages subject rails to non-proportional multiaxial stress–strain cycles that progressively modify the material state through plastic deformation, residual-stress development, and cyclic hardening. These changes influence both the severity and spatial localisation of rolling contact fatigue (RCF). This study investigates the effects of cyclic plasticity and longitudinal traction on multiaxial rolling contact fatigue in R260 rail steel. Ten wheel passages were simulated using a local three-dimensional railhead model subjected to a moving Hertzian pressure corresponding to a wheel load of 110.325 kN. Two loading conditions were considered: pure rolling without tangential traction (C0) and rolling with a traction ratio T/Q of 0.30 applied as a Carter-type partial slip distribution (C30). The cyclic response of R260 steel was modelled using a finite-strain plasticity framework, and the relative rolling contact fatigue susceptibility was evaluated using the Jiang–Sehitoglu critical plane parameter. At passage 10, the maximum fatigue parameter was 0.748 MPa at a depth of 1.80 mm for C0 and 5.869 MPa at the first resolved integration-point depth of 0.20 mm for C30. At the corresponding coordinates, longitudinal traction increased the near-surface value by a factor of 20.0, compared to 1.27 at the subsurface location. The representative C0 response remained non-stabilised within ten wheel passages, whereas the C30 near-surface response satisfied the persistent ratcheting criterion. Under C30, two nearly orthogonal candidate plane families yielded almost equal values, with the secondary maximum reaching 99.1% of the primary. Therefore, tangential traction increased the fatigue parameter, shifted its maximum value toward the rail surface, and produced two nearly equivalent candidate plane families.
-
-## Proceedings of ASME 2026 45th International Conference on Ocean, Offshore and Arctic Engineering - Volume 11
-Historikk-ID: 19652
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Emeritus Hideyuki Suzuki
-
-Metadata: {"source": "NVA", "id": "01a297924325-4fa173f6-ceb7-4a95-b68d-8589c218fcb0", "url": "https://api.nva.unit.no/publication/01a297924325-4fa173f6-ceb7-4a95-b68d-8589c218fcb0", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T07:47:54.789321169Z", "modified": "2026-12-21T07:53:34.256511344Z", "authors": ["Emeritus Hideyuki Suzuki"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Feasibility of pultruded glass fiber reinforced polymer for lightweight pedestrian bridge applications
-Historikk-ID: 19655
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: T M Tanmoy, Sudath C. Siriwardane , S A Ahmad, F Paulsen
-
-Metadata: {"source": "NVA", "id": "01a2978e84cf-1808c120-bbeb-4cf1-bdef-7d679fba8fc9", "doi": "10.1088/1742-6596/3355/1/012013", "url": "https://api.nva.unit.no/publication/01a2978e84cf-1808c120-bbeb-4cf1-bdef-7d679fba8fc9", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:43:49.455680763Z", "modified": "2026-12-23T12:36:13.995115142Z", "authors": ["T M Tanmoy", "Sudath C. Siriwardane ", "S A Ahmad", "F Paulsen"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Diverse norske bedrifter og organisasjoner"}, {"nb": "Diverse norske bedrifter og organisasjoner"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract This study evaluates the structural feasibility of a 25 m pedestrian truss bridge constructed primarily from pultruded glass fibre-reinforced polymer (GFRP) profiles. A finite element model was developed in ANSYS Mechanical APDL using BEAM188 elements for structural members and SHELL181 elements for the deck. Material stiffness was defined using test-supported properties, while support restraints and design load combinations were considered in accordance with relevant Eurocode and EUROCOMP guidance. Ultimate and serviceability limit states were assessed through stress, deflection, member buckling and modal analyses; critical bolted connections were separately investigated using IDEA StatiCa software. The maximum equivalent stress was 39.98 MPa, and the maximum serviceability deflection was 7.9 mm, below the adopted 125 mm limit. Additional end bracing and restraint increased the first natural frequency from 3.96 to 7.88 Hz, highlighting the importance of stiffness and support conditions in lightweight bridge design. The analysis indicates that serviceability and dynamic behaviour, rather than nominal strength, primarily governed iterative design refinement. Member-level stability and numerical connection checks were satisfactory within the adopted assumptions. The findings demonstrate preliminary structural feasibility, rather than complete design validation. Further assessment of anisotropic failure, pedestrian-induced accelerations, local and distortional buckling, creep and environmental degradation is required before practical implementation.
-
-## Verification of commercial finite element software for fatigue life assessment of steel connections
-Historikk-ID: 19664
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: M Ree, Sudath C. Siriwardane 
-
-Metadata: {"source": "NVA", "id": "01a297796df1-073499c8-8ffe-4b8f-a152-90a9e0a8b973", "doi": "10.1088/1742-6596/3355/1/012011", "url": "https://api.nva.unit.no/publication/01a297796df1-073499c8-8ffe-4b8f-a152-90a9e0a8b973", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T07:20:47.344432625Z", "modified": "2026-12-21T07:28:59.128242674Z", "authors": ["M Ree", "Sudath C. Siriwardane "], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Diverse norske bedrifter og organisasjoner"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Accurate fatigue life prediction for steel connections is vital for structural safety under cyclic loading. While engineers increasingly rely on commercial finite element (FE) software, variations in modelling assumptions and stress definitions can lead to inconsistent results. This study evaluates the reliability of FE-based fatigue assessments by comparing software predictions against experimental data and established design standards. A comprehensive database of 505 test specimens including base materials, various welded joints (butt, fillet-welded cruciform, and T-shaped) and riveted connections, was compiled from literature. Fatigue lives predicted by Idea StatiCa were compared with experimental outcomes and Eurocode 3 standards. Additionally, representative specimens were modelled in ANSYS Workbench for cross-verification. The findings reveal that discrepancies primarily stem from differences in stress evaluation methods, weld classification and damage modelling assumptions. While both software packages generally captured fatigue trends, significant variations in stress ranges and life expectancy occurred across different connection types. This paper concluded the strengths and limitations of current FE methodologies, offering practical recommendations for their application in structural design and assessment.
-
-## Identifisering av vedart i trekolprøvar til 14C-datering. Indrehus, Bremanger, Myklebust og Ramsskredfjellet Vindpark. Bremanger kommune, Vestland. Paleobotanisk rapport nr. 20-2026 frå Avdeling for naturhistorie, Universitetsmuseet i Bergen, Universitetet i Bergen.
-Historikk-ID: 19665
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Ingvild Kristine Mehl
-
-Metadata: {"source": "NVA", "id": "01a29773e146-2d12e5d6-77a0-44dd-a85e-a93fa4b9926d", "url": "https://api.nva.unit.no/publication/01a29773e146-2d12e5d6-77a0-44dd-a85e-a93fa4b9926d", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T07:14:43.654194665Z", "modified": "2026-12-21T07:19:29.189003357Z", "authors": ["Ingvild Kristine Mehl"], "institutions": [{"nb": "Avdeling for naturhistorie", "en": "Department of Natural History"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Rekonstruksjon av vegetasjon og miljø gjennom mesolitikum, pollenanalyse av tidlegmesolittisk teltring, og trekolanalysar av mogleg produksjonsanlegg frå førromersk jernalder. Kollsnes Naturgasspark, delprosjekt 2. Gnr. 240, bnr. 115, Blomøy i Øygarden kommune, Vestland. Paleobotanisk rapport nr. 16-2026 fra Universitetsmuseet, avdeling for naturhistorie, Universitetet i Bergen.
-Historikk-ID: 19672
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Ingvild Kristine Mehl
-
-Metadata: {"source": "NVA", "id": "01a2976239a5-377c4dbb-711f-4610-b0ad-ee3f2449faf9", "url": "https://api.nva.unit.no/publication/01a2976239a5-377c4dbb-711f-4610-b0ad-ee3f2449faf9", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T06:55:26.629106361Z", "modified": "2026-12-21T07:04:21.112510753Z", "authors": ["Ingvild Kristine Mehl"], "institutions": [{"nb": "Avdeling for naturhistorie", "en": "Department of Natural History"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Evaluation of bridge deck aerodynamic coefficients in a short open-section wind tunnel
-Historikk-ID: 19674
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Carl Oscar Høimark Meyer-Johansen, J R Bell, N Daniotti, Jónas Þór Snæbjörnsson, J B Jakobsen
-
-Metadata: {"source": "NVA", "id": "01a2975ce8d0-f4bd6f24-166a-4572-90c8-6f62d4e206a6", "doi": "10.1088/1742-6596/3355/1/012004", "url": "https://api.nva.unit.no/publication/01a2975ce8d0-f4bd6f24-166a-4572-90c8-6f62d4e206a6", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T06:49:38.256150555Z", "modified": "2026-12-21T06:53:41.664005660Z", "authors": ["Carl Oscar Høimark Meyer-Johansen", "J R Bell", "N Daniotti", "Jónas Þór Snæbjörnsson", "J B Jakobsen"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Háskólinn í Reykjavík", "en": "Reykjavik University"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract The present work examines flow interaction with a streamlined bridge-girder model in a short open-section wind-tunnel facility, specifically the side-wind module of the DLR Tunnel Simulation Facility Göttingen, selected for its ability to reproduce the effects of flow on vehicles crossing the bridge in strong winds. A 1:15 sectional model of the Lysefjord Bridge, equipped with 21 surface-pressure taps, was investigated in three configurations at varying flow-incidence angles. Since the model and jet are fixed, the mean inflow angle is imposed using adjustable flaps, and the resulting effective angle of attack is deduced from the data from a traversing five-hole probe. Sectional forces, approximated by integrating the measured surface pressures, are compared with closed-section force-balance data and a full-scale monitoring record. The windward-face pressures approximately match the full-scale distribution. Re-integrating the model pressures over the twelve-tap subset that mirrors the full-scale array roughly halves the lift and moment offsets from the full-scale values, whereas the drag stays well below the closed-section reference and lift and moment vary little with incidence. The open-jet facility can therefore reproduce the windward flow and loading needed for the moving-vehicle study, but has limitations for determining girder force coefficients.
 
 ## Real-world utilization of romosozumab in Sweden, Denmark and Norway: results from the ROmosozumab in Scandinavia real-world Evidence Study (ROSES)
 Historikk-ID: 19871
@@ -3086,6 +1645,18 @@ Metadata: {"source": "NVA", "id": "01a29d160e15-d0843ab5-07f2-43f5-93d7-a5c11708
 
 In her comment on Bornemark’s chapter, Inga Bostad reflects on the tensions between, on the one hand, society becoming more emotional and less fact-based and, on the other hand, the increasing measurability, accountability, and reporting policies dominating education today. She asks whether it is possible to see this apparent tension as two sides of the same coin, as a mutually reinforcing relationship. She argues that it is and that it should be demanding to be reminded of the political and existential impact of practical knowledge.
 
+## Adolescent autonomy and parental trust: The role of deference monitoring for autonomy-supportive mediation of social media in Norway
+Historikk-ID: 19991
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Jo Fosby Jaavall, Kristinn Hegna
+
+Metadata: {"source": "NVA", "id": "01a29d14278b-a908222d-e1aa-4798-a8f7-e95978b8cf9d", "doi": "10.7146/mk.157125", "url": "https://api.nva.unit.no/publication/01a29d14278b-a908222d-e1aa-4798-a8f7-e95978b8cf9d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T09:27:53.483533496Z", "modified": "2026-12-22T09:42:22.246554773Z", "authors": ["Jo Fosby Jaavall", "Kristinn Hegna"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253856365", "doi": "10.7146/mk.157125", "url": "https://doi.org/10.7146/mk.157125", "publication_date": "2026-12-21", "authors": ["Jo Fosby Jaavall", "Kristinn Hegna"], "institutions": ["University of Oslo"], "type": "article", "topics": ["Child Development and Digital Technology", "Impact of Technology on Adolescents", "Child and Adolescent Psychosocial and Emotional Development"], "links": ["https://www.mediekultur.dk/article/download/157125/214972", "https://www.mediekultur.dk/article/download/157125/214972"]}
+
+Norway has a parenting culture that emphasises adolescent independence and autonomy but this is now being challenged by calls for restrictions to adolescents’ social media access. This study examines how Norwegian parents’ deference monitoring relates to adolescents’ perceptions of autonomy-supportive parental mediation of social media (Snapchat, TikTok, Instagram) within a Self-Determination Theory framework. Survey data were collected from 452 adolescents (13-16 years) and 266 parents, yielding 172 adolescent-parent dyads. Measures included a new scale of deference and resigned non-monitoring, and adapted scales for negative parental attitudes and adolescents’ perceptions of restrictive and active autonomy-supportive mediation. Correlations and regression analyses showed that restrictive autonomy-supportive mediation was positively predicted by deference monitoring and negatively by resigned monitoring, whereas active autonomy-supportive mediation increased with adolescent age. Findings suggest that trust-based “hands-off” monitoring should be distinguished from resigned non-monitoring, as only the former is linked to adolescents’ experience of rule discussions as autonomy-supportive.
+
 ## Digitale læringsstier i Canvas som forberedelse til ferdighetstrening. Et pedagogisk utviklingsarbeid
 Historikk-ID: 19995
 Kategori: B – Ny NVA-registrering
@@ -3183,6 +1754,18 @@ Metadata: {"source": "NVA", "id": "01a29d020365-c69abb38-d2cc-4297-b1eb-d37687bb
 
 Norway’s success in elite sports is particularly notable given its population size and Olympic medal count, making it a unique case study in this field. Thus, the following scoping review examines the unique aspects of coaching in elite sports in Norway, offering insights into the cultural and organizational conditions that shape coaching practices in this context. The aim was to explore how Norwegian elite sports coaches perceive and operate within their roles, with emphasis on the cultural and organizational influences specific to Norway. This review examines literature on the unique aspects of Norwegian elite sports coaching, highlighting distinct coaching methods, Norwegian cultural influences, and the organizational frameworks prevalent in Norway. Drawing on Bronfenbrenner’s ecological framework, this review analyzes the societal levels that uniquely influence coaching in Norway, including Norway’s macro-level cultural values, specific exosystem factors within Norwegian sports organizations, and mesosystem interactions among stakeholders in the Norwegian context. The findings illustrate that the coaching culture in Norway is characterized by an egalitarian and developmental approach that reflects the country’s values and traditions. Sources were identified through systematic literature searches across multiple databases, with specific search strings related to coaching in Norway, Scandinavia, and the Nordics. The existing literature suggests a predominantly egalitarian coaching style in Norway, emphasizing mentorship over authoritarian leadership. This review ultimately aims to address critical research gaps concerning Norwegian coaching culture and contribute to a deeper understanding of how it shapes elite sports practices within Norway’s unique social and cultural framework.
 
+## Predicting Heritage-Language Use Within the Family: A Two-Year Longitudinal Study of Norwegian Multilingual Preschoolers
+Historikk-ID: 20019
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Siri Steffensen Bratlie, Veslemøy Rydland
+
+Metadata: {"source": "NVA", "id": "01a29cfef5ce-a4d874c7-ab6d-4d5a-9ba8-c132ca45816d", "doi": "10.3390/bs16122460", "url": "https://api.nva.unit.no/publication/01a29cfef5ce-a4d874c7-ab6d-4d5a-9ba8-c132ca45816d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T09:04:44.494861153Z", "modified": "2026-12-22T09:16:39.184004791Z", "authors": ["Siri Steffensen Bratlie", "Veslemøy Rydland"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253958936", "doi": "10.3390/bs16122460", "url": "https://doi.org/10.3390/bs16122460", "publication_date": "2026-12-21", "authors": ["Siri Steffensen Bratlie", "Veslemøy Rydland"], "institutions": ["University of Oslo"], "type": "article", "topics": ["Multilingual Education and Policy", "Language Development and Disorders", "Linguistic and Sociocultural Studies"]}
+
+This study examined predictors of children’s heritage-language (HL) use within the family and changes in such use over two years. Participants were 252 multilingual children aged 2–5 years attending early childhood education and care (ECEC) settings in Oslo, Norway. Parents reported information about children’s HL use within the family, home HL resources, family HL composition, and Norwegian exposure. Children’s HL use, defined as the relative amount of HL used in parent-to-child, child-to-parent, and sibling interactions, was modelled as a latent construct at baseline (T1) and two years later (T2). HL use at T2 was regressed on HL use at T1. Home HL resources, family HL composition, and Norwegian exposure were included as predictors of HL use at T1 and T2. Availability of HL resources (books and media) and positive parental attitudes towards HL maintenance predicted greater HL use. Controlling for baseline HL use, higher parental Norwegian fluency and having one native Norwegian-speaking parent were associated with relatively lower HL use at T2. Interestingly, earlier ECEC entry and higher parental education were associated with relatively greater HL use at T2, although these associations were less robust across sensitivity analyses. These findings shed light on factors that support HL use among multilingual children attending ECEC in Norway.
+
 ## Bildung between becoming and being : An educational triangle of Bildung, natality and responsibility
 Historikk-ID: 20022
 Kategori: B – Ny NVA-registrering
@@ -3226,6 +1809,18 @@ Forfattere: Aurora Jacobsen Evenshaug
 Metadata: {"source": "NVA", "id": "01a29ceeefc8-0c9ad29d-4f07-4b87-b32f-e789598e184d", "doi": "10.18261/9788215075112-26-01", "url": "https://api.nva.unit.no/publication/01a29ceeefc8-0c9ad29d-4f07-4b87-b32f-e789598e184d", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-22T08:47:14.376594550Z", "modified": "2026-12-22T09:28:39.056777024Z", "authors": ["Aurora Jacobsen Evenshaug"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Danning er et begrep som bærer i seg sin egen historie. I norsk tradisjon har danning stått sentralt i utviklingen av fellesskolen, samt i nasjonsbyggings- og demokratiseringsprosesser på 1800-tallet. Danning er fortsatt viktig i Læreplanverket for Kunnskapsløftet 2020 (LK20), men hva slags danningsbegrep er dette? Jeg presenterer først danningsbegrepets utvikling i Norge, med særlig vekt på 1800-tallets diskusjoner om dets meningsinnhold. Dette utgjør bakgrunnen for min påfølgende kritiske analyse av danningsbegrepet i LK20s Overordnet del gjennom en komparativ undersøkelse av begrepets bruk i Generell del av Læreplanverket for den 10-årige grunnskolen (L97). Jeg argumenterer for at danningsbegrepet i Generell del bærer i seg de nasjonsbyggende og demokratibevarende idealene som var rådende i oppbygningen av Norge som nasjonalstat og velferdsstat på 1800- og 1900-tallet. Slik kan 1990-tallets danningsbegrep sies å være mettet med et flerdimensjonalt meningsinnhold utformet gjennom nærmere 200 år. Danningsbegrepet i Overordnet del, derimot, fremstår som løsrevet fra samfunnet det har stått i vekselvirkning med, og tømt for mye av dets tidligere iboende innhold. Det gjør at danningsbegrepet mister viktige kritiske, politiske og refleksive aspekter.
+
+## Storying aesthetic methodologies in higher education: Challenging the concept of academic knowledge
+Historikk-ID: 20033
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Tove Lafton, Nina Odegard
+
+Metadata: {"source": "NVA", "id": "01a29ce780b9-fd41642c-cb08-43b9-a8f7-b138877dace8", "doi": "10.1344/jnmr.v12i.49376", "url": "https://api.nva.unit.no/publication/01a29ce780b9-fd41642c-cb08-43b9-a8f7-b138877dace8", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T08:39:07.192405034Z", "modified": "2026-12-23T08:36:24.481295512Z", "authors": ["Tove Lafton", "Nina Odegard"], "institutions": [{"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}, {"nb": "Institutt for barnehagelærerutdanning", "en": "Department of Early Childhood Education"}, {"nb": "Institutt for pedagogikk", "en": "Department of Educational Science"}], "type": "AcademicArticle", "status": "PUBLISHED", "links": ["https://revistes.ub.edu/index.php/matter/article/view/49376?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWXE3NleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-OrNrTKczrhczrTFFHMzLnThIXdXe5mfEnG93oaqKHhPNCsVuBVcHrWist9Q_aem_jEz9PZQBJukm4MMn6B7iwQ"], "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253962021", "doi": "10.1344/jnmr.v12i.49376", "url": "https://hdl.handle.net/11250/5615386", "publication_date": "2026-12-21", "authors": ["Tove Lafton", "Nina Odegard"], "institutions": ["University of South-Eastern Norway"], "type": "article", "topics": ["Posthumanist Ethics and Activism", "Artistic and Creative Research", "Art Education and Development"]}
+
+This article examines how aesthetic methodologies help master's students in early childhood education develop their academic and professional knowledge using recycled materials and immaterial cultural resources. Responding to UNESCO's (2015) call to reassess education quality, the study employs new materialism and aesthetic approaches to promote creative and sensory learning. Through a three-stage workshop with recycled materials, digital tools, and writing exercises, the research explores the sensory, aesthetic, and cognitive dimensions of learning. The findings suggest that material-affective intra-actions can transform education, helping students recognize their identities and experiences, thereby enriching their professional development and fostering innovative pedagogical practices.
 
 ## Design and Systems Engineering for Reliable Robots: A Training System for Robot Perception in Agricultural Robots
 Historikk-ID: 20037
@@ -3290,6 +1885,17 @@ Metadata: {"source": "NVA", "id": "01a29cacfb54-ed67434e-c334-47a5-8031-f91398c9
 
 Paediatric anaesthesia requires specialised competence to address the unique physiological, psychological, and developmental needs of children. The Nordic post-registration program in paediatric anaesthesia was established to support the development of such competence among nurse anaesthetists. A descriptive qualitative study was conducted using individual semi-structured interviews with 18 nurse anaesthetists from Sweden, Denmark and Norway who had completed the Nordic post-registration program in paediatric anaesthesia. Data were analysed inductively using Braun and Clarke’s reflexive thematic analysis. Three themes were identified: (1) Developing a new professional identity (2) Making a real difference for children, and (3) Internalizing knowledge and expertise – working intuitively. Participants described a process of professional transformation in which specialised paediatric competence became integrated into their professional identity. Expertise was characterised by growing confidence, enhanced non-technical skills, and the ability to make intuitive and context-sensitive clinical judgements. The Nordic post-registration program in paediatric anaesthesia appears to accelerate the development of specialised paediatric anaesthesia competence and a distinct professional identity. Competence extended beyond technical skills and involved the internalisation of knowledge and expertise that supported intuitive practice, professional legitimacy, and child-centred care within paediatric anaesthesia teams. These competencies may be important for maintaining patient safety in complex paediatric anaesthesia practice.
 
+## Svalbards kulturarv kan gå tapt - SINTEF
+Historikk-ID: 20048
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: ProfessionalArticle
+Forfattere: Kathrine Nitter, Anatoly Sinitsyn
+
+Metadata: {"source": "NVA", "id": "01a29caa6f73-b1468fbb-5f7f-488f-8d39-c369aafe7336", "doi": "https://www.sintef.no/siste-nytt/2026/svalbards-kulturarv-kan-ga-tapt/", "url": "https://api.nva.unit.no/publication/01a29caa6f73-b1468fbb-5f7f-488f-8d39-c369aafe7336", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "21"}, "created": "2026-12-22T07:32:25.075123127Z", "modified": "2026-12-22T07:36:57.072908802Z", "authors": ["Kathrine Nitter", "Anatoly Sinitsyn"], "institutions": [{"nb": "Kunnskapsformidling og sertifisering"}, {"nb": "Infrastruktur", "en": "Infrastructure"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "links": ["https://www.sintef.no/siste-nytt/2026/svalbards-kulturarv-kan-ga-tapt/"], "retrieved_via": "published_since"}
+
+Permafrosten tiner, treverk råtner og gamle bygninger begynner å synke. Nå må vi prioritere riktige tiltak, før skadene blir for omfattende, advarer forskere. Her er deres råd.
+
 ## Truth, Visions, Sets, and Element Theory
 Historikk-ID: 20062
 Kategori: B – Ny NVA-registrering
@@ -3301,440 +1907,17 @@ Metadata: {"source": "NVA", "id": "01a29b167d34-c370d220-e9c8-4445-8340-293867e1
 
 Sammendrag mangler.
 
-## Moving beyond albumin-adjusted calcium: an indirect reference interval for serum ionised calcium in adults
-Historikk-ID: 20063
+## Multi-analytical characterisation of bucket-shaped wares from Iron Age Norway: implications for pottery production
+Historikk-ID: 20418
 Kategori: B – Ny NVA-registrering
 Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Sutirtha Chakraborty
+Type: article
+Forfattere: Kristoffer Hillesland, Kidane Fanta Gebremariam
 
-Metadata: {"source": "NVA", "id": "01a29a9e6a98-9b236669-c61e-41b0-bb4c-18eff5718553", "doi": "10.1515/cclm-2026-1667", "url": "https://api.nva.unit.no/publication/01a29a9e6a98-9b236669-c61e-41b0-bb4c-18eff5718553", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-21T22:00:02.968352691Z", "modified": "2026-12-21T22:02:25.159743151Z", "authors": ["Sutirtha Chakraborty"], "institutions": [{"nb": "Medisinsk service klinikk", "en": "Department of Medical Services"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "OpenAlex", "id": "https://openalex.org/W7253810473", "doi": "10.1038/s40494-026-03220-0", "url": "https://doi.org/10.1038/s40494-026-03220-0", "publication_date": "2026-12-21", "authors": ["Kristoffer Hillesland", "Kidane Fanta Gebremariam"], "institutions": ["University of Stavanger"], "type": "article", "topics": ["Cultural Heritage Materials Analysis", "Metallurgy and Cultural Artifacts", "Archaeological and Geological Studies"], "links": ["https://www.nature.com/articles/s40494-026-03220-0_reference.pdf", "https://www.nature.com/articles/s40494-026-03220-0_reference.pdf"]}
+Metadata: {"source": "NVA", "id": "01a29e0f0594-f5d8a42c-9395-470b-b353-c2360b91caaf", "doi": "https://www.nature.com/articles/s40494-026-03220-0", "url": "https://api.nva.unit.no/publication/01a29e0f0594-f5d8a42c-9395-470b-b353-c2360b91caaf", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-22T14:01:54.324277702Z", "modified": "2026-12-23T07:40:27.535852593Z", "authors": ["Kristoffer Hillesland", "Kidane Fanta Gebremariam"], "institutions": [{"nb": "Avdeling fornminner", "en": "Department of Cultural Heritage"}, {"nb": "Avdeling konservering", "en": "Department of Conservation"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Sammendrag mangler.
-
-## A call for national standardization and cut-off validation and not replacement of HbA1c
-Historikk-ID: 20064
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Sutirtha Chakraborty
-
-Metadata: {"source": "NVA", "id": "01a29a9bde0d-4f2e6404-0a86-4acb-9a5f-45a3692df096", "doi": "10.1016/j.lansea.2026.100754", "url": "https://api.nva.unit.no/publication/01a29a9bde0d-4f2e6404-0a86-4acb-9a5f-45a3692df096", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T21:57:15.916739458Z", "modified": "2026-12-21T21:59:14.946239483Z", "authors": ["Sutirtha Chakraborty"], "institutions": [{"nb": "Medisinsk service klinikk", "en": "Department of Medical Services"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## A Medieval Slavonic Prayer of Commemoration Mentioning the Sacred Heart
-Historikk-ID: 20065
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Aleksandr Andreev
-
-Metadata: {"source": "NVA", "id": "01a29a7d20c7-1bf30f85-b908-41d2-8498-84d06908dcbc", "doi": "10.59241/etj.12.2.307-330", "url": "https://api.nva.unit.no/publication/01a29a7d20c7-1bf30f85-b908-41d2-8498-84d06908dcbc", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T21:23:41.383299494Z", "modified": "2026-12-21T21:26:10.578218350Z", "authors": ["Aleksandr Andreev"], "institutions": [{"nb": "Fagseksjonen", "en": "Fagseksjonen"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This paper examines a medieval Slavonic commemorative prayer preserved in the thirteenth-century Horologion St. Petersburg,National Library of Russia, Q.п.I.57, within the liturgical context of the Pannychis office attached to Vespers. After reconstructing thestructure and function of Pannychis in Byzantine and Slavic usage, the author analyzes the prayer, notable for its fusion of penitentialand commemorative elements and its unusual invocation of the “merciful Heart” of Jesus. The reference to the Sacred Heart—absentin Byzantine theology but present in Western medieval devotion—suggests either Latin influence or Slavic composition in a milieu shaped by Western spirituality, possibly linked to the Sázava Monastery in Bohemia. Comparison with later witnesses, including the Psalter of Princess Marina, where the prayer is attributed to Theodosius of the Kyiv Caves, demonstrates the priority of Q.п.I.57 and shows this attribution to be spurious. The prayer’s transmission illustrates the reception and adaptation of Constantinopolitan liturgical forms in Medieval Rus and adds to the corpus of so-called Western prayers in early East Slavic sources.
-
-## Samfunnstryggleik: Ei etterlysing av den medisinske fagkunnskapen
-Historikk-ID: 20075
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Geir Sverre Braut
-
-Metadata: {"source": "NVA", "id": "01a299f6ad13-905124aa-ff35-41f7-862b-b0d523e14263", "url": "https://api.nva.unit.no/publication/01a299f6ad13-905124aa-ff35-41f7-862b-b0d523e14263", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T18:56:49.924821922Z", "modified": "2026-12-21T19:00:07.946543420Z", "authors": ["Geir Sverre Braut"], "institutions": [{"nb": "Forskningsavdelingen"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Fagartikkel om behov for medisinsk kunnskap i samfunnssikkerheitsarbeid
-
-## Ny kunnskap om penicillinresistens hos pneumokokker
-Historikk-ID: 20083
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Ragnhild Sødal Gjennestad
-
-Metadata: {"source": "NVA", "id": "01a299b506da-99e66c89-be05-499d-ad36-3f8387caba36", "doi": "https://www.bioingenioren.no/fag/ny-kunnskap-om-penicillinresistens-hos-pneumokokker/150652", "url": "https://api.nva.unit.no/publication/01a299b506da-99e66c89-be05-499d-ad36-3f8387caba36", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-21T17:45:07.546755925Z", "modified": "2026-12-21T17:58:53.256407543Z", "authors": ["Ragnhild Sødal Gjennestad"], "institutions": [{"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Sense of Snow and Irish Poetry: “steam and blizzard,” “missable signs,” “drift-still”
-Historikk-ID: 20107
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Anne Sofia Karhio
-
-Metadata: {"source": "NVA", "id": "01a299295579-09ff7928-85de-416d-ae9f-75ad59cd5c20", "doi": "https://umu.diva-portal.org/smash/get/diva2:2127393/fulltext03.pdf", "url": "https://api.nva.unit.no/publication/01a299295579-09ff7928-85de-416d-ae9f-75ad59cd5c20", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T15:12:32.628874805Z", "modified": "2026-12-21T15:28:13.833892555Z", "authors": ["Anne Sofia Karhio"], "institutions": [{"nb": "Institutt for engelsk", "en": "Department of English"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This essay focuses on poems by three Irish poets - Peter Sirr, Sinéad Morrissey and Seamus Heaney -  and examines the ways in which these poems engage with the image and idea of snow as both material element and figurative image. The culture and geography of Ireland is a somewhat ambiguous reference point in these poems that chart their respective cartographies between locations in and outside the coastline of Ireland, a country north enough for occasional snowfall but with too temperate a climate
-for it ever to become routine and expected. Consequently, snow becomes a marker of geographical in-betweenness as well as instability.
-
-## Poetics of Sonic Space: Conversations in Sound and Place
-Historikk-ID: 20110
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Michael Francis Duch, Asbjørn Tiller, Alexander Eriksson Furunes, Heather Frasch, Marianne Kjersti Michelle Baud Lie, Jeremy Welsh, Lene Grenager, Edvine Larssen, Jana Winderen, Bjørnar Habbestad, Hild Sofie Tafjord, Michael Pisaro-Liu, Raymond MacDonald, Una MacGlone, Michael Francis Duch, Asbjørn Tiller
-
-Metadata: {"source": "NVA", "id": "01a299114bf4-a9ff773f-4750-4cbb-ba1f-47c41883b8d5", "doi": "https://www.lillevulkan.com/new-page", "url": "https://api.nva.unit.no/publication/01a299114bf4-a9ff773f-4750-4cbb-ba1f-47c41883b8d5", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "31"}, "created": "2026-12-21T14:46:17.332661576Z", "modified": "2026-12-21T14:55:39.162897902Z", "authors": ["Michael Francis Duch", "Asbjørn Tiller", "Alexander Eriksson Furunes", "Heather Frasch", "Marianne Kjersti Michelle Baud Lie", "Jeremy Welsh", "Lene Grenager", "Edvine Larssen", "Jana Winderen", "Bjørnar Habbestad", "Hild Sofie Tafjord", "Michael Pisaro-Liu", "Raymond MacDonald", "Una MacGlone", "Michael Francis Duch", "Asbjørn Tiller"], "institutions": [{"nb": "Institutt for musikk", "en": "Department of Music"}, {"nb": "Institutt for kunst- og medievitenskap", "en": "Department of Art and Media Studies"}, {"nb": "Institutt for arkitektur og planlegging", "en": "Department of Architecture and Planning"}, {"nb": "Institutt for musikk", "en": "Department of Music"}, {"nb": "Institutt for musikk", "en": "Department of Music"}, {"nb": "Fagseksjon for musikkteori, komposisjon og musikkteknologi"}, {"nb": "Institutt for musikk", "en": "Department of Music"}, {"nb": "Institutt for kunst- og medievitenskap", "en": "Department of Art and Media Studies"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Samtalebok fra det kunstneriske forskningsprosjektet Poetics of Sonic Space. Gjennom workshops, konserter og samtaler i Norge, USA, Italia og Skottland undersøker boken hvordan lytting, sted og deltakelse former musikk og lydkunst.
-
-## Kroppe der taler. Om udmattelse og frygt blandt syriske flygtninge med midlertidigt ophold i Danmark
-Historikk-ID: 20111
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Sarah-Louise Japhetson Mortensen
-
-Metadata: {"source": "NVA", "id": "01a299107109-f0ad96ba-df0f-406a-a137-cc02a9c84109", "doi": "https://tidsskrift.dk/sygdomogsamfund/en/article/view/159819/214588", "url": "https://api.nva.unit.no/publication/01a299107109-f0ad96ba-df0f-406a-a137-cc02a9c84109", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T14:45:21.289310562Z", "modified": "2026-12-21T14:51:55.693424927Z", "authors": ["Sarah-Louise Japhetson Mortensen"], "institutions": [{"nb": "Antropologgruppen"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Siden 2015 er der sket en vending i dansk asyl- og udlændingepolitik, der har understreget, at flygtninges beskyttelse i Danmark er midlertidig, og at flygtninge hurtigst muligt skal rejse tilbage til deres oprindelsesland. Der er blandt andet blevet indført korte opholdstilladelser og hyppige revurderinger af flygtninges ret til beskyttelse. Særligt syriske flygtninge har været en målgruppe for den nye politik. I 2020 blev det såkaldte ‘Damaskus-projekt’ lanceret med det formål at fremskynde udlændingestyrelsens revurderinger af 1200 syriske flygtninge fra Damaskusområdets’ opholdstilladelser. På baggrund af et års feltarbejde blandt syriske flygtninge i Danmark undersøger jeg i denne artikel ’udmattelse’ som en kropslig erfaring og som en konsekvens af en affektiv politik, som syriske flygtninge i dag må forholde sig til og handle på. Som midlertidighed og mulig hjemrejse blev et vilkår i sy-riske flygtninges dagligdag, oplevede de problemer med rastløshed, stress, depression, angst og søvnbesvær. Inspireret af Welander og Ansems de Vries’ begreb ‘politics of exhaustion’ (2016, 2021) og Sara Ahmeds affektteori (2004, 2014) søger jeg at forstå, hvordan kropslige manifesteringer af udmattelse synes at hænge sammen med intense følelser af frygt, der cirkulerede blandt syriske forskningsdeltagere i bestemte inddragelsessituationer og over tid. Jeg foreslår, at følelser af frygt blev opretholdt af en uigennemsigtig bureaukratisk inddragelsesproces, specifikke inddragelsesprojekter og den forsatte krig i Syrien. Jeg viser, at den kropslige udmattelse sætter syriske flygtninge i svære dilemmaer, hvor de må opveje mulighederne for hurtigt at opnå permanent opholdstilladelse imod behovet for at passe på deres familier og deres helbred.
-
-## Språkbevissthet
-Historikk-ID: 20116
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportBasic
-Forfattere: Christine Möller-Omrani, Monika Bader
-
-Metadata: {"source": "NVA", "id": "01a29905f235-542cef5a-b0e4-41cc-abdd-c7ea9aec688a", "url": "https://api.nva.unit.no/publication/01a29905f235-542cef5a-b0e4-41cc-abdd-c7ea9aec688a", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T14:33:53.457582264Z", "modified": "2026-12-22T11:54:00.441873702Z", "authors": ["Christine Möller-Omrani", "Monika Bader"], "institutions": [{"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}, {"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}], "type": "ReportBasic", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Metalinguistic awareness is key to lifelong language learning and cuts across all language subjects. Although the Norwegian curriculum (LK20) requires teachers to promote pupils' metalinguistic awareness, it does not explain the concept or its implications. Our new flyer for teachers explains what metalinguistic awareness (“språkbevissthet”) is, why it matters and how it can be fostered in the classroom.
-
-## Hvem er min neste? Den barmhjertige samaritan som ressurs for refleksjon i skolen
-Historikk-ID: 20117
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Alessandro Falcetta
-
-Metadata: {"source": "NVA", "id": "01a299050930-91d740eb-bfb4-4d00-908d-f9d8ede086bf", "url": "https://api.nva.unit.no/publication/01a299050930-91d740eb-bfb4-4d00-908d-f9d8ede086bf", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T14:32:53.808132817Z", "modified": "2026-12-21T14:36:27.675035865Z", "authors": ["Alessandro Falcetta"], "institutions": [{"nb": "Inst. for grunnskolelærerutdanning, idrett og spesialpedagogikk", "en": "Department of Education and Sports Science"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Kartlegging av ørekyt i Tinn og Vinje kommuner 2025 ved hjelp av miljø-DNA. På oppdrag fra Øst-Telemark vannområde
-Historikk-ID: 20123
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Frode Fossøy, Line Birkeland Eriksen, Rolf Sivertsgård
-
-Metadata: {"source": "NVA", "id": "01a298fce3c8-e81be5b3-df10-4d25-a29d-932943b30190", "url": "https://api.nva.unit.no/publication/01a298fce3c8-e81be5b3-df10-4d25-a29d-932943b30190", "publication_date": {"month": "1", "year": "2027", "type": "PublicationDate", "day": "4"}, "created": "2026-12-21T14:23:59.944847891Z", "modified": "2026-12-21T14:30:58.117473047Z", "authors": ["Frode Fossøy", "Line Birkeland Eriksen", "Rolf Sivertsgård"], "institutions": [{"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Rapporten publiseres i januar 2027
-
-## The Pursuit of a Universal Juridical  Conscience and an International Law  for Humankind—An Interview with A.A.  Cançado Trindade
-Historikk-ID: 20126
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Cecilia Marcela Bailliet
-
-Metadata: {"source": "NVA", "id": "01a298f6ca22-6048ffcd-e00a-43c4-84f3-3814aa76034c", "doi": "https://link.springer.com/book/10.1007/978-94-6265-603-1", "url": "https://api.nva.unit.no/publication/01a298f6ca22-6048ffcd-e00a-43c4-84f3-3814aa76034c", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T14:17:20.162541305Z", "modified": "2026-12-21T14:26:59.051019085Z", "authors": ["Cecilia Marcela Bailliet"], "institutions": [{"nb": "Institutt for offentlig rett", "en": "Department of Public and International Law"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This is the transcript of Cecilia Bailliet's interview of Cançado Trindade in which he discusses the idea of a universal juridical conscience and international law for humankind
-
-## Kartlegging av salamander i Tinn kommune 2025 ved hjelp av miljø-DNA. På oppdrag fra Øst-Telemark vannområde
-Historikk-ID: 20129
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Frode Fossøy, Line Birkeland Eriksen, Rolf Sivertsgård
-
-Metadata: {"source": "NVA", "id": "01a298f1b39f-f63fbfeb-ae79-4804-9083-33fe21a1ff3f", "url": "https://api.nva.unit.no/publication/01a298f1b39f-f63fbfeb-ae79-4804-9083-33fe21a1ff3f", "publication_date": {"month": "1", "year": "2027", "type": "PublicationDate", "day": "4"}, "created": "2026-12-21T14:11:46.719432958Z", "modified": "2026-12-21T14:20:41.831251906Z", "authors": ["Frode Fossøy", "Line Birkeland Eriksen", "Rolf Sivertsgård"], "institutions": [{"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Rapporten publiseres i januar 2027
-
-## FoU-budsjett med realnedgang i 2027
-Historikk-ID: 20130
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Rasmus Kvaal Wardemann, Fredrik Niclas Piro
-
-Metadata: {"source": "NVA", "id": "01a298f0c038-623bc449-be84-450e-8903-163debb35afd", "url": "https://api.nva.unit.no/publication/01a298f0c038-623bc449-be84-450e-8903-163debb35afd", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T14:10:44.408904284Z", "modified": "2026-12-21T14:13:34.461517769Z", "authors": ["Rasmus Kvaal Wardemann", "Fredrik Niclas Piro"], "institutions": [{"nb": "NIFU Nordisk institutt for studier av innovasjon, forskning og utdanning", "en": "NIFU Nordic Institute for Studies in Innovation, Research and Education"}, {"nb": "NIFU Nordisk institutt for studier av innovasjon, forskning og utdanning", "en": "NIFU Nordic Institute for Studies in Innovation, Research and Education"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Dystopian Series, Digital Fandoms and Democracy: Five Methodological Propositions
-Historikk-ID: 20131
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Marine Malet
-
-Metadata: {"source": "NVA", "id": "01a298efdf6e-ce543692-d2ae-4500-8e2d-424746b8b25a", "doi": "https://www.participations.org/22-02-05-malet.pdf", "url": "https://api.nva.unit.no/publication/01a298efdf6e-ce543692-d2ae-4500-8e2d-424746b8b25a", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "12"}, "created": "2026-12-21T14:09:46.862190039Z", "modified": "2026-12-22T12:14:52.877758307Z", "authors": ["Marine Malet"], "institutions": [{"nb": "Institutt for informasjons- og medievitenskap", "en": "Department of Information Science and Media Studies"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This article outlines five methodological tools for investigating the potentially democratic dimensions of collective reception in digital fandoms, based on the study of fan discussions within French-speaking online communities dedicated to dystopian TV series (Black Mirror, The Handmaid’s Tale, and The 100). These approaches structure a tailored methodological ‘bricolage’ for digital fields and research questions related to online political discussion and democracy. The article develops: (1) a situated, reflexive research ethic developed iteratively during and after the research; (2) socio-technical analysis of fandom architectures; (3) the ‘ethno-parafan’ stance – a non-participatory alternative to ‘aca-fan’/‘ethno-fan’ stances – with online ethnography protocols; (4) the systematic analysis of a corpus of posts and comments; (5) incorporating fans’ voices via questionnaires/interviews to counter over- interpretation and enrich the understanding of reception and practices. This bricolage revealed some fandoms functioning as ‘alternative arenas for public debate’, where fiction serves as a grid for interpreting current political events and can become a resource for political discussion and democratic expression. The overall aim of this article is to provide a methodological and analytical framework that is adaptable and transferable, thereby contributing to French-speaking fan studies and research on fiction, audiences, and democratic connections.
-
-## Fysisk habitat i Driva : Analyse av fysiske forhold ved ulike vannføringer i Driva
-Historikk-ID: 20134
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Markus Först, Håkon Sundt, Atle Harby
-
-Metadata: {"source": "NVA", "id": "01a298eebc32-2175ddcb-69b7-4eb1-b6c6-b691f5640e0c", "url": "https://api.nva.unit.no/publication/01a298eebc32-2175ddcb-69b7-4eb1-b6c6-b691f5640e0c", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "18"}, "created": "2026-12-21T14:08:32.306259857Z", "modified": "2026-12-21T14:11:40.138717792Z", "authors": ["Markus Först", "Håkon Sundt", "Atle Harby"], "institutions": [{"nb": "Fornybar energi", "en": "Renewable Energy"}, {"nb": "Fornybar energi", "en": "Renewable Energy"}, {"nb": "Fornybar energi", "en": "Renewable Energy"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-TrønderEnergi vurderer å pumpe inntil 35 m³/s fra Driva ved Festa til Gjevilvatnet. Rapporten belyser hvordan dette kan påvirke habitatforholdene nedstrøms. Den bygger på analyser av mesohabitat, vanndekt areal, vanndyp og vannhastigheter for delstrekningene Festa, Svartøybrua og Gjøra
-Analysene viser varierte habitatforhold ved analyserte vannføringer mellom 3,5 m3/s og 61 m3/s. Den største endringen etter en utbygging kommer ved naturlig vannføring på om lag 50 m³/s, når full pumping gir 14,9 m³/s nedstrøms Festa. Vanndekt areal går da ned med om lag 19 prosent ved Festa, 14 prosent ved Svartøybrua og 12 prosent ved Gjøra, der tilsig fra sidevassdrag demper påvirkningen. Det er særlig dype og hurtigstrømmende områder som forsvinner, så mindre areal betyr ikke nødvendigvis tap av gunstige habitater.
-Mesohabitatkartleggingen bekrefter at andelen grunnområde øker ved lav vannføring på alle delstrekningene. Ellers endrer habitatsammensetningen seg ulikt fra strekning til strekning, og analysene viser både økt og redusert kompleksitet i sammensetningen. Vi kan derfor ikke fastslå om forholdene samlet sett blir bedre eller dårligere, bortsett fra et visst tap i vanndekt areal.
-Lave vannføring under tørre perioder kan fortsatt være en flaskehals for fiskeproduksjonen, men forholdene blir trolig like gode eller bedre enn i dag hvis det slippes vann fra Gjevilvatnet i lavvannsperioder. For å bevare naturlig variasjon bør det også slippes noe ekstra vann forbi Festa ved lengre pumping når vannføringen er stabil i området mellom 15 og 50 m³/s.
-
-## Next of Kin Involvement in and Perspectives of Resilient Healthcare
-Historikk-ID: 20136
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Inger Johanne Bergerød, Siri Wiig
-
-Metadata: {"source": "NVA", "id": "01a298ebf416-6235e3be-48fe-4b48-ae64-6e28644a18a5", "doi": "10.1201/9781003489689-15", "url": "https://api.nva.unit.no/publication/01a298ebf416-6235e3be-48fe-4b48-ae64-6e28644a18a5", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-21T14:05:30.006331166Z", "modified": "2026-12-21T14:08:20.257667031Z", "authors": ["Inger Johanne Bergerød", "Siri Wiig"], "institutions": [{"nb": "Avdeling for omsorg og etikk", "en": "Department of Caring and Ethics"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The understanding of next of kin’s involvement, contribution, and role in healthcare has rapidly increased in recent years. At the same time, the significant role next of kin have in the quality and safety of health-care systems has been recognized as crucial for complex adaptive health-care organizations. Involvement of next of kin and other stakeholders in the care of cancer patients has been suggested as a means to mitigate adverse events and better understand the complexities involved. This chapter explores the relationship between next of kin involvement and resilient healthcare. It contends that health-care organizations need structures, methods for collaboration, and room to maneuver adaptability in everyday activities that balance the needs and resources of individual next of kin with the care burdens placed on them.
-
-## Utredning om bruk av satelittdata
-Historikk-ID: 20137
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Helena Gonzales Lindberg, Aase-Kristine Aasen Lundberg, Arild Gjertsen, Unn Ellen Haukenes Holgersen, Erik Stange, Megan Sara Nowell
-
-Metadata: {"source": "NVA", "id": "01a298e9f534-bc11ca03-daa6-4779-9a7e-f46c463df431", "url": "https://api.nva.unit.no/publication/01a298e9f534-bc11ca03-daa6-4779-9a7e-f46c463df431", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T14:03:19.220279018Z", "modified": "2026-12-21T14:07:31.414822856Z", "authors": ["Helena Gonzales Lindberg", "Aase-Kristine Aasen Lundberg", "Arild Gjertsen", "Unn Ellen Haukenes Holgersen", "Erik Stange", "Megan Sara Nowell"], "institutions": [{"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Rapporten undersøker hvordan satellittdata og andre datakilder kan bidra til bedre kunnskapsgrunnlag og beslutningsstøtte i kommuner og fylkeskommuner, særlig innen miljøforvaltning, arealplanlegging og beredskap. Gjennom intervjuer, workshops og brukertesting kartlegger prosjektet dagens bruk, behov og barrierer for å ta i bruk satellittdata. Rapporten presenterer også relevante miljøindikatorer og en teknisk demonstrator (Proof of Concept) som viser hvordan satellittdata kan sammenstilles og visualiseres for kommunal bruk. Studien viser at potensialet er stort, men at økt bruk forutsetter bedre tilgjengeliggjøring, tilrettelegging, kompetanse og integrasjon i eksisterende systemer. Rapporten avslutter med anbefalinger for utvikling av nasjonale tjenester og mer operativ bruk av satellittdata i kommunal sektor.
-
-## Developing a Framework for Collaborative Learning in Resilient Healthcare – The Need for Structures and Planned Processes
-Historikk-ID: 20138
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Cecilie Haraldseid-Driftland, Hilda Bø Lyng, Veslemøy Guise, Siri Wiig
-
-Metadata: {"source": "NVA", "id": "01a298e8f810-5ac7e766-d346-46c7-afd0-0a061393809b", "doi": "10.1201/9781003489689-27", "url": "https://api.nva.unit.no/publication/01a298e8f810-5ac7e766-d346-46c7-afd0-0a061393809b", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-21T14:02:14.416683440Z", "modified": "2026-12-21T14:04:22.376891332Z", "authors": ["Cecilie Haraldseid-Driftland", "Hilda Bø Lyng", "Veslemøy Guise", "Siri Wiig"], "institutions": [{"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}, {"nb": "Avdeling for kvalitet og helseteknologi", "en": "Department of Quality and Health Technology"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Providing high-quality care is largely dependent on extensive collaborative efforts involving multiple stakeholders from different levels and areas of the health-care system to work together. Collaboration is therefore essential for resilient performance. In this chapter, we describe the process of operationalizing resilience in healthcare in practice through the development of a collaborative learning framework, describing key factors that need to be considered to allow for resilient performance through collaborative learning.
-
-## It is much better to ask: Uncertainty in mathematics teacher education
-Historikk-ID: 20139
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Tamsin Jillian Meaney, Silke Lekaus
-
-Metadata: {"source": "NVA", "id": "01a298e89e5d-9ad343ca-602f-415c-8322-aa449f1e6e64", "url": "https://api.nva.unit.no/publication/01a298e89e5d-9ad343ca-602f-415c-8322-aa449f1e6e64", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T14:01:51.453883995Z", "modified": "2026-12-21T14:16:36.061476368Z", "authors": ["Tamsin Jillian Meaney", "Silke Lekaus"], "institutions": [{"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}, {"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Like students in mathematics classrooms, preservice teachers often respond with uncertainty to the introduction of new ideas and practices in teacher education workshops. However, how this uncertainty is expressed when working on tasks is under-researched. In this paper, we identify the ways that uncertainty is expressed and if these expressions differ, depending on whether the preservice teachers were talking to each other or to the teacher educator. We found that the use of questions to express uncertainty was more common than the use of hedges, both when preservice teachers talked to peers and to the teacher educator.
-
-## Les fans en contextes numériques
-Historikk-ID: 20140
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Mélanie Bourdaa, Hélène Breda, David Peyron, Justine Breton, Julie Escurignan, Sébastien François
-
-Metadata: {"source": "NVA", "id": "01a298e7e68d-3efff29a-3e41-4f83-a4f5-e07a737d83f0", "url": "https://api.nva.unit.no/publication/01a298e7e68d-3efff29a-3e41-4f83-a4f5-e07a737d83f0", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-21T14:01:04.397607479Z", "modified": "2026-12-21T14:08:30.547042370Z", "authors": ["Mélanie Bourdaa", "Hélène Breda", "David Peyron", "Justine Breton", "Julie Escurignan", "Sébastien François"], "type": "BookAnthology", "status": "PUBLISHED", "links": ["https://una-editions.fr/les-fans-en-contextes-numeriques/"], "retrieved_via": "published_since"}
-
-Le présent ouvrage, coordonné par le GER Fans, propose une approche originale sur les fans et leurs pratiques en contexte numérique. En effet, les méthodologies, très peu étudiées par ailleurs, sont mises en avant et permettent d’offrir des bricolages novateurs pour l’étude des communautés de fans en ligne. Les auteurs de cet ouvrage proposent des terrains variés (archives de fans, analyses de pages Facebook, auteurs et autrices de fan fictions, communautés de fans de séries dystopiques, la question des fan films de Star Wars) qui attestent de la nécessité d’étudier les communautés de fans et leurs pratiques mais également de l’importance de ces publics pour comprendre les réceptions actives d’œuvres culturelles. L’ouvrage se conclue par une ouverture vers le futur des études de fans, notamment avec une ouverture critique sur l’apport des Intelligences Artificielles génératives sur les créations faniques. 
-
-## Eksperimentelle forskningsdesign
-Historikk-ID: 20141
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Siri Omvik, Marit Therese Schmid
-
-Metadata: {"source": "NVA", "id": "01a298e5affa-d3eb0ac7-fdc9-4e8c-a546-05c574e3c7ce", "url": "https://api.nva.unit.no/publication/01a298e5affa-d3eb0ac7-fdc9-4e8c-a546-05c574e3c7ce", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:58:39.354508882Z", "modified": "2026-12-21T14:08:19.933346087Z", "authors": ["Siri Omvik", "Marit Therese Schmid"], "institutions": [{"nb": "Institutt for velferd og deltaking"}, {"nb": "Institutt for velferd og deltaking"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Interroger le rôle démocratique des fandoms numériques : conditions d’enquête et propositions méthodologiquesLe cas de la mise en conversation des séries dystopiques par les fans
-Historikk-ID: 20142
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Marine Malet
-
-Metadata: {"source": "NVA", "id": "01a298e3ba8c-ac288048-5171-494b-99bc-f68f6586038a", "url": "https://api.nva.unit.no/publication/01a298e3ba8c-ac288048-5171-494b-99bc-f68f6586038a", "publication_date": {"month": "4", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-21T13:56:30.988239084Z", "modified": "2026-12-22T08:50:47.110969270Z", "authors": ["Marine Malet"], "institutions": [{"nb": "Institutt for informasjons- og medievitenskap", "en": "Department of Information Science and Media Studies"}], "type": "AcademicChapter", "status": "PUBLISHED", "links": ["https://una-editions.fr/interroger-le-role-democratique-des-fandoms-numeriques/"], "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
-## Inter-American  Court of Human  Rights
-Historikk-ID: 20145
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Cecilia Marcela Bailliet
-
-Metadata: {"source": "NVA", "id": "01a298e0c405-56091d7c-e0a9-465b-9237-e45bfe64c9c6", "doi": "https://www-elgaronline-com.ezproxy.universitetetioslo.no/display/book/9781035310647/9781035310647.xml", "url": "https://api.nva.unit.no/publication/01a298e0c405-56091d7c-e0a9-465b-9237-e45bfe64c9c6", "publication_date": {"month": "9", "year": "2026", "type": "PublicationDate", "day": "3"}, "created": "2026-12-21T13:53:16.805708964Z", "modified": "2026-12-21T14:08:08.641594437Z", "authors": ["Cecilia Marcela Bailliet"], "institutions": [{"nb": "Institutt for offentlig rett", "en": "Department of Public and International Law"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The Inter-American Court of Human Rights promotes peace through its facilitation of peaceful dispute resolution and its jurisprudence on accountability of atrocity crimes and gendered justice, as well as its issuance of provisional measures and non-repetition guarantees and reparations supporting a culture of peace.
-
-## Hartmut Rosa and the Romantic Philosophy of Art
-Historikk-ID: 20150
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Øivind Varkøy
-
-Metadata: {"source": "NVA", "id": "01a298d1f948-21941f5c-f115-4c10-9bf6-3e9dbfbabbb3", "url": "https://api.nva.unit.no/publication/01a298d1f948-21941f5c-f115-4c10-9bf6-3e9dbfbabbb3", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:37:07.400437982Z", "modified": "2026-12-21T13:41:36.605151438Z", "authors": ["Øivind Varkøy"], "institutions": [{"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Hartmut Rosa highlights the notion that the artist, in the process of artistic creation, draws on or is inspired by sources that exceed her/his own powers. As for the art recipient, for whom an element of inaccessibility is attached to the experience of art, he or she must be attuned to grasp the depth of the artwork. These notions must be characterized as romantic. Thus, in this chapter, I discuss Rosa’s thinking about art and music in light of general romantic thinking, followed by a discussion of his philosophy of art in light of the aesthetics of the German philosopher and sociologist Theodor W. Adorno, the cosmic connections of Canadian philosopher Charles Taylor, and the meaning of creation according to French philosopher Jean-Luc Marion. 
-
-## Effect of PCL content in 3D-printed resin blends on thermal behavior, surface hardness, and in vitro cell response
-Historikk-ID: 20151
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Yosef Wakjira Adugna, Hirpa G. Lemu, Hanne Røland Hagland
-
-Metadata: {"source": "NVA", "id": "01a298d1e95a-8a0548fc-bb9f-466a-920c-40cfebc15688", "doi": "10.1088/1742-6596/3355/1/012038", "url": "https://api.nva.unit.no/publication/01a298d1e95a-8a0548fc-bb9f-466a-920c-40cfebc15688", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T13:37:03.322516306Z", "modified": "2026-12-21T13:40:29.657312853Z", "authors": ["Yosef Wakjira Adugna", "Hirpa G. Lemu", "Hanne Røland Hagland"], "institutions": [{"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for maskin, bygg og materialteknologi", "en": "Department of Mechanical and Structural Engineering and Materials Science"}, {"nb": "Institutt for kjemi, biovitenskap og miljøteknologi", "en": "Department of Chemistry, Bioscience and Environmental Engineering"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Commercial stereolithography (SLA) resins offer high print fidelity but limited ability to tune material response for biomedical applications. This study investigated the effect of polycaprolactone (PCL) content on SLA-printed BioMed Clear blends containing 5%, 10%, and 15% PCL, with PEG400 used as a plasticizer. Printed specimens were characterized by thermogravimetric and derivative thermogravimetric analysis, simultaneous heat-flow analysis, Shore D hardness testing, and a CCK-8 assay using PANC-1 cells. PCL-containing blends showed an endothermic event at 54-56 °C and lower apparent mass-loss onset temperatures (193-197 °C) than BioMed Clear (270.5 °C), while the dominant decomposition response remained near 390-420 °C. Shore D hardness decreased from 76.0 for BioMed Clear to 71.2, 57.3, and 45.3 for the 5%, 10%, and 15% formulations, respectively. Mean relative CCK-8 activity showed a numerical increase with PCL content and culture time, reaching 63.9% of the cell-only control for the 15% PCL formulation at 72 h. These findings show that PCL content modifies the thermal response and surface hardness of SLA-printed BioMed Clear blends and is associated with different in vitro cellular metabolic responses among the tested formulations. Further work is required to establish the underlying phase, surface, and long-term biological mechanisms.
-
-## Surveying alternative transcripts of disease-associated genes and their cell type specificity – a case study with ANK3
-Historikk-ID: 20152
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Martin Falck, Denis Reis de Assis, Asbjørn Holmgren, Ragnhild Margrethe aaløkken, Sarah Åsheim, Hans Christian Aass, Knut Tomas Dalen, Srdjan Djurovic, Timothy Hughes
-
-Metadata: {"source": "NVA", "id": "01a298d1447a-ebb0fdf7-89e5-4cba-886e-e5714486e626", "doi": "10.1038/s41398-026-04412-9", "url": "https://api.nva.unit.no/publication/01a298d1447a-ebb0fdf7-89e5-4cba-886e-e5714486e626", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T13:36:21.114257690Z", "modified": "2026-12-22T09:43:40.425237349Z", "authors": ["Martin Falck", "Denis Reis de Assis", "Asbjørn Holmgren", "Ragnhild Margrethe aaløkken", "Sarah Åsheim", "Hans Christian Aass", "Knut Tomas Dalen", "Srdjan Djurovic", "Timothy Hughes"], "institutions": [{"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Universitetet i Oslo", "en": "University of Oslo"}, {"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Universitetet i Oslo", "en": "University of Oslo"}, {"nb": "Avdeling for medisinsk genetikk", "en": "Department of Medical Genetics"}, {"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Avdeling for medisinsk genetikk", "en": "Department of Medical Genetics"}, {"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Universitetet i Oslo", "en": "University of Oslo"}, {"nb": "Avdeling for medisinsk biokjemi", "en": "Department of Medical Biochemistry"}, {"nb": "Seksjon for molekylær ernæring", "en": "Division of Molecular Nutrition"}, {"nb": "Avdeling for medisinsk genetikk", "en": "Department of Medical Genetics"}, {"nb": "Senter for presisjonspsykiatri", "en": "Centre for Precision Psychiatry"}, {"nb": "Avdeling for medisinsk genetikk", "en": "Department of Medical Genetics"}, {"nb": "OUS IKT - tjenester for forskning", "en": "OUS IKT - research services"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-The ANK3 gene has been conclusively linked to bipolar disorder, but its role in disease etiology remains unclear: both the specific transcript and its expressing cell type remain unclear. This is a near-universal problem for genes associated with polygenic neuropsychiatric disorders. One of the causes of this unfortunate stasis is that human transcript databases have an incomplete list of alternative isoforms of genes and that it is technically challenging to identify the cell-types in which they are expressed. Here, we address this knowledge gap for ANK3. ANK3 is a useful case study because of its rich alternative splicing and important neurobiological role in neurons and oligodendrocytes. We used Oxford nanopore sequencing of full-length transcripts to identify all human and mouse ANK3 exons. Then, we isolate and sort brain nuclei and use droplet-digital PCR to measure cell-type specific expression of alternatively spliced exons. We confirm that RefSeq transcript annotations of ANK3 lack many of the alternatively spliced exons and we show that, despite being lowly expressed, these exons are highly evolutionarily conserved and have strong cell type specificity. Elucidating psychiatric disorder etiology will require an overview of the transcripts of all the disorder-associated genes and the cell types in which these transcripts are expressed. This work on ANK3 illustrates the extent to which such information is currently lacking, ways in which the information can be acquired, and the technical challenges that are encountered in the process.
-
-## Gytefisktelling i Driva høsten 2026. Med resultater fra tidligere gytefisktellinger i 2019–2022
-Historikk-ID: 20154
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Torgeir Børresen Havn, Vegard M. Ambjørndalen, Tim Burton, Sebastian Wacker
-
-Metadata: {"source": "NVA", "id": "01a298d0e34b-0549f578-a09d-46cd-89e4-6611b27fcddd", "url": "https://api.nva.unit.no/publication/01a298d0e34b-0549f578-a09d-46cd-89e4-6611b27fcddd", "publication_date": {"month": "1", "year": "2027", "type": "PublicationDate", "day": "8"}, "created": "2026-12-21T13:35:56.235197250Z", "modified": "2026-12-21T13:44:47.056278370Z", "authors": ["Torgeir Børresen Havn", "Vegard M. Ambjørndalen", "Tim Burton", "Sebastian Wacker"], "institutions": [{"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}, {"nb": "Norsk institutt for naturforskning", "en": "Norwegian Institute for Nature Research"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Rapporten publiseres i januar 2027
-
-## POLAR WATCH 16 THE ARCTIC – The tightening of Norway’s research policy in Svalbard – Le cercle polaire
-Historikk-ID: 20155
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Tiril Vold Hansen
-
-Metadata: {"source": "NVA", "id": "01a298ceb05e-f4d66962-ee48-4be8-acdc-d460ef1ef466", "url": "https://api.nva.unit.no/publication/01a298ceb05e-f4d66962-ee48-4be8-acdc-d460ef1ef466", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:33:32.126800877Z", "modified": "2026-12-21T13:36:32.604650832Z", "authors": ["Tiril Vold Hansen"], "institutions": [{"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "links": ["https://www.lecerclepolaire.com/en/polar-watch-16-en/"], "retrieved_via": "published_since"}
-
-Svalbard, an increasingly strategic international research space. Faced with growing interest in using Svalbard for research purposes, the Norwegian government decided to strengthen the degree of national control over international research activities in the archipelago.
-
-## Higher Post‐Drought Recovery of Bilberry (Vaccinium myrtillus) in the Absence of Red Deer (Cervus elaphus) Browsing
-Historikk-ID: 20156
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: H. Hafsaas, E. L. Meisingset, Unni Støbet Lande, J. D. M. Speed, Gunnar Austrheim
-
-Metadata: {"source": "NVA", "id": "01a298cb6dd6-44780c27-2633-4acd-814a-4807c41ee3ef", "doi": "10.1002/ecs2.70883", "url": "https://api.nva.unit.no/publication/01a298cb6dd6-44780c27-2633-4acd-814a-4807c41ee3ef", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T13:29:58.486407162Z", "modified": "2026-12-21T13:35:36.014551031Z", "authors": ["H. Hafsaas", "E. L. Meisingset", "Unni Støbet Lande", "J. D. M. Speed", "Gunnar Austrheim"], "institutions": [{"nb": "Institutt for naturhistorie", "en": "Department of Natural History"}, {"nb": "Divisjon for skog og utmark", "en": "Division of Forest and Forest Resources"}, {"nb": "Divisjon for skog og utmark", "en": "Division of Forest and Forest Resources"}, {"nb": "Institutt for naturhistorie", "en": "Department of Natural History"}, {"nb": "Institutt for naturhistorie", "en": "Department of Natural History"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Changes in climate and various types of land use such as forestry and wild game management are altering environmental conditions in boreal forests. Bilberry ( Vaccinium myrtillus ) dominates the understory in many boreal ecosystems and is expected to be impacted by these drivers. Our study experimentally examined the effects of excluding red deer ( Cervus elaphus ) over 13 years on bilberry biomass, shoot length, shoot density, and proportion of bilberry shoots browsed at nine coastal boreal forest sites in Norway. Halfway through the experiment, a severe winter drought affected the study area, giving a unique opportunity to investigate the effect of red deer browsing on bilberry recovery after drought. Red deer browsed on average 22% of the bilberry shoots in coastal boreal forests, while shoots in red deer exclosures accessible for only smaller herbivores showed no signs of being browsed 6 years after the exclosure treatment. Winter drought caused a strong reduction in bilberry biomass and shoot length independent of treatment and forest type. However, the exclosure treatment had a more positive impact on bilberry biomass and shoot length growth in both conifer‐ and deciduous‐dominated forest stands compared to browsed stands. Bilberry biomass recovery after drought was high especially in conifer‐dominated stands, even exceeding pre‐drought values 7 years later. We conclude that bilberry resilience is high despite a high proportion of browsing and extreme drought events, which both contribute to reducing bilberry biomass and shoot length in coastal boreal forest.
-
-## Music and resonance. On Hartmut Rosa's Theory in Music research
-Historikk-ID: 20167
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Øivind Varkøy, Sigrid Røyseng, Karette Stensæth
-
-Metadata: {"source": "NVA", "id": "01a298beb06c-000f8cc9-2aa3-473a-ba60-2483f5074bac", "url": "https://api.nva.unit.no/publication/01a298beb06c-000f8cc9-2aa3-473a-ba60-2483f5074bac", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T13:16:03.564124892Z", "modified": "2026-12-21T13:31:42.977072306Z", "authors": ["Øivind Varkøy", "Sigrid Røyseng", "Karette Stensæth"], "institutions": [{"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}, {"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}, {"nb": "Fagseksjon for musikkpedagogikk og musikkterapi"}], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Hartmut Rosa’s theory of resonance has gained widespread recognition across both academic and practical fields. Music occupies a unique position in this theory, serving as both a metaphor and a key example of resonant relationships. Its ability to evoke deep, unforeseen emotional responses highlights music’s central role in Rosa’s broader theory of modernity.
-
-This anthology delves into resonance in musical encounters, exploring its theoretical foundations both historically and in contemporary contexts, its relevance across different stages of life and its significance within music professions. The editors – professors Øivind Varkøy, Sigrid Røyseng and Karette Stensæth – are distinguished scholars from diverse areas of music research, united by a shared focus on sociological and philosophical perspectives on music.
-
-Hartmut Rosa’s theory of resonance has gained widespread recognition across both academic and practical fields. Music occupies a unique position in this theory, serving as both a metaphor and a key example of resonant relationships. Its ability to evoke deep, unforeseen emotional responses highlights music’s central role in Rosa’s broader theory of modernity.
-
-This anthology delves into resonance in musical encounters, exploring its theoretical foundations both historically and in contemporary contexts, its relevance across different stages of life and its significance within music professions. The editors – professors Øivind Varkøy, Sigrid Røyseng and Karette Stensæth – are distinguished scholars from diverse areas of music research, united by a shared focus on sociological and philosophical perspectives on music.
-
-Over seventeen chapters, this volume examines music’s role within Rosa’s framework, addressing themes such as social acceleration, alienation and the uncontrollability of resonance. We hope the anthology will ignite enthusiasm and inspire thoughtful reflection among readers interested in music and the broader questions of contemporary life.
-
-## Region-specific forest structure pathways reveal climate effects on old-growth tropical forest biomass
-Historikk-ID: 20168
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: Pauline Depoortere, David Bauman, Adeline Fayolle, Oliver Phillips, Lalasia Bialic-Murphy, Constantin M. Zohner, Arthur Vander Linden, Antoine Plumacker, Hugo de Lame, Jingjing Liang, Peter B. Reich, Javier G. P. Gamarra, Giorgio Alberti, Bruno Hérault, Nicolas Picard, Sergio de-Miguel, Gert-Jan Nabuurs, Thomas W. Crowther, Alain Paquette, Hans Pretzsch, Susan K. Wiser, Mo Zhou, Han Y. H. Chen, Hans Verbeeck, Charles De Cannière, Martin J. P. Sullivan, Lourens Poorter, Quentin Ponette, Marijn Bauters, Vincent Deblauwe, Gunnar Keppel, Francis Q. Brearley, Irié Casimir Zo-Bi, Tiodionwa Abdoulaye Ouattara, Michael J. Lawes, Frans Bongers, Jorge A. Meave, Mark Schulze, Michael Lyonga Ngoh, Hans ter Steege, Jürgen Homeier, Akomian Fortuné Azihou, Liam Trethowan, J. W. Ferry Slik, Géraldine Derroire, Damien Bonal, William F. Laurance, Andreas Hemp, Agustinus Murdjoko, Jesús Aguirre-Gutiérrez, Endang Kintamani, Lee White, Simon L. Lewis, Andrew Hector, Christian Amani, Ana Andrade, Albert Angbonga, Luiz Aragão, Ayushi Kurian, Félix Allah Barem, Angelica M. Almeyda Zambrano, Esteban Alvarez-Davila, Patricia Alvarez-Loayza, Elisée Amstrong, Alejandro Araujo-Murakami, Luzmila Arroyo, Timothy R. Baker, Ousmane Bako, Olaf Bánki, Christopher Baraloto, Nicolas Barbier, Jorcely Gonçalves Barroso, Patrick Bassama, Hans Beeckman, Nithanel Mikael Hendrik Benu, Hervé Bihiya, Philippe Birnbaum, Robert Bitariho, Pascal Boeckx, Kelly Boekee, Jan Bogaert, Katrin Böhning-Gease, Faustin Boyemba, Hilândia Brandão da Cunha, Roel Brienen, Jaime Briseño-Reyes, Eben N. Broadbent, Jose Luis Camargo, Benoît Cassart, Roberto Cazzolla Gatti, Jérôme Chave, George Chuyong, David B. Clark, Connie Clark, Alessio Collalti, Murray Collins, Fernando Cornejo Valverde, Jose Javier Corral-Rivas, Pierre Couteron, Aida Cuni-Sanchez, Lôla da Costa, Jose Daniel Soto, Ashaq Ahmad Dar, Javid Ahmad Dar, Gilles Dauby, Thales de Haulleville, Anthony Di Fiore, John Diisi, Marie-Noel Djuikouo K., Jiri Dolezal, Narcisse Dongmo, Jean-Louis Doucet, Vincent Droissart, Julien Engel, Nestor Laurier Engone Obiang, Santiago Espinosa, Teresa Eyre, Sophie Fauset, Ted R. Feldpausch, Markus Fischer, Krisna Gajapersad, Deden Girmansyah, Emanuel Gloor, Ieda Gomes do Amaral, Christelle Flore Gonmadje, Elisa Grieco, James Grogan, Richard Habonayo, David J. Harris, Eurídice Honorio Coronado, Isau Huamantupa-Chuquimaco, Wannes Hubau, Patrick A. Jansen, Kathryn J. Jeffery, Blaise Jumbam, Naveen Babu Kanda, Narcisse Kamdem, Emmanuel Kasongo Yakusu, John Katembo, Charles Kayijamahe, Elizabeth Kearsley, David Kenfack, Mohammed Latif Khan, Timothy Killeen, Subashree Kothandaraman, Ronald Kougue, Amit Kumar, Relawan Kuswandi, Nicolas Labrière, David Lasso, Susan Laurance, Miguel Leal, Hugo Leblanc, Moses Libalah, Janvier Lisingo, Yadvinder Malhi, Beatriz S. Marimon, Ben Hur Marimon Junior, Andrew R. Marshall, Emanuel H. Martin, Olivier Martin-Ducup, Michel M. Mbasi, Faustin Mbayu, Casimiro Mendoza, Irina Mendoza Polo, Gislain Mofack, Abel Monteagudo-Mendoza, Arafat Mtui, S. Muthuramkumar, Ayyappan Narayanan, María Guadalupe Nava-Miranda, David Neill, Victor John Neldner, Eric Ngansop Tchatchouang, Fernandez Ngoula, Michael R. Ngugi, Moses Nsanyi Sainge, Percy Núñez Vargas, Edgar Ortiz-Malavassi, Nadir Pallqui Camacho, Vivek Pandi, Germaine Alexander Parada Gutierrez, Guido Pardo, Narayanaswamy Parthasarathy, Raphael Pelissier, Sebastian Pfautsch, Bryan C. Pijanowski, Daniel Piotto, John Pipoly, Nigel Pitman, Pierre Ploton, John R. Poulsen, B. R. Ramesh, Freddy Ramirez Arevalo, Hirma Ramírez-Angulo, L. Rasingam, Maxime Réjou-Méchain, Zorayda Restrepo Correa, Wilson Roberto Spironello, Cintia Rodrigues de Souza, Lily O. Rodriguez, Samir Rolim, Anand Roopsind, Francesco Rovero, Le Bienfaiteur Sagang, Purabi Saikia, Antonello Salis, Benoit Patrick Salla, Javier Eduardo Silva Espejo, Marcos Silveira, Murielle Simo-Droissart, Nelly Sirri, Bonaventure Sonké, Somaiah Sundarapandian, Michael Swaine, Ben Swanepoel, Hermann Taedoumg, Imma Tcheferi, John Terborgh, Duncan Thomas, Raquel Thomas, John Tshibamba Mukendi, Peter M. Umunay, Renato Valencia, Luis Valenzuela Gamarra, Leandro Valle Ferreira, Geertje van der Heijden, Rodolfo Vasquez Martinez, José Daniel Vega-Nieva, Emilio Vilanova, Braulio Vilchez Alvarado, Barbara Vinceti, Jason Vleminckx, Klaus von Gadow, Vincent Antoine Vos, Eric Wasingya, James Watson, Verginia Wortel, Roderick Zagt, Donatien Zébazé, Javier G.P. Gamarra, Han Y.H. Chen, J.W.Ferry Slik, Angelica M.Almeyda Zambrano, Jean-François Bastin
-
-Metadata: {"source": "NVA", "id": "01a298b94272-e119a124-daf7-4aa6-9e46-58af6890f8d9", "doi": "10.1038/s41598-026-61888-7", "url": "https://api.nva.unit.no/publication/01a298b94272-e119a124-daf7-4aa6-9e46-58af6890f8d9", "publication_date": {"month": "9", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T13:10:07.730839467Z", "modified": "2026-12-21T13:12:35.363212866Z", "authors": ["Pauline Depoortere", "David Bauman", "Adeline Fayolle", "Oliver Phillips", "Lalasia Bialic-Murphy", "Constantin M. Zohner", "Arthur Vander Linden", "Antoine Plumacker", "Hugo de Lame", "Jingjing Liang", "Peter B. Reich", "Javier G. P. Gamarra", "Giorgio Alberti", "Bruno Hérault", "Nicolas Picard", "Sergio de-Miguel", "Gert-Jan Nabuurs", "Thomas W. Crowther", "Alain Paquette", "Hans Pretzsch", "Susan K. Wiser", "Mo Zhou", "Han Y. H. Chen", "Hans Verbeeck", "Charles De Cannière", "Martin J. P. Sullivan", "Lourens Poorter", "Quentin Ponette", "Marijn Bauters", "Vincent Deblauwe", "Gunnar Keppel", "Francis Q. Brearley", "Irié Casimir Zo-Bi", "Tiodionwa Abdoulaye Ouattara", "Michael J. Lawes", "Frans Bongers", "Jorge A. Meave", "Mark Schulze", "Michael Lyonga Ngoh", "Hans ter Steege", "Jürgen Homeier", "Akomian Fortuné Azihou", "Liam Trethowan", "J. W. Ferry Slik", "Géraldine Derroire", "Damien Bonal", "William F. Laurance", "Andreas Hemp", "Agustinus Murdjoko", "Jesús Aguirre-Gutiérrez", "Endang Kintamani", "Lee White", "Simon L. Lewis", "Andrew Hector", "Christian Amani", "Ana Andrade", "Albert Angbonga", "Luiz Aragão", "Ayushi Kurian", "Félix Allah Barem", "Angelica M. Almeyda Zambrano", "Esteban Alvarez-Davila", "Patricia Alvarez-Loayza", "Elisée Amstrong", "Alejandro Araujo-Murakami", "Luzmila Arroyo", "Timothy R. Baker", "Ousmane Bako", "Olaf Bánki", "Christopher Baraloto", "Nicolas Barbier", "Jorcely Gonçalves Barroso", "Patrick Bassama", "Hans Beeckman", "Nithanel Mikael Hendrik Benu", "Hervé Bihiya", "Philippe Birnbaum", "Robert Bitariho", "Pascal Boeckx", "Kelly Boekee", "Jan Bogaert", "Katrin Böhning-Gease", "Faustin Boyemba", "Hilândia Brandão da Cunha", "Roel Brienen", "Jaime Briseño-Reyes", "Eben N. Broadbent", "Jose Luis Camargo", "Benoît Cassart", "Roberto Cazzolla Gatti", "Jérôme Chave", "George Chuyong", "David B. Clark", "Connie Clark", "Alessio Collalti", "Murray Collins", "Fernando Cornejo Valverde", "Jose Javier Corral-Rivas", "Pierre Couteron", "Aida Cuni-Sanchez", "Lôla da Costa", "Jose Daniel Soto", "Ashaq Ahmad Dar", "Javid Ahmad Dar", "Gilles Dauby", "Thales de Haulleville", "Anthony Di Fiore", "John Diisi", "Marie-Noel Djuikouo K.", "Jiri Dolezal", "Narcisse Dongmo", "Jean-Louis Doucet", "Vincent Droissart", "Julien Engel", "Nestor Laurier Engone Obiang", "Santiago Espinosa", "Teresa Eyre", "Sophie Fauset", "Ted R. Feldpausch", "Markus Fischer", "Krisna Gajapersad", "Deden Girmansyah", "Emanuel Gloor", "Ieda Gomes do Amaral", "Christelle Flore Gonmadje", "Elisa Grieco", "James Grogan", "Richard Habonayo", "David J. Harris", "Eurídice Honorio Coronado", "Isau Huamantupa-Chuquimaco", "Wannes Hubau", "Patrick A. Jansen", "Kathryn J. Jeffery", "Blaise Jumbam", "Naveen Babu Kanda", "Narcisse Kamdem", "Emmanuel Kasongo Yakusu", "John Katembo", "Charles Kayijamahe", "Elizabeth Kearsley", "David Kenfack", "Mohammed Latif Khan", "Timothy Killeen", "Subashree Kothandaraman", "Ronald Kougue", "Amit Kumar", "Relawan Kuswandi", "Nicolas Labrière", "David Lasso", "Susan Laurance", "Miguel Leal", "Hugo Leblanc", "Moses Libalah", "Janvier Lisingo", "Yadvinder Malhi", "Beatriz S. Marimon", "Ben Hur Marimon Junior", "Andrew R. Marshall", "Emanuel H. Martin", "Olivier Martin-Ducup", "Michel M. Mbasi", "Faustin Mbayu", "Casimiro Mendoza", "Irina Mendoza Polo", "Gislain Mofack", "Abel Monteagudo-Mendoza", "Arafat Mtui", "S. Muthuramkumar", "Ayyappan Narayanan", "María Guadalupe Nava-Miranda", "David Neill", "Victor John Neldner", "Eric Ngansop Tchatchouang", "Fernandez Ngoula", "Michael R. Ngugi", "Moses Nsanyi Sainge", "Percy Núñez Vargas", "Edgar Ortiz-Malavassi", "Nadir Pallqui Camacho", "Vivek Pandi", "Germaine Alexander Parada Gutierrez", "Guido Pardo", "Narayanaswamy Parthasarathy", "Raphael Pelissier", "Sebastian Pfautsch", "Bryan C. Pijanowski", "Daniel Piotto", "John Pipoly", "Nigel Pitman", "Pierre Ploton", "John R. Poulsen", "B. R. Ramesh", "Freddy Ramirez Arevalo", "Hirma Ramírez-Angulo", "L. Rasingam", "Maxime Réjou-Méchain", "Zorayda Restrepo Correa", "Wilson Roberto Spironello", "Cintia Rodrigues de Souza", "Lily O. Rodriguez", "Samir Rolim", "Anand Roopsind", "Francesco Rovero", "Le Bienfaiteur Sagang", "Purabi Saikia", "Antonello Salis", "Benoit Patrick Salla", "Javier Eduardo Silva Espejo", "Marcos Silveira", "Murielle Simo-Droissart", "Nelly Sirri", "Bonaventure Sonké", "Somaiah Sundarapandian", "Michael Swaine", "Ben Swanepoel", "Hermann Taedoumg", "Imma Tcheferi", "John Terborgh", "Duncan Thomas", "Raquel Thomas", "John Tshibamba Mukendi", "Peter M. Umunay", "Renato Valencia", "Luis Valenzuela Gamarra", "Leandro Valle Ferreira", "Geertje van der Heijden", "Rodolfo Vasquez Martinez", "José Daniel Vega-Nieva", "Emilio Vilanova", "Braulio Vilchez Alvarado", "Barbara Vinceti", "Jason Vleminckx", "Klaus von Gadow", "Vincent Antoine Vos", "Eric Wasingya", "James Watson", "Verginia Wortel", "Roderick Zagt", "Donatien Zébazé", "Javier G.P. Gamarra", "Han Y.H. Chen", "J.W.Ferry Slik", "Angelica M.Almeyda Zambrano", "Jean-François Bastin"], "institutions": [{"nb": "University of York"}, {"nb": "Institutt for globale studier", "en": "School of Global Studies"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Old-growth tropical forests store vast amounts of carbon in their aboveground biomass (AGB), yet the relative roles of abiotic factors such as climate, soil, and topography in governing its spatial distribution remain poorly understood. In particular, the degree to which climate acts on AGB through forest structure is still poorly quantified at the pantropical scale. Using a pantropical dataset of more than 2,000 old-growth forest plots and a structure-explicit framework, we assess how climate influences AGB through its effects on four structural attributes: basal area, mean diameter, stem density, and basal area-weighted wood density. We find that climate shapes AGB primarily through its effects on forest structure. However, structural attributes respond to climate in opposite directions, so climate’s net effect on AGB largely cancels out, and no clear climate-AGB relationship emerges across tropical regions. Moreover, only wood density responds consistently, decreasing with annual precipitation and increasing with precipitation seasonality, whereas all other attributes respond to climate differently from one region to another. This geographical variation further obscures any global climatic signal on AGB and points to the role of biogeographic history in shaping forest structure. Our findings highlight the central role of the climate-structure nexus in explaining AGB variation, and call for structure-explicit models to improve carbon stock predictions and inform climate adaptation strategies.
-
-## The Oxford Handbook of Contemporary Critical and Cultural Criminological Theory
-Historikk-ID: 20171
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: BookAnthology
-Forfattere: Kevin D Haggerty, Lois Presser
-
-Metadata: {"source": "NVA", "id": "01a298b6acbd-6df4241f-9a0b-4ff8-af75-453eb0e69ed0", "doi": "10.1093/9780197698679.001.0001", "url": "https://api.nva.unit.no/publication/01a298b6acbd-6df4241f-9a0b-4ff8-af75-453eb0e69ed0", "publication_date": {"month": "9", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T13:07:18.333919704Z", "modified": "2026-12-21T13:14:07.871143412Z", "authors": ["Kevin D Haggerty", "Lois Presser"], "type": "BookAnthology", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Abstract The Oxford Handbook of Contemporary Critical and Cultural Criminological Theory is a crucial scholarly resource for contemporary theorizing about crime, harm, and justice. The volume provides in-depth and accessible reviews of the main critical/cultural approaches to research in criminology and foregrounds key international debates. Bringing together critical and cultural theory highlights the rich and evolving field of theorizing in criminology. This Handbook presents critical and cultural criminologies as conjoined subfields. With this lens of inquiry, binaries—including that between “meaning” and “material arrangement”—are no longer sustainable. It is well-recognized that political orders are founded on ideas of crime, that systems of surveillance and punishment rest upon particular narratives, and that meaning is tied to its regulation. Critical criminology and cultural theories share a mutual debt because society, power, and culture do. The Handbook offers insights into the history and current status of the contemporary theoretical field, areas for possible theoretical advancement, the relationship between the perspective and politics/(in)justice, and indications of how different theories can inform empirical research. The volume serves to help students, scholars, activists, and practitioners better understand the inescapable importance of theoretical frameworks for understanding criminal justice institutions, crime, and associated social harms.
-
-## Co-developed iconic overshoot adaptation  scenario narratives and high-resolution maps
-Historikk-ID: 20172
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Raluca Davidel, Mario Doneddu, Miechel De Paep, Sarantis Georgiou, Séverine Hermand, Rosanne  Martyr-Koller, Tiago Capela Lourenço, Inês Gomes Marques, Helena Gonzales Lindberg, Chahan Kropf, Khadija Irfan, Mariam Saleh Khan, Niels Souverijns
-
-Metadata: {"source": "NVA", "id": "01a298b5e0b2-fae707b3-929b-4efa-8d14-21ac87dca02d", "doi": "https://provide-h2020.iiasa.ac.at/wp-content/uploads/provide_d.4.3_20240930_final.pdf", "url": "https://api.nva.unit.no/publication/01a298b5e0b2-fae707b3-929b-4efa-8d14-21ac87dca02d", "publication_date": {"month": "9", "year": "2024", "type": "PublicationDate", "day": "30"}, "created": "2026-12-21T13:06:26.098682138Z", "modified": "2026-12-21T13:12:54.579599404Z", "authors": ["Raluca Davidel", "Mario Doneddu", "Miechel De Paep", "Sarantis Georgiou", "Séverine Hermand", "Rosanne  Martyr-Koller", "Tiago Capela Lourenço", "Inês Gomes Marques", "Helena Gonzales Lindberg", "Chahan Kropf", "Khadija Irfan", "Mariam Saleh Khan", "Niels Souverijns"], "institutions": [{"nb": "Climate Analytics", "en": "Climate Analytics"}, {"nb": "Universidade de Lisboa", "en": "University of Lisbon (ULisboa)"}, {"nb": "Universidade de Lisboa", "en": "University of Lisbon (ULisboa)"}, {"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nb": "ETH Zurich"}, {"nb": "VITO NV - Vlaamse Instelling voor Technologisch Onderzoek NV", "en": "VITO - Flemish Institute for Technological Research NV"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This report presents the efforts within the PROVIDE project to co-develop overshoot adaptation scenario narratives and high-resolution maps in its four iconic cities and iconic regions around the world: Lisbon Metropolitan Area, Portugal, Iberian Mediterranean; Islamabad, Pakistan, Upper Indus Basin; Bodø, Norway, Arctic Fennoscandia; and Nassau, The Bahamas, Small Island region.  
-
-## Quantifying microplastics and their retention in greywater treatment systems of different scales
-Historikk-ID: 20176
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicArticle
-Forfattere: M. Sami, A. Hedström, H. Österlund, E. Kvarnström, Petter D. Jenssen, M. Hartl, I. Herrmann
-
-Metadata: {"source": "NVA", "id": "01a298b07c59-46cc334e-3484-48b7-811a-b67eb482f13f", "doi": "10.1016/j.jhazmat.2026.142563", "url": "https://api.nva.unit.no/publication/01a298b07c59-46cc334e-3484-48b7-811a-b67eb482f13f", "publication_date": {"month": "8", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-21T13:00:32.729763800Z", "modified": "2026-12-21T13:07:41.657669095Z", "authors": ["M. Sami", "A. Hedström", "H. Österlund", "E. Kvarnström", "Petter D. Jenssen", "M. Hartl", "I. Herrmann"], "institutions": [{"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}, {"nb": "Miljøvitenskap og naturforvaltning", "en": "Faculty of Environmental Sciences and Natural Resource Management"}, {"nb": "Østerrike", "en": "Austria"}, {"nb": "Luleå tekniska universitet", "en": "Luleå University of Technology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This study investigated microplastic (MP) concentrations (>10 µm) in greywater from three sources: two single households (2–5 residents), a residential building (∼100 residents), and an urban district (∼1000 residents). Additionally, evaluated the MP retention capacity of five decentralized greywater treatment systems: two on-site package plants (type A and B), a vertical flow (VF) green wall with four filter material (hemp, biochar, pumice, composted fiber soil), a horizontal flow (HF) green wall (biochar and LECA), and a hybrid treatment wetland (HTW) using Filtralite®. MPs were quantified using TED-GC/MS and Py-GC/MS. Influent MP concentrations ranged from 0.3 to 2280 µg/L, with the highest levels in single households and the lowest (≤5 µg/L) in the influents from urban district. Common polymers included polyamide (PA), polypropylene (PP), polystyrene (PS) and polyethylene terephthalate (PET). Polyethylene (PE) was absent in all samples. HTW and HF green wall achieved > 99% MP retention. VF green wall with biochar, pumice, and composted fiber soil retained > 97%, while type A reached > 91%. Mineral wool of system B and hemp from VF green wall had low MP retention. Further research should address standardized sampling and analytical methods, long-term stability, including environmental impact assessment for treated greywater reuse.
-
-## Å bli sett når du ikke er tilstede. Skolen som fasilitator for livsmestring i møte med elever med bekymringsfullt skolefravær
-Historikk-ID: 20179
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Renate Cecilie J. Vesteraas
-
-Metadata: {"source": "NVA", "id": "01a298ae3a39-26b1f24b-fcbb-4e98-9d78-20f009ee6980", "doi": "https://cdforskning.no/cdf/catalog/view/293/1618/14954", "url": "https://api.nva.unit.no/publication/01a298ae3a39-26b1f24b-fcbb-4e98-9d78-20f009ee6980", "publication_date": {"month": "6", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-21T12:58:04.729953614Z", "modified": "2026-12-21T13:27:39.679198482Z", "authors": ["Renate Cecilie J. Vesteraas"], "institutions": [{"nb": "Avdeling for lærerutdanning", "en": "Department of Teacher Education"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
- School absenteeism represents a complex challenge within the field of 
-education, with potentially significant consequences for pupils who miss parts of 
-their schooling. In recent years, increased attention to this issue has spurred rese
-arch and literature on the topic in a Norwegian context. This body of work often 
-emphasizes multifaceted causes and interventions aimed at supporting pupils 
-in returning to regular school attendance. This chapter explores how a group of 
-experienced teachers perceive the school’s responsibility and potential in suppor
-ting pupils with school absenteeism, with a particular focus on processes related 
-to the pupils’ self. The study thus centers on the school’s potential to contribute 
-to pupils’ personal development and life mastery. Drawing on theories of social 
-recognition, self-efficacy and pedagogical tact, the study analyses focus group 
-data to identify and discuss key themes in the teachers’ practices. The findings 
-suggest that schools may foster life mastery among pupils through an approach 
-that integrates legal responsibility with ethical obligations and the possibilities 
-of practical accommodations with recognition-based relational practices. 
-
-## Four Overshoot Proofing reports for Iconic  Regions and Cities
-Historikk-ID: 20190
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ReportResearch
-Forfattere: Helena Gonzales Lindberg, Arild Gjertsen, Tiago  Capela Lourenço,  Inês Gomes Marques, Mariam Saleh Khan, Fahad Saeed, Khadija Irfan, Adelle Thomas, Rosanne Martyr Koller, Sarantis Georgiou, Miechel De Paep, Raluca Davidel, Séverine Hermand , Niels Souverijns, Chahan Kropf
-
-Metadata: {"source": "NVA", "id": "01a29899ea13-9f42a59f-f0bb-4672-99bb-1906d0af048c", "doi": "https://www.provide-h2020.eu/wp-content/uploads/provide_d4.2-four-overshoot-proofing-reports-final-21122023_5.pdf", "url": "https://api.nva.unit.no/publication/01a29899ea13-9f42a59f-f0bb-4672-99bb-1906d0af048c", "publication_date": {"month": "12", "year": "2023", "type": "PublicationDate", "day": "22"}, "created": "2026-12-21T12:35:53.491764075Z", "modified": "2026-12-21T13:05:43.166255097Z", "authors": ["Helena Gonzales Lindberg", "Arild Gjertsen", "Tiago  Capela Lourenço", " Inês Gomes Marques", "Mariam Saleh Khan", "Fahad Saeed", "Khadija Irfan", "Adelle Thomas", "Rosanne Martyr Koller", "Sarantis Georgiou", "Miechel De Paep", "Raluca Davidel", "Séverine Hermand ", "Niels Souverijns", "Chahan Kropf"], "institutions": [{"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nn": "Nordlandsforsking", "nb": "Nordlandsforskning", "en": "Nordland Research Institute"}, {"nb": "Universidade de Lisboa", "en": "University of Lisbon (ULisboa)"}, {"nb": "Universidade de Lisboa", "en": "University of Lisbon (ULisboa)"}, {"nb": "Climate Analytics", "en": "Climate Analytics"}, {"nb": "VITO NV - Vlaamse Instelling voor Technologisch Onderzoek NV", "en": "VITO - Flemish Institute for Technological Research NV"}, {"nb": "ETH Zurich"}], "type": "ReportResearch", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This report presents and discusses results from high-resolution modelling of climate change hazards, impacts and risks in four Iconic Cities (IC): (i) air temperature and thermal comfort in Lisbon, Portugal and Islamabad, Pakistan; (ii) flooding in Bodø, Norway; (iii) and cyclones in Nassau, The Bahamas. Moreover, it reports on the outcomes of the application of the PROVIDE project Overshoot Proofing Methodology (OPM), that was co-developed with stakeholders in these four case study locations.  
-
-Stakeholder interaction is considered an essential step in improving local adaptation planning under the PROVIDE framework. In addition to the OPM, the use of the PROVIDE Climate Risk Dashboard is meant to aid adaptation practitioners. Both tools can help to better understand and plan for expected impacts of overshoot scenarios at the regional level and to initiate the discussion about avoidance of critical thresholds at the local level.  
+In this study, we examine how archaeometric characterisation, combined with archaeological contextual evidence, can inform identification and interpretation of prehistoric pottery production. We apply an integrated archaeometric approach to investigate soapstone-rich bucket-shaped wares from the Early Iron Age site of Tjugadal (c. AD 400–500), western Norway. The assemblage comprises 52 sherds representing three to five vessels, alongside unworked soapstone fragments and associated domestic materials. Analyses using XRF, XRD, FTIR, and SEM–EDS demonstrate clear compositional and mineralogical correspondence between ceramic fabrics and associated soapstone, including talc, chlorite, tremolite (amphibole), and chromite. As no natural soapstone sources are known on Utsira, the material was likely imported. Although these findings cannot securely establish the location of manufacture, the association of raw materials, ceramic vessels, and potential production-related artefacts makes on-site production plausible. The study highlights both the potential and limitations of integrated archaeometric and contextual approaches for investigating prehistoric craft production.
 
 ## Utilising mixed methods in randomised controlled trials: examples from Norwegian upper secondary schools
 Historikk-ID: 20495
@@ -4449,28 +2632,6 @@ Metadata: {"source": "NVA", "id": "01a29dc2c285-eb35c470-d8f0-4eb7-b540-58643320
 
 Sammendrag mangler.
 
-## Embodied Drawing with the Forest
-Historikk-ID: 20750
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: ProfessionalArticle
-Forfattere: Lovise Søyland
-
-Metadata: {"source": "NVA", "id": "01a298912c18-b9d7d3d4-d0c6-48eb-8c68-77332ca9bdad", "doi": "10.48619/bbds.v7i1.a1418", "url": "https://api.nva.unit.no/publication/01a298912c18-b9d7d3d4-d0c6-48eb-8c68-77332ca9bdad", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T12:26:20.568720307Z", "modified": "2026-12-23T08:33:49.535574542Z", "authors": ["Lovise Søyland"], "institutions": [{"nb": "Institutt for estetiske fag", "en": "Department of Visual and Performing Arts Education"}], "type": "ProfessionalArticle", "status": "PUBLISHED", "links": ["https://journals.wisethorough.com/index.php/BBDS/article/view/1418"], "retrieved_via": "published_since"}
-
-This article investigates how drawing, as a sensory and embodied practice, emerges through explorative engagement with materials and the forest, and how temporal and environmental forces become part of both experience and process. Over 1.5 years, the artist repeatedly returned to a specific forest site to create large-scale charcoal drawings in dialogue with snow, wind, rain, and warm summer days. The practice evolved from a desire for connection and as a response to digital fatigue—a longing to engage hands, body, and materials. Situated within an arts-based research methodology, the study draws on ideas from sensory ethnography and employs thick description, video and photographic documentation, and 25 large-scale drawings. Grounded in theories of embodiment, it understands the “knowing body” as deeply interwoven with materials, environments, and the materiality of the world. The findings are discussed through three themes: (1) creating connections through drawing; (2) temporality and rhythm; and (3) the poetic and multisensory dimensions of drawing with the forest. Through the material flow of charcoal, the fragility of paper, and the forest’s textures, rhythms, and changing conditions, drawing becomes a way of forming situated, meaningful connections with the surroundings and of experiencing the world differently. Each drawing expresses traces of these encounters, poetic and embodied responses to the forest’s rhythms, fragility, and impermanence, pointing toward a way of knowing grounded in slowness, attentiveness, and the making of connections with one’s surroundings through drawing.
-
-## Perceptions of professionality and translation (un)awareness among trained and self-taught interpreters in Norway and Denmark
-Historikk-ID: 20752
-Kategori: B – Ny NVA-registrering
-Nøkkelordscore: 0
-Type: AcademicChapter
-Forfattere: Marta Kirilova, Gro Hege Saltnes Urdal
-
-Metadata: {"source": "NVA", "id": "01a29863234a-4c2d70d9-2313-4c14-a0c5-e6140e6d72d4", "doi": "10.4324/9781003562498-4", "url": "https://api.nva.unit.no/publication/01a29863234a-4c2d70d9-2313-4c14-a0c5-e6140e6d72d4", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-21T11:36:03.658641630Z", "modified": "2026-12-23T09:08:06.541999115Z", "authors": ["Marta Kirilova", "Gro Hege Saltnes Urdal"], "institutions": [{"nb": "Københavns Universitet", "en": "University of Copenhagen"}, {"nb": "Institutt for språk, litt.,mat. og tolk", "en": "Department of Language, Literature, Mathematics and Interpretation"}], "type": "AcademicChapter", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Sammendrag mangler.
-
 ## 21st International Workshop on Atmospheric Icing of Structures (IWAIS 2026) Conference Proceedings
 Historikk-ID: 20983
 Kategori: B – Ny NVA-registrering
@@ -4600,5 +2761,16 @@ Type: ReportPolicy
 Forfattere: Cathrine Holst
 
 Metadata: {"source": "NVA", "id": "01a2a32e32cc-d1ee7ef7-e64d-436c-bdc2-9db0bef70eb3", "url": "https://api.nva.unit.no/publication/01a2a32e32cc-d1ee7ef7-e64d-436c-bdc2-9db0bef70eb3", "publication_date": {"month": "12", "year": "2026", "type": "PublicationDate", "day": "1"}, "created": "2026-12-23T13:54:03.592296606Z", "modified": "2026-12-23T13:56:29.357082996Z", "authors": ["Cathrine Holst"], "institutions": [{"nn": "Institutt for samfunnsforsking", "nb": "Institutt for samfunnsforskning", "en": "Norwegian Institute for Social Research"}, {"nb": "Filosofi", "en": "Philosophy"}], "type": "ReportPolicy", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag mangler.
+
+## Stressful, aggressive cities? Population-based urban tiers in cycling stress, anger expression, and risky riding behaviors
+Historikk-ID: 21257
+Kategori: B – Ny NVA-registrering
+Nøkkelordscore: 0
+Type: AcademicArticle
+Forfattere: Sergio A. Useche, Steve O'Hern, Fransico Alfonso, Maria Ballester, Javier Gene-Morales, Mette Møller, Trond Nordfjærn, Felix Siebert, Amanda Stephens, Christopher Cherry
+
+Metadata: {"source": "NVA", "id": "01a2aa111f79-1894f98d-c895-4a5c-a0cf-eef50f7afa65", "url": "https://api.nva.unit.no/publication/01a2aa111f79-1894f98d-c895-4a5c-a0cf-eef50f7afa65", "publication_date": {"year": "2026", "type": "PublicationDate"}, "created": "2026-12-24T21:59:38.613942509Z", "modified": "2026-12-24T22:06:23.286536389Z", "authors": ["Sergio A. Useche", "Steve O'Hern", "Fransico Alfonso", "Maria Ballester", "Javier Gene-Morales", "Mette Møller", "Trond Nordfjærn", "Felix Siebert", "Amanda Stephens", "Christopher Cherry"], "institutions": [{"nb": "Institutt for psykologi", "en": "Department of Psychology"}], "type": "AcademicArticle", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 Sammendrag mangler.

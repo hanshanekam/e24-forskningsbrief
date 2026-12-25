@@ -1,126 +1,123 @@
 # E24 – studentarbeider
 
-Innhentet: 2026-12-24T12:27:09.439593+00:00
+Innhentet: 2026-12-25T12:12:46.351093+00:00
 
 ```json
 {
-  "collected_at": "2026-12-24T12:27:09.439593+00:00",
-  "period_start": "2026-12-21",
-  "period_end": "2026-12-24",
+  "collected_at": "2026-12-25T12:12:46.351093+00:00",
+  "period_start": "2026-12-22",
+  "period_end": "2026-12-25",
   "complete_collection": true,
   "checkpoint_advanced": true,
   "sources": {
     "created_since": {
-      "reported": 904,
-      "unique_downloaded": 904,
+      "reported": 595,
+      "unique_downloaded": 595,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "modified_since": {
-      "reported": 1725,
-      "unique_downloaded": 1725,
+      "reported": 1009,
+      "unique_downloaded": 1009,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "published_since": {
-      "reported": 946,
-      "unique_downloaded": 946,
+      "reported": 627,
+      "unique_downloaded": 627,
       "missing_vs_reported": 0,
       "complete": true,
       "failed_ranges": []
     },
     "OpenAlex": {
-      "reported": 367,
-      "unique_downloaded": 367,
+      "reported": 300,
+      "unique_downloaded": 300,
       "missing_vs_reported": 0,
       "complete": true,
       "error": null
     }
   },
-  "source_records": 3942,
-  "matched_existing_or_duplicate": 3710,
+  "source_records": 2531,
+  "matched_existing_or_duplicate": 2399,
   "history_duplicates_merged": 0,
-  "unique_in_batch": 2019,
-  "new_history_ids": 232,
+  "unique_in_batch": 1270,
+  "new_history_ids": 132,
   "categories": {
-    "A_new_research": 373,
-    "B_newly_registered": 368,
-    "C_student_works": 82,
-    "D_archive": 1196
+    "A_new_research": 299,
+    "B_newly_registered": 222,
+    "C_student_works": 98,
+    "D_archive": 651
   },
   "archive_reasons": {
-    "Eldre arbeid eller metadataoppdatering": 720,
-    "Eldre studentarbeid": 16,
-    "Ikke prioritert publikasjonstype": 460
+    "Eldre arbeid eller metadataoppdatering": 345,
+    "Eldre studentarbeid": 5,
+    "Ikke prioritert publikasjonstype": 301
   },
   "publication_types": {
-    "article": 289,
-    "ReportResearch": 46,
-    "preprint": 42,
-    "ReportBasic": 12,
-    "AcademicArticle": 611,
-    "dataset": 13,
-    "book-chapter": 8,
-    "report": 5,
+    "article": 223,
+    "preprint": 47,
+    "AcademicArticle": 363,
+    "book-chapter": 3,
+    "ReportResearch": 24,
     "data-paper": 1,
     "StudyProtocol": 3,
-    "software": 5,
-    "other": 1,
-    "ProfessionalArticle": 29,
-    "review": 11,
-    "letter": 2,
-    "DegreePhd": 92,
-    "AcademicChapter": 175,
-    "BookAnthology": 50,
-    "AcademicLiteratureReview": 13,
-    "NonFictionChapter": 35,
-    "ReportWorkingPaper": 1,
-    "AcademicMonograph": 9,
-    "NonFictionMonograph": 3,
+    "report": 2,
+    "dataset": 13,
+    "software": 4,
+    "ReportBasic": 9,
+    "editorial": 6,
+    "letter": 1,
+    "review": 6,
+    "DegreePhd": 7,
+    "AcademicChapter": 87,
+    "BookAnthology": 15,
+    "NonFictionChapter": 33,
+    "ProfessionalArticle": 8,
+    "AcademicMonograph": 4,
+    "NonFictionMonograph": 2,
     "ReportPolicy": 1,
-    "DegreeMaster": 87,
-    "DegreeBachelor": 11,
-    "book": 1,
-    "JournalLetter": 15,
-    "ConferenceLecture": 87,
-    "MediaReaderOpinion": 14,
-    "Lecture": 64,
-    "ConferencePoster": 17,
-    "MediaFeatureArticle": 18,
-    "Introduction": 5,
-    "MediaInterview": 59,
-    "JournalLeader": 9,
-    "MediaPodcast": 15,
-    "JournalReview": 12,
-    "MusicPerformance": 26,
+    "DegreeMaster": 95,
+    "DegreeBachelor": 8,
+    "ConferenceLecture": 63,
+    "MediaReaderOpinion": 9,
+    "Lecture": 35,
+    "AcademicLiteratureReview": 7,
+    "MediaInterview": 49,
+    "JournalLeader": 7,
+    "MediaPodcast": 14,
+    "MusicPerformance": 10,
     "MediaParticipationInRadioOrTv": 3,
+    "JournalLetter": 8,
     "TextbookChapter": 1,
-    "ConferenceAbstract": 3,
-    "PopularScienceArticle": 19,
-    "ReportBookOfAbstract": 2,
-    "MediaBlogPost": 5,
+    "PopularScienceArticle": 10,
     "Map": 1,
-    "ConferenceReport": 2,
-    "OtherPresentation": 57,
-    "editorial": 7,
-    "MovingPicture": 2,
+    "ConferenceReport": 1,
+    "OtherPresentation": 32,
+    "ConferencePoster": 9,
+    "MediaBlogPost": 2,
+    "MovingPicture": 1,
     "CaseReport": 1,
+    "JournalReview": 6,
     "reference-entry": 1,
-    "Textbook": 3,
+    "MediaFeatureArticle": 7,
+    "Introduction": 2,
     "ArtisticDesign": 1,
-    "conference-abstract": 1,
-    "supplementary-materials": 2,
+    "Textbook": 1,
     "Encyclopedia": 3,
     "JournalIssue": 1,
-    "peer-review": 4,
-    "book-review": 1,
-    "OtherArtisticOutput": 2
+    "peer-review": 2,
+    "book-review": 2,
+    "OtherArtisticOutput": 2,
+    "supplementary-materials": 2,
+    "PerformingArts": 10,
+    "ConferenceAbstract": 1,
+    "erratum": 1
   },
-  "research_candidates": 741,
-  "student_candidates": 82,
-  "research_candidates_without_abstract": 150,
+  "research_candidates": 521,
+  "student_candidates": 98,
+  "research_candidates_without_abstract": 113,
   "rejected_by_keyword_filter": 0,
   "journalistically_reviewed_by_script": 0
 }
@@ -149,24 +146,6 @@ Resultatene viser at både prosessfleksibilitet og ES fleksibilitet kan påvirke
 
 Selv om funnene i dette arbeidet er case-spesifikke, viser resultatene et betydelig potensial for prosessfleksibilitet, og at det er et relevant alternativ til ES fleksibilitet. Den linære lastforskyvning-formuleringen fungerte som forventet, men samtidige opp- og nedaktiveringer oppstod i simuleringene. Dette førte til at kravene til gjenoppretting av last ikke ble overholdt i enkelte perioder. 
 
-## The Cost of mFRR Capacity Market Reserves for Wind and Hydropower
-Historikk-ID: 19668
-Kategori: C – Studentarbeid
-Nøkkelordscore: 13
-Type: DegreeMaster
-Forfattere: Klæboe, Gro, Hofmann, Matthias, Engberg, Birk Lamøy
-
-Metadata: {"source": "NVA", "id": "01a297669b74-ca0d8763-5ea7-40b0-ac8e-3fbfbf48cb02", "url": "https://api.nva.unit.no/publication/01a297669b74-ca0d8763-5ea7-40b0-ac8e-3fbfbf48cb02", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "14"}, "created": "2026-12-21T07:00:13.812881086Z", "modified": "2026-12-21T07:00:17.157767156Z", "authors": ["Klæboe, Gro", "Hofmann, Matthias", "Engberg, Birk Lamøy"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Den økende integrasjonen av fornybare energikilder og nylige endringer i utformingen av det nordiske kraftmarkedet har økt behovet for balansetjenester i kraftsystemet. Samtidig har kostnadene knyttet til anskaffelse av balansetjenester økt betydelig, noe som har skapt et behov for bedre forståelse av mekanismene som bestemmer reserveprisene. Denne masteroppgaven er gjennomført i samarbeid med Statnett og undersøker prismekanismene bak det nordiske markedet for manuelle frekvensgjenopprettingsreserver (mFRR CM). Målet er spesielt å forbedre forståelsen av hvordan kostnaden ved å reservere kapasitet oppstår, og hvilke operasjonelle, markedsmessige og teknologispesifikke faktorer som påvirker denne kostnaden.
-
-Studien kombinerer både kvalitative og kvantitative metoder. Først gjennomføres en kvalitativ analyse for å undersøke hvordan teknologispesifikke fleksibilitetsbegrensninger og usikkerhet påvirker kostnadene ved å reservere kapasitet for vannkraft og vindkraft. Analysen er basert på litteraturstudier og intervjuer med representanter fra kraftbransjen. Deretter gjennomføres en kvantitativ casestudie av Mandalsvassdraget ved hjelp av optimeringsverktøyet Short-term Hybrid Optimization Program (SHOP). Casestudien undersøker under hvilke operasjonelle og markedsmessige forhold alternativkostnaden ved å reservere mFRR-kapasitet kan anses som neglisjerbar, samt hvordan økende reservekrav påvirker marginal- og gjennomsnittskostnaden ved kapasitetsreservasjon.
-
-Resultatene viser at kostnaden ved å reservere mFRR-kapasitet i stor grad avhenger av produksjonsforhold, markedsforhold, vannverdier og usikkerhet. Reservekapasitet kan ofte tilbys til lav eller neglisjerbar kostnad når det finnes tilgjengelig kapasitet til å øke eller redusere produksjonen uten vesentlige endringer i driften. Når reservekravene begynner å begrense den optimale produksjonsplanen, kan marginalkostnadene øke raskt som følge av operasjonelle terskeleffekter og endringer i den optimale driftsstrategien.  Analysen viser videre at større porteføljer av produksjonsenheter gir økt fleksibilitet og generelt reduserer både marginal- og gjennomsnittskostnadene ved reservasjon av kapasitet. Resultatene viser også at selv om vannkraft og vindkraft deltar i de samme reservemarkedene, drives reservekostnadene av ulike underliggende mekanismer. For vannkraft er reservekostnadene primært knyttet til vannverdier, hydrauliske begrensninger og operasjonell fleksibilitet, mens reservekostnadene for vindkraft i større grad er knyttet til produksjonsusikkerhet, behov for nedregulering og risiko for manglende levering av reserver.
-
-Samlet bidrar oppgaven til en bedre forståelse av de økonomiske mekanismene som ligger bak prisingen av mFRR-kapasitet, og viser at reservekostnader i stor grad påvirkes av operasjonelle begrensninger, markedsforhold og mengden tilgjengelig fleksibilitet. Funnene gir innsikt i faktorene som påvirker reservebud i markedet, og kan bidra til økt forståelse av kostnadene knyttet til anskaffelse av balansetjenester både for markedsaktører og systemoperatører.
-
-
 ## The Profitability of Battery Energy Storage Systems in Norwegian and Swedish Power Markets: A Co-optimization Analysis of Spot Market and Reserve Market Participation
 Historikk-ID: 21022
 Kategori: C – Studentarbeid
@@ -182,6 +161,33 @@ This thesis examines whether a battery energy storage system (BESS) is a profita
 Our findings show that co-optimized participation in all markets gives the highest profit of every tested strategy in every zone. Capacity payments from FCR-N and the mFRR capacity market provide 76 to 96 percent of gross revenue, depending on the zone. DA arbitrage alone cannot carry the investment. Co-optimization makes the battery cycle more often and more shallowly than DA trading alone. The mFRR activation market and the DA market carry most of the degradation cost.
 
 Under the base case assumptions, the 2 MW battery earns a net operating profit of 109 to 137 thousand EUR per MW per year in Norway and 268 to 277 thousand EUR per MW per year in Sweden. The investment is profitable in SE3 and SE4 and unprofitable in NO1 and NO2. The Swedish zones reach an NPV of approximately 1.5 to 1.6 million EUR with an IRR close to 24 percent and payback within four years. This result holds at every tested price level. It also holds when capacity is committed on a forecast instead of perfect foresight, where the Swedish zones keep 91 to 96 percent of their market revenue. Reserve capacity prices fell through the study window, so the Swedish result is an upper bound. Our findings show that profitability depends more on the bidding zone and the rules for market access than on how the battery is operated in the co-optimized market participation.
+
+
+## Sykepleieres erfaring med arbeidshelse i kommunehelsetjenesten
+Historikk-ID: 21243
+Kategori: C – Studentarbeid
+Nøkkelordscore: 11
+Type: DegreeMaster
+Forfattere: Veronica Lockertsen, Borgen, Thea Holth
+
+Metadata: {"source": "NVA", "id": "01a2ac00ad36-f60d966b-499b-41de-8cdb-dcb51772d27b", "url": "https://api.nva.unit.no/publication/01a2ac00ad36-f60d966b-499b-41de-8cdb-dcb51772d27b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:00:55.222027746Z", "modified": "2026-12-25T07:00:57.225662948Z", "authors": ["Veronica Lockertsen", "Borgen, Thea Holth"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Sammendrag 
+
+Bakgrunn: Kommunehelsetjenesten står overfor store utfordringer når det gjelder å beholde, rekruttere og forebygge sykefravær og frafall blant sykepleiere. Disse utfordringene settes i sammenheng med krevende arbeidsbelastninger og forhold som kan påvirke sykepleiernes arbeidshelse.
+
+Hensikt: Hensikten med studien er å belyse hva sykepleiere i kommunehelsetjenesten beskriver og erfarer som betydningsfulle faktorer for egen arbeidshelse.
+
+Metode: Studien har en kvalitativ tilnærming, med datainnsamling gjennom individuelle intervjuer med åtte sykepleiere fra hjemmesykepleie og sykehjem. Datamaterialet ble analysert ved hjelp av refleksiv tematisk analyse, slik den er beskrevet av Braun & Clarke (2022).
+
+Resultat: Funnene i studien presenteres gjennom tre hovedtemaer som bidrar til å belyse sykepleiernes arbeidshelse. Første tema belyser sykepleiernes erfaringer med å kunne medvirke i arbeidshverdagen og på et strukturelt nivå på arbeidsplassen. Andre tema viser til sykepleieres følelse av å bli verdsatt gjennom praktisk tilrettelegging og arbeidsforhold. Tema nummer tre peker på sykepleieres opplevelse av forventinger knyttet til sykepleierrollen og tjenestene i kommunehelsetjenesten. Samlet sett kan funnene knyttes til både individuelle og organisatoriske forhold på arbeidsplassen, særlig i spennet mellom disse forholdene hvor sykepleierne beskriver belastende påvirkninger på arbeidshelsen.
+
+Konklusjon: Funnene i studien viser at sykepleierens arbeidshelse påvirkes av både individuelle, relasjonelle og organisatoriske forhold. Opplevelse av verdsettelse, mulighet for medvirkning og forventninger til sykepleierrollen er faktorer som kan påvirke sykepleieres opplevde arbeidshelse. Mangelfulle vilkår for å utøve sykepleie og dårlig tilrettelagte arbeidsforhold vil kunne påvirke sykepleiernes følelse av verdi. Funnene tyder på at arbeidshelse bør få større oppmerksomhet i arbeidet med å beholde, rekruttere og forebygge sykefravær og turnover blant sykepleiere i kommunehelsetjenesten. 
+
+
+
+Stikkord: Sykepleier, Kommunehelsetjenesten, Arbeidshelse, Verdsettelse, Forventninger
 
 
 ## Technology viewed through the lens  of literature  How and to what end do Philip K. Dick use technoscientific imaginaries in The Zap Gun and Do Androids Dream of Electric Sheep?
@@ -253,16 +259,24 @@ Digitalt tilsyn, velferdsteknologi, omsorgsutøvelse, arbeidsprosesser, sykehjem
 
 
 
-## Utilizing Digital Tools for Developing a Method to Improve Project Strategies - case study based on a Norwegian university building
-Historikk-ID: 19669
+## EU-Kina relasjoner, intern splid og økonomiske avhengigheter: Årsaker bak EUs manglende strategi.
+Historikk-ID: 21242
 Kategori: C – Studentarbeid
-Nøkkelordscore: 6
+Nøkkelordscore: 8
 Type: DegreeMaster
-Forfattere: Hrynyszyn, Bozena Dorota, Molin, Erik Alexander
+Forfattere: Lanteigne, Marc, Bless, Vegard Nilsen
 
-Metadata: {"source": "NVA", "id": "01a297668792-d609cd50-19f8-4234-b3df-40b50e2782a3", "url": "https://api.nva.unit.no/publication/01a297668792-d609cd50-19f8-4234-b3df-40b50e2782a3", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-21T07:00:08.722702031Z", "modified": "2026-12-21T07:00:11.399634948Z", "authors": ["Hrynyszyn, Bozena Dorota", "Molin, Erik Alexander"], "institutions": [{"nb": "Fakultet for ingeniørvitenskap", "en": "Faculty of Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2ac00ae8b-5cbae919-aba5-41a0-935c-e4f112d09705", "url": "https://api.nva.unit.no/publication/01a2ac00ae8b-5cbae919-aba5-41a0-935c-e4f112d09705", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-25T07:00:55.563186463Z", "modified": "2026-12-25T07:00:57.594320068Z", "authors": ["Lanteigne, Marc", "Bless, Vegard Nilsen"], "institutions": [{"nb": "Institutt for samfunnsvitenskap", "en": "Department of Social Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-Ettersom Norges energipolitikk i økende grad tilpasses EUs krav til bærekraftig omstilling innen byggebransjen, har renovering blitt et mer attraktivt alternativ enn oppføring av nybygg. Derfor vurderte denne studien et eksisterende norsk universitet som case for å evaluere anvendbarhet av potensielle renoveringsstrategier. Dette ble gjort gjennom å utvikle en universell metode som kan benyttes både i nybygg- og renoveringsprosjekter. Casestudiebygget ble analysert gjennom en kombinasjon av vurdering av tilgjengelig prosjektdokumentasjon, manuelle inspeksjoner, uformelle samtaler med drifts- og vedlikeholdspersonell, litteraturstudier og bruk av digitale verktøy. Bygningsinformasjonsmodellering (BIM), bygningsenergimodellering (BEM) og livsløpsvurdering (LCA) ble brukt for å vurdere gjennomførbarheten av renoveringsstrategier og for å utvikle en forståelse av moderne digitale verktøy når energieffektivitet og karbonreduksjon benyttes som sentrale ytelsesindikatorer. De valgte digitale verktøyene var Revit, Simien PRO og Reduzer. Revits integrerte funksjoner for energisimulering og karbonvurdering ble benyttet for å sammenligne deres nøyaktighet og metodikk med de nevnte dedikerte simuleringsverktøyene. Resultatene indikerte at Revit var en effektiv plattform for å lage en nøyaktig BIM-modell av casebygningen, selv om brukervennligheten kunne forbedres. Revits integrerte energi- og karbonvurderingsverktøy viste seg å være rask å starte for å få simuleringsresultater, men nøyaktigheten og transparensen ble vurdert som begrenset. Simien PRO viste seg å gi nøyaktige og detaljerte energisimuleringsresultater, men krevde at brukeren hadde forståelse for bygningsfysikk og tekniske bygningssystemer. Reduzer fungerte som en omfattende database for verdier knyttet til globalt oppvarmingspotensial for byggematerialer, men krevde supplerende arbeidsprosesser for å beregne endelige resultater for karbonutslipp. Til slutt gjorde den kombinerte bruken av BIM-, BEM- og LCA-metodikk det mulig å identifisere flere potensielle renoveringsstrategier for casebygningen.
+
+EUs nest største handelspartner er Kina, verdens største eksportør. Der unionens største handelspartner, USA, har vært nært alliert med Europa, er relasjonene med Kina mer komplisert. Kina og EU hadde tidligere komplementære økonomier, men i nåtiden regjerer konkurranse. Samtidig er det store bilaterale avhengigheter, spesielt for EUs største medlem: Tyskland.
+
+I presens er Kina i endringen fra en «system-influencing» stat, til en som er «system-determining». Ergo, at landet går fra å påvirke internasjonale regimer, til å kunne forme og styre dem. Selv om flere karaktertrekk mangler, er Kina den eneste staten som kan realistisk utfordre USA sitt monopol på supermakt-status. At Kina styres av et autoritært regime, i motsetning til vestlige liberale demokratier, kan være grunn for bekymring. Kinesisk innflytelse er utbredt og vokser.
+
+EUs nåværende standpunkt overfor Kina er en vag tredeling. De ser Kina som en samarbeidspartner, økonomisk konkurrent og systemisk rival. Nødvendigheten for en europeisk Kina-strategi er der, så det åpner for spørsmålet: Hva hindrer en forent EU-strategi overfor Kina? Denne avhandlingen vil via dokumentanalyse ta for seg det bilaterale forholdet mellom EU og Kina. Oppgaven ser i tillegg på hvilke pressmidler de bruker for politiske og økonomiske fordeler. Videre utforsker oppgaven de mulige løsningene på EUs «Kina-problem», som «De-risking» og «de-coupling».
+
+Oppgaven begrunner hvorfor EU har nød for en forent Kina-strategi samt hva som hindrer formasjonen av en slik strategi. Moravsciks liberal intergovernmentalisme og Keohanes liberal institusjonalisme utgjør oppgavens teoretiske grunnlag.
+
 
 ## Tabu, tull og tillit - En kvalitativ studie om betydningen av avdelingsleders kunnskap om kvinnehelse og overgangsalder i turnustjenester
 Historikk-ID: 20635
@@ -318,6 +332,25 @@ Studien bygger på et kvalitativ forskningsdesign med semistrukturerte intervjue
 
 Studien viser at sykefraværsoppfølging formes i samspillet mellom relasjonelle, organisatoriske og individuelle forhold. Funnene gir ikke grunnlag for å slå fast med at oppfølgingen er tilfeldig, men studien sannsynliggjør en mulig sårbarhet ved at oppfølgingen i stor grad bygger på mellomlederens erfaringer, kompetanse, relasjoner og tilgang til organisatorisk støtte. Studien aktualiserer derfor spørsmålet om hvordan organisasjoner kan sikre en mer likeverdig og forutsigbar sykefraværsoppfølging, samtidig som det gis rom for individuelle vurderinger og tilpasninger.
 
+
+## Generative AI Tools for Investing: A Qualitative Study on Investors’ Use and Experience
+Historikk-ID: 21237
+Kategori: C – Studentarbeid
+Nøkkelordscore: 4
+Type: DegreeMaster
+Forfattere: Dhir, Amandeep, Tønnessen, Tom Kevin Fiskum, Arneberg, Simon
+
+Metadata: {"source": "NVA", "id": "01a2ac00eff5-7e3880ec-e3e5-4973-b898-207a59a2b8d1", "url": "https://api.nva.unit.no/publication/01a2ac00eff5-7e3880ec-e3e5-4973-b898-207a59a2b8d1", "publication_date": {"month": "06", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-25T07:01:12.309642622Z", "modified": "2026-12-25T07:01:13.118109004Z", "authors": ["Dhir, Amandeep", "Tønnessen, Tom Kevin Fiskum", "Arneberg, Simon"], "institutions": [{"nb": "Institutt for økonomi", "en": "Department of Economics and Finance"}, {"nb": "Institutt for økonomi", "en": "Department of Economics and Finance"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Generative Artificial Intelligence (GAI) for investing has become a topic of interest in academia for its innovative capabilities in assisting various financial tasks and purposes. Although GAI for investing is receiving growing attention in academia due to quantification of platforms sufficiency, there are clear identifiable gaps as prior literature does not address user-interconnectivity. The purpose of this study was therefore to address the gaps by focusing on the interconnectivity of retail investors and GAI, more specifically how and why retail investors use GAI for investment purposes. Furthermore, the study aims to discover the various gratifications and experiences from the use of GAI for retail investing. 
+
+The study applied a qualitative inductive design in order to obtain the research objective. Moreover, the study analyzed GAI involvement of 150 retail investors who actively used GAI for investing. A grounded theory approach was involved in developing a Gioia data structure to draw theoretical conclusions. Additionally, the study assesses interconnectivity of retail investors and GAI with the Uses and Gratification Theory 2.0 (UGT 2.0). 
+
+The findings of this study discover how retail investors will involve themself in rigorous financial processes due to the financial capabilities of GAI. They will use GAI for investing since it offers content gratification in re-generating and analyzing financial information. Moreover, retail investors use GAI since it provides technology gratifications in valuation and improved efficiency. Additionally, retail investors use GAI to obtain process gratifications in learning, portfolio management, analysis, and more. 
+
+The use of GAI will shape retail investor experience, where positive experiences are shaped by GAIs usefulness, accessibility, improved results, and being better informed. In contrast, retail investors will also experiences lack of trust, interface problems, and various technological limitations as limiting aspects of GAI for investing. 
+
+This study offers a thorough explanation of how and why retail investors use GAI tools, along with their experiences. The interactive focus of this study allowed the authors to discover new aspects of GAI for retail investing. These discoveries are used to propose an extended framework to UGT 2.0 on GAI for retail investing. Findings contribute to several stakeholders such as retail investors, regulators, and the financial technology sector. 
 
 ## Isolation and characterisation of Bdellovibrio and like organisms (BALOs) from a recirculating aquaculture system
 Historikk-ID: 20055
@@ -496,6 +529,28 @@ Jeg konkluderer med at studentene praktiserer en estetisk variasjon muliggjort a
 
 
 
+## Mer enn neste kamp: Muligheter og begrensninger ved idrettspsykologisk arbeid i et J15-J17 landslag i fotball: et aksjonsforskningsprosjekt
+Historikk-ID: 21238
+Kategori: C – Studentarbeid
+Nøkkelordscore: 3
+Type: DegreeMaster
+Forfattere: Hovda, David Hallvar
+
+Metadata: {"source": "NVA", "id": "01a2ac00e198-3b9bc016-f437-47db-9069-1306808a67e8", "url": "https://api.nva.unit.no/publication/01a2ac00e198-3b9bc016-f437-47db-9069-1306808a67e8", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "30"}, "created": "2026-12-25T07:01:08.632818729Z", "modified": "2026-12-25T07:01:09.367734929Z", "authors": ["Hovda, David Hallvar"], "institutions": ["https://api.nva.unit.no/cristin/organization/150.32.0.0"], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag og filene vil publiseres: 2028-10-30
+
+## Taxonomy, phylogeny and ecology of the Near Threatened species Carlina vulgaris in Norway
+Historikk-ID: 21248
+Kategori: C – Studentarbeid
+Nøkkelordscore: 3
+Type: DegreeMaster
+Forfattere: Brita Stedje, Harald Bratli, Birgitte Lisbeth Graae Thorbek, Maren Haug Andersen
+
+Metadata: {"source": "NVA", "id": "01a2ac00a780-7e2dfef4-dd07-49f8-b130-fbf10c8f5c21", "url": "https://api.nva.unit.no/publication/01a2ac00a780-7e2dfef4-dd07-49f8-b130-fbf10c8f5c21", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "02"}, "created": "2026-12-25T07:00:53.759995629Z", "modified": "2026-12-25T07:00:54.791668922Z", "authors": ["Brita Stedje", "Harald Bratli", "Birgitte Lisbeth Graae Thorbek", "Maren Haug Andersen"], "institutions": [{"nb": "Institutt for biovitenskap", "en": "Department of Biosciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Abstract and files will be published: 2028-11-02
+
 ## Et verktøy for gråsonen, et språk mot sykehuset: En kvalitativ studie av ambulansepersonells erfaringer med eSTROKE i prehospital slagvurdering
 Historikk-ID: 20056
 Kategori: C – Studentarbeid
@@ -645,18 +700,6 @@ Det er vanskelig å forutsi hvorvidt fjerningen av masterkravet i seg selv vil f
 
 Med fjerningen av masterkravet, er ikke spørsmålet lenger hvorvidt barnevernsansatte bør ha mastergrad for å sikre kvalitet i tjenestens arbeid, men hvordan barnevernstjenestene samlet skal sikre at de ansatte har den kunnskapen, kompetansen og støtten som kreves for å utøve et forsvarlig, rettssikkert og tillitsskapende barnevern. Min analyse gir ikke grunnlag for å konkludere med at praksisnær utdanning og tett veiledning vil kunne kompensere for masterkravet på kort sikt. Et relevant spørsmål for videre forskning er i denne sammenheng hvorvidt tiltakene vil bidra til at nyansatte opparbeider tilstrekkelig handlingskompetanse før turnover eller belastning fører til at de forlater tjenesten.
 
-
-## Towed ROV
-Historikk-ID: 20158
-Kategori: C – Studentarbeid
-Nøkkelordscore: 1
-Type: DegreeBachelor
-Forfattere: Ottar Osen, Robin Trulssen Bye, Øystein Bjelland, Sophus Stokke Fredborg, Jonas Halle, Jørgen Ringdal Sæter, Andreas Øie
-
-Metadata: {"source": "NVA", "id": "01a298cafa6f-05133ccb-edca-495f-8877-061d9a33dc6d", "url": "https://api.nva.unit.no/publication/01a298cafa6f-05133ccb-edca-495f-8877-061d9a33dc6d", "publication_date": {"year": "2021", "type": "PublicationDate"}, "created": "2026-12-21T13:29:28.943108233Z", "modified": "2026-12-21T13:29:28.943108233Z", "authors": ["Ottar Osen", "Robin Trulssen Bye", "Øystein Bjelland", "Sophus Stokke Fredborg", "Jonas Halle", "Jørgen Ringdal Sæter", "Andreas Øie"], "institutions": [{"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-Metadata: {"source": "NVA", "id": "01a298caed63-9bd12e63-4703-4467-9cdb-99cefebbfbf6", "url": "https://api.nva.unit.no/publication/01a298caed63-9bd12e63-4703-4467-9cdb-99cefebbfbf6", "publication_date": {"year": "2020", "type": "PublicationDate"}, "created": "2026-12-21T13:29:25.603932023Z", "modified": "2026-12-21T13:29:25.603932023Z", "authors": ["Ottar Osen", "Paul Steffen Kleppe", "Robin Trulssen Bye", "Eirik André Hagen", "Einar Samset", "Adrian Sæther Tusa"], "institutions": [{"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Dette prosjektet har som mål å videreføre Towed ROV prosjektet og etablerer en ny grunnmur for fremtidig arbeid. Målsetningene inkluderer å skape en ny programvare for å kontrollere ROV-en med tilhørende nødvendig funksjonalitet til å gjennomføre hydrografiske undersøkelser. I tillegg til dette, inkluderer prosjektet en digital tvilling for å simulere den fysiske oppførselen til ROV-en og en algoritme til å regulere automatisk høydetilpasning over havbunnen. Resultatene viser til en stabil programvare med det nødvendige funksjonene til å gjennomføre og lokaliserer objekter i havet. System implementasjonen baserer seg på en flerlagsarkitektur som vil hjelpe fremtidige grupper å implementere nye funksjonaliteter. Ved testing av systemet gjennom fysiske sjøprøver, har noen av kjerne problemene relatert til prototypens hydrodynamiske oppførsel og vingenes aktuator system blitt adressert. Imidlertid er det behov for å gjennomføre videre arbeid for å utvikle en fysisk prototype som kan fungere i et forskningsmiljø. En forbedring av prototypens fysiske design er nødvendig for å nå dybden som kreves for å holde riktig avstand til havbunnen. Videre induserer designet uønsket fysisk oppførsel, noe som gjør den utilstrekkelig for hydrografiske undersøkelser.
 
 ## Characterization of penicillin resistance in N. animaloris from bite wound samples
 Historikk-ID: 20628
@@ -997,21 +1040,80 @@ Undersøkelsen viser at det ikke er en omforent forståelse av begrepet forsknin
 Kulturelle begrensinger som at mange sentrale aktører ikke deltar i forskningsgruppene og manglende prioritering av tid til å forske, samt uskrevne regler om at utdanning er viktigere enn forskning, påvirker utvikling av forskningskultur. Psykologisk trygghet fremmer gode læringsprosesser og er avgjørende for kulturutvikling. Strukturelle begrensninger som at forskningsgruppene noen ganger oppfattes som kunstige og konstruerte strukturer, er knyttet til fakultet og at det er en svak kobling mellom forskningsgruppeledere og personalledere påvirker også utvikling av forskningskultur. Samtidig ligger det et potensiale i personallederes bidrag til å realisere toppledelsens satsing på å bygge forskningskultur. Gjennom å sette kompetansemål, tilrettelegge for læring og selv inngå i læringsprosessene i forskningsgruppene, kan de bidra til å utvikle en sterk læringskultur. Vi ser et stort potensial for læring i mangfoldet knyttet til utøvelsen av forskningsgruppelederollen og hvordan forskningsgruppene fungerer. Vi argumenterer avslutningsvis for at både formell og uformell ledelse, samt psykologisk trygghet har en plass i det teoretiske rammeverket for forskningskultur til Tikhonova og Raitskaya (2024, s. 20).
 
 
-## A Deep Reinforcement Learning Hyper-Heuristic for the Selective Capacitated Open-Shop Scheduling Problem
-Historikk-ID: 19530
+## Numerical Modelling of Multiphase Flow in Geological Carbon Storage: Implementation in the PorePy Simulation Framework
+Historikk-ID: 21224
 Kategori: C – Studentarbeid
-Nøkkelordscore: 0
+Nøkkelordscore: 1
 Type: DegreeMaster
-Forfattere: Øystein Rongevær Slyngstadli
+Forfattere: Sigrid Klev Lien, Jakub Wiktor Both, Peter Moritz von Schultzendorff
 
-Metadata: {"source": "NVA", "id": "01a2986180c8-74534390-ef03-44bc-a78d-8495fb1a41ac", "url": "https://api.nva.unit.no/publication/01a2986180c8-74534390-ef03-44bc-a78d-8495fb1a41ac", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "20"}, "created": "2026-12-21T11:34:16.520037902Z", "modified": "2026-12-21T11:34:32.511572942Z", "authors": ["Øystein Rongevær Slyngstadli"], "institutions": [{"nb": "Institutt for informatikk", "en": "Department of Informatics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2ac2da5ad-d3688756-a0ed-49a7-911d-096d3f41ad52", "url": "https://api.nva.unit.no/publication/01a2ac2da5ad-d3688756-a0ed-49a7-911d-096d3f41ad52", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:50:02.409648197Z", "modified": "2026-12-25T07:56:51.916707210Z", "authors": ["Sigrid Klev Lien", "Jakub Wiktor Both", "Peter Moritz von Schultzendorff"], "institutions": [{"nb": "Matematisk institutt", "en": "Department of Mathematics"}, {"nb": "Institutt for fysikk og teknologi", "en": "Department of Physics and Technology"}, {"nb": "Matematisk institutt", "en": "Department of Mathematics"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
-The Selective Capacitated Open-Shop Scheduling Problem (SCOSSP) models the allocation of cruise-ship tourist groups to attractions with limited capacity and opening hours. It was introduced by Schanche together with an Adaptive Heuristic (AH) that selects among ten problem-specific operators with a score-based roulette wheel. This thesis replaces that selection rule with a policy trained by deep reinforcement learning, following
-the Deep Reinforcement Learning Hyper-Heuristic (DRLH) of Kallestad et al.: an actor-critic network, trained with Proximal Policy Optimization, chooses the next operator from the state of the search. The ten operators, the solution representation and the simulated annealing acceptance criterion are kept unchanged.
-The policy is trained on 5000 generated instances with episodes of 1000 iterations, and tested on the 13 instances of Schanche with budgets from 1000 to 100 000 iterations. With 100 000 iterations and ten runs per instance, DRLH reaches a mean average objective of 222.34 against 197.49 published for AH (+12.6 %), and a higher average on all 13 instances. The AH of Schanche uses a fixed temperature and an escape mechanism that reheats it, while DRLH calibrates the temperature to the instance and the budget. For a comparison under equal conditions, AH is given the calibrated temperature and run without the escape, which also makes it better than the published AH in long searches. DRLH is ahead of this AH at every budget, by +19.5 % at 1000 iterations and by between +6.1 and +8.1 % beyond.
-Sensitivity experiments show that the reward function decides whether training succeeds. Reward functions that give a reward for accepted non-improving moves, including the one proposed for the original DRLH, lead to policies that almost only move the mandatory visits. The learned policy concentrates on an insertion operator, while AH spreads its choices over all operators.
-Finally, the operator set is extended with one new operator, Greedy insert, which inserts the visit that raises the objective the most among those that fit, instead of a random one. It raises the mean average objective of both methods by more than 85 % at 1000 iterations and by about a third at 25 000 iterations. The policy learns to combine the new operator with a removal operator into a remove-and-repair move. AH selects few
-removals, and DRLH remains ahead.
+Geological carbon storage (GCS) is one of the actions needed to reduce the concentration of CO2 in the atmosphere. The behaviour of injected CO2 is governed by multiphase ow in heterogeneous porous media, where buoyancy, capillary forces and low-permeability layers decide whether the CO2 stays in the storage formation. Numerical simulation is the tool for predicting this behaviour, and the SPE11 project denes common test cases for such simulations. The open-source framework PorePy, developed at the University of Bergen,
+has a compositional-ow module for ow with several phases and components. This module computes the phase uxes from a single pressure and does not include capillary pressure. Capillary entry pressure is the mechanism that allows a layer to act as a barrier to CO2. It must therefore be included before PorePy can be used for SPE11-type problems.
+This thesis addresses that gap in two parts. First, the SPE11A geometry is set up in PorePy for single-phase ow and passive tracer transport, as an initial check of the setup. Second, the compositional-ow framework is extended with saturation-dependent capillary pressure in the phase pressures and uxes. The model is discretized with a two-point ux approximation and upwinding, and solved with Newton's method. The extension is tested for immiscible two-phase ow on a two-layer problem at SPE11A scale. Dissolution of CO2 in water is
+not included, so the full benchmark is not reproduced. The results show the expected physical behaviour. With a high entry pressure in the upper layer, CO2 accumulates beneath the interface between the layers. With a low entry pressure, it migrates through. Gas crosses the interface before the capillary pressure beneath it reaches that of the upper layer.
+This is explained by the buoyancy of the gas over one cell height, so the entry pressure needed to retain the gas is expected to depend on the cell size. Newton's method with adaptive time stepping completes the runs up to an entry pressure of 62.5 kPa in the upper layer, and the run at 65 kPa does not reach the nal time. The work provides a basis for SPE11A simulations in PorePy and for further study of capillary barriers and nonlinear solvers for two-phase flow with capillary pressure. It also sheds a light on the need for robust numerical
+solvers. 
+
+## Utvikling og funksjonell karakterisering av Lactiplantibacillus plantarum som biokatalysator for plastnedbrytning
+Historikk-ID: 21234
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Geir Mathiesen, Kamilla Wiull, Bonsak, Nora Lerdalen
+
+Metadata: {"source": "NVA", "id": "01a2ac01214c-5372662b-24d9-4910-93c9-dac99d83b87b", "url": "https://api.nva.unit.no/publication/01a2ac01214c-5372662b-24d9-4910-93c9-dac99d83b87b", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:01:24.940583251Z", "modified": "2026-12-25T07:01:25.774078051Z", "authors": ["Geir Mathiesen", "Kamilla Wiull", "Bonsak, Nora Lerdalen"], "institutions": [{"nb": "Kjemi, bioteknologi og matvitenskap", "en": "Faculty of Chemistry, Biotechnology and Food Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Plastavfall og mikroplast er et økende miljø- og helseproblem, og det er behov for mer effektive metoder for å bryte ned og gjenvinne plast. Enzymatisk nedbrytning med PET-hydrolaser er et alternativ til mekanisk og kjemisk gjenvinning av polyetylentereftalat (PET), som utgjør en betydelig andel av plastavfallet, særlig fra emballasje og tekstiler. PET-hydrolaser spalter esterbindingene i PET, og danner bis(2-hydroksyetyl)tereftalat (BHET), mono(2-hydroksyetyl)tereftalat (MHET), tereftalsyre (TPA) og etylenglykol (EG). Ved å ankre PET-hydrolaser på utsiden av bakterier kan rekombinante bakterier potensielt benyttes direkte som biokatalysatorer for nedbryting av PET, uten at enzymene først må isoleres og renses. Dette er tidligere gjort med PET-hydrolaser i Escherichia coli, men ikke i melkesyrebakterier. Målet med studien var å undersøke om kutinasen LCC-ICCG og PETasene fra Ideonella sakaiensis (Is-PETase) og Saccharopolyspora flava (Sf-PETase) kunne ankres i aktiv form på overflaten av Lactiplantibacillus plantarum WCFS1, og om de ankrede enzymene kunne bryte ned PET. Tre ankerstrategier ble sammenlignet: et lipoproteinanker, et LysM-domene og et LPxTG-motiv. Genene ble translasjonelt fusjonert med L. plantarum-homologe signalpeptider, den aktuelle ankersekvensen og en myc-tag for deteksjon, og klonet inn i pSIP-ekspresjonsvektorer for induserbar genekspresjon. Produksjon og overflatelokalisering ble undersøkt med westernblot, flowcytometri og fluorescensmikroskopi. Uspesifikk esteraseaktivitet ble først vurdert med 4-nitrofenylacetat (pNP-Ac), før PET-spesifikk aktivitet ble undersøkt med substrater av økende kompleksitet, fra BHET til PET-pulver og PET-film.
+
+Alle de sekvenserte LCC-ICCG-konstruktene hadde delesjoner som ga leserammeskift, og Is-PETase ble bare svakt uttrykt og viste ingen aktivitet. Sf-PETase ble derimot produsert med alle tre ankerstrategiene (Lipo, LysM og LPxTG) og lokalisert til celleoverflaten. Alle tre variantene viste esteraseaktivitet mot pNP-Ac. Nedbrytning av PET-film ble bare observert for Sf-PETase_LysM. Omvendt-fase-kromatografi (RP-HPLC) viste at alle tre stammene brøt ned BHET og PET-pulver, med MHET som hovedprodukt og TPA i mindre mengder. Sf-PETase_LPxTG ga høyest nedbrytning av PET-pulver, noe som kan skyldes at dette ankeret plasserer enzymet lenger ut fra celleoverflaten. Dette arbeidet viser at Sf-PETase kan ankres i aktiv form på overflaten av L. plantarum WCFS1, med aktivitet mot både løselige substrater og fast PET, og utgjør et utgangspunkt for videre utvikling av melkesyrebakterier som biokatalysatorer for PET-nedbrytning.
+
+
+## Mellom individuelle behov og tilrettelegging i læringsfellesskapet: Skolelederes erfaringer med tilrettelegging av individuelt tilrettelagt opplæring på mellomtrinnet i fådelte skoler
+Historikk-ID: 21239
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Fasting, Rolf Bjarne, Larsen-Rodvelt, Jarand Mikael
+
+Metadata: {"source": "NVA", "id": "01a2ac00d90b-6dd4f73a-a348-449f-9028-be4cf16ac6bf", "url": "https://api.nva.unit.no/publication/01a2ac00d90b-6dd4f73a-a348-449f-9028-be4cf16ac6bf", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-25T07:01:06.443872584Z", "modified": "2026-12-25T07:01:10.299143592Z", "authors": ["Fasting, Rolf Bjarne", "Larsen-Rodvelt, Jarand Mikael"], "institutions": [{"nb": "Institutt for grunnskole- og faglærerutdanning", "en": "Department of Primary and Secondary Teacher Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+En fådelt skole er en skole der elever fra to eller flere årstrinn går i samme klasse. Disse skolene har oftest inntil 80 elever. Om lag 20 % av norske grunnskoler har 80 elever eller færre, og ved disse skolene går snaut 4 % landets grunnskoleelever. Det finnes begrenset empirisk kunnskap om hvordan skoleledere ved fådelte skoler erfarer tilrettelegging av individuelt tilrettelagt opplæring på mellomtrinnet. Dette er relevant fordi skolelederne skal ivareta elevenes rettigheter og tilrettelegge for individuelt tilrettelagt opplæring innenfor rammene av aldersblandede klasser. Studien undersøker derfor følgende problemstilling: «Hvordan erfarer skoleledere ved fådelte skoler tilrettelegging av individuelt tilrettelagt opplæring på mellomtrinnet?».
+
+Studien har en kvalitativ tilnærming, forankret i fenomenologisk-hermeneutiske prinsipper. Åtte skoleledere ved fådelte skoler med 50 eller færre elever på 1.-7. trinn ble intervjuet om sine erfaringer med tilrettelegging av individuelt tilrettelagt opplæring på mellomtrinnet. Datamaterialet ble samlet inn gjennom semistrukturerte livsverdenintervjuer med utgangspunkt i en intervjuguide med fem hovedkategorier spørsmål. Datamaterialet ble analysert ved hjelp av systematisk tekstkondensering.
+
+Analysen viser at skoleledernes erfaringer med tilrettelegging av individuelt tilrettelagt opplæring på mellomtrinnet er knyttet til skolens størrelse, aldersblandede klasser, tilgjengelige ressurser og lærernes kompetanse. Individuelt tilrettelagt opplæring ble som hovedregel gjennomført innenfor klassens læringsfellesskap, og skolelederne beskrev aldersblandingen som en mulighet for å gi tilpasset opplæring på tvers av trinn og faglig nivå. Samtidig må skolelederne gjøre organisatoriske vurderinger knyttet til klassesammensetning og fordeling av skolens ressurser. Tilretteleggingen innebærer dermed en balanse mellom enkeltelevers behov, organiseringen av skolehverdagen og ledelsen av profesjonsfellesskapet.
+
+Studiens samlede konklusjon er at skolelederne ved fådelte skoler erfarer at tilrettelegging av individuelt tilrettelagt opplæring på mellomtrinnet handler om å skape en balanse mellom inkludering i klassen, sammenheng mellom individuelt tilrettelagt opplæring og ordinær opplæring, avveininger knyttet til organisering av skolehverdagen og ledelse av arbeidet med individuelt tilrettelagt i skolens profesjonelle læringsfellesskap. Nærhet og fleksibilitet er en styrke ved fådelte skoler, men krever gjennomtenkt tilrettelegging fra skoleledernes side. Skoleledere ved fådelte skoler har dermed en viktig rolle i å tilrettelegge for individuelt tilrettelagt opplæring ved å lede de pedagogiske og organisatoriske prosessene som gjør det mulig for lærerne å gi elever med ITO et godt og likeverdig opplæringstilbud. 
+
+Funnene kan bidra til å skape innsikt og forståelse som kan ha overføringsverdi til tilsvarende kontekster. Samtidig aktualiserer studien et bredere behov for oppdatert empirisk forskning på fådelte skoler.
+
+Nøkkelord: fådelt skole; individuelt tilrettelagt opplæring; tilpasset opplæring; skoleleder; organisering; inkludering; aldersblandet undervisning
+
+
+## Language in a globalised society: immigrant youth perspectives and experiences with Catalan and the continuity of the Catalan culture
+Historikk-ID: 21247
+Kategori: C – Studentarbeid
+Nøkkelordscore: 1
+Type: DegreeMaster
+Forfattere: Rogers Kaliisa, Annie Wilson-Daily, Berta Sarrà Colominas
+
+Metadata: {"source": "NVA", "id": "01a2ac00a889-5784bd0b-c745-4e91-bcdb-8c00e1db2850", "url": "https://api.nva.unit.no/publication/01a2ac00a889-5784bd0b-c745-4e91-bcdb-8c00e1db2850", "publication_date": {"month": "10", "year": "2026", "type": "PublicationDate", "day": "01"}, "created": "2026-12-25T07:00:54.025822279Z", "modified": "2026-12-25T07:00:57.831660608Z", "authors": ["Rogers Kaliisa", "Annie Wilson-Daily", "Berta Sarrà Colominas"], "institutions": [{"nb": "Institutt for pedagogikk", "en": "Department of Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Abstract 
+
+At present, globalisation has impacted the social landscape through new forms of global interaction and on-going flows of resources and people. New developments and tendencies of migration are reshaping global perspectives and sociolinguistically challenging minoritarian local languages that hold years of history, tradition and culture. Catalonia, a region in the country of Spain,  known as one of the largest areas shaped by migration in Spain and with a long linguistic history around its local language, Catalan, which shares co-officiality with Spanish. Considering some of the linguistic complexities mentioned in previous research regarding the co-habitance of native speakers and immigrants, and youth as a significant active agent in social change, it becomes interesting for research to study how language is experienced and perceived by immigrant youth in an era shaped by globalisation.
+
+The purpose of this research is to explore how immigrant youth perceive Catalan and how society has shaped their linguistic experiences, as well as how it further affects Catalan and the Catalan culture. To achieve this purpose, the thesis set the following research questions: RQ1: How do immigrant youth in Catalonia perceive and describe their experiences of learning and using Catalan in educational and social contexts? RQ2: How do immigrant youth perceive and position Catalan in relation to other languages they have contact with? (Spanish, English and individual L1) and, RQ3: In what ways do their language practices and attitudes reflect processes of integration and maintenance of cultural identity? Participants are 11 young first-generation immigrants aged 18 to 24, living in Catalonia or who have lived in Catalonia for a long period of their lives. Data was collected through a semi-structured interview and analysed thematically with a focus on their language use, process of integration and feelings of identity and belonging. 
+
+In relation to RQ1, the main findings include that schools, as an example of academic institutions, and specifically teachers are influential agents that shape the learning process and initial perceptions on Catalan from immigrant youth. Together with this, integration has shown to be experienced as a joint process rather than a uni-directional process in which the new-comer holds the main responsibility. With regard to RQ2, findings show that Catalan is perceived as a support to access the Catalan culture and connect with native Catalan speakers, and it is at the same time experienced as a barrier towards professional and social opportunities. In light of RQ3, findings indicate the importance of understanding identity from transnational lenses as a process of construction and negotiation from the individual with the environment. 
+Overall findings substantiate that Catalan is regarded and experienced as a linguistic resource, which can act as a social and cultural barrier in Catalonia and at the same time, be perceived as a valuable tool to access local opportunities. The value of the language is also perceived differently according to its context and situated within a broader linguistic repertoire.  These findings contribute to youth centred research and defend existing beliefs in integration as a joint process. This thesis sheds light into the existent and perceived global and local value of Catalan.
+
+The results of this thesis have practical implications, mainly for academic institutions, identified as an important sector in ensuring a flexible and broad introduction and opportunities for language knowledge and use. In addition, linguistic policies should facilitate an approach to the language, as well as recognise the joint responsibility between immigrants and the receiving society. 
+
 
 ## Passiv medvirkning og straffbar unnlatelse
 Historikk-ID: 20050
@@ -1198,28 +1300,6 @@ The study uses real operational maritime supervisory control and data acquisitio
 The methods are compared in terms of prediction performance, anomaly-detection capability, interpretability, parameter identifiability, and applicability to SCADA-based CBM. The results show that the selected input configuration has a substantial influence on prediction performance, while no single architecture consistently performs best across the investigated configurations and datasets. The neural-network models generally achieve lower open-loop prediction errors, whereas the grey-box approach provides physically interpretable model structures and parameters, together with tools for parameter estimation and identifiability analysis. Cross-dataset experiments also show that models trained on one generator do not necessarily generalize well to the other, despite the generators being redundant and nominally equivalent.
 
 
-## Towed ROV
-Historikk-ID: 20157
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeBachelor
-Forfattere: Ottar Laurits Osen, Paul Steffen Kleppe, Håkon Longva Haram, Robin Stamnes Thorholm, Bjørnar Magnus Tennfjord
-
-Metadata: {"source": "NVA", "id": "01a298cb0ad2-cc8daac0-9000-4f1a-adad-2cca9200ff8e", "url": "https://api.nva.unit.no/publication/01a298cb0ad2-cc8daac0-9000-4f1a-adad-2cca9200ff8e", "publication_date": {"year": "2019", "type": "PublicationDate"}, "created": "2026-12-21T13:29:33.138331567Z", "modified": "2026-12-21T13:29:33.138331567Z", "authors": ["Ottar Laurits Osen", "Paul Steffen Kleppe", "Håkon Longva Haram", "Robin Stamnes Thorholm", "Bjørnar Magnus Tennfjord"], "institutions": [{"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-Denne rapporten er basert på bacheloroppgaven «Towed ROV» og er gitt av NTNU Ålesund. Målet med denne bacheloroppgaven er å studere konseptet «towed ROV», dette inkluderer å designe og bygge en prototype som skal bli slept bak et fartøy. Systemet er designet som en flerbruksplattform, med mulighet for å utføre utforsking og søk. ROVen gjør det mulig å kartlegge store områder på kort tid, og eliminerer behovet for en operatør som må konstant samhandle med ROVen. Med resultatene fra dette prosjektet, var gruppen i stand til å styre ROVen gjennom et oversiktlig, grafisk brukergrensesnitt, strømme direkte video og ha muligheten til å automatisk kontrollere dybden av ROVen. Designet til ROVen er laget for å være modulært, noe som gruppen mener de har oppnådd; det viser at det er mulig å utvikle en «towed ROV» som bruker rimelige og lett tilgjengelige materialer. Prosjektet er basert på den forrige «Towed ROV» bachelorrapporten fra 2018. For å videre forberede det gamle konseptet, har det blitt utviklet en helt ny ROV som har et lengre design, og forbedret programvare og kommunikasjon. På fartøyet ble det laget et system for rask og enkel tilkobling av ROVen. Dette forkortet betraktelig tiden som ble brukt for å sette opp ROV systemet.
-
-## Towed-ROV
-Historikk-ID: 20159
-Kategori: C – Studentarbeid
-Nøkkelordscore: 0
-Type: DegreeBachelor
-Forfattere: Ottar L. Osen, Paul Steffen Kleppe, Kristian Salvesen Homdrom, Marius Nonsvik, Daniel Rasmus Reite, Morten Lerstad Solli
-
-Metadata: {"source": "NVA", "id": "01a298caf908-004b8619-342c-459f-ad06-ef7feb55569e", "url": "https://api.nva.unit.no/publication/01a298caf908-004b8619-342c-459f-ad06-ef7feb55569e", "publication_date": {"year": "2018", "type": "PublicationDate"}, "created": "2026-12-21T13:29:28.584441752Z", "modified": "2026-12-21T13:29:28.584441752Z", "authors": ["Ottar L. Osen", "Paul Steffen Kleppe", "Kristian Salvesen Homdrom", "Marius Nonsvik", "Daniel Rasmus Reite", "Morten Lerstad Solli"], "institutions": [{"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}, {"nb": "Institutt for IKT og realfag", "en": "Department of ICT and Natural Sciences"}], "type": "DegreeBachelor", "status": "PUBLISHED", "retrieved_via": "published_since"}
-
-This thesis evaluates the concept of a "Towed-ROV", and is provided by NTNU Ålesund. The purpose of this project is to design and develop a remote operated vehicle, to be towed behind a vessel. It functions as amulti-purpose platformwith the capabilities of performing exploration, searches and surveys. Creating such an ROV simplifies these tasks by providing real-time video and sensor data, removing the need of recharging batteries and the continuous attention from an operator. To achieve this, it was developed a design, autonomous depth controller, graphical user interface, server application and option to easily add external equipment on the ROV. A prototype was created to prove this concept. Tests performed revealed acceptable performance from the prototype, using affordable materials. These results validate the concept of a towed ROV as a suitable solution for the designated area of application.
-
 ## Effekt av elektroporering på opptak og immunogenisitet av en DNA-vaksine mot Lepeophtheirus salmonis labialkjertel protein 3 (LsLGP3)
 Historikk-ID: 20511
 Kategori: C – Studentarbeid
@@ -1402,7 +1482,7 @@ Nøkkelordscore: 0
 Type: DegreeMaster
 Forfattere: Karin Dokken , Øystein H. Rolandsen , Marthe Landmark
 
-Metadata: {"source": "NVA", "id": "01a2a1b365f1-68f0d1dc-cff0-40b1-9379-7c1832486480", "url": "https://api.nva.unit.no/publication/01a2a1b365f1-68f0d1dc-cff0-40b1-9379-7c1832486480", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-23T07:00:18.545080158Z", "modified": "2026-12-24T07:00:19.843187808Z", "authors": ["Karin Dokken ", "Øystein H. Rolandsen ", "Marthe Landmark"], "institutions": [{"nb": "Institutt for statsvitenskap", "en": "Department of Political Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+Metadata: {"source": "NVA", "id": "01a2a1b365f1-68f0d1dc-cff0-40b1-9379-7c1832486480", "url": "https://api.nva.unit.no/publication/01a2a1b365f1-68f0d1dc-cff0-40b1-9379-7c1832486480", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-23T07:00:18.545080158Z", "modified": "2026-12-25T07:01:13.649906039Z", "authors": ["Karin Dokken ", "Øystein H. Rolandsen ", "Marthe Landmark"], "institutions": [{"nb": "Institutt for statsvitenskap", "en": "Department of Political Science"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Abstract will be published: 2031-11-09
 
@@ -1664,3 +1744,225 @@ Forfattere: Jonas Højgaard Frydenlund, Kjær, Renate
 Metadata: {"source": "NVA", "id": "01a2a6d9dc8c-6198fd4b-e960-4fc7-807e-d1eb9ae3e136", "url": "https://api.nva.unit.no/publication/01a2a6d9dc8c-6198fd4b-e960-4fc7-807e-d1eb9ae3e136", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "04"}, "created": "2026-12-24T07:00:25.355289731Z", "modified": "2026-12-24T07:00:39.453670078Z", "authors": ["Jonas Højgaard Frydenlund", "Kjær, Renate"], "institutions": [{"nb": "Institutt for psykososial helse", "en": "Department of Psychosocial Health"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
 
 --- Sammendrag og filene vil publiseres: 2027-11-04
+
+## Ukrainske migrantkvinners erfaringer med helsetjenester i barselperioden i Norge: «Jeg fikk oppfølging på samme måte som alle andre, og nettopp det var en ulempe»
+Historikk-ID: 21231
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Sara Rivenes, Butovych, Ksenia
+
+Metadata: {"source": "NVA", "id": "01a2ac0128e4-79d6f868-6b1a-432c-8b8e-68f526ba2b64", "url": "https://api.nva.unit.no/publication/01a2ac0128e4-79d6f868-6b1a-432c-8b8e-68f526ba2b64", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "13"}, "created": "2026-12-25T07:01:26.884143625Z", "modified": "2026-12-25T07:01:27.837770102Z", "authors": ["Sara Rivenes", "Butovych, Ksenia"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag og filene vil publiseres: 2027-11-13
+
+## Extended reality technologies and food-related behaviors in children and adolescents: A scoping review and qualitative content analysis
+Historikk-ID: 21232
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Sandsmark Morseth, Marianne, Terragni, Laura , Nicolaisen, Karianne
+
+Metadata: {"source": "NVA", "id": "01a2ac0127cd-f5b5bf43-12b1-4599-837f-7e62fedaa0c2", "url": "https://api.nva.unit.no/publication/01a2ac0127cd-f5b5bf43-12b1-4599-837f-7e62fedaa0c2", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:01:26.604978550Z", "modified": "2026-12-25T07:01:27.735723545Z", "authors": ["Sandsmark Morseth, Marianne", "Terragni, Laura ", "Nicolaisen, Karianne"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Malnutrition in children, spanning both undernutrition and overweight, remains a major public health challenge. Food-related behaviors established early in life are important for lifelong health, which makes childhood a key period for health promotion and preventative interventions. Extended reality (XR), including virtual reality (VR), augmented reality (AR), and mixed reality (MR), has emerged as a potential tool for engaging children and adolescence in health promotion. However, research in this field has mainly been conducted with adults. The aim of this scoping review was to map and describe the existing literature on how XR has been used to influence food-related behaviors in children and adolescents.
+
+Several behavior change theories and health promotion theories serve as the theoretical foundation in this review. Self-determination theory, social cognitive theory, and Dahlgren and Whitehead's rainbow model were employed to conceptualize the scope, as well as to interpret and discuss findings. The review followed the JBI methodology for scoping reviews and was reported in accordance with the PRISMA-ScR guidelines. Systematic searches were conducted in academical databases MEDLINE, CINAHL, and Web of Science. Three reviewers screened the records independently, and the data were analyzed using an inductive qualitative content analysis.
+
+The searches identified 196 records, of which seven studies were included. Four studies used AR and three used VR, while none used MR. Most interventions were aimed to prevent overweight, obesity, or type 2 diabetes. Qualitative content analysis was conducted, in which three themes emerged. These were: (1) Reasons for the use of XR, (2) XR features and mechanisms, and (3) Pathways of influence and food-related behavioral targets. XR was mainly used within game-based designs that included points and rewards, narrative storylines, feedback, mini-games, and parental involvement. None of the findings addressed low food intake in children.
+
+This review contributes with a scoping of a young and emerging field. XR appears to be an engaging tool for children, but its ability and effectiveness in influencing what children and adolescents consume remains unclear. Future research should measure actual food intake, explore long-term effects, involve parents and families, and include children with low food intake or at risk of undernutrition.
+
+Keywords: extended reality, augmented reality, virtual reality, children, food-related behavior
+
+
+## Empowerment, skoleklima og ungdoms livstilfredshet: En kvantitativ studie av sammenhenger og modererende effekter basert på Ungdata 2022
+Historikk-ID: 21233
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Pål Joranger, Veronica Lockertsen, Katrine Staats, Rasmussen, Elin
+
+Metadata: {"source": "NVA", "id": "01a2ac0127b4-241ecfe0-0bf3-4d07-87cc-57e433f35494", "url": "https://api.nva.unit.no/publication/01a2ac0127b4-241ecfe0-0bf3-4d07-87cc-57e433f35494", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:01:26.580424572Z", "modified": "2026-12-25T07:01:27.581409700Z", "authors": ["Pål Joranger", "Veronica Lockertsen", "Katrine Staats", "Rasmussen, Elin"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag vil publiseres: 2036-11-16
+
+## On the acquisition of information from human speech mechanism
+Historikk-ID: 21235
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Martin, Sara, Thorhus, Maren Solberg
+
+Metadata: {"source": "NVA", "id": "01a2ac010aaf-625b7ea3-004f-4112-8b87-559f00427326", "url": "https://api.nva.unit.no/publication/01a2ac010aaf-625b7ea3-004f-4112-8b87-559f00427326", "publication_date": {"month": "09", "year": "2026", "type": "PublicationDate", "day": "11"}, "created": "2026-12-25T07:01:19.151470723Z", "modified": "2026-12-25T07:01:20.002487087Z", "authors": ["Martin, Sara", "Thorhus, Maren Solberg"], "institutions": [{"nb": "Fakultet for informasjonsteknologi og elektroteknikk", "en": "Faculty of Information Technology and Electrical Engineering"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Glottal inversfiltrering (GIF) gjenskaper luftstrømmen ved stemmebåndene fra et mikrofonopptak, og er nødvendig for de akustiske trekkene som beskrived hvordan stemmebåndene vibrerer, i motsetning til hvordan den resulterende talelyden høres ut. Hovedutfordringen er at den faktiske glottale luftstrømmen hos en menneskelig taler ikke kan obsververes direkte, og dermed kan ikke et estimat fra et ekte opptak kontrolleres mot noen referanse.
+
+Denne oppgaven fremskaffer et annet, fysisk uavhengig estimat av den samme kilden og sammenligner de to. Mikrofonopptak utført på samtidig som hals-overflate-akselerometer av to friske talere ble gjort i ekkofritt kammer ved Akustikklaboratoriet ved NTNU, og dekket tre fonasjonstyper (luftig, nøytrale og presset), tre vokaler og tre toneleier. Fem etablerte GIF-metoder - IAIF, GFM-IAIF, IOP-IAIF, QCP og QCP med helningskompensasjon - ble anvendt på mikrofonsignalet. Akselerometersignalet ble invertert separat ved hjelp av en impedansbasert modell av de subglottale luftveiene og huden på halsen, implementert fra publiserte likninger, og de to estimatene av den glottale strømmen ble sammenlignet over 48 opptak.
+
+De to metodene stemte godt overens, med gjennomsnittlige absolutte korrelasjoner mellom 0,72 og 0,77 på tvers av metodene. Ingen metode var signifikant bedre enn de andre målt i gjennomsnittlig samsvar, med de varierte betydelig i hvor konsistent dette samsvaret var fra ett opptak til et annet, slik at metoden med høyest gjennomsnitt ikke nødvendigvis var den mest pålitelige. Den dominerende effekten var ikke metoden i det hele tatt; samsvaret varierte med maksimalt 0,14 mellom metoden, med med opptil 0,81 innenfor én og samme metode avhengig av opptaksbetingelsene, hvor luftig fonasjon ga lavest samsvar og vokalen /a:/ ga høyest samsvar i alle testede metoder.
+
+Resultatene støtter akselerometeret som en kilde til glottal informasjon, og indikerer at der inversfiltreringsmetoden ikke er standardisert, betyr opptaksbetingelsene mer enn selve metodevalget. Å anvende analysen på hele datasettet fungerte også som en test av behandlingskjeden, og avdekket, og rettet opp flere svakheter som en enkeltopptaksanalyse ikke hadde avslørt. 
+
+## Intensivsykepleieres praksis og opplæring med respiratoravvenning: En tversnittsstudie.
+Historikk-ID: 21236
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ballangrud, Randi. , Brag, Ida. , Larshus, Lisbeth. 
+
+Metadata: {"source": "NVA", "id": "01a2ac0109dc-82677c77-c194-4276-8aca-f29648ee4709", "url": "https://api.nva.unit.no/publication/01a2ac0109dc-82677c77-c194-4276-8aca-f29648ee4709", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:01:18.940168607Z", "modified": "2026-12-25T07:01:19.744325880Z", "authors": ["Ballangrud, Randi. ", "Brag, Ida. ", "Larshus, Lisbeth. "], "institutions": [{"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}, {"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag
+Bakgrunn: Respiratoravvenning er en kompleks prosess som krever kontinuerlige kliniske vurderinger og tilpasning til den enkelte pasient. Intensivsykepleieren har en sentral rolle gjennom observasjon, vurdering og gjennomføring av tiltak i samarbeid med lege og øvrig behandlingsteam. Tidligere forskning viser variasjon i hvordan respiratoravvenning organiseres og gjennomføres, og peker samtidig på betydningen av kompetanse, opplæring og systematiske avvenningsprosedyrer.
+
+Hensikt: Hensikten med studien er å kartlegge intensivsykepleieres praksis og opplæring med respiratoravvenning hos intensivpasienter.
+
+Metode: Studien har et kvantitativt tverrsnittsdesign, men bruk av et elektronisk spørreskjema delt inn i tre deler med bakgrunnsspørsmål, spørsmål om respiratorbehandling og avvenningsprosesser og til slutt spørsmål knyttet til opplæring.  Data ble samlet inn våren 2026 blant intensivsykepleiere ved tre intensivenheter i et helseforetak i Sørøst-Norge. Totalt deltok 32 intensivsykepleiere. Dataene ble analysert i SPSS ved hjelp av deskriptiv statistikk og ikke-parametriske analyse. 
+
+Resultater: Intensivsykepleierne rapporterte en aktiv rolle i respiratoravvenningen, men graden av selvstendighet og involvering i beslutninger varierte. Flertallet (62,5 %) diskuterte oppstart av respiratoravvenning med ansvarlig lege, mens 31,3 % startet avvenningen individuelt tilpasset pasienten. De hyppigst rapporterte tiltakene under avvenningen var å berolige pasienten (93,8 %) og redusere sedasjon (90,6 %). Ved vurdering av avvenningsklarhet la respondentene særlig vekt på egentrigging av respiratoren (90,6 %), avtagende behov for oksygentilførsel (87,5 %) og redusert behov for respirasjonsstøtte (84,4 %). De fleste vurderte mål for oksygenmetning og respirasjonsfrekvens individuelt. Flertallet oppga at avdelingen hadde skriftlige retningslinjer for respiratoravvenning. Tre av fire intensivsykepleiere hadde fått opplæring i respiratoravvenning, samtidig som flertallet rapporterte behov for ytterligere opplæring.
+
+Konklusjon: Studien viser at intensivsykepleiere har en sentral og aktiv rolle i respiratoravvenning, og at praksisen i stor grad bygger på individuelle kliniske vurderinger og samarbeid med lege. Samtidig viser funnene variasjon i involvering og bruk av protokoller, samt et vedvarende behov for kompetanseutvikling. Mer systematisk og praksisnær opplæring, sammen med tydelige og anvendelige prosedyrer, kan bidra til å styrke intensivsykepleiernes kompetanse og legge til rette for en mer strukturert respiratoravvenningspraksis.
+
+Nøkkelord: respiratoravvenning, intensivsykepleie, mekanisk ventilasjon, kompetanse, opplæring, avvenningsprotokoll
+
+
+## Bruk av den kontroversielle ungdomsromanen 13 Reasons Why til refleksjon over tverrfaglige temaer i engelskundervisningen (EFL)
+Historikk-ID: 21240
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Britt Wenche Svenhard, Postvoll, Inger
+
+Metadata: {"source": "NVA", "id": "01a2ac00d8b8-70f81fea-f233-4340-a2e2-129296c58967", "url": "https://api.nva.unit.no/publication/01a2ac00d8b8-70f81fea-f233-4340-a2e2-129296c58967", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "09"}, "created": "2026-12-25T07:01:06.360114271Z", "modified": "2026-12-25T07:01:07.362217246Z", "authors": ["Britt Wenche Svenhard", "Postvoll, Inger"], "institutions": [{"nb": "Institutt for språk, litteratur og kultur", "en": "Department of Languages, Literature and Culture"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne masteroppgaven har som mål å utforske potensialet i å bruke den kontroversielle romanen 13 Reasons Why til å få elever til å reflektere kritisk over hvordan relasjoner kan påvirke deres egen og andres trivsel og psykiske helse. Relasjoner defineres her som hvordan mennesker føler og oppfører seg overfor hverandre. Dette viktige temaet vektlegges i det tverrfaglige temaet folkehelse og livsmestring, både i overordnet del av læreplanverket og i læreplanen i engelsk. Mobbing er et alvorlig fenomen, og som følge av den digitale tidsalderen har også nettmobbing blitt en alvorlig og økende utfordring blant ungdom over hele verden. Selvmord er også økende, og ser ut til å kunne være en konsekvens av dette fenomenet (Ekeberg & Hem, 2019; Ertesvåg, 2025; Folgerø, 2026; UiO (a), 2024; UiO (b), u.å.; FN-sambandet, 2025; Wheeler, 2016; Zhu et al., 2021).
+
+Metodisk er studien forankret i fenomenologi og hermeneutikk. Et fenomenologisk perspektiv benyttes for å utforske informantenes levde erfaringer, mens den hermeneutiske sirkel fungerer som veiledning for tolkningsprosessen. Det empiriske materialet analyseres ved hjelp av kritisk diskursanalyse (CDA). Det er utarbeidet en undervisningsplan som skal legge til rette for at elever kan diskutere og reflektere over hvilke samhandlingsformer og kommunikasjonsmåter de bør velge for å forebygge alle former for mobbing, både i og utenfor klasserommet (Furberg et al., 2023; Meld. St. 28 (2015-2016), 2016; Utdanningsdirektoratet, 2026; FN (d), u.å.; FN, u.å.; FN (c), u.å.; Verdens helseorganisasjon, 2006).
+
+En analyse av romanen 13 Reasons Why viser at det kan finnes en rekke årsaker til at en person utvikler psykiske helseutfordringer som kan føre til selvmord, og utdrag fra romanen er brukt i undervisningsplanen. Disse utdragene beskriver fiktive situasjoner blant ungdom der negativ kommunikasjon eller samhandling finner sted. De fungerer som eksempler på situasjoner som ungdom kanskje ikke oppfatter som skadelige for seg selv eller andre, men som over tid, eller gjennom gjentatte hendelser, kan påvirke en medelevs trivsel og psykiske helse. Betydningen av at elever viser hverandre empati, er avgjørende for å redusere mobbing (Asher, 2007; D'Agati et al., 2021a; Sutton, 2023).
+
+Gjennom bruk av undervisningsmetodene lærerpresentasjon, diskusjoner og oppgavebasert læring (Task-Based Learning, TBL) i undervisningsplanen kan elevene utvikle og endre måten de oppfører seg overfor hverandre på (Bland, 2018; Hattie, 2023; Rybakova et al., 2013; Tavares, 2017).
+
+
+## Læreres autoritet i videregående skole: En kvalitativ studie av hvordan yrkesfaglærere forstår og utøver autoritet i videregående skole
+Historikk-ID: 21241
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Solveig Maria Magerøy, Younis, Khadija Shamim
+
+Metadata: {"source": "NVA", "id": "01a2ac00d8a5-f1a9c927-5112-4e9b-835b-ba19f9f02ff3", "url": "https://api.nva.unit.no/publication/01a2ac00d8a5-f1a9c927-5112-4e9b-835b-ba19f9f02ff3", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:01:06.341172243Z", "modified": "2026-12-25T07:01:09.761706194Z", "authors": ["Solveig Maria Magerøy", "Younis, Khadija Shamim"], "institutions": [{"nb": "Institutt for grunnskole- og faglærerutdanning", "en": "Department of Primary and Secondary Teacher Education"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Sammendrag
+
+Denne masteroppgaven undersøker hvordan yrkesfaglærere i videregående skole forstår og utøver sin autoritet. Problemstillingen er som følger: Hvordan forstår og utøver yrkesfaglærere i videregående skole sin autoritet? For å svare på problemstillingen er det utformet to forskningsspørsmål. Det første handler om hvordan yrkesfaglærerne beskriver sitt syn på autoritet. Det andre handler om hvilke strategier yrkesfaglærerne bruker for å etablere og opprettholde autoritet i klasserommet.
+
+Bakgrunnen for studien er at jeg som yrkesfaglærer ofte har hørt kolleger fortelle at de opplever liten respekt fra elevene, og at det kan være krevende å etablere seg som en tydelig voksen i klasserommet. Noen savner den autoriteten læreren hadde før. Dette fikk meg til å undre meg over hva autoritet egentlig er, og hvordan den utøves i dag.
+
+Studien har et kvalitativt design og bygger på semistrukturerte intervjuer med tre yrkesfaglærere som underviser på helse- og oppvekstfag ved ulike videregående skoler. Datamaterialet er analysert ved hjelp av Braun og Clarkes (2021) tematiske analyse. Det teoretiske rammeverket bygger på Webers (2019) forståelse av legitim autoritet, Nordahls (2012) og Ogdens (2012) perspektiver på lærerautoritet og klasseledelse, og Biestas (2021) perspektiv på hva autoriteten skal tjene.
+
+Analysen resulterte i fire hovedtemaer: autoritet ses som klasseledelse, relasjon legger grunnlaget for lærerens autoritet, struktur og regler som kjernen i autoritetsutøvelsen, og når systemet undergraver lærerens autoritet. Funnene viser at yrkesfaglærerne forstår autoritet som en lederrolle de har rett og ansvar til å ta, og at de tar avstand fra autoritet forstått som kontroll eller tvang. Autoriteten er forankret i lærerrollen, men den må også bygges i relasjonen til elevene. Den utøves gjennom tydelig struktur, felles regler og konsekvent oppfølging, og elevene får medvirke innenfor disse rammene. Autoriteten avhenger likevel av at kolleger og ledelse støtter lærerens beslutninger.
+
+
+## Kultursensitivitet i psykisk helsevern
+Historikk-ID: 21244
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Mette Sagbakken, Nur, Mona Aden, Gondal, Aayma
+
+Metadata: {"source": "NVA", "id": "01a2ac00acf2-52e13b5a-1ea4-49ee-9639-488c9bd04892", "url": "https://api.nva.unit.no/publication/01a2ac00acf2-52e13b5a-1ea4-49ee-9639-488c9bd04892", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:00:55.154579319Z", "modified": "2026-12-25T07:00:56.359238013Z", "authors": ["Mette Sagbakken", "Nur, Mona Aden", "Gondal, Aayma"], "institutions": [{"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}, {"nb": "Institutt for sykepleie og helsefremmende arbeid", "en": "Department of Nursing and Health Promotion"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+--- Sammendrag vil publiseres: 2029-11-16
+
+## Intensivsykepleieres praksis og opplæring med respiratoravvenning: En tversnittstudie.
+Historikk-ID: 21245
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ballangrud, Randi., Brag, Ida. , Larshus, Lisbeth.
+
+Metadata: {"source": "NVA", "id": "01a2ac00aabf-fd5d990a-b745-4a1b-a509-f3397f95c041", "url": "https://api.nva.unit.no/publication/01a2ac00aabf-fd5d990a-b745-4a1b-a509-f3397f95c041", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:00:54.591463146Z", "modified": "2026-12-25T07:00:55.907940989Z", "authors": ["Ballangrud, Randi.", "Brag, Ida. ", "Larshus, Lisbeth."], "institutions": [{"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}, {"nb": "Fakultet for medisin og helsevitenskap", "en": "Faculty of Medicine and Health Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag
+Bakgrunn: Respiratoravvenning er en kompleks prosess som krever kontinuerlige kliniske vurderinger og tilpasning til den enkelte pasient. Intensivsykepleieren har en sentral rolle gjennom observasjon, vurdering og gjennomføring av tiltak i samarbeid med lege og øvrig behandlingsteam. Tidligere forskning viser variasjon i hvordan respiratoravvenning organiseres og gjennomføres, og peker samtidig på betydningen av kompetanse, opplæring og systematiske avvenningsprosedyrer.
+Hensikt: Hensikten med studien er å kartlegge intensivsykepleieres praksis og opplæring med respiratoravvenning hos intensivpasienter.
+Metode: Studien har et kvantitativt tverrsnittsdesign, men bruk av et elektronisk spørreskjema delt inn i tre deler med bakgrunnsspørsmål, spørsmål om respiratorbehandling og avvenningsprosesser og til slutt spørsmål knyttet til opplæring.  Data ble samlet inn våren 2026 blant intensivsykepleiere ved tre intensivenheter i et helseforetak i Sørøst-Norge. Totalt deltok 32 intensivsykepleiere. Dataene ble analysert i SPSS ved hjelp av deskriptiv statistikk og ikke-parametriske analyse. 
+Resultater: Intensivsykepleierne rapporterte en aktiv rolle i respiratoravvenningen, men graden av selvstendighet og involvering i beslutninger varierte. Flertallet (62,5 %) diskuterte oppstart av respiratoravvenning med ansvarlig lege, mens 31,3 % startet avvenningen individuelt tilpasset pasienten. De hyppigst rapporterte tiltakene under avvenningen var å berolige pasienten (93,8 %) og redusere sedasjon (90,6 %). Ved vurdering av avvenningsklarhet la respondentene særlig vekt på egentrigging av respiratoren (90,6 %), avtagende behov for oksygentilførsel (87,5 %) og redusert behov for respirasjonsstøtte (84,4 %). De fleste vurderte mål for oksygenmetning og respirasjonsfrekvens individuelt. Flertallet oppga at avdelingen hadde skriftlige retningslinjer for respiratoravvenning. Tre av fire intensivsykepleiere hadde fått opplæring i respiratoravvenning, samtidig som flertallet rapporterte behov for ytterligere opplæring.
+Konklusjon: Studien viser at intensivsykepleiere har en sentral og aktiv rolle i respiratoravvenning, og at praksisen i stor grad bygger på individuelle kliniske vurderinger og samarbeid med lege. Samtidig viser funnene variasjon i involvering og bruk av protokoller, samt et vedvarende behov for kompetanseutvikling. Mer systematisk og praksisnær opplæring, sammen med tydelige og anvendelige prosedyrer, kan bidra til å styrke intensivsykepleiernes kompetanse og legge til rette for en mer strukturert respiratoravvenningspraksis.
+Nøkkelord: respiratoravvenning, intensivsykepleie, mekanisk ventilasjon, kompetanse, opplæring, avvenningsprotokoll
+ 
+
+
+## En historiografisk analyse av Caracallas borgerrettsedikt: Constitutio Antoniniana
+Historikk-ID: 21246
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Markus Eldegard Mindrebø, Antall ord i besvarelsen: 41 594          (+ 5675 fotnoter, litteraturliste, osv.), Drange, David Elias Kloster
+
+Metadata: {"source": "NVA", "id": "01a2ac00a9b7-434f94a6-8e54-44e4-bda0-f68aef34f1f9", "url": "https://api.nva.unit.no/publication/01a2ac00a9b7-434f94a6-8e54-44e4-bda0-f68aef34f1f9", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "17"}, "created": "2026-12-25T07:00:54.327731796Z", "modified": "2026-12-25T07:00:56.705445625Z", "authors": ["Markus Eldegard Mindrebø", "Antall ord i besvarelsen: 41 594          (+ 5675 fotnoter, litteraturliste, osv.)", "Drange, David Elias Kloster"], "institutions": [{"nb": "Institutt for kultur- og språkvitenskap", "en": "Department of Cultural Studies and Languages"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Denne masteroppgaven undersøker flere ulike fremstillinger av Caracallas forfatning for å se hvordan eller hvorfor den enkelte kom frem til å skrive en så annerledes historie om den samme fortiden. I 212 e.Kr., gav keiseren Caracalla romersk borgerskap til flere millioner innbyggere over natten. Det var tidsvitne Dion Kassios som først skrev om borgerrettsutvidelsen tidlig på 200-tallet, og flere har siden skrevet om Caracallas intensjoner og motivasjon bak ediktet. Dions fremstillinger (78.9.5) har lagt grunnlaget for vår kunnskap og forståelse om denne historiske hendelsen. Formålet med denne avhandlingen handler om å utrede og forklare det som kan ses på som uttrykk for enten kontinuitet eller endringer i nyere tid såfremt det finnes ulike tolkninger og en annen oppfatning siden Dion først skrev om det til i dag. Dion synes til å bare ha skrevet om dette for å illustrere en lite effektiv keiser som snarere var mer opptatt av å kreve penger til krigene han førte. Til tross for en så åpenbar fiendtlig holdning mot Caracalla, formidles Dions formeninger for så vidt videre og oppgis som kilde til informasjon. Likevel, finnes det i dag ulike oppfatninger ettersom denne hendelsen har blitt brukt til ulike formål. Resultatet er at man til sammen sitter igjen med flere fremstillinger som bare gir uttrykk for subjektiv meninger og tanker. I nyere tid har noen sett på denne handlingen for å være et høydepunkt i Romerrikets historie, mens andre har plassert denne i et større sammenheng, langs de dypere årsakene som forårsaket Romerrikets nedgang og fall.
+
+
+## Elsk deg selv som du elsker andre
+Historikk-ID: 21249
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Ottar Ness, Vogel, Charlotte Vigdisdatter
+
+Metadata: {"source": "NVA", "id": "01a2ac000976-9ee56659-fe5d-4378-b7ac-6bfc154b4cbc", "url": "https://api.nva.unit.no/publication/01a2ac000976-9ee56659-fe5d-4378-b7ac-6bfc154b4cbc", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "15"}, "created": "2026-12-25T07:00:13.301470738Z", "modified": "2026-12-25T07:00:19.290660035Z", "authors": ["Ottar Ness", "Vogel, Charlotte Vigdisdatter"], "institutions": [{"nb": "Fakultet for samfunns- og utdanningsvitenskap", "en": "Faculty of Social and Educational Sciences"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+Sammendrag
+Denne masteroppgaven undersøker hvordan utviklingen av en støttende relasjon til selvet kan forstås gjennom en autoetnografisk undersøkelse av mine egne livsfortellinger.
+Studien tar utgangspunkt i to kapitler fra en upublisert selvbiografisk bok, der jeg beskriver personlige erfaringer med å møte meg selv i ulike situasjoner i livet, samt hvordan jeg reflekterer over disse hendelsene i ettertid. Gjennom en kvalitativ, autoetnografisk tilnærming og tematisk narrativ analyse undersøker jeg hvordan relasjonen til selvet forstås og utvikles i disse fortellingene. Funnene drøftes i lys av teoretiske perspektiver på selvmedfølelse, selvkjærlighet, indre dialog, handlekraft, mestringstro og relasjonell støtte.
+Funnene tyder på at utviklingen av en støttende relasjon til selvet ikke nødvendigvis handler om å lære seg å håndtere livets utfordringer på egen hånd. Den kan heller forstås som en prosess der indre og ytre ressurser er nært knyttet sammen.
+Hvordan jeg snakker til meg selv, med tanke på hvilke ord jeg bruker, hvordan jeg møter mine egne følelser og min indre dialog, samt min villighet til å forstå og akseptere ulike sider ved meg selv, ser ut til å være viktige elementer i denne utviklingen. Samtidig illustrerer fortellingene hvordan det å omsette egne tanker samt råd fra andre til handling, og hvordan det å søke emosjonell støtte hos andre, kan bidra til en mer støttende relasjon til selvet.
+En viktig innsikt fra denne studien er at disse ressursene ikke nødvendigvis virker hver for seg, men kan påvirke og styrke hverandre gjensidig. Å utvikle en støttende relasjon til selvet kan derfor innebære både evnen til å vise omsorg for seg selv og en erkjennelse av at det ikke alltid er nødvendig, eller noen ganger engang mulig, å møte livets utfordringer alene.
+Studien undersøker også hvordan disse innsiktene kan være relevante for rådgivningspraksis. Med utgangspunkt i funnene foreslår jeg et sett med refleksjonsspørsmål som rådgivere kan bruke for å utforske hjelpesøkeres indre dialog, selvkjærlighet, handlekraft, metaposisjon og relasjoner til andre. Disse spørsmålene er ment som et utgangspunkt for refleksjon, snarere enn en etablert rådgivningsmetode.
+
+Nøkkelord: Støttende relasjon til selvet, selvmedfølelse, selvkjærlighet, indre dialog, autoetnografi, tematisk narrativ analyse
+
+
+
+
+
+
+
+Antall ord: 23 147
+ 
+
+## Sårbarhet og motstand. Feministiske motstandsstrategier i Annie Ernaux' L'Événement og La Place
+Historikk-ID: 21250
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Kjersti Bale, Maren Giske Flood
+
+Metadata: {"source": "NVA", "id": "01a2ac00094a-3d9c84f3-6516-4381-91f1-c2da8651ea74", "url": "https://api.nva.unit.no/publication/01a2ac00094a-3d9c84f3-6516-4381-91f1-c2da8651ea74", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:00:13.257775725Z", "modified": "2026-12-25T07:00:16.666191781Z", "authors": ["Kjersti Bale", "Maren Giske Flood"], "institutions": [{"nb": "Allmenn litteraturvitenskap", "en": "Allmenn litteraturvitenskap"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+I de selvbiografiske bøkene L’Événement og La Place, skrevet av den franske forfatteren Annie Ernaux, er sårbarhet og motstand nært knyttet sammen. Sårbarhet er særlig relevant i den relasjonelle etikken. Den relasjonelle etikken tar utgangspunkt i et relasjonelt subjekt som er sårbart, kroppsliggjort, gjensidig avhengig og unikt. Oppgaven belyser hvordan relasjonaliteten ligger til grunn for motstanden i L’Événement og La Place, både på innholdsplanet og formmessig. Relasjonaliteten fungerer både som motstand mot individualismen, og som en del av ulike motstandsstrategier for å yte motstand mot hierarkier knyttet til klasse og kjønn. Jeg benytter meg av Adriana Cavarero tanker om den relasjonelle etikken og Judith Butler tanker om sårbarhet og motstand. Begge disse filosofene er opptatt av at den relasjonelle subjektforståelsen står i kontrast til den individualistiske subjektforståelsen, og at de to forståelsene skaper to ulike etiske modeller. Sentralt for dem begge er poenget om at mennesket er relasjonelt og gjensidig avhengig. I lys av disse tankene argumenterer jeg for at Ernaux i L’Événement og La Place oppfordrer oss til å vende blikket mot en allerede eksisterende relasjonalitet. I oppgaven analyserer jeg først et utvalg av møtene på handlingsplanet i L’Événement. Deretter ser jeg på relasjonaliteten som finnes i hvordan Ernaux forteller om andres liv. Til slutt undersøker jeg Ernaux’ flate skrift og auto-sosio-biografi i sammenheng med relasjonalitet, sårbarhet og motstand. Jeg foreslår at den selvbiografiske litteraturen muliggjør et konfronterende, etisk møte med leseren gjennom den personlige stemmens påkallelse av den andre, samt forfatter-fortellerens posisjon. Avslutningsvis ser jeg Ernaux’ tekster i lys av den anti-estetiske tendensen i kunst og litteratur, som legger vekt på kunstens tilknytning til en sosial og politisk livsverden. I denne sammenheng argumenterer jeg for at Ernaux vender oppmerksomheten mot leserens erfaring. 
+
+## Konsertopplevelse på tvers av generasjoner
+Historikk-ID: 21251
+Kategori: C – Studentarbeid
+Nøkkelordscore: 0
+Type: DegreeMaster
+Forfattere: Tobias Harding, Aasvangen, Emilie
+
+Metadata: {"source": "NVA", "id": "01a2abfffcf8-c08d1fdb-2542-4cda-9fbb-159ea8c0417f", "url": "https://api.nva.unit.no/publication/01a2abfffcf8-c08d1fdb-2542-4cda-9fbb-159ea8c0417f", "publication_date": {"month": "11", "year": "2026", "type": "PublicationDate", "day": "16"}, "created": "2026-12-25T07:00:10.104101412Z", "modified": "2026-12-25T07:00:17.920256052Z", "authors": ["Tobias Harding", "Aasvangen, Emilie"], "institutions": [{"nb": "Institutt for kultur, religion og samfunnsfag", "en": "Department of Culture, Religion and Social Studies"}], "type": "DegreeMaster", "status": "PUBLISHED", "retrieved_via": "published_since"}
+
+
+Bakgrunnen for denne studien var publikumsmangfoldet jeg selv oppdaget på en konsert jeg deltok på, og slik oppstod problemstillingen: Hvordan varierer motivasjon for deltakelse på konsert mellom ulike generasjoner, og hvordan forholder arrangøren seg til et slikt publikumsmangfold? For å besvare denne problemstillingen har jeg gjennomført en kvalitativ studie med fenomenologisk og komparativ tilnærming. Prosjektet har Bourdieus kapitalformer og Strauss og Howes generasjonsteori som teoretisk grunnlag. Kvalitativ metode er benyttet for prosjektets datainnsamling i form av eliteintervju med en representant fra arrangøren, samt åpne individuelle intervjuer av publikum, med sterk struktureringsgrad. Intervjuene er supplert med deltakende observasjon fra feltet. 
+
+Prosjektet tar utgangspunkt i rock- og metallfestivalen Tons of Rock. Funnene viser at publikumsmangfoldet forgreiner seg i musikkens kunstneriske og emosjonelle verdi. Det åpenbarer seg et fellesskap på tvers av generasjoner som igjen viser at det ikke eksisterer betydelige variasjoner i motivasjonen bak deltakelsen på festival mellom generasjonene. Funnene fra eliteintervjuet forteller om en arrangør som omfavner publikumsmangfoldet og ønsker å opprettholde det i aller høyeste grad. Arrangøren skildrer et ansvar som Norges største musikkfestival, og hvordan de ønsker å nå bredt, samtidig som “menigheten” skal ivaretas. Observasjonene viser fellesskapet rent visuelt gjennom en felles tolkning av festivalens uoffisielle kleskode. På lik linje som bunaden forener folkemengder på 17. mai, forenes Tons of Rock-publikummet i battle jackets. 
+
+Ved å intervjue publikummere fra Boomerne, Gen X, Millennials og Gen Z, belyser studien hvorfor disse generasjonene samles på samme festival. Funnene forteller om tilhørighet på tvers av generasjoner som kan bidra til utvikling og fellesskap, fremfor avstand og generasjonskonflikter. Studien konkluderer med at motivasjonen for deltakelse på festivalen i stor grad handler om nostalgi for samtlige, samtidig som andre faktorer også spiller inn for Millennials og Gen Z. I tillegg beskrives en festivalkultur som oppleves trygg og en infrastruktur som er tilrettelagt og gjennomført. 
+
